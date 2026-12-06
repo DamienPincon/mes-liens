@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mes sites</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 10px;
+    font-family: system-ui, sans-serif;
+    background: #f2f4f8;
+  }
+  h1 {
+    text-align: center;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .badge-nav {
+    font-size: 0.52em;
+    font-weight: 600;
+    color: #FFFF00;
+    background: #000000;
+    padding: 3px 10px;
+    border-radius: 999px;
+    line-height: 1.2;
+  }
+  .btn-orientation {
+    font-size: 0.4em;
+    font-weight: 600;
+    color: #fff;
+    background: #4a7bd8;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 999px;
+    line-height: 1.2;
+    cursor: pointer;
+  }
+  .btn-orientation:hover { background: #3a66bb; }
+  .grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 2000px;
+    margin: 0 auto;
+    justify-content: center;
+  }
+  .groupe {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 20px;
+    max-width: 100%;
+  }
+  .titre-groupe {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: .85rem;
+    letter-spacing: .08em;
+    color: #222;
+    user-select: none;
+    flex: 0 0 auto;
+    padding: 4px 2px;
+  }
+  .tuiles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    min-width: 0;
+  }
+  .tile {
+    width: 120px;
+    aspect-ratio: 1 / 1;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.12);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #222;
+    font-weight: 600;
+    text-align: center;
+    padding: 10px;
+    transition: transform .15s, box-shadow .15s;
+  }
+  .tile:hover, .tile:focus-visible {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,.2);
+  }
+  .tile img { width: 25%; min-width: 48px; max-width: 80px; height: auto; }
+  .tile span { font-size: .95rem; word-break: break-word; }
+
+  /* Mode vertical : tuiles en colonne, sans icônes, titre en haut */
+  .grid.vertical {
+    align-items: flex-start;
+  }
+  .grid.vertical .groupe {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .grid.vertical .titre-groupe {
+    writing-mode: horizontal-tb;
+    transform: none;
+    padding: 2px 0 6px;
+  }
+  .grid.vertical .tuiles {
+    flex-direction: column;
+    flex-wrap: nowrap;
+  }
+  .grid.vertical .tile {
+    width: auto;
+    aspect-ratio: auto;
+    padding: 6px 12px;
+    gap: 0;
+  }
+  .grid.vertical .tile img {
+    display: none;
+  }
+
+  .recherche {
+    display: flex;
+    gap: 8px;
+    max-width: 600px;
+    margin: 0 auto 16px;
+    padding: 0 10px;
+  }
+  .recherche input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 16px;
+    font-size: 1rem;
+    border: 1px solid #ccd;
+    border-radius: 24px;
+    outline: none;
+  }
+  .recherche input:focus {
+    border-color: #4a7bd8;
+    box-shadow: 0 0 0 3px rgba(74,123,216,.2);
+  }
+  .recherche button {
+    padding: 12px 22px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fff;
+    background: #4a7bd8;
+    border: none;
+    border-radius: 24px;
+    cursor: pointer;
+  }
+  .recherche button:hover { background: #3a66bb; }
+</style>
+</head>
+<body>
+<h1>
+  <span id="navigateur" class="badge-nav"></span>
+  <button type="button" id="btnOrientation" class="btn-orientation" title="Basculer l'affichage des groupes">Vertical</button>
+</h1>
+
+<form class="recherche" id="formRecherche">
+  <input type="text" id="saisie" placeholder="Rechercher sur Google…" autocomplete="off" autofocus>
+  <button type="submit">GO</button>
+</form>
+
+<div class="grid" id="grid"></div>
+
+<script>
+  function detecterNavigateur() {
+    var ua = navigator.userAgent;
+
+    if (/Edg\//i.test(ua)) return "Edge";
+    if (/OPR\/|Opera/i.test(ua)) return "Opera";
+    if (/Vivaldi/i.test(ua)) return "Vivaldi";
+    if (/Brave/i.test(ua) || (navigator.brave && typeof navigator.brave.isBrave === "function")) return "Brave";
+    if (/Firefox\/|FxiOS\//i.test(ua)) return "Firefox";
+    if (/CriOS\//i.test(ua)) return "Chrome";
+    if (/Chrome\/|Chromium\//i.test(ua)) return "Chrome";
+    if (/Safari\//i.test(ua) && !/Chrome|Chromium|CriOS|Edg|OPR/i.test(ua)) return "Safari";
+
+    return "Navigateur inconnu";
+  }
+
+  document.getElementById("navigateur").textContent = detecterNavigateur();
+
+  var groupes = [
+    { nom: "-Top-", sites: [
+      ["https://youtube.com/playlist?list=PLZROkT1-_ZH7foL13UK6BjI0NzUIDJ35c&si=Fy_9QLUUTRaWjohk", "Album JJ"]
+    ]},  
+    { nom: "CALENDRIER", sites: [
+      ["https://www.calendrier-365.fr/lune/calendrier-lunaire.html", "Lune"],
+      ["http://www.almanach.free.fr/index.html#google_vignette", "Almanach"]
+    ]},
+    { nom: "ACHATS", sites: [
+      ["https://www.cdiscount.com", "Cdiscount"],
+      ["https://www.amazon.fr", "Amazon"],
+      ["https://www.leboncoin.fr", "Leboncoin"],
+      ["https://www.booking.com", "Booking"],
+      ["https://www.temu.com/fr", "Temu"],
+      ["https://www.vinted.fr", "Vinted"],
+      ["https://www.e.leclerc", "E.Leclerc"],
+      ["https://www.lidl.fr", "Lidl"],
+      ["https://www.darty.com", "Darty"],
+      ["https://fr.aliexpress.com", "AliExpress"],
+      ["https://www.boulanger.com", "Boulanger"],
+      ["https://www.coursesu.com", "Super U"],
+      ["https://www.coursesu.com/drive-superu-lamotteservolex", "Super U LM"],
+      ["https://www.carrefour.fr", "Carrefour"],
+      ["https://www.action.com/fr-fr", "Action"],
+      ["https://www.bmstores.fr", "B&M"]
+    ]},
+    { nom: "EMPLOYEURS", sites: [
+      ["https://www.ch-metropole-savoie.fr/5032-offres-d-emploi.htm", "CH Métropole Savoie"],
+      ["https://www.savoie.fr/web/sw_171680/Recrutement/Desengagements", "Département Savoie"],
+      ["https://www.chambery.fr/356-offres-d-emploi.htm", "Ville de Chambéry"],
+      ["https://simplici.grandchambery.fr/recrutement/", "Grand Chambéry"],
+      ["https://univ-smb.nous-recrutons.fr/", "Univ Savoie Mont Blanc"],
+      ["https://recrutement.ca-des-savoie.fr/", "Crédit Agricole Savoie"],
+      ["https://mobilite.jeanlain.com/carriere/nos-offres-emploi/", "Jean Lain"],
+      ["https://www.sengager.fr", "Armée Barby"],
+      ["https://www.sncf.com/fr/emploi", "SNCF"],
+      ["https://www.education.gouv.fr/rejoignez-le-ministere", "Éducation nationale"]
+    ]},    
+    { nom: "IA", sites: [
+      ["https://www.perplexity.ai", "Perplexity"],
+      ["https://gemini.google.com/", "Gemini"],
+      ["https://chatgpt.com/", "ChatGPT"],
+      ["https://claude.ai/", "Claude"],
+      ["https://copilot.microsoft.com/", "Copilot"],
+      ["https://chat.mistral.ai/", "Mistral"],
+      ["https://grok.com/", "Grok"]
+    ]},
+    { nom: "GOOGLE", sites: [
+      ["https://www.google.com", "Search"],
+      ["https://translate.google.com/?hl=fr&sl=auto&tl=fr&op=translate", "Trad"],
+      ["https://www.google.fr/maps/@45.5933952,5.866866,10859m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D", "Maps"]
+    ]},
+    { nom: "RESEAUX", sites: [
+      ["https://www.facebook.com/", "Facebook"]
+    ]},
+    { nom: "DIVERS", sites: [
+      ["https://meteofrance.com/previsions-meteo-france/chambery/73000", "Meteo Chambé"],
+      ["https://synchro.grandchambery.fr/", "Synchro"]
+    ]},
+    { nom: "VIDEO", sites: [
+      ["https://www.canalplus.com/chaines/paramount-plus/", "Paramount"],
+      ["https://www.primevideo.com/region/eu/movie", "Prime Video"],
+      ["https://www.netflix.com/browse", "Netflix"],
+      ["https://www.canalplus.com/", "Canal +"]
+    ]},
+    { nom: "INFO", sites: [
+      ["https://www.youtube.com/@SavoieNews/videos", "Savoie News"],
+      ["https://www.odsradio.com/radio/webradio/1/ods-radio-en-direct", "ODS"]
+    ]},
+    { nom: "PRESSE", sites: [
+      ["https://www.20minutes.fr/", "20minutes"],
+      ["https://www.lefigaro.fr/", "Le Figaro"],
+      ["https://www.lemonde.fr/", "Le Monde"],
+      ["https://www.ouest-france.fr/", "Ouest-France"],
+      ["https://www.leparisien.fr/", "Le Parisien"],
+      ["https://www.liberation.fr/", "Libération"]
+    ]},
+    { nom: "INFORMATIQUE", sites: [
+      ["https://www.01net.com/", "01net"],
+      ["https://www.frandroid.com/", "Frandroid"],
+      ["https://www.lesnumeriques.com/", "Les Numériques"],
+      ["https://www.numerama.com/", "Numerama"],
+      ["https://www.journaldugeek.com/", "Journal du Geek"],
+      ["https://www.tomsguide.fr/", "Tom's Guide"],
+      ["https://www.next.ink/", "Next"],
+      ["https://www.clubic.com/", "Clubic"],
+      ["https://www.programmez.com/", "Programmez!"],
+      ["https://www.developpez.com/", "Développez"],
+      ["https://www.lemondeinformatique.fr/", "Le Monde Info"]
+    ]},
+    { nom: "EMPLOI", sites: [
+      ["https://www.linkedin.com/notifications/", "Linkedin"],
+      ["https://candidat.francetravail.fr/espacepersonnel/", "FT Compte"],      
+      ["https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/", "FT Event"],
+      ["https://www.apec.fr/nos-evenements.html/", "Event Apec"],
+      ["https://www.savoie.cci.fr/evenements", "Event CCI"],
+      ["https://candidat.francetravail.fr/offres/recherche?emission=1&lieux=73179&offresPartenaires=true&rayon=5&tri=2", "Emploi FT"],
+      ["https://archieapp.co/fr/o79/sign-in?referer=%2Fo79%2Fevents%2Fuser%2Fa18de295-ba7a-55a5-935c-72d392183e4e%2Fa18de295-ba7a-55a5-935c-72d392183e4e", "O79"]
+    ]}
+  ];
+
+  // Tri des groupes par nom
+  var groupesTries = groupes.slice().sort(function (a, b) {
+    return a.nom.localeCompare(b.nom, "fr", { sensitivity: "base" });
+  });
+
+  var decalage = Math.random() * 360;
+  var teintes = [];
+  for (var t = 0; t < groupesTries.length; t++) {
+    teintes.push((decalage + t * 360 / groupesTries.length) % 360);
+  }
+  for (var m = teintes.length - 1; m > 0; m--) {
+    var r = Math.floor(Math.random() * (m + 1));
+    var tmp = teintes[m]; teintes[m] = teintes[r]; teintes[r] = tmp;
+  }
+
+  function normaliser(raw) {
+    return /^https?:\/\//i.test(raw) ? raw : "https://" + raw;
+  }
+
+  var grid = document.getElementById("grid");
+
+  groupesTries.forEach(function (groupe, i) {
+    var bloc = document.createElement("div");
+    bloc.className = "groupe";
+    bloc.title = groupe.nom;
+    bloc.style.background = "hsl(" + Math.round(teintes[i]) + ", 85%, 90%)";
+
+    var titre = document.createElement("div");
+    titre.className = "titre-groupe";
+    titre.textContent = groupe.nom;
+
+    var tuiles = document.createElement("div");
+    tuiles.className = "tuiles";
+
+    var sitesTries = groupe.sites.slice().sort(function (a, b) {
+      return a[1].localeCompare(b[1], "fr", { sensitivity: "base" });
+    });
+
+    sitesTries.forEach(function (site) {
+      var url = normaliser(site[0]);
+      var nom = site[1];
+      var host = new URL(url).hostname;
+
+      var a = document.createElement("a");
+      a.className = "tile";
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+
+      var img = document.createElement("img");
+      img.src = "https://www.google.com/s2/favicons?domain=" + host + "&sz=128";
+      img.alt = "";
+
+      var label = document.createElement("span");
+      label.textContent = nom;
+
+      a.appendChild(img);
+      a.appendChild(label);
+      tuiles.appendChild(a);
+    });
+
+    bloc.appendChild(titre);
+    bloc.appendChild(tuiles);
+    grid.appendChild(bloc);
+  });
+
+  // Bascule horizontal / vertical
+  var btnOrientation = document.getElementById("btnOrientation");
+
+  function definirMode(vertical) {
+    grid.classList.toggle("vertical", vertical);
+    btnOrientation.textContent = vertical ? "Horizontal" : "Vertical";
+  }
+
+  btnOrientation.addEventListener("click", function () {
+    definirMode(!grid.classList.contains("vertical"));
+  });
+
+  // Démarrage en vertical si l'adresse contient #V
+  definirMode(window.location.hash.toUpperCase() === "#V");
+
+  document.getElementById("formRecherche").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var q = document.getElementById("saisie").value.trim();
+    if (q === "") return;
+    window.open("https://www.google.com/search?q=" + encodeURIComponent(q), "_blank");
+  });
+</script>
+</body>
+</html>
