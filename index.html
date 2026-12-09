@@ -235,19 +235,19 @@
     letter-spacing: 0.3px;
   }
 
-  /* Boutons lien réduits de 10 % */
+  /* Boutons */
   .site-btn {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     gap: 6px;
-    width: 94px;
-    height: 94px;
-    padding: 9px 5px;
+    width: 90px;
+    height: 90px;
+    padding: 4px 2px;
     background: #fff;
     border: 1px solid var(--border);
-    border-radius: 12px;
+    border-radius: 8px;
     cursor: pointer;
     text-decoration: none;
     color: var(--text);
@@ -570,7 +570,7 @@
       sites.forEach(s => {
         const a = document.createElement("a");
         a.className = "site-btn";
-        a.href = s.lien;
+        a.href = "https://"+s.lien;
         a.target = "_blank";
         a.rel = "noopener noreferrer";
         a.title = s.titre;
