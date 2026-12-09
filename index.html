@@ -37,14 +37,14 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 22px;
-    padding: 10px 16px;
+    gap: 8px;
+    padding: 5px 8px;
     flex-wrap: wrap;
     text-align: center;
   }
 
   #ZH1 {
-    padding-top: 22px;
+    padding-top: 11px;
     font-size: 0.98rem;
     font-weight: 500;
   }
@@ -58,7 +58,7 @@
   }
 
   #ZH2 {
-    padding: 14px 16px;
+    padding: 7px 8px;
   }
   #ZH2 form {
     display: flex;
@@ -70,7 +70,7 @@
   }
   #ZH2 input[type="search"] {
     flex: 1 1 220px;
-    padding: 11px 14px;
+    padding: 5px 7px;
     border: 1px solid var(--border);
     border-radius: var(--radius);
     font-size: 1rem;
@@ -82,7 +82,7 @@
     box-shadow: 0 0 0 3px var(--accent-soft);
   }
   #ZH2 button {
-    padding: 11px 22px;
+    padding: 5px 11px;
     border: none;
     border-radius: var(--radius);
     background: var(--accent);
@@ -99,7 +99,7 @@
     font-weight: 600;
     color: var(--accent);
     min-height: 34px;
-    padding: 6px 16px;
+    padding: 3px 8px;
   }
   #ZH4 { color: var(--text); font-weight: 500; font-size: 0.98rem; }
   #ZH4 a { color: var(--accent); text-decoration: none; }
@@ -108,8 +108,8 @@
   /* ===== Zone principale ===== */
   #ZP {
     display: flex;
-    gap: 16px;
-    padding: 16px;
+    gap: 8px;
+    padding: 8px;
     flex: 1;
     max-width: 1400px;
     margin: 0 auto;
@@ -120,7 +120,7 @@
     flex: 0 0 75%;
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 8px;
     min-height: 300px;
   }
 
@@ -137,7 +137,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 12px 14px;
+    padding: 6px 7px;
     border: 1px solid var(--border);
     border-radius: var(--radius);
     background: #fff;
@@ -183,10 +183,10 @@
 
   @keyframes vibrate {
     0%   { transform: translateX(0); }
-    20%  { transform: translateX(-2px); }
-    40%  { transform: translateX(2px); }
-    60%  { transform: translateX(-2px); }
-    80%  { transform: translateX(2px); }
+    20%  { transform: translateX(-4px); }
+    40%  { transform: translateX(4px); }
+    60%  { transform: translateX(-4px); }
+    80%  { transform: translateX(4px); }
     100% { transform: translateX(0); }
   }
 
@@ -203,7 +203,7 @@
   .panel-title {
     writing-mode: vertical-rl;
     transform: rotate(180deg);
-    padding: 16px 8px;
+    padding: 8px 8px;
     font-weight: 700;
     font-size: 0.95rem;
     color: var(--accent);
@@ -217,9 +217,9 @@
   .panel-sites {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
-    padding: 14px;
-    padding-bottom: 32px;
+    gap: 8px;
+    padding: 7px;
+    padding-bottom: 16px;
     flex: 1;
   }
   .panel-code {
@@ -241,7 +241,7 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 6px;
+    gap: 8px;
     width: 90px;
     height: 90px;
     padding: 4px 2px;
@@ -284,7 +284,7 @@
     bottom: 10px;
     right: 16px;
     text-align: right;
-    padding: 6px 10px;
+    padding: 3px 5px;
     font-size: 0.78rem;
     color: rgba(0,0,0,0.45);
     background: rgba(255,255,255,0.6);
@@ -306,7 +306,7 @@
     .sur-btn { flex: 1 1 150px; }
   }
   @media (max-width: 520px) {
-    #ZH1 { gap: 10px; font-size: 0.9rem; }
+    #ZH1 { gap: 8px; font-size: 0.9rem; }
     .site-btn { width: 81px; height: 86px; font-size: 0.63rem; }
     .site-btn img { width: 24px; height: 24px; }
     .panel-title { min-width: 36px; font-size: 0.82rem; }
@@ -634,7 +634,7 @@
       }, 2000);
     })
     .catch(err => {
-      ColA.innerHTML = '<p style="padding:16px;color:#b00;">Impossible de charger les données : ' +
+      ColA.innerHTML = '<p style="padding:8px;color:#b00;">Impossible de charger les données : ' +
         err.message + "</p>";
     });
 
