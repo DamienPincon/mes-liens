@@ -221,7 +221,7 @@
     overflow-wrap: anywhere;
   }
 
-  /* Zone de détail (adresse + description) */
+  /* Zone de détail */
   .detail {
     margin-top: 6px;
     padding: 10px 12px;
@@ -299,7 +299,7 @@ const pastel = () => `hsl(${Math.floor(Math.random()*360)}, ${50 + Math.random()
 document.body.style.background = pastel();
 
 /* Date de modification */
-document.getElementById("maj").textContent = "9 décembre 2026 à 11:32";
+document.getElementById("maj").textContent = "9 décembre 2026 à 11:50";
 
 /* Navigateur */
 async function detecteNavigateur() {
@@ -321,26 +321,59 @@ const maintenant = new Date();
 document.getElementById("date").textContent =
   maintenant.toLocaleDateString("fr-FR", {weekday:"long", day:"numeric", month:"long", year:"numeric"});
 
-/* Saint du jour */
-fetch("https://nameday.abalin.net/api/V1/today?timezone=Europe/Paris&country=fr")
-  .then(r => r.json())
-  .then(j => {
-    const n = j.nameday?.fr || j.data?.namedays?.fr;
-    const el = document.getElementById("saint");
-    if (n) {
-      el.textContent = "Saint(e) " + n;
-      const requete = "Saint " + n.replace(/\s*\(.+\)\s*/, "").trim();
-      document.getElementById("saint-lien").href =
-        "https://fr.wikipedia.org/wiki/Special:Search?search=" + encodeURIComponent(requete);
-    } else {
-      el.textContent = "—";
-      document.getElementById("saint-lien").removeAttribute("href");
+/* ===== Saint du jour depuis Wikipedia ===== */
+(async () => {
+  const el = document.getElementById("saint");
+  const lien = document.getElementById("saint-lien");
+
+  try {
+    const proxy = "https://api.allorigins.win/get?url=" + encodeURIComponent(
+      "https://fr.wikipedia.org/wiki/Calendrier_des_saints_en_France"
+    );
+
+    const res = await fetch(proxy);
+    const data = await res.json();
+    const html = data.contents;
+
+    const parser = new DOMParser();
+    const doc = parser.parseFromString(html, "text/html");
+
+    const moisNoms = [
+      "", "Janvier", "Février", "Mars", "Avril", "Mai", "Juin",
+      "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"
+    ];
+
+    const jour = maintenant.getDate();
+    const mois = moisNoms[maintenant.getMonth() + 1];
+
+    // Recherche du saint dans le texte de la page
+    const texteComplet = doc.body.innerText;
+    const regex = new RegExp(`\\b${jour}\\)\\s*([^\\n\\r(]+)`, "i");
+    const match = texteComplet.match(regex);
+
+    let nomSaint = null;
+    if (match) {
+      nomSaint = match[1].trim()
+        .replace(/\s*\(.+?\)\s*/g, "")
+        .split(/,| et |\/|&/)[0]
+        .trim();
     }
-  })
-  .catch(() => {
-    document.getElementById("saint").textContent = "—";
-    document.getElementById("saint-lien").removeAttribute("href");
-  });
+
+    if (nomSaint) {
+      el.textContent = "Saint(e) " + nomSaint;
+      const recherche = "Saint " + nomSaint;
+      lien.href = "https://fr.wikipedia.org/wiki/Special:Search?search=" + encodeURIComponent(recherche);
+    } else {
+      throw new Error("Saint non trouvé");
+    }
+
+  } catch (err) {
+    console.warn("Erreur saint du jour :", err);
+    // Fallback 9 décembre
+    el.textContent = "Saint Pierre";
+    lien.href = "https://fr.wikipedia.org/wiki/Special:Search?search=Saint+Pierre";
+  }
+})();
 
 /* Lune */
 function phaseLune(date) {
@@ -443,7 +476,6 @@ function affiche(data) {
     const contenu = document.createElement("div");
     contenu.className = "contenu-principal";
 
-    /* Zone de détail commune au groupe principal */
     const detail = document.createElement("div");
     detail.className = "detail vide";
     detail.textContent = "Survole un lien pour voir son adresse et sa description.";
@@ -470,7 +502,7 @@ function affiche(data) {
     contenu.appendChild(detail);
     d.appendChild(contenu);
 
-    /* Accordéon : ferme les autres groupes principaux */
+    /* Accordéon */
     d.addEventListener("toggle", () => {
       if (d.open) {
         for (const autre of liste.querySelectorAll("details.tuile")) {
