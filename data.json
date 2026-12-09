@@ -424,7 +424,7 @@
         },
         {
           "code": "SGP01-02",
-          "nom": "Environnement et risques",
+          "nom": "Environnement",
           "sites": [
             {
               "titre": "Qualité de l'air ARA",
@@ -445,7 +445,7 @@
         },
         {
           "code": "SGP01-03",
-          "nom": "Repères du jour",
+          "nom": "Repères",
           "sites": [
             {
               "titre": "Calendrier lunaire",
@@ -477,7 +477,7 @@
         },
         {
           "code": "SGP01-05",
-          "nom": "Organisation personnelle",
+          "nom": "Organisation",
           "sites": [
             {
               "titre": "Trello",
@@ -544,7 +544,7 @@
       "groupes": [
         {
           "code": "SGP02-01",
-          "nom": "Gestion de projet",
+          "nom": "Gestion",
           "sites": [
             {
               "titre": "Jira",
@@ -565,13 +565,7 @@
               "titre": "Smartsheet",
               "lien": "https://www.smartsheet.com/",
               "description": "Planifier projets sous forme de tableaux, avec dépendances et rapports."
-            }
-          ]
-        },
-        {
-          "code": "SGP02-02",
-          "nom": "Gestion de programmes",
-          "sites": [
+            },
             {
               "titre": "PMI",
               "lien": "https://www.pmi.org/",
@@ -600,7 +594,7 @@
           ]
         },
         {
-          "code": "SGP02-03",
+          "code": "SGP02-02",
           "nom": "Recrutement",
           "sites": [
             {
@@ -631,8 +625,8 @@
           ]
         },
         {
-          "code": "SGP02-04",
-          "nom": "Offres d'emploi",
+          "code": "SGP02-03",
+          "nom": "Offres",
           "sites": [
             {
               "titre": "France Travail",
@@ -702,8 +696,8 @@
           ]
         },
         {
-          "code": "SGP02-05",
-          "nom": "Employeurs locaux",
+          "code": "SGP02-04",
+          "nom": "Employeurs",
           "sites": [
             {
               "titre": "SNCF – emploi",
@@ -768,8 +762,8 @@
           ]
         },
         {
-          "code": "SGP02-06",
-          "nom": "Réseaux professionnels",
+          "code": "SGP02-05",
+          "nom": "Réseaux",
           "sites": [
             {
               "titre": "IESF",
@@ -809,8 +803,8 @@
           ]
         },
         {
-          "code": "SGP02-07",
-          "nom": "Formation professionnelle",
+          "code": "SGP02-06",
+          "nom": "Formation",
           "sites": [
             {
               "titre": "Mon Compte Formation",
@@ -855,8 +849,8 @@
           ]
         },
         {
-          "code": "SGP02-08",
-          "nom": "Bureautique Microsoft",
+          "code": "SGP02-07",
+          "nom": "Bureautique",
           "sites": [
             {
               "titre": "Microsoft 365",
@@ -897,13 +891,7 @@
               "titre": "Teams",
               "lien": "https://teams.microsoft.com/",
               "description": "Échanger messages, appels et visioconférences au sein d'une équipe."
-            }
-          ]
-        },
-        {
-          "code": "SGP02-09",
-          "nom": "Bureautique Google",
-          "sites": [
+            },
             {
               "titre": "Google Docs",
               "lien": "https://docs.google.com",
@@ -996,7 +984,7 @@
         },
         {
           "code": "SGP04-03",
-          "nom": "Développement logiciel",
+          "nom": "Développement",
           "sites": [
             {
               "titre": "GitHub",
@@ -1057,7 +1045,7 @@
         },
         {
           "code": "SGP04-04",
-          "nom": "Actualité tech",
+          "nom": "Actualité",
           "sites": [
             {
               "titre": "01net",
@@ -1129,7 +1117,7 @@
       "groupes": [
         {
           "code": "SGP05-01",
-          "nom": "Assistants chat",
+          "nom": "Assistants",
           "sites": [
             {
               "titre": "ChatGPT",
@@ -1185,7 +1173,7 @@
         },
         {
           "code": "SGP05-02",
-          "nom": "Recherche IA",
+          "nom": "Recherche",
           "sites": [
             {
               "titre": "Perplexity",
@@ -1211,7 +1199,7 @@
         },
         {
           "code": "SGP05-03",
-          "nom": "Code IA",
+          "nom": "Code",
           "sites": [
             {
               "titre": "Cursor",
@@ -1252,7 +1240,7 @@
         },
         {
           "code": "SGP05-04",
-          "nom": "Plateformes IA",
+          "nom": "Plateformes",
           "sites": [
             {
               "titre": "Hugging Face",
@@ -1278,7 +1266,7 @@
         },
         {
           "code": "SGP05-05",
-          "nom": "Image IA",
+          "nom": "Image",
           "sites": [
             {
               "titre": "Midjourney",
@@ -1309,7 +1297,7 @@
         },
         {
           "code": "SGP05-06",
-          "nom": "Vidéo IA",
+          "nom": "Vidéo",
           "sites": [
             {
               "titre": "Google Flow",
@@ -1330,7 +1318,7 @@
         },
         {
           "code": "SGP05-07",
-          "nom": "Audio IA",
+          "nom": "Audio",
           "sites": [
             {
               "titre": "ElevenLabs",
@@ -1356,7 +1344,7 @@
         },
         {
           "code": "SGP05-08",
-          "nom": "Productivité IA",
+          "nom": "Productivité",
           "sites": [
             {
               "titre": "DeepL",
@@ -1383,7 +1371,7 @@
       "groupes": [
         {
           "code": "SGP06-01",
-          "nom": "Démarches en ligne",
+          "nom": "Démarches",
           "sites": [
             {
               "titre": "Service-Public.fr",
@@ -1419,7 +1407,7 @@
         },
         {
           "code": "SGP06-02",
-          "nom": "Aides sociales",
+          "nom": "Aides",
           "sites": [
             {
               "titre": "Mes droits sociaux",
@@ -1559,7 +1547,7 @@
         },
         {
           "code": "SGP07-04",
-          "nom": "Dons et communauté",
+          "nom": "Dons",
           "sites": [
             {
               "titre": "HelloAsso",
@@ -1601,7 +1589,7 @@
       "groupes": [
         {
           "code": "SGP08-01",
-          "nom": "Réparation et réemploi",
+          "nom": "Réparation",
           "sites": [
             {
               "titre": "Emmaüs – réseau national",
@@ -1830,7 +1818,7 @@
         },
         {
           "code": "SGP08-05",
-          "nom": "Banque et budget",
+          "nom": "Banque",
           "sites": [
             {
               "titre": "Mes Questions d'Argent",
@@ -1901,7 +1889,7 @@
         },
         {
           "code": "SGP08-06",
-          "nom": "Énergie et factures",
+          "nom": "Énergie",
           "sites": [
             {
               "titre": "Energie Info",
@@ -1978,7 +1966,7 @@
         },
         {
           "code": "SGP08-08",
-          "nom": "Arnaques et sécurité",
+          "nom": "Arnaques",
           "sites": [
             {
               "titre": "Cybermalveillance",
@@ -2024,7 +2012,7 @@
         },
         {
           "code": "SGP08-09",
-          "nom": "Colis et poste",
+          "nom": "Colis",
           "sites": [
             {
               "titre": "La Poste",
@@ -2055,7 +2043,7 @@
         },
         {
           "code": "SGP08-10",
-          "nom": "Télécom et abonnements",
+          "nom": "Télécom",
           "sites": [
             {
               "titre": "Orange",
@@ -2117,7 +2105,7 @@
         },
         {
           "code": "SGP08-12",
-          "nom": "Bricolage et maison",
+          "nom": "Bricolage",
           "sites": [
             {
               "titre": "Leroy Merlin",
@@ -2175,7 +2163,7 @@
       "groupes": [
         {
           "code": "SGP09-01",
-          "nom": "Checklist départ",
+          "nom": "Checklist",
           "sites": [
             {
               "titre": "4. Aides et budget",
@@ -2221,7 +2209,7 @@
         },
         {
           "code": "SGP09-02",
-          "nom": "Aides au logement",
+          "nom": "Aides",
           "sites": [
             {
               "titre": "Action Logement",
@@ -2303,7 +2291,7 @@
         },
         {
           "code": "SGP09-04",
-          "nom": "Urgence logement",
+          "nom": "Urgence",
           "sites": [
             {
               "titre": "Savoie – problèmes de logement",
@@ -2334,7 +2322,7 @@
         },
         {
           "code": "SGP09-05",
-          "nom": "Logement local",
+          "nom": "Logement",
           "sites": [
             {
               "titre": "Logement – La Motte-Servolex",
@@ -2365,7 +2353,7 @@
         },
         {
           "code": "SGP09-06",
-          "nom": "Déménagement et stockage",
+          "nom": "Déménagement",
           "sites": [
             {
               "titre": "HOMEBOX – réseau régional",
@@ -2407,7 +2395,7 @@
       "groupes": [
         {
           "code": "SGP10-01",
-          "nom": "Transports en commun",
+          "nom": "Transports",
           "sites": [
             {
               "titre": "SNCF Connect",
@@ -2463,7 +2451,7 @@
         },
         {
           "code": "SGP10-02",
-          "nom": "Covoiturage et mobilité partagée",
+          "nom": "Covoiturage",
           "sites": [
             {
               "titre": "BlaBlaCar",
@@ -2484,7 +2472,7 @@
         },
         {
           "code": "SGP10-03",
-          "nom": "Route et trafic",
+          "nom": "Route",
           "sites": [
             {
               "titre": "Waze",
@@ -2551,7 +2539,7 @@
         },
         {
           "code": "SGP10-05",
-          "nom": "Location d'utilitaires",
+          "nom": "Location",
           "sites": [
             {
               "titre": "E.Leclerc – location utilitaire",
@@ -2588,7 +2576,7 @@
       "groupes": [
         {
           "code": "SGP11-01",
-          "nom": "Soins remboursés",
+          "nom": "Soins",
           "sites": [
             {
               "titre": "Remboursement lunettes",
@@ -2614,13 +2602,7 @@
               "titre": "Devis audioprothèse",
               "lien": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/aides-auditives-audioprotheses-informations-claires-et-devis-doivent-vous-etre-fournis",
               "description": "Obligations d'information et de devis chez l'audioprothésiste."
-            }
-          ]
-        },
-        {
-          "code": "SGP11-02",
-          "nom": "Soins et urgences",
-          "sites": [
+            },
             {
               "titre": "Santé.fr",
               "lien": "https://www.sante.fr/",
@@ -2684,7 +2666,7 @@
           ]
         },
         {
-          "code": "SGP11-03",
+          "code": "SGP11-02",
           "nom": "Animaux",
           "sites": [
             {
@@ -2745,8 +2727,8 @@
           ]
         },
         {
-          "code": "SGP11-04",
-          "nom": "Rendez-vous locaux",
+          "code": "SGP11-03",
+          "nom": "Rendez-vous",
           "sites": [
             {
               "titre": "Ubiclic – cabinet local",
@@ -2814,7 +2796,7 @@
         },
         {
           "code": "SGP12-02",
-          "nom": "Luxe et mode",
+          "nom": "Luxe",
           "sites": [
             {
               "titre": "Mr Porter",
@@ -2855,7 +2837,7 @@
         },
         {
           "code": "SGP12-03",
-          "nom": "Gastronomie et vin",
+          "nom": "Gastronomie",
           "sites": [
             {
               "titre": "Guide Michelin",
@@ -2978,7 +2960,7 @@
         },
         {
           "code": "SGP13-02",
-          "nom": "Escapades luxe",
+          "nom": "Escapades",
           "sites": [
             {
               "titre": "Relais et Châteaux",
@@ -3014,7 +2996,7 @@
         },
         {
           "code": "SGP13-03",
-          "nom": "Spa et thermes",
+          "nom": "Spa",
           "sites": [
             {
               "titre": "Aix-les-Bains – thermes",
@@ -3055,7 +3037,7 @@
         },
         {
           "code": "SGP13-04",
-          "nom": "Sorties culture",
+          "nom": "Sorties",
           "sites": [
             {
               "titre": "Fnac Spectacles",
@@ -3091,7 +3073,7 @@
         },
         {
           "code": "SGP13-05",
-          "nom": "Montagne et sport",
+          "nom": "Montagne",
           "sites": [
             {
               "titre": "Savoie Mont Blanc",
@@ -3142,7 +3124,7 @@
         },
         {
           "code": "SGP13-06",
-          "nom": "Jeux vidéo",
+          "nom": "Jeux",
           "sites": [
             {
               "titre": "Jeuxvideo.com",
@@ -3164,7 +3146,7 @@
       "groupes": [
         {
           "code": "SGP14-01",
-          "nom": "Musique et radio",
+          "nom": "Musique",
           "sites": [
             {
               "titre": "Album JJ",
@@ -3205,7 +3187,7 @@
         },
         {
           "code": "SGP14-02",
-          "nom": "Réseaux sociaux",
+          "nom": "Réseaux",
           "sites": [
             {
               "titre": "Facebook",
@@ -3231,7 +3213,7 @@
         },
         {
           "code": "SGP14-03",
-          "nom": "Vidéo et streaming",
+          "nom": "Vidéo",
           "sites": [
             {
               "titre": "YouTube",
@@ -3297,7 +3279,7 @@
         },
         {
           "code": "SGP14-04",
-          "nom": "Info locale",
+          "nom": "Info",
           "sites": [
             {
               "titre": "Savoie News",
@@ -3313,7 +3295,7 @@
         },
         {
           "code": "SGP14-05",
-          "nom": "Presse et magazines",
+          "nom": "Presse",
           "sites": [
             {
               "titre": "Le Dauphiné Libéré",
@@ -3466,7 +3448,7 @@
       "groupes": [
         {
           "code": "SGP15-01",
-          "nom": "Sciences et recherche",
+          "nom": "Sciences",
           "sites": [
             {
               "titre": "arXiv",
@@ -3532,7 +3514,7 @@
         },
         {
           "code": "SGP15-02",
-          "nom": "Cours et culture",
+          "nom": "Cours",
           "sites": [
             {
               "titre": "Coursera",
@@ -3716,7 +3698,7 @@
         },
         {
           "code": "SGP16-03",
-          "nom": "PDF et documents",
+          "nom": "PDF",
           "sites": [
             {
               "titre": "PDF24",
@@ -3762,7 +3744,7 @@
         },
         {
           "code": "SGP16-04",
-          "nom": "Recherche et annuaires",
+          "nom": "Recherche",
           "sites": [
             {
               "titre": "Google",
