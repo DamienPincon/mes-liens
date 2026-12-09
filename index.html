@@ -1,1 +1,624 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Damien Pinçon</title>
+<style>
+  :root {
+    --bg: #f0f4f8;
+    --text: #1a1a2e;
+    --accent: #5c6bc0;
+    --accent-soft: #e8eaf6;
+    --panel: rgba(255,255,255,0.72);
+    --border: rgba(0,0,0,0.08);
+    --shadow: 0 2px 12px rgba(0,0,0,0.06);
+    --radius: 14px;
+  }
 
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    transition: background 0.6s ease;
+  }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    padding: 0 0 60px;
+  }
+
+  /* ===== Zones horizontales ===== */
+  .zh {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    padding: 10px 16px;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+
+  #ZH1 {
+    padding-top: 22px;
+    font-size: 0.98rem;
+    font-weight: 500;
+  }
+  #ZH1 .zh1-item { white-space: nowrap; }
+  #ZH1 #moon-img {
+    width: 34px;
+    height: 34px;
+    vertical-align: middle;
+    border-radius: 50%;
+    background: var(--accent-soft);
+  }
+
+  #ZH2 {
+    padding: 14px 16px;
+  }
+  #ZH2 form {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    max-width: 620px;
+  }
+  #ZH2 input[type="search"] {
+    flex: 1 1 220px;
+    padding: 11px 14px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 1rem;
+    background: #fff;
+    outline: none;
+  }
+  #ZH2 input[type="search"]:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-soft);
+  }
+  #ZH2 button {
+    padding: 11px 22px;
+    border: none;
+    border-radius: var(--radius);
+    background: var(--accent);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.15s, opacity 0.15s;
+  }
+  #ZH2 button:hover { opacity: 0.88; transform: translateY(-1px); }
+
+  #ZH3, #ZH4 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--accent);
+    min-height: 34px;
+    padding: 6px 16px;
+  }
+  #ZH4 { color: var(--text); font-weight: 500; font-size: 0.98rem; }
+  #ZH4 a { color: var(--accent); text-decoration: none; }
+  #ZH4 a:hover { text-decoration: underline; }
+
+  /* ===== Zone principale ===== */
+  #ZP {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    flex: 1;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  #ColA {
+    flex: 0 0 75%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-height: 300px;
+  }
+
+  #ColB {
+    flex: 1 1 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: stretch;
+  }
+
+  /* ===== Boutons sur-groupe (ColB) ===== */
+  .sur-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: #fff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+    text-align: left;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    min-height: 52px;
+    user-select: none;
+    gap: 8px;
+  }
+  .sur-btn .sur-label { flex: 1 1 auto; }
+  .sur-btn .sur-meta {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+    font-weight: 500;
+    font-size: 0.78rem;
+    opacity: 0.7;
+    white-space: nowrap;
+  }
+  .sur-btn .sur-code {
+    font-size: 0.7rem;
+    opacity: 0.85;
+    margin-top: 2px;
+  }
+  .sur-btn:hover {
+    background: var(--accent-soft);
+    animation: vibrate 0.25s linear infinite;
+  }
+  .sur-btn.active {
+    background: var(--accent);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(92,107,192,0.35);
+  }
+  .sur-btn.active .sur-meta { opacity: 0.9; }
+  .sur-btn.active:hover { animation: none; }
+
+  @keyframes vibrate {
+    0%   { transform: translateX(0); }
+    20%  { transform: translateX(-2px); }
+    40%  { transform: translateX(2px); }
+    60%  { transform: translateX(-2px); }
+    80%  { transform: translateX(2px); }
+    100% { transform: translateX(0); }
+  }
+
+  /* ===== Panneaux de groupes (ColA) ===== */
+  .panel {
+    display: flex;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .panel-title {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    padding: 16px 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--accent);
+    background: var(--accent-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 0.5px;
+    min-width: 44px;
+  }
+  .panel-title .panel-code {
+    display: block;
+    font-size: 0.68rem;
+    opacity: 0.7;
+    font-weight: 500;
+    margin-top: 6px;
+  }
+  .panel-sites {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 14px;
+    flex: 1;
+  }
+
+  .site-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 104px;
+    height: 104px;
+    padding: 10px 6px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--text);
+    font-size: 0.76rem;
+    font-weight: 500;
+    text-align: center;
+    transition: transform 0.15s, box-shadow 0.2s, border-color 0.2s;
+    overflow: hidden;
+  }
+  .site-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.10);
+    border-color: var(--accent);
+  }
+  .site-btn img {
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
+    object-fit: contain;
+    background: #f5f5f5;
+  }
+  .site-btn span {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-height: 1.2;
+    word-break: break-word;
+  }
+
+  /* ===== Footer ===== */
+  footer {
+    position: fixed;
+    bottom: 10px;
+    right: 16px;
+    text-align: right;
+    padding: 6px 10px;
+    font-size: 0.78rem;
+    color: rgba(0,0,0,0.45);
+    background: rgba(255,255,255,0.6);
+    border-radius: 8px;
+    backdrop-filter: blur(4px);
+    z-index: 10;
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 900px) {
+    #ZP { flex-direction: column; }
+    #ColA { flex: 1 1 auto; }
+    #ColB {
+      flex: 1 1 auto;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .sur-btn { flex: 1 1 150px; }
+  }
+  @media (max-width: 520px) {
+    #ZH1 { gap: 10px; font-size: 0.9rem; }
+    .site-btn { width: 90px; height: 96px; font-size: 0.7rem; }
+    .panel-title { min-width: 36px; font-size: 0.82rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ZH1 -->
+<div class="zh" id="ZH1">
+  <span class="zh1-item" id="browser-name">Navigateur</span>
+  <span class="zh1-item" id="current-date"></span>
+  <span class="zh1-item" id="saint-day"></span>
+  <span class="zh1-item">
+    <img id="moon-img" alt="Phase de la lune" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23d0d0d0'/%3E%3C/svg%3E">
+    <span id="moon-phase"></span>
+  </span>
+</div>
+
+<!-- ZH2 -->
+<div class="zh" id="ZH2">
+  <form id="search-form" role="search">
+    <input type="search" id="search-input" placeholder="Rechercher sur Google…" aria-label="Recherche Google" autocomplete="off">
+    <button type="submit">Google</button>
+  </form>
+</div>
+
+<!-- ZH3 -->
+<div class="zh" id="ZH3">coucou</div>
+
+<!-- ZH4 -->
+<div class="zh" id="ZH4">coucou coucou</div>
+
+<!-- Zone principale -->
+<div id="ZP">
+  <div id="ColA" aria-live="polite"></div>
+  <div id="ColB"></div>
+</div>
+
+<footer id="footer"></footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- Palette pastel claire douce, aléatoire à chaque load ---------- */
+  const pastels = [
+    "#f0f4f8", "#fdf2f8", "#f0fdf4", "#fefce8", "#f5f3ff",
+    "#ecfeff", "#fff7ed", "#fdf4ff", "#f0f9ff", "#f7fee7",
+    "#fef2f2", "#faf5ff", "#f0fdfa", "#fffbeb", "#f1f5f9"
+  ];
+  const accents = [
+    "#5c6bc0", "#8e6bbf", "#4c9a8f", "#b07a3a", "#7a5cb8",
+    "#3a8fb0", "#c06a6a", "#6a9a4c", "#b85c8e", "#5a7ab8",
+    "#a05cb0", "#5c8ab0", "#b0903a", "#5cb08a", "#7a6ab0"
+  ];
+  const idx = Math.floor(Math.random() * pastels.length);
+  document.documentElement.style.setProperty("--bg", pastels[idx]);
+  document.documentElement.style.setProperty("--accent", accents[idx]);
+
+  /* ---------- ZH1 : navigateur, date, saint, lune ---------- */
+  const ua = navigator.userAgent;
+  let browser = "Navigateur";
+  if (/Edg\//.test(ua)) browser = "Microsoft Edge";
+  else if (/OPR\/|Opera/.test(ua)) browser = "Opera";
+  else if (/Chrome\//.test(ua) && !/Edg\//.test(ua)) browser = "Google Chrome";
+  else if (/Safari\//.test(ua) && !/Chrome\//.test(ua)) browser = "Safari";
+  else if (/Firefox\//.test(ua)) browser = "Mozilla Firefox";
+  document.getElementById("browser-name").textContent = browser;
+
+  const now = new Date();
+  const jours = ["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"];
+  const mois = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+  document.getElementById("current-date").textContent =
+    jours[now.getDay()] + " " + now.getDate() + " " + mois[now.getMonth()] + " " + now.getFullYear();
+
+  function moonPhase(date) {
+    const known = new Date(2000, 0, 6, 18, 14, 0);
+    const diff = (date - known) / (1000 * 60 * 60 * 24);
+    const cycle = 29.53058867;
+    let phase = ((diff % cycle) + cycle) % cycle;
+    const frac = phase / cycle;
+    let name, emoji;
+    if (frac < 0.03 || frac > 0.97) { name = "Nouvelle lune"; emoji = "🌑"; }
+    else if (frac < 0.22) { name = "Premier croissant"; emoji = "🌒"; }
+    else if (frac < 0.28) { name = "Premier quartier"; emoji = "🌓"; }
+    else if (frac < 0.47) { name = "Lune gibbeuse croissante"; emoji = "🌔"; }
+    else if (frac < 0.53) { name = "Pleine lune"; emoji = "🌕"; }
+    else if (frac < 0.72) { name = "Lune gibbeuse décroissante"; emoji = "🌖"; }
+    else if (frac < 0.78) { name = "Dernier quartier"; emoji = "🌗"; }
+    else { name = "Dernier croissant"; emoji = "🌘"; }
+    return { name, emoji, frac };
+  }
+  const mp = moonPhase(now);
+  document.getElementById("moon-phase").textContent = mp.name;
+  const moonSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="48" fill="#f5f0d8" stroke="#d0c8a0" stroke-width="1"/>
+    <circle cx="50" cy="50" r="48" fill="#e8e0c0" opacity="0.35"/>
+    <text x="50" y="62" text-anchor="middle" font-size="46">${mp.emoji}</text>
+  </svg>`;
+  document.getElementById("moon-img").src =
+    "data:image/svg+xml;charset=utf-8," + encodeURIComponent(moonSvg);
+
+  const saints = {
+    "01-01":"Sainte Marie", "01-02":"Saint Basile", "01-03":"Sainte Geneviève",
+    "02-02":"Sainte Présentation", "02-14":"Saint Valentin", "03-17":"Saint Patrick",
+    "04-01":"Saint Hugues", "05-01":"Saint Joseph", "06-24":"Saint Jean-Baptiste",
+    "07-14":"Saint Camille", "08-15":"Sainte Marie", "09-08":"Nativité de Marie",
+    "10-04":"Saint François", "11-01":"Toussaint", "12-25":"Noël"
+  };
+  const key = String(now.getMonth()+1).padStart(2,"0") + "-" + String(now.getDate()).padStart(2,"0");
+  const saintsDaily = [
+    "Sainte Geneviève","Saint Basile","Sainte Odile","Saint Hilaire","Saint Siméon",
+    "Sainte Mélanie","Saint Raymond","Sainte Gudule","Saint Adrien","Saint Guillaume",
+    "Saint Paulin","Sainte Tatiana","Saint Hilaire","Sainte Nina","Saint Rémi",
+    "Saint Marcel","Saint Antoine","Sainte Prisca","Saint Marius","Saint Sébastien",
+    "Sainte Agnès","Saint Vincent","Saint Barnard","Saint François de Sales","Saint Ananie",
+    "Sainte Paule","Saint Timothée","Saint Thomas","Saint Gildas","Sainte Martine",
+    "Saint Jean Bosco","Sainte Ella","Saint Blaise","Sainte Véronique","Sainte Agathe",
+    "Saint Gaston","Sainte Eugénie","Saint Arnaud","Saint Cyrille","Saint Auguste",
+    "Sainte Isabelle","Saint Barnabé","Saint Guénolé","Saint Lucien","Sainte Apolline",
+    "Sainte Aline","Saint Félix","Saint Romain","Saint Saturnin","Sainte Jacinthe",
+    "Saint Césaire","Sainte Berthe","Saint Léon","Saint Pascal","Saint Didier",
+    "Sainte Armelle","Saint Venance","Sainte Joëlle","Saint Guy","Sainte Nadège",
+    "Saint Aaron","Saint Abdon","Sainte Blandine","Saint Claude","Saint Pierre",
+    "Saint Marius","Saint Emmanuel","Sainte Flavie","Saint Firmin","Saint Gervais",
+    "Sainte Adèle","Saint Aubin","Saint Thibaud","Sainte Élodie","Saint Judicaël",
+    "Sainte Marthe","Saint Achille","Saint Julien","Saint Ignace","Sainte Lydie",
+    "Saint Côme","Saint Damien","Saint Laurent","Saint Amour","Saint Cloud",
+    "Saint Gilles","Saint Alain","Saint Apollinaire","Saint Maurice","Saint Gérard",
+    "Saint François","Saint Denys","Saint Serge","Saint Paterne","Sainte Soline",
+    "Saint Florentin","Saint Simon","Saint Narcisse","Saint Luc","Saint Jude",
+    "Saint Quentin","Saint Hubert","Saint Charles","Saint Léonard","Saint Martin",
+    "Sainte Élisabeth","Saint Albert","Saint Edmond","Sainte Cécile","Sainte Flora",
+    "Saint Jacques","Saint Saturnin","Saint André","Saint Éloi","Sainte Barbe",
+    "Saint Nicolas","Sainte Luce","Saint Pierre","Saint Jean","Sainte Adèle",
+    "Sainte Émilie","Saint Sylvestre"
+  ];
+  let saintName = saints[key] || saintsDaily[(now.getMonth()*31 + now.getDate()) % saintsDaily.length] || "Saint du jour";
+  document.getElementById("saint-day").textContent = "Saint " + saintName.replace(/^(Saint|Sainte)\s+/i,"");
+
+  /* ---------- ZH2 : recherche Google ---------- */
+  document.getElementById("search-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    const q = document.getElementById("search-input").value.trim();
+    if (!q) return;
+    window.open("https://www.google.com/search?q=" + encodeURIComponent(q), "_blank", "noopener");
+  });
+
+  /* ---------- Nettoyage des libellés ---------- */
+  function cleanLabel(s) {
+    if (!s) return "";
+    return s.replace(/,/g, "").replace(/\s+et\s+/gi, " ").replace(/\s{2,}/g, " ").trim();
+  }
+
+  /* ---------- Données et rendu ---------- */
+  const DATA_URL = "https://damienpincon.github.io/mes-liens/data.json";
+  const ColA = document.getElementById("ColA");
+  const ColB = document.getElementById("ColB");
+  const ZH4 = document.getElementById("ZH4");
+  let surGroups = [];
+  let activeCode = null;
+
+  function sortByName(arr, key) {
+    return arr.slice().sort((a, b) =>
+      cleanLabel(a[key]).localeCompare(cleanLabel(b[key]), "fr", { sensitivity: "base" })
+    );
+  }
+
+  function faviconUrl(link) {
+    try {
+      const u = new URL(link);
+      return "https://www.google.com/s2/favicons?domain=" + encodeURIComponent(u.hostname) + "&sz=64";
+    } catch (e) {
+      return "";
+    }
+  }
+
+  function pad2(n) { return String(n).padStart(2, "0"); }
+  function pad3(n) { return String(n).padStart(3, "0"); }
+  function formatCounts(nb1, nb2) {
+    return pad2(nb1) + " | " + pad3(nb2);
+  }
+
+  function countLinks(sg) {
+    let n = 0;
+    (sg.groupes || []).forEach(g => { n += (g.sites || []).length; });
+    return n;
+  }
+
+  function renderSurGroups() {
+    ColB.innerHTML = "";
+    const list = sortByName(surGroups, "nom");
+    list.forEach((sg) => {
+      const nbGroups = (sg.groupes || []).length;
+      const nbLinks = countLinks(sg);
+      const btn = document.createElement("button");
+      btn.className = "sur-btn";
+      btn.type = "button";
+      btn.setAttribute("aria-pressed", "false");
+      btn.dataset.code = sg.code;
+
+      const label = document.createElement("span");
+      label.className = "sur-label";
+      label.textContent = cleanLabel(sg.nom);
+
+      const meta = document.createElement("span");
+      meta.className = "sur-meta";
+      const counts = document.createElement("span");
+      counts.textContent = formatCounts(nbGroups, nbLinks);
+      const code = document.createElement("span");
+      code.className = "sur-code";
+      code.textContent = sg.code;
+      meta.appendChild(counts);
+      meta.appendChild(code);
+
+      btn.appendChild(label);
+      btn.appendChild(meta);
+
+      btn.addEventListener("click", () => selectSurGroup(sg.code, btn));
+      ColB.appendChild(btn);
+    });
+  }
+
+  function selectSurGroup(code, btn) {
+    const all = ColB.querySelectorAll(".sur-btn");
+    if (activeCode === code) {
+      btn.classList.remove("active");
+      btn.setAttribute("aria-pressed", "false");
+      activeCode = null;
+      ColA.innerHTML = "";
+      return;
+    }
+    all.forEach(b => { b.classList.remove("active"); b.setAttribute("aria-pressed","false"); });
+    btn.classList.add("active");
+    btn.setAttribute("aria-pressed","true");
+    activeCode = code;
+    // On retrouve le sur-groupe par son code (indépendant du tri d'affichage)
+    const sg = surGroups.find(s => s.code === code);
+    if (sg) renderGroups(sg);
+  }
+
+  function renderGroups(sg) {
+    ColA.innerHTML = "";
+    const groupes = sortByName(sg.groupes || [], "nom");
+    groupes.forEach(g => {
+      const panel = document.createElement("section");
+      panel.className = "panel";
+      panel.dataset.code = g.code;
+
+      const title = document.createElement("div");
+      title.className = "panel-title";
+      const titleText = document.createTextNode(cleanLabel(g.nom));
+      title.appendChild(titleText);
+      const titleCode = document.createElement("span");
+      titleCode.className = "panel-code";
+      titleCode.textContent = g.code;
+      title.appendChild(titleCode);
+
+      const sitesWrap = document.createElement("div");
+      sitesWrap.className = "panel-sites";
+
+      const sites = sortByName(g.sites || [], "titre");
+      sites.forEach(s => {
+        const a = document.createElement("a");
+        a.className = "site-btn";
+        a.href = s.lien;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.title = s.titre;
+
+        const img = document.createElement("img");
+        img.src = faviconUrl(s.lien);
+        img.alt = "";
+        img.loading = "lazy";
+        img.onerror = function () { this.style.visibility = "hidden"; };
+
+        const span = document.createElement("span");
+        span.textContent = s.titre;
+
+        a.appendChild(img);
+        a.appendChild(span);
+
+        a.addEventListener("mouseenter", () => {
+          ZH4.innerHTML = '<a href="' + s.lien + '" target="_blank" rel="noopener noreferrer">' +
+            s.titre + " — " + s.lien + "</a>";
+        });
+        a.addEventListener("mouseleave", () => {
+          ZH4.textContent = "coucou coucou";
+        });
+
+        sitesWrap.appendChild(a);
+      });
+
+      panel.appendChild(title);
+      panel.appendChild(sitesWrap);
+      ColA.appendChild(panel);
+    });
+  }
+
+  /* ---------- Chargement JSON ---------- */
+  fetch(DATA_URL, { cache: "no-cache" })
+    .then(r => {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    })
+    .then(data => {
+      surGroups = data.sur_groupes || [];
+      renderSurGroups();
+    })
+    .catch(err => {
+      ColA.innerHTML = '<p style="padding:16px;color:#b00;">Impossible de charger les données : ' +
+        err.message + "</p>";
+    });
+
+  /* ---------- Footer : date/heure de création ---------- */
+  const created = new Date();
+  document.getElementById("footer").textContent =
+    "Créé le " + pad2(created.getDate()) + "/" + pad2(created.getMonth()+1) + "/" +
+    created.getFullYear() + " à " + pad2(created.getHours()) + ":" + pad2(created.getMinutes());
+})();
+</script>
+</body>
+</html>
