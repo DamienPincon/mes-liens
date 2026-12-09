@@ -93,17 +93,18 @@
 
   /* ===== COLONNE A – Groupes principaux ===== */
   #colonne-a {
+    /*background: rgba(255,255,255,.35);*/
     border-left: 1px solid rgba(0,0,0,.08);
     padding: 18px 12px;
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: flex-start;          /* alignés à droite */
     gap: 8px;
     overflow-y: auto;
   }
 
   .groupe-principal {
-    width: 66%;
+    width: 66%;                     /* ~1/3 de la colonne */
     max-width: 200px;
     padding: 11px 14px;
     background: var(--tuile);
@@ -158,6 +159,14 @@
     transform: rotate(180deg);
     color: #000000;
     padding: 14px 9px;
+    /*
+    background: #2c5282;
+    font-size: .88rem;
+    font-weight: 600;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    */
     display: flex;
     align-items: center;
     justify-content: center;
@@ -228,13 +237,11 @@
     margin: 30px;
   }
 
-  /* ===== BARRE DE LIENS AU-DESSUS DES COLONNES ===== */
+  /* ===== BARRE DE LIEN AU-DESSUS DES COLONNES ===== */
   .barre-raccourci {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 10px;
     padding: 10px 14px;
     background: rgba(255,255,255,.45);
     border-bottom: 1px solid rgba(0,0,0,.08);
@@ -312,14 +319,13 @@
 <footer>Page modifiée le <b id="maj"></b></footer>
 
 <script>
-const URLS = ["data.json", "https://damienpincon.github.io/mes-liens/data.json"]; */
-/*const URLS = ["data.json", "data.json"];*/
+const URLS = ["data.json", "https://damienpincon.github.io/mes-liens/data.json"];
 const pastel = () => `hsl(${Math.floor(Math.random()*360)}, ${55 + Math.random()*25}%, ${92 + Math.random()*4}%)`;
 
 document.body.style.background = pastel();
 
 /* Date de modification – mise à jour à chaque édition */
-document.getElementById("maj").textContent = "9 décembre 2026 à 19:15";
+document.getElementById("maj").textContent = "9 décembre 2026 à 12:43";
 
 /* Navigateur */
 async function detecteNavigateur() {
@@ -364,7 +370,9 @@ dessineLune(phaseLune(maintenant));
 let groupeSelectionne = null;
 const fenetresOuvertes = new Map(); // url → window
 
-/* Dictionnaire des métadonnées récupérées sur le Web. */
+/* Dictionnaire des métadonnées récupérées sur le Web.
+   Clé : numéro du bouton ; valeur : { title, description }.
+   Il est volontairement réinitialisé à chaque rechargement de la page. */
 const infosBoutons = new Map();
 let numeroBouton = 0;
 let boutonActif = null;
@@ -375,7 +383,7 @@ function favicon(url) {
   catch { return ""; }
 }
 
-/* Barre d’information */
+/* Barre d’information : les métadonnées proviennent exclusivement du Web */
 function afficheBinfo(url, infos) {
   const binfo = document.getElementById("binfo");
   binfo.replaceChildren();
@@ -394,8 +402,212 @@ function afficheBinfo(url, infos) {
   binfo.append(urlEl, titreEl, descriptionEl);
 }
 
-/* Lecture des métadonnées de la page distante */
+/* Lecture des métadonnées de la page distante.
+   Aucun recours au titre ou au commentaire du JSON. */
 async function recupereInfosWeb(url) {
   try {
     const reponse = await fetch(url);
-    if (!reponse.ok) throw
+    if (!reponse.ok) throw new Error(`Réponse HTTP ${reponse.status}`);
+
+    const html = await reponse.text();
+    const doc = new DOMParser().parseFromString(html, "text/html");
+
+    const title =
+      doc.querySelector("title")?.textContent.trim() ||
+      doc.querySelector('meta[property="og:title"]')?.content.trim() ||
+      "";
+
+    const description =
+      doc.querySelector('meta[name="description"]')?.content.trim() ||
+      doc.querySelector('meta[property="og:description"]')?.content.trim() ||
+      "";
+
+    return { title, description };
+  } catch (e) {
+    // CORS, erreur réseau ou métadonnées inaccessibles : champs vides.
+    return { title: "", description: "" };
+  }
+}
+
+/* Survol : consultation du dictionnaire, puis récupération si nécessaire */
+async function survoleBouton(numero, url) {
+  boutonActif = numero;
+
+  if (infosBoutons.has(numero)) {
+    afficheBinfo(url, infosBoutons.get(numero));
+    return;
+  }
+
+  const infos = await recupereInfosWeb(url);
+
+  // Mémorise même un résultat vide : pas de nouvelle requête à chaque survol.
+  infosBoutons.set(numero, infos);
+
+  // Évite qu'une réponse lente remplace les informations d'un autre bouton.
+  if (boutonActif === numero) {
+    afficheBinfo(url, infos);
+  }
+}
+
+function effaceBinfo(numero) {
+  if (boutonActif !== numero) return;
+  boutonActif = null;
+
+  const binfo = document.getElementById("binfo");
+  binfo.replaceChildren();
+  const message = document.createElement("span");
+  message.textContent = "Survolez un lien pour afficher ses informations.";
+  binfo.appendChild(message);
+}
+
+/* Création d’un bouton lien */
+function creeLien(url, titre) {
+  const numero = ++numeroBouton;
+  const btn = document.createElement("button");
+  btn.className = "lien";
+  btn.dataset.numero = numero;
+  btn.title = titre || url;
+  btn.addEventListener("mouseenter", () => survoleBouton(numero, url));
+  btn.addEventListener("focus", () => survoleBouton(numero, url));
+  btn.addEventListener("mouseleave", () => effaceBinfo(numero));
+  btn.addEventListener("blur", () => effaceBinfo(numero));
+
+  const img = document.createElement("img");
+  img.alt = "";
+  img.loading = "lazy";
+  img.src = favicon(url);
+  img.onerror = () => {
+    const e = document.createElement("div");
+    e.className = "emoji";
+    e.textContent = "🔗";
+    img.replaceWith(e);
+  };
+
+  const span = document.createElement("span");
+  span.textContent = titre || url;
+  btn.append(img, span);
+
+  btn.addEventListener("click", () => {
+    // Vibration
+    if (navigator.vibrate) navigator.vibrate(40);
+
+    if (fenetresOuvertes.has(url)) {
+      // Déjà ouvert → on ferme et on désélectionne
+      try { fenetresOuvertes.get(url).close(); } catch(e) {}
+      fenetresOuvertes.delete(url);
+      btn.classList.remove("selected");
+    } else {
+      // Ouvre dans un nouvel onglet et sélectionne
+      const w = window.open(url, "_blank");
+      if (w) {
+        fenetresOuvertes.set(url, w);
+        btn.classList.add("selected");
+      }
+    }
+  });
+
+  return btn;
+}
+
+/* Le raccourci du haut utilise exactement le même bouton et les mêmes événements. */
+document.getElementById("raccourcis").appendChild(
+  creeLien("https://damien-pincon.com", "damien-pincon.com")
+);
+
+/* Affichage des sous-groupes dans la colonne B */
+function afficheSousGroupes(sg) {
+  const cb = document.getElementById("colonne-b");
+  cb.innerHTML = "";
+
+  // Couleur pastel différente à chaque sélection
+  const fondPastel = pastel();
+
+  // Tri alphabétique des sous-groupes
+  const groupes = [...sg.groupes].sort((a, b) =>
+    a.nom.localeCompare(b.nom, "fr", {sensitivity: "base"})
+  );
+
+  for (const g of groupes) {
+    const pavet = document.createElement("div");
+    pavet.className = "pavet";
+    pavet.style.background = fondPastel;
+
+    const titre = document.createElement("div");
+    titre.className = "titre-vertical";
+    const nombreLiens = g.sites.length;
+    titre.textContent = `${String(nombreLiens).padStart(2, "0")} ${g.nom}`;
+
+    const zone = document.createElement("div");
+    zone.className = "zone-liens";
+
+    // Tri alphabétique des liens
+    const sites = [...g.sites].sort((a, b) =>
+      (a[1] || a[0]).localeCompare(b[1] || b[0], "fr", {sensitivity: "base"})
+    );
+
+    // Le JSON fournit l'URL et le libellé visuel du bouton.
+    // Son éventuel commentaire/description est ignoré.
+    for (const [url, titreLien] of sites) {
+      zone.appendChild(creeLien(url, titreLien));
+    }
+
+    pavet.append(titre, zone);
+    cb.appendChild(pavet);
+  }
+}
+
+/* Construction de la colonne A */
+function affiche(data) {
+  const ca = document.getElementById("colonne-a");
+  ca.innerHTML = "";
+
+  // Tri alphabétique des groupes principaux
+  const sgs = [...data.sur_groupes].sort((a, b) =>
+    a.nom.localeCompare(b.nom, "fr", {sensitivity: "base"})
+  );
+
+  for (const sg of sgs) {
+    const btn = document.createElement("button");
+    btn.className = "groupe-principal";
+    const nombreGroupes = sg.groupes.length;
+    const nombreLiens = sg.groupes.reduce((total, groupe) => total + groupe.sites.length, 0);
+    btn.innerHTML = `<span>${sg.nom}</span><small>${String(nombreGroupes).padStart(2, "0")} | ${String(nombreLiens).padStart(3, "0")}</small>`;
+
+    btn.addEventListener("click", () => {
+      // Nettoie toujours la colonne B
+      document.getElementById("colonne-b").innerHTML = "";
+
+      // Désélectionne tous les autres
+      document.querySelectorAll(".groupe-principal").forEach(b => b.classList.remove("selected"));
+
+      if (groupeSelectionne === sg) {
+        // Déjà sélectionné → on désélectionne
+        groupeSelectionne = null;
+      } else {
+        // Sélectionne et affiche
+        groupeSelectionne = sg;
+        btn.classList.add("selected");
+        afficheSousGroupes(sg);
+      }
+    });
+
+    ca.appendChild(btn);
+  }
+}
+
+/* Chargement des données */
+(async () => {
+  for (const u of URLS) {
+    try {
+      const r = await fetch(u);
+      if (!r.ok) continue;
+      affiche(await r.json());
+      return;
+    } catch (e) {}
+  }
+  document.getElementById("erreur").textContent =
+    "Impossible de charger data.json. Place-le dans le même dossier que cette page, ou ouvre-la via un serveur web.";
+})();
+</script>
+</body>
+</html>
