@@ -1,1 +1,558 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mes liens</title>
+<style>
+  :root {
+    --tuile: #3f6fb5;
+    --bouton: 92px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, sans-serif;
+    color: #223;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transition: background .4s;
+  }
 
+  /* ===== HEADER ===== */
+  header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    background: rgba(255,255,255,.65);
+    border-bottom: 1px solid rgba(0,0,0,.08);
+  }
+  .ligne-infos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px 24px;
+  }
+  .info {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: .9rem;
+  }
+  .info b { font-weight: 600; }
+  #lune { width: 34px; height: 34px; }
+
+  header form {
+    display: flex;
+    gap: 6px;
+    width: 300px;
+    max-width: 100%;
+  }
+  input[type=search] {
+    flex: 1;
+    min-width: 0;
+    padding: 7px 10px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  form button {
+    padding: 7px 12px;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    background: var(--tuile);
+    color: #fff;
+    font-size: 1rem;
+  }
+
+  #saint-lien {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px dotted #667;
+  }
+  #saint-lien:hover {
+    color: #1a4f9c;
+    border-bottom-style: solid;
+  }
+
+  /* ===== LAYOUT 2 COLONNES ===== */
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 0;
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+    min-height: 0;
+  }
+
+  /* ===== COLONNE A – Groupes principaux ===== */
+  #colonne-a {
+    /*background: rgba(255,255,255,.35);*/
+    border-left: 1px solid rgba(0,0,0,.08);
+    padding: 18px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;          /* alignés à droite */
+    gap: 8px;
+    overflow-y: auto;
+  }
+
+  .groupe-principal {
+    width: 66%;                     /* ~1/3 de la colonne */
+    max-width: 180px;
+    padding: 11px 14px;
+    background: var(--tuile);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: .95rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    transition: background .2s, transform .15s, box-shadow .2s;
+    box-shadow: 0 1px 4px rgba(0,0,0,.18);
+  }
+  .groupe-principal:hover {
+    background: #355f9c;
+    transform: translateX(-3px);
+  }
+  .groupe-principal.selected {
+    background: #1e3a6e;
+    box-shadow: 0 0 0 3px rgba(63,111,181,.45);
+  }
+  .groupe-principal small {
+    opacity: .85;
+    font-weight: 400;
+    font-size: .78rem;
+  }
+
+  /* ===== COLONNE B – Sous-groupes ===== */
+  #colonne-b {
+    padding: 18px 20px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .pavet {
+    display: flex;
+    background: #f0f4f8;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,.08);
+    min-height: 100px;
+  }
+
+  .titre-vertical {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    color: #000000;
+    padding: 14px 9px;
+    /*
+    background: #2c5282;
+    font-size: .88rem;
+    font-weight: 600;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 38px;
+  }
+
+  .zone-liens {
+    flex: 1;
+    padding: 14px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-content: flex-start;
+  }
+
+  /* ===== LIENS ===== */
+  .lien {
+    width: var(--bouton);
+    height: var(--bouton);
+    padding: 8px 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background: #fff;
+    color: #223;
+    text-decoration: none;
+    text-align: center;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    font-size: .76rem;
+    line-height: 1.15;
+    cursor: pointer;
+    transition: transform .2s, box-shadow .2s, border-color .2s, background .2s;
+    user-select: none;
+  }
+  .lien:hover {
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 8px 16px -6px rgba(20,40,90,.3);
+  }
+  .lien.selected {
+    border-color: #3f6fb5;
+    background: #e8f0fe;
+    box-shadow: 0 0 0 2px rgba(63,111,181,.25);
+  }
+  .lien img {
+    width: 30px;
+    height: 30px;
+    flex: none;
+  }
+  .lien .emoji {
+    font-size: 26px;
+    line-height: 30px;
+  }
+  .lien span {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  #erreur {
+    color: #a00;
+    text-align: center;
+    margin: 30px;
+  }
+
+  /* ===== BARRE DE LIEN AU-DESSUS DES COLONNES ===== */
+  .barre-raccourci {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 14px;
+    background: rgba(255,255,255,.45);
+    border-bottom: 1px solid rgba(0,0,0,.08);
+  }
+  .bouton-raccourci {
+    display: inline-block;
+    padding: 9px 18px;
+    border-radius: 9px;
+    background: var(--tuile);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background .2s, transform .15s;
+  }
+  .bouton-raccourci:hover {
+    background: #355f9c;
+    transform: translateY(-2px);
+  }
+
+  /* ===== BARRE D’INFORMATION ===== */
+  #binfo {
+    min-height: 42px;
+    padding: 9px 14px;
+    background: #fff;
+    color: #223;
+    border-top: 1px solid rgba(0,0,0,.12);
+    font-size: .82rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    align-items: center;
+  }
+  #binfo span { overflow-wrap: anywhere; }
+  #binfo .binfo-url { font-weight: 600; }
+  #binfo .binfo-description { color: #556; }
+
+  footer {
+    text-align: center;
+    font-size: .78rem;
+    color: #556;
+    padding: 12px;
+    background: rgba(255,255,255,.55);
+    border-top: 1px solid rgba(0,0,0,.08);
+  }
+
+  @media (max-width: 700px) {
+    main {
+      grid-template-columns: 1fr;
+    }
+    #colonne-a {
+      align-items: center;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      border-right: none;
+      border-bottom: 1px solid rgba(0,0,0,.08);
+    }
+    .groupe-principal {
+      width: auto;
+      min-width: 140px;
+    }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="ligne-infos">
+    <div class="info">🌐 <b id="navigateur">…</b></div>
+    <div class="info">📅 <b id="date">…</b></div>
+    <div class="info">✝️ <a id="saint-lien" href="https://www.vaticannews.va/fr/saint-du-jour.html" target="_blank" rel="noopener"><b id="saint">…</b></a></div>
+    <div class="info"><svg id="lune" viewBox="-22 -22 44 44"></svg><span id="phase"></span></div>
+  </div>
+  <form action="https://www.google.com/search" method="get" target="_blank">
+    <input type="search" name="q" placeholder="Rechercher sur Google" required>
+    <button type="submit">Google</button>
+  </form>
+</header>
+
+<nav class="barre-raccourci" aria-label="Raccourcis">
+  <a class="bouton-raccourci" href="https://damien-pincon.com" target="_blank" rel="noopener noreferrer">damien-pincon.com</a>
+</nav>
+
+<main>
+  <div id="colonne-b"></div>
+  <div id="colonne-a"></div>
+</main>
+
+<p id="erreur"></p>
+
+<div id="binfo" aria-live="polite"><span>Survolez un lien pour afficher ses informations.</span></div>
+<footer>Page modifiée le <b id="maj"></b></footer>
+
+<script>
+const URLS = ["data.json", "https://damienpincon.github.io/mes-liens/data.json"];
+const pastel = () => `hsl(${Math.floor(Math.random()*360)}, ${55 + Math.random()*25}%, ${92 + Math.random()*4}%)`;
+
+document.body.style.background = pastel();
+
+/* Date de modification – mise à jour à chaque édition */
+document.getElementById("maj").textContent = "9 décembre 2026 à 12:43";
+
+/* Navigateur */
+async function detecteNavigateur() {
+  const ua = navigator.userAgent;
+  if (navigator.brave && await navigator.brave.isBrave?.()) return "Brave";
+  if (/Edg\//.test(ua)) return "Microsoft Edge";
+  if (/OPR\/|Opera/.test(ua)) return "Opera";
+  if (/Vivaldi/.test(ua)) return "Vivaldi";
+  if (/SamsungBrowser/.test(ua)) return "Samsung Internet";
+  if (/Firefox\//.test(ua)) return "Firefox";
+  if (/Chrome\//.test(ua)) return "Chrome";
+  if (/Safari\//.test(ua)) return "Safari";
+  return "Navigateur inconnu";
+}
+detecteNavigateur().then(n => document.getElementById("navigateur").textContent = n);
+
+/* Date */
+const maintenant = new Date();
+document.getElementById("date").textContent =
+  maintenant.toLocaleDateString("fr-FR", {weekday:"long", day:"numeric", month:"long", year:"numeric"});
+
+/* Lune */
+function phaseLune(date) {
+  const jours = date.getTime() / 86400000 + 2440587.5 - 2451550.1;
+  const p = (jours / 29.530588853) % 1;
+  return p < 0 ? p + 1 : p;
+}
+function dessineLune(p) {
+  const r = 20, k = Math.cos(2 * Math.PI * p), rx = Math.abs(k) * r, sweep = k > 0 ? 0 : 1;
+  const lit = `M0,${-r} A${r},${r} 0 0 1 0,${r} A${rx},${r} 0 0 ${sweep} 0,${-r} Z`;
+  const flip = p > 0.5 ? 'transform="scale(-1,1)"' : "";
+  document.getElementById("lune").innerHTML =
+    `<circle r="${r}" fill="#2b2f45"/><path d="${lit}" fill="#f3efd8" ${flip}/>` +
+    `<circle r="${r}" fill="none" stroke="#999" stroke-width=".6"/>`;
+  const noms = ["Nouvelle lune","Premier croissant","Premier quartier","Lune gibbeuse croissante",
+                "Pleine lune","Lune gibbeuse décroissante","Dernier quartier","Dernier croissant"];
+  document.getElementById("phase").textContent = noms[Math.round(p * 8) % 8];
+}
+dessineLune(phaseLune(maintenant));
+
+/* ===== État ===== */
+let groupeSelectionne = null;
+const fenetresOuvertes = new Map(); // url → window
+
+/* Favicon */
+function favicon(url) {
+  try { return "https://www.google.com/s2/favicons?sz=64&domain=" + new URL(url).hostname; }
+  catch { return ""; }
+}
+
+/* Barre d’information : URL, titre et description du lien */
+function afficheBinfo(url, titre, description) {
+  const binfo = document.getElementById("binfo");
+  binfo.replaceChildren();
+  const urlEl = document.createElement("span");
+  urlEl.className = "binfo-url";
+  urlEl.textContent = url;
+  const titreEl = document.createElement("span");
+  titreEl.textContent = titre || "Sans titre";
+  const descriptionEl = document.createElement("span");
+  descriptionEl.className = "binfo-description";
+  descriptionEl.textContent = description || "Aucune description";
+  binfo.append(urlEl, titreEl, descriptionEl);
+}
+function effaceBinfo() {
+  const binfo = document.getElementById("binfo");
+  binfo.replaceChildren();
+  const message = document.createElement("span");
+  message.textContent = "Survolez un lien pour afficher ses informations.";
+  binfo.appendChild(message);
+}
+
+/* Création d’un bouton lien */
+function creeLien(url, titre, description = "") {
+  const btn = document.createElement("button");
+  btn.className = "lien";
+  btn.title = description || titre || url;
+  btn.addEventListener("mouseenter", () => afficheBinfo(url, titre, description));
+  btn.addEventListener("focus", () => afficheBinfo(url, titre, description));
+  btn.addEventListener("mouseleave", effaceBinfo);
+  btn.addEventListener("blur", effaceBinfo);
+
+  const img = document.createElement("img");
+  img.alt = "";
+  img.loading = "lazy";
+  img.src = favicon(url);
+  img.onerror = () => {
+    const e = document.createElement("div");
+    e.className = "emoji";
+    e.textContent = "🔗";
+    img.replaceWith(e);
+  };
+
+  const span = document.createElement("span");
+  span.textContent = titre || url;
+  btn.append(img, span);
+
+  btn.addEventListener("click", () => {
+    // Vibration
+    if (navigator.vibrate) navigator.vibrate(40);
+
+    if (fenetresOuvertes.has(url)) {
+      // Déjà ouvert → on ferme et on désélectionne
+      try { fenetresOuvertes.get(url).close(); } catch(e) {}
+      fenetresOuvertes.delete(url);
+      btn.classList.remove("selected");
+    } else {
+      // Ouvre dans un nouvel onglet et sélectionne
+      const w = window.open(url, "_blank");
+      if (w) {
+        fenetresOuvertes.set(url, w);
+        btn.classList.add("selected");
+      }
+    }
+  });
+
+  return btn;
+}
+
+/* Affichage des sous-groupes dans la colonne B */
+function afficheSousGroupes(sg) {
+  const cb = document.getElementById("colonne-b");
+  cb.innerHTML = "";
+
+  // Couleur pastel différente à chaque sélection
+  const fondPastel = pastel();
+
+  // Tri alphabétique des sous-groupes
+  const groupes = [...sg.groupes].sort((a, b) =>
+    a.nom.localeCompare(b.nom, "fr", {sensitivity: "base"})
+  );
+
+  for (const g of groupes) {
+    const pavet = document.createElement("div");
+    pavet.className = "pavet";
+    pavet.style.background = fondPastel;
+
+    const titre = document.createElement("div");
+    titre.className = "titre-vertical";
+    const nombreLiens = g.sites.length;
+    titre.textContent = `${String(nombreLiens).padStart(2, "0")} ${g.nom}`;
+
+    const zone = document.createElement("div");
+    zone.className = "zone-liens";
+
+    // Tri alphabétique des liens
+    const sites = [...g.sites].sort((a, b) =>
+      (a[1] || a[0]).localeCompare(b[1] || b[0], "fr", {sensitivity: "base"})
+    );
+
+    for (const [url, titreLien, description] of sites) {
+      zone.appendChild(creeLien(url, titreLien, description));
+    }
+
+    pavet.append(titre, zone);
+    cb.appendChild(pavet);
+  }
+}
+
+/* Construction de la colonne A */
+function affiche(data) {
+  const ca = document.getElementById("colonne-a");
+  ca.innerHTML = "";
+
+  // Tri alphabétique des groupes principaux
+  const sgs = [...data.sur_groupes].sort((a, b) =>
+    a.nom.localeCompare(b.nom, "fr", {sensitivity: "base"})
+  );
+
+  for (const sg of sgs) {
+    const btn = document.createElement("button");
+    btn.className = "groupe-principal";
+    const nombreGroupes = sg.groupes.length;
+    const nombreLiens = sg.groupes.reduce((total, groupe) => total + groupe.sites.length, 0);
+    btn.innerHTML = `<span>${sg.nom}</span><small>${String(nombreGroupes).padStart(2, "0")} | ${String(nombreLiens).padStart(3, "0")}</small>`;
+
+    btn.addEventListener("click", () => {
+      // Nettoie toujours la colonne B
+      document.getElementById("colonne-b").innerHTML = "";
+
+      // Désélectionne tous les autres
+      document.querySelectorAll(".groupe-principal").forEach(b => b.classList.remove("selected"));
+
+      if (groupeSelectionne === sg) {
+        // Déjà sélectionné → on désélectionne
+        groupeSelectionne = null;
+      } else {
+        // Sélectionne et affiche
+        groupeSelectionne = sg;
+        btn.classList.add("selected");
+        afficheSousGroupes(sg);
+      }
+    });
+
+    ca.appendChild(btn);
+  }
+}
+
+/* Chargement des données */
+(async () => {
+  for (const u of URLS) {
+    try {
+      const r = await fetch(u);
+      if (!r.ok) continue;
+      affiche(await r.json());
+      return;
+    } catch (e) {}
+  }
+  document.getElementById("erreur").textContent =
+    "Impossible de charger data.json. Place-le dans le même dossier que cette page, ou ouvre-la via un serveur web.";
+})();
+</script>
+</body>
+</html>
