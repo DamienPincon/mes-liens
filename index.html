@@ -278,7 +278,7 @@
   <div class="ligne-infos">
     <div class="info">🌐 <b id="navigateur">…</b></div>
     <div class="info">📅 <b id="date">…</b></div>
-    <div class="info">✝️ <a id="saint-lien" href="#" target="_blank" rel="noopener"><b id="saint">…</b></a></div>
+    <div class="info">✝️ <a id="saint-lien" href="https://www.vaticannews.va/fr/saint-du-jour.html" target="_blank" rel="noopener"><b id="saint">…</b></a></div>
     <div class="info"><svg id="lune" viewBox="-22 -22 44 44"></svg><span id="phase"></span></div>
   </div>
   <form action="https://www.google.com/search" method="get" target="_blank">
@@ -320,60 +320,6 @@ detecteNavigateur().then(n => document.getElementById("navigateur").textContent 
 const maintenant = new Date();
 document.getElementById("date").textContent =
   maintenant.toLocaleDateString("fr-FR", {weekday:"long", day:"numeric", month:"long", year:"numeric"});
-
-/* ===== Saint du jour depuis Wikipedia ===== */
-(async () => {
-  const el = document.getElementById("saint");
-  const lien = document.getElementById("saint-lien");
-
-  try {
-    const proxy = "https://api.allorigins.win/get?url=" + encodeURIComponent(
-      "https://fr.wikipedia.org/wiki/Calendrier_des_saints_en_France"
-    );
-
-    const res = await fetch(proxy);
-    const data = await res.json();
-    const html = data.contents;
-
-    const parser = new DOMParser();
-    const doc = parser.parseFromString(html, "text/html");
-
-    const moisNoms = [
-      "", "Janvier", "Février", "Mars", "Avril", "Mai", "Juin",
-      "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"
-    ];
-
-    const jour = maintenant.getDate();
-    const mois = moisNoms[maintenant.getMonth() + 1];
-
-    // Recherche du saint dans le texte de la page
-    const texteComplet = doc.body.innerText;
-    const regex = new RegExp(`\\b${jour}\\)\\s*([^\\n\\r(]+)`, "i");
-    const match = texteComplet.match(regex);
-
-    let nomSaint = null;
-    if (match) {
-      nomSaint = match[1].trim()
-        .replace(/\s*\(.+?\)\s*/g, "")
-        .split(/,| et |\/|&/)[0]
-        .trim();
-    }
-
-    if (nomSaint) {
-      el.textContent = "Saint(e) " + nomSaint;
-      const recherche = "Saint " + nomSaint;
-      lien.href = "https://fr.wikipedia.org/wiki/Special:Search?search=" + encodeURIComponent(recherche);
-    } else {
-      throw new Error("Saint non trouvé");
-    }
-
-  } catch (err) {
-    console.warn("Erreur saint du jour :", err);
-    // Fallback 9 décembre
-    el.textContent = "Saint Pierre";
-    lien.href = "https://fr.wikipedia.org/wiki/Special:Search?search=Saint+Pierre";
-  }
-})();
 
 /* Lune */
 function phaseLune(date) {
