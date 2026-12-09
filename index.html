@@ -439,7 +439,8 @@ function affiche(data) {
   for (const sg of sgs) {
     const btn = document.createElement("button");
     btn.className = "groupe-principal";
-    btn.innerHTML = `<span>${sg.nom}</span><small>${sg.nombre_de_liens}</small>`;
+    //btn.innerHTML = `<span>${sg.nom}</span><small>${sg.nombre_de_liens}</small>`;
+    btn.innerHTML = `<span>${sg.nom}</span>`;
 
     btn.addEventListener("click", () => {
       // Nettoie toujours la colonne B
