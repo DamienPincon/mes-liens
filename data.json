@@ -1,6 +1,398 @@
 {
   "sur_groupes": [
     {
+      "code": "SGP00",
+      "nom": "- TOP -",
+      "groupes": [
+        {
+          "code": "SGP00-01",
+          "nom": "Sélection",
+          "sites": [
+            {
+              "titre": "Google Search",
+              "lien": "https://www.google.com",
+              "description": "Moteur de recherche principal pour trouver une page, un service ou une réponse rapide."
+            },
+            {
+              "titre": "Canva",
+              "lien": "https://www.canva.com/fr_fr/login/",
+              "description": "Créer et modifier visuels, affiches et présentations en ligne depuis son compte."
+            },
+            {
+              "titre": "Amazon",
+              "lien": "https://www.amazon.fr/",
+              "description": "Commander livres, matériel et produits du quotidien, livrés à domicile."
+            },
+            {
+              "titre": "Temu",
+              "lien": "https://www.temu.com/",
+              "description": "Petits articles et accessoires à prix cassés, livraison plus lente."
+            },
+            {
+              "titre": "Action",
+              "lien": "https://www.action.com/fr-fr/",
+              "description": "Produits ménagers, déco et petits articles à petit prix, près de Chambéry."
+            },
+            {
+              "titre": "Synchro Grand Chambéry",
+              "lien": "https://synchro.grandchambery.fr/",
+              "description": "Consulter horaires et itinéraires des bus du réseau Grand Chambéry."
+            },
+            {
+              "titre": "Darty",
+              "lien": "https://www.darty.com/",
+              "description": "Acheter électroménager et électronique, avec livraison et service après-vente."
+            },
+            {
+              "titre": "Boulanger",
+              "lien": "https://www.boulanger.com/",
+              "description": "Électroménager, informatique et audio, avec installation et réparation à domicile."
+            },
+            {
+              "titre": "Vistaprint",
+              "lien": "https://www.vistaprint.com/",
+              "description": "Imprimer cartes de visite, flyers et objets personnalisés pour un événement."
+            },
+            {
+              "titre": "Google Agenda",
+              "lien": "https://calendar.google.com/calendar/u/0/r",
+              "description": "Voir et gérer son agenda Google, partagé entre ordinateur et téléphone."
+            },
+            {
+              "titre": "BNP Paribas",
+              "lien": "https://mabanque.bnpparibas/",
+              "description": "Consulter ses comptes et virements BNP Paribas en ligne."
+            },
+            {
+              "titre": "Facebook",
+              "lien": "https://www.facebook.com/",
+              "description": "Garder le contact avec proches et groupes locaux."
+            },
+            {
+              "titre": "Gemini",
+              "lien": "https://gemini.google.com",
+              "description": "Assistant IA de Google pour rédiger, résumer ou répondre à des questions."
+            },
+            {
+              "titre": "Almanach Free",
+              "lien": "https://almanach-free.fr/",
+              "description": "Calendrier, saints du jour, lune et dictons au quotidien."
+            },
+            {
+              "titre": "NRJ Mobile – espace client",
+              "lien": "https://espace-client.nrjmobile.fr/",
+              "description": "Suivre sa consommation et gérer sa ligne mobile NRJ Mobile."
+            },
+            {
+              "titre": "Sosh",
+              "lien": "https://www.sosh.fr",
+              "description": "Offres et gestion de ligne mobile et fibre chez Sosh."
+            },
+            {
+              "titre": "Calendrier lunaire",
+              "lien": "https://www.calendrier-365.fr/lune/calendrier-lunaire.html",
+              "description": "Suivre les phases de la lune, jour par jour, pour jardiner ou observer."
+            },
+            {
+              "titre": "Marées – port 153",
+              "lien": "https://maree.info/153",
+              "description": "Horaires de marées du port 153, utiles en bord de mer."
+            },
+            {
+              "titre": "Google Docs",
+              "lien": "https://docs.google.com",
+              "description": "Rédiger et stocker documents en ligne, accessibles depuis tout appareil."
+            },
+            {
+              "titre": "20 Minutes",
+              "lien": "https://www.20minutes.fr/",
+              "description": "Actualité nationale et locale en bref, mise à jour en continu."
+            },
+            {
+              "titre": "Canal+",
+              "lien": "https://www.canalplus.com/",
+              "description": "Regarder séries, films et sport en streaming avec abonnement Canal+."
+            },
+            {
+              "titre": "SeLoger",
+              "lien": "https://www.seloger.com",
+              "description": "Rechercher un logement à vendre ou à louer près de chez soi."
+            },
+            {
+              "titre": "Accor",
+              "lien": "https://all.accor.com/",
+              "description": "Réserver un hôtel Ibis, Novotel ou Mercure, en France comme ailleurs."
+            },
+            {
+              "titre": "Center Parcs",
+              "lien": "https://www.centerparcs.fr/",
+              "description": "Réserver un séjour nature en cottage avec piscine et activités familiales."
+            },
+            {
+              "titre": "Walibi",
+              "lien": "https://www.walibi.fr/fr",
+              "description": "Billets, horaires et attractions du parc Walibi Rhône-Alpes."
+            },
+            {
+              "titre": "UCPA Vitam – aquatique",
+              "lien": "https://www.ucpavitam.fr/fr/aquatique",
+              "description": "Réserver cours et séances à l'espace aquatique UCPA Vitam."
+            },
+            {
+              "titre": "ChatGPT",
+              "lien": "https://chatgpt.com/",
+              "description": "Assistant IA pour rédiger, traduire, coder ou réfléchir à un problème."
+            },
+            {
+              "titre": "LinkedIn",
+              "lien": "https://www.linkedin.com/",
+              "description": "Réseau professionnel : profil, offres d'emploi et contacts de recherche."
+            },
+            {
+              "titre": "Claude",
+              "lien": "https://claude.ai/",
+              "description": "Assistant IA d'Anthropic pour rédiger, analyser et travailler sur documents."
+            },
+            {
+              "titre": "Netflix",
+              "lien": "https://www.netflix.com/",
+              "description": "Regarder films, séries et documentaires en streaming."
+            },
+            {
+              "titre": "Le Figaro",
+              "lien": "https://www.lefigaro.fr/",
+              "description": "Actualité politique, économique et internationale de centre droit."
+            },
+            {
+              "titre": "BFMTV",
+              "lien": "https://www.bfmtv.com/",
+              "description": "Info en continu, vidéos et direct sur l'actualité française."
+            },
+            {
+              "titre": "Wikipédia",
+              "lien": "https://fr.wikipedia.org/",
+              "description": "Encyclopédie libre pour vérifier un fait ou préparer un cours."
+            },
+            {
+              "titre": "Bing",
+              "lien": "https://www.bing.com/",
+              "description": "Moteur de recherche alternatif, utile pour comparer les résultats de Google."
+            },
+            {
+              "titre": "Doctolib",
+              "lien": "https://www.doctolib.fr/",
+              "description": "Prendre rendez-vous chez un médecin ou un spécialiste près de chez soi."
+            },
+            {
+              "titre": "Cdiscount",
+              "lien": "https://www.cdiscount.com/",
+              "description": "Acheter high-tech, maison et électroménager à prix discount."
+            },
+            {
+              "titre": "FranceConnect",
+              "lien": "https://franceconnect.gouv.fr/",
+              "description": "Se connecter aux services publics avec un seul identifiant."
+            },
+            {
+              "titre": "Impots.gouv.fr",
+              "lien": "https://www.impots.gouv.fr/",
+              "description": "Déclarer ses revenus, payer ses impôts et suivre son dossier fiscal."
+            },
+            {
+              "titre": "SNCF Connect",
+              "lien": "https://www.sncf-connect.com/",
+              "description": "Réserver billets de train et comparer horaires pour ses trajets."
+            },
+            {
+              "titre": "Booking",
+              "lien": "https://www.booking.com/",
+              "description": "Réserver hôtels et appartements, avec comparatif prix et avis."
+            },
+            {
+              "titre": "Le Parisien",
+              "lien": "https://www.leparisien.fr/",
+              "description": "Actualité francilienne et nationale, faits divers et enquêtes."
+            },
+            {
+              "titre": "Lidl",
+              "lien": "https://www.lidl.fr/",
+              "description": "Promotions et produits du quotidien de l'enseigne Lidl."
+            },
+            {
+              "titre": "Carrefour",
+              "lien": "https://www.carrefour.fr/",
+              "description": "Courses en ligne, drives et promotions Carrefour."
+            },
+            {
+              "titre": "PagesJaunes",
+              "lien": "https://www.pagesjaunes.fr/",
+              "description": "Trouver un professionnel, un commerce ou un numéro près de chez soi."
+            },
+            {
+              "titre": "GitHub",
+              "lien": "https://github.com/",
+              "description": "Héberger et versionner du code, suivre des projets open source."
+            },
+            {
+              "titre": "France Travail",
+              "lien": "https://www.francetravail.fr/",
+              "description": "S'inscrire, chercher un emploi et gérer ses allocations chômage."
+            },
+            {
+              "titre": "Castorama",
+              "lien": "https://www.castorama.fr/",
+              "description": "Bricolage, outillage et matériaux pour travaux et jardin."
+            },
+            {
+              "titre": "Super U",
+              "lien": "https://www.coursesu.com/",
+              "description": "Courses en ligne et drive des magasins Super U."
+            },
+            {
+              "titre": "TF1+",
+              "lien": "https://www.tf1.fr/",
+              "description": "Replay des programmes TF1, séries, information et divertissement."
+            },
+            {
+              "titre": "France.tv",
+              "lien": "https://www.france.tv/",
+              "description": "Replay et direct des chaînes publiques France Télévisions."
+            },
+            {
+              "titre": "M6+ / 6play",
+              "lien": "https://www.6play.fr/",
+              "description": "Replay des chaînes M6, séries et émissions en streaming."
+            },
+            {
+              "titre": "Shein",
+              "lien": "https://fr.shein.com/",
+              "description": "Vêtements et accessoires à bas prix, livraison depuis l'étranger."
+            },
+            {
+              "titre": "LDLC",
+              "lien": "https://www.ldlc.com/",
+              "description": "Acheter composants informatiques et matériel pour monter un PC."
+            },
+            {
+              "titre": "Sud Ouest",
+              "lien": "https://www.sudouest.fr/",
+              "description": "Actualité du Grand Sud-Ouest, presse quotidienne régionale bordelaise."
+            },
+            {
+              "titre": "Libération",
+              "lien": "https://www.liberation.fr/",
+              "description": "Quotidien national de gauche, enquêtes et analyses."
+            },
+            {
+              "titre": "Le Point",
+              "lien": "https://www.lepoint.fr/",
+              "description": "Hebdomadaire d'actualité et d'opinion, analyses politiques."
+            },
+            {
+              "titre": "Femme Actuelle",
+              "lien": "https://www.femmeactuelle.fr/",
+              "description": "Magazine féminin : actualité, cuisine, santé et conseils pratiques."
+            },
+            {
+              "titre": "Journal des Femmes",
+              "lien": "https://www.journaldesfemmes.fr/",
+              "description": "Conseils pratique, beauté, cuisine et forum pour la vie quotidienne."
+            },
+            {
+              "titre": "Jeuxvideo.com",
+              "lien": "https://www.jeuxvideo.com/",
+              "description": "Actualité des jeux vidéo, tests et forums communautaires."
+            },
+            {
+              "titre": "Steam",
+              "lien": "https://store.steampowered.com/",
+              "description": "Acheter et lancer des jeux vidéo sur PC, Mac et Linux."
+            },
+            {
+              "titre": "Indeed",
+              "lien": "https://fr.indeed.com/",
+              "description": "Chercher des offres d'emploi et déposer son CV en ligne."
+            },
+            {
+              "titre": "HelloWork",
+              "lien": "https://www.hellowork.com/",
+              "description": "Offres d'emploi et conseils carrière pour tous les secteurs."
+            },
+            {
+              "titre": "Welcome to the Jungle",
+              "lien": "https://www.welcometothejungle.com/fr",
+              "description": "Offres en start-up et entreprises, avec fiches sur leur culture."
+            },
+            {
+              "titre": "Mappy",
+              "lien": "https://fr.mappy.com/",
+              "description": "Calculer itinéraires et trouver adresses, avec cartes et plans."
+            },
+            {
+              "titre": "Materiel.net",
+              "lien": "https://www.materiel.net/",
+              "description": "Acheter du matériel informatique et des périphériques en ligne."
+            },
+            {
+              "titre": "Mon Espace Santé",
+              "lien": "https://www.monespacesante.fr/",
+              "description": "Consulter son dossier médical partagé et ses documents de santé."
+            },
+            {
+              "titre": "Cuisine AZ",
+              "lien": "https://www.cuisineaz.com/",
+              "description": "Recettes de cuisine illustrées, par ingrédient ou par thème."
+            },
+            {
+              "titre": "L'Internaute",
+              "lien": "https://www.linternaute.com/",
+              "description": "Actualité, dictionnaire, météo et fiches pratiques du quotidien."
+            },
+            {
+              "titre": "Comment Ça Marche",
+              "lien": "https://www.commentcamarche.net/",
+              "description": "Tutoriels informatiques et dépannage pour débutants et avancés."
+            },
+            {
+              "titre": "Ubiclic – cabinet local",
+              "lien": "https://www.ubiclic.com/autre/la-motte-servolex/baillet-geoffroy-stephanie",
+              "description": "Prendre rendez-vous avec un professionnel local de La Motte-Servolex."
+            },
+            {
+              "titre": "Science & Vie",
+              "lien": "https://www.science-et-vie.com/",
+              "description": "Magazine de vulgarisation scientifique : découvertes, technologie et santé."
+            },
+            {
+              "titre": "Decathlon",
+              "lien": "https://www.decathlon.fr/",
+              "description": "Équipement sportif et outdoor, avec conseils et retrait en magasin."
+            },
+            {
+              "titre": "Historia",
+              "lien": "https://www.historia.fr/",
+              "description": "Magazine d'histoire : dossiers, récits et actualité historique."
+            },
+            {
+              "titre": "Raids",
+              "lien": "https://raids.fr/",
+              "description": "Magazine consacré aux sports nature, aventure et raids outdoor."
+            },
+            {
+              "titre": "Sciences et Avenir",
+              "lien": "https://www.sciencesetavenir.fr/",
+              "description": "Actualité scientifique et médicale, vulgarisée et illustrée."
+            },
+            {
+              "titre": "Biogroup – prise de rendez-vous",
+              "lien": "https://monespace.biogroup.fr/rdv/",
+              "description": "Prendre rendez-vous en ligne pour analyses et examens Biogroup."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "code": "SGP01",
       "nom": "Réveil et matin",
       "groupes": [
