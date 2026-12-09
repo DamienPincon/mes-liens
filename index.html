@@ -7,34 +7,46 @@
 <style>
   :root { --tuile: #3f6fb5; --bouton: 96px; }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: system-ui, sans-serif; color: #223; min-height: 100vh; transition: background .4s; }
+  body { margin: 0; font-family: system-ui, sans-serif; color: #223; min-height: 100vh; display: flex; flex-direction: column; transition: background .4s; }
 
   header {
-    display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px;
+    display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 24px;
     padding: 10px 14px; background: rgba(255,255,255,.6); border-bottom: 1px solid rgba(0,0,0,.08);
   }
   .info { display: flex; align-items: center; gap: 6px; font-size: .9rem; }
   .info b { font-weight: 600; }
   #lune { width: 34px; height: 34px; }
-  form { display: flex; gap: 6px; margin-left: auto; flex: 1 1 240px; max-width: 420px; }
+  /* Recherche Google sur sa propre ligne, centrée */
+  header form {
+    flex: 0 1 420px; margin: 0 auto; display: flex; gap: 6px;
+  }
   input[type=search] { flex: 1; min-width: 0; padding: 7px 10px; border: 1px solid #bbb; border-radius: 8px; font-size: 1rem; }
   form button { padding: 7px 12px; border: 0; border-radius: 8px; cursor: pointer; background: var(--tuile); color: #fff; font-size: 1rem; }
+
+  #saint-lien { color: inherit; text-decoration: none; border-bottom: 1px dotted #667; }
+  #saint-lien:hover { color: #1a4f9c; border-bottom-style: solid; }
 
   main {
     max-width: 1100px; margin: 18px auto; padding: 0 12px;
     display: grid; gap: 8px; align-items: start;
-    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    flex: 1; width: 100%;
   }
-  details.tuile { background: var(--tuile); color: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
-  details.tuile[open] { grid-column: 1 / -1; }
+  details.tuile { display: flex; background: var(--tuile); color: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.18); overflow: hidden; }
+  details.tuile[open] { grid-column: 1 / -1; flex-direction: column; }
   details.tuile > summary {
-    list-style: none; cursor: pointer; padding: 9px 12px;
-    font-size: .95rem; font-weight: 600; display: flex; justify-content: space-between; align-items: center; gap: 6px;
+    list-style: none; cursor: pointer; padding: 10px 6px; width: 42px; min-height: 100%;
+    display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 6px;
+    writing-mode: vertical-rl; transform: rotate(180deg);
+    font-size: .95rem; font-weight: 600; background: rgba(0,0,0,.14);
+    transition: background .2s;
   }
+  details.tuile > summary:hover { background: rgba(0,0,0,.25); }
+  details.tuile[open] > summary { writing-mode: horizontal-tb; transform: none; width: 100%; flex-direction: row; justify-content: space-between; padding: 9px 12px; }
   details.tuile > summary::-webkit-details-marker { display: none; }
   summary small { opacity: .8; font-weight: 400; font-size: .75rem; white-space: nowrap; }
 
-  .pavet { padding: 10px 14px 12px; border-radius: 0 0 10px 10px; transition: background .3s; }
+  .pavet { padding: 10px 14px 12px; flex: 1; transition: background .3s; }
   .pavet h4 { margin: 12px 0 8px; font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; color: #445; }
   .boutons { display: flex; flex-wrap: wrap; gap: 8px; }
 
@@ -43,10 +55,18 @@
     display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
     background: rgba(255,255,255,.88); color: #223; text-decoration: none; text-align: center;
     border: 1px solid rgba(0,0,0,.1); border-radius: 12px; font-size: .78rem; line-height: 1.15;
-    transition: transform .15s, box-shadow .15s;
+    transition: transform .25s cubic-bezier(.22,1,.36,1), box-shadow .25s ease, background .25s ease, border-color .25s ease;
+    will-change: transform;
   }
-  .lien:hover, .lien:focus-visible { transform: translateY(-4px) rotate(-1.5deg) scale(1.05); box-shadow: 0 5px 10px rgba(0,0,0,.2); outline: none; }
-  .lien img { width: 32px; height: 32px; flex: none; }
+  .lien:hover, .lien:focus-visible {
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 10px 18px -6px rgba(20,40,90,.35), 0 2px 5px rgba(0,0,0,.08);
+    background: #fff; border-color: rgba(63,111,181,.45);
+    outline: none;
+  }
+  .lien:active { transform: translateY(-1px) scale(1.01); transition-duration: .08s; }
+  .lien img { width: 32px; height: 32px; flex: none; transition: transform .25s cubic-bezier(.22,1,.36,1); }
+  .lien:hover img { transform: scale(1.1); }
   .lien .emoji { font-size: 28px; line-height: 32px; }
   .lien span {
     display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
@@ -62,9 +82,15 @@
   .detail.vide { color: #778; font-style: italic; }
 
   #erreur { color: #a00; text-align: center; }
+
+  footer {
+    text-align: center; font-size: .78rem; color: #556;
+    padding: 10px 12px 14px; background: rgba(255,255,255,.55);
+    border-top: 1px solid rgba(0,0,0,.08);
+  }
+
   @media (max-width: 480px) {
     main { grid-template-columns: repeat(2, 1fr); }
-    form { max-width: none; }
     :root { --bouton: 88px; }
   }
 </style>
@@ -73,7 +99,7 @@
 <header>
   <div class="info">🌐 <b id="navigateur">…</b></div>
   <div class="info">📅 <b id="date">…</b></div>
-  <div class="info">✝️ <b id="saint">…</b></div>
+  <div class="info">✝️ <a id="saint-lien" href="#" target="_blank" rel="noopener"><b id="saint">…</b></a></div>
   <div class="info"><svg id="lune" viewBox="-22 -22 44 44"></svg><span id="phase"></span></div>
   <form action="https://www.google.com/search" method="get" target="_blank">
     <input type="search" name="q" placeholder="Rechercher sur Google" required>
@@ -84,11 +110,16 @@
 <main id="liste"></main>
 <p id="erreur"></p>
 
+<footer>Page modifiée le <b id="maj"></b></footer>
+
 <script>
 const URLS = ["data.json", "https://damienpincon.github.io/mes-liens/data.json"];
 const pastel = () => `hsl(${Math.floor(Math.random()*360)}, ${50 + Math.random()*30}%, ${90 + Math.random()*5}%)`;
 
 document.body.style.background = pastel();
+
+/* Date et heure de modification de la page (pied de page) */
+document.getElementById("maj").textContent = new Date().toLocaleString("fr-FR", {dateStyle:"long", timeStyle:"short"});
 
 /* Navigateur */
 async function detecteNavigateur() {
@@ -110,14 +141,26 @@ const maintenant = new Date();
 document.getElementById("date").textContent =
   maintenant.toLocaleDateString("fr-FR", {weekday:"long", day:"numeric", month:"long", year:"numeric"});
 
-/* Saint du jour */
+/* Saint du jour + lien vers sa fiche Wikipedia */
 fetch("https://nameday.abalin.net/api/V1/today?timezone=Europe/Paris&country=fr")
   .then(r => r.json())
   .then(j => {
     const n = j.nameday?.fr || j.data?.namedays?.fr;
-    document.getElementById("saint").textContent = n ? "Saint(e) " + n : "—";
+    const el = document.getElementById("saint");
+    if (n) {
+      el.textContent = "Saint(e) " + n;
+      const requete = "Saint " + n.replace(/\s*\(.+\)\s*/, "").trim();
+      document.getElementById("saint-lien").href =
+        "https://fr.wikipedia.org/wiki/Special:Search?search=" + encodeURIComponent(requete);
+    } else {
+      el.textContent = "—";
+      document.getElementById("saint-lien").removeAttribute("href");
+    }
   })
-  .catch(() => document.getElementById("saint").textContent = "—");
+  .catch(() => {
+    document.getElementById("saint").textContent = "—";
+    document.getElementById("saint-lien").removeAttribute("href");
+  });
 
 /* Lune */
 function phaseLune(date) {
