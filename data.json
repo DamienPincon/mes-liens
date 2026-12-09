@@ -1,10 +1,11 @@
 {
   "sur_groupes": [
     {
+      "code": "SGP01",
       "nom": "Réveil et matin",
-      "description": "Du réveil au départ : météo, actualités, transports, organisation de la journée.",
       "groupes": [
         {
+          "code": "SGP01-01",
           "nom": "Météo",
           "sites": [
             { "lien": "https://meteofrance.com/previsions-meteo-france/chambery/73000", "titre": "Météo Chambéry" },
@@ -14,6 +15,7 @@
           ]
         },
         {
+          "code": "SGP01-02",
           "nom": "Environnement",
           "sites": [
             { "lien": "https://www.atmo-auvergnerhonealpes.fr/", "titre": "Qualité de l'air ARA" },
@@ -26,6 +28,7 @@
           ]
         },
         {
+          "code": "SGP01-03",
           "nom": "Actualités nationales",
           "sites": [
             { "lien": "https://www.franceinfo.fr/", "titre": "franceinfo" },
@@ -40,6 +43,7 @@
           ]
         },
         {
+          "code": "SGP01-04",
           "nom": "Presse quotidienne",
           "sites": [
             { "lien": "https://www.ledauphine.com/", "titre": "Le Dauphiné Libéré" },
@@ -61,6 +65,7 @@
           ]
         },
         {
+          "code": "SGP01-05",
           "nom": "Info locale",
           "sites": [
             { "lien": "https://www.youtube.com/@SavoieNews/videos", "titre": "Savoie News" },
@@ -68,6 +73,7 @@
           ]
         },
         {
+          "code": "SGP01-06",
           "nom": "Agenda",
           "sites": [
             { "lien": "https://calendar.google.com/calendar/u/0/r", "titre": "Google Agenda" },
@@ -75,6 +81,7 @@
           ]
         },
         {
+          "code": "SGP01-07",
           "nom": "Organisation personnelle",
           "sites": [
             { "lien": "https://trello.com/", "titre": "Trello" },
@@ -91,6 +98,7 @@
           ]
         },
         {
+          "code": "SGP01-08",
           "nom": "Transports en commun",
           "sites": [
             { "lien": "https://synchro.grandchambery.fr/", "titre": "Synchro Grand Chambéry" },
@@ -107,6 +115,7 @@
           ]
         },
         {
+          "code": "SGP01-09",
           "nom": "Mobilité partagée",
           "sites": [
             { "lien": "https://www.blablacar.fr/", "titre": "BlaBlaCar" },
@@ -116,6 +125,7 @@
           ]
         },
         {
+          "code": "SGP01-10",
           "nom": "Route",
           "sites": [
             { "lien": "https://www.prix-carburants.gouv.fr/", "titre": "Prix Carburants" },
@@ -129,10 +139,11 @@
       ]
     },
     {
+      "code": "SGP02",
       "nom": "Travail",
-      "description": "Ingénieur, manager, cadre : gestion de projets, programmes, équipes, outils et réseaux.",
       "groupes": [
         {
+          "code": "SGP02-01",
           "nom": "Gestion de projet",
           "sites": [
             { "lien": "https://www.atlassian.com/software/jira", "titre": "Jira" },
@@ -142,6 +153,7 @@
           ]
         },
         {
+          "code": "SGP02-02",
           "nom": "Gestion de programmes",
           "sites": [
             { "lien": "https://www.pmi.org/", "titre": "PMI" },
@@ -152,6 +164,7 @@
           ]
         },
         {
+          "code": "SGP02-03",
           "nom": "Recrutement",
           "sites": [
             { "lien": "https://www.michaelpage.fr/", "titre": "Michael Page" },
@@ -162,6 +175,7 @@
           ]
         },
         {
+          "code": "SGP02-04",
           "nom": "Offres d'emploi",
           "sites": [
             { "lien": "https://www.francetravail.fr/", "titre": "France Travail" },
@@ -180,6 +194,7 @@
           ]
         },
         {
+          "code": "SGP02-05",
           "nom": "Employeurs locaux",
           "sites": [
             { "lien": "https://www.sncf.com/fr/emploi", "titre": "SNCF – emploi" },
@@ -198,6 +213,7 @@
           ]
         },
         {
+          "code": "SGP02-06",
           "nom": "Réseaux professionnels",
           "sites": [
             { "lien": "https://www.iesf.fr/", "titre": "IESF" },
@@ -210,6 +226,7 @@
           ]
         },
         {
+          "code": "SGP02-07",
           "nom": "Formation professionnelle",
           "sites": [
             { "lien": "https://www.moncompteformation.gouv.fr/", "titre": "Mon Compte Formation" },
@@ -226,6 +243,7 @@
           ]
         },
         {
+          "code": "SGP02-08",
           "nom": "Bureautique Microsoft",
           "sites": [
             { "lien": "https://www.microsoft365.com/", "titre": "Microsoft 365" },
@@ -239,6 +257,7 @@
           ]
         },
         {
+          "code": "SGP02-09",
           "nom": "Bureautique Google",
           "sites": [
             { "lien": "https://docs.google.com", "titre": "Google Docs" },
@@ -257,10 +276,11 @@
       ]
     },
     {
+      "code": "SGP03",
       "nom": "Science",
-      "description": "Recherche scientifique et diffusion des savoirs.",
       "groupes": [
         {
+          "code": "SGP03-01",
           "nom": "Recherche",
           "sites": [
             { "lien": "https://arxiv.org/", "titre": "arXiv" },
@@ -273,6 +293,7 @@
           ]
         },
         {
+          "code": "SGP03-02",
           "nom": "Vulgarisation",
           "sites": [
             { "lien": "https://www.futura-sciences.com/", "titre": "Futura Sciences" },
@@ -285,10 +306,11 @@
       ]
     },
     {
+      "code": "SGP04",
       "nom": "Ingénierie",
-      "description": "Outils et références pour l'ingénieur en sciences appliquées et en informatique.",
       "groupes": [
         {
+          "code": "SGP04-01",
           "nom": "Mécanique",
           "sites": [
             { "lien": "https://www.engineeringtoolbox.com/", "titre": "Engineering Toolbox" },
@@ -300,12 +322,14 @@
           ]
         },
         {
+          "code": "SGP04-02",
           "nom": "Électronique",
           "sites": [
             { "lien": "https://www.kicad.org/", "titre": "KiCad" }
           ]
         },
         {
+          "code": "SGP04-03",
           "nom": "Développement logiciel",
           "sites": [
             { "lien": "https://github.com/", "titre": "GitHub" },
@@ -322,6 +346,7 @@
           ]
         },
         {
+          "code": "SGP04-04",
           "nom": "Actualité tech",
           "sites": [
             { "lien": "https://www.01net.com/", "titre": "01net" },
@@ -341,10 +366,11 @@
       ]
     },
     {
+      "code": "SGP05",
       "nom": "IA",
-      "description": "Assistants, recherche, code, image, vidéo, audio et productivité augmentés par l'IA.",
       "groupes": [
         {
+          "code": "SGP05-01",
           "nom": "Assistants chat",
           "sites": [
             { "lien": "https://chatgpt.com/", "titre": "ChatGPT" },
@@ -360,6 +386,7 @@
           ]
         },
         {
+          "code": "SGP05-02",
           "nom": "Recherche IA",
           "sites": [
             { "lien": "https://www.perplexity.ai/", "titre": "Perplexity" },
@@ -369,6 +396,7 @@
           ]
         },
         {
+          "code": "SGP05-03",
           "nom": "Code IA",
           "sites": [
             { "lien": "https://cursor.com/", "titre": "Cursor" },
@@ -381,6 +409,7 @@
           ]
         },
         {
+          "code": "SGP05-04",
           "nom": "Plateformes IA",
           "sites": [
             { "lien": "https://huggingface.co/", "titre": "Hugging Face" },
@@ -390,6 +419,7 @@
           ]
         },
         {
+          "code": "SGP05-05",
           "nom": "Image IA",
           "sites": [
             { "lien": "https://www.midjourney.com/", "titre": "Midjourney" },
@@ -400,6 +430,7 @@
           ]
         },
         {
+          "code": "SGP05-06",
           "nom": "Vidéo IA",
           "sites": [
             { "lien": "https://labs.google/flow/about", "titre": "Google Flow" },
@@ -408,6 +439,7 @@
           ]
         },
         {
+          "code": "SGP05-07",
           "nom": "Audio IA",
           "sites": [
             { "lien": "https://elevenlabs.io/", "titre": "ElevenLabs" },
@@ -417,6 +449,7 @@
           ]
         },
         {
+          "code": "SGP05-08",
           "nom": "Productivité IA",
           "sites": [
             { "lien": "https://www.deepl.com/", "titre": "DeepL" },
@@ -428,10 +461,11 @@
       ]
     },
     {
+      "code": "SGP06",
       "nom": "Administration",
-      "description": "Services publics, droits, aides et santé administrative.",
       "groupes": [
         {
+          "code": "SGP06-01",
           "nom": "Démarches en ligne",
           "sites": [
             { "lien": "https://www.service-public.fr/", "titre": "Service-Public.fr" },
@@ -455,6 +489,7 @@
           ]
         },
         {
+          "code": "SGP06-02",
           "nom": "Aides sociales",
           "sites": [
             { "lien": "https://www.mesdroitssociaux.gouv.fr/", "titre": "Mes droits sociaux" },
@@ -476,10 +511,11 @@
       ]
     },
     {
+      "code": "SGP07",
       "nom": "Solidarité",
-      "description": "Bénévolat, associations, entraide et dons.",
       "groupes": [
         {
+          "code": "SGP07-01",
           "nom": "Bénévolat",
           "sites": [
             { "lien": "https://www.jeveuxaider.gouv.fr/departements/savoie", "titre": "JeVeuxAider – Savoie" },
@@ -491,6 +527,7 @@
           ]
         },
         {
+          "code": "SGP07-02",
           "nom": "Associations",
           "sites": [
             { "lien": "https://www.restosducoeur.org/", "titre": "Restos du Cœur" },
@@ -502,6 +539,7 @@
           ]
         },
         {
+          "code": "SGP07-03",
           "nom": "Entraide",
           "sites": [
             { "lien": "https://www.passerellesetcompetences.org/", "titre": "Passerelles et Compétences" },
@@ -513,6 +551,7 @@
           ]
         },
         {
+          "code": "SGP07-04",
           "nom": "Dons et communauté",
           "sites": [
             { "lien": "https://www.helloasso.com/", "titre": "HelloAsso" },
@@ -526,10 +565,11 @@
       ]
     },
     {
+      "code": "SGP08",
       "nom": "Budget",
-      "description": "Consommation, finances, énergie, occasion et sécurité.",
       "groupes": [
         {
+          "code": "SGP08-01",
           "nom": "Réparation et réemploi",
           "sites": [
             { "lien": "https://www.emmaus-france.org/", "titre": "Emmaüs – réseau national" },
@@ -545,6 +585,7 @@
           ]
         },
         {
+          "code": "SGP08-02",
           "nom": "Boutiques",
           "sites": [
             { "lien": "https://www.cdiscount.com", "titre": "Cdiscount" },
@@ -563,6 +604,7 @@
           ]
         },
         {
+          "code": "SGP08-03",
           "nom": "Occasion",
           "sites": [
             { "lien": "https://www.leboncoin.fr/", "titre": "Leboncoin" },
@@ -578,6 +620,7 @@
           ]
         },
         {
+          "code": "SGP08-04",
           "nom": "Courses",
           "sites": [
             { "lien": "https://www.e.leclerc/", "titre": "Leclerc Drive" },
@@ -591,6 +634,7 @@
           ]
         },
         {
+          "code": "SGP08-05",
           "nom": "Banque et budget",
           "sites": [
             { "lien": "https://www.mesquestionsdargent.fr/", "titre": "Mes Questions d'Argent" },
@@ -609,6 +653,7 @@
           ]
         },
         {
+          "code": "SGP08-06",
           "nom": "Énergie et factures",
           "sites": [
             { "lien": "https://www.energie-info.fr/", "titre": "Energie Info" },
@@ -619,6 +664,7 @@
           ]
         },
         {
+          "code": "SGP08-07",
           "nom": "Assurances",
           "sites": [
             { "lien": "https://www.lelynx.fr/", "titre": "LeLynx" },
@@ -631,6 +677,7 @@
           ]
         },
         {
+          "code": "SGP08-08",
           "nom": "Arnaques et sécurité",
           "sites": [
             { "lien": "https://www.cybermalveillance.gouv.fr/", "titre": "Cybermalveillance" },
@@ -644,6 +691,7 @@
           ]
         },
         {
+          "code": "SGP08-09",
           "nom": "Colis et poste",
           "sites": [
             { "lien": "https://www.laposte.fr/", "titre": "La Poste" },
@@ -654,6 +702,7 @@
           ]
         },
         {
+          "code": "SGP08-10",
           "nom": "Abonnements",
           "sites": [
             { "lien": "https://www.edf.fr/", "titre": "EDF" },
@@ -669,6 +718,7 @@
           ]
         },
         {
+          "code": "SGP08-11",
           "nom": "Cuisine et bricolage",
           "sites": [
             { "lien": "https://www.marmiton.org/", "titre": "Marmiton" },
@@ -680,6 +730,7 @@
           ]
         },
         {
+          "code": "SGP08-12",
           "nom": "Patrimoine",
           "sites": [
             { "lien": "https://www.boursorama.com/", "titre": "Boursorama" },
@@ -692,10 +743,11 @@
       ]
     },
     {
+      "code": "SGP09",
       "nom": "Logement",
-      "description": "Urgence, location, aides, déménagement et départ.",
       "groupes": [
         {
+          "code": "SGP09-01",
           "nom": "Checklist départ",
           "sites": [
             { "lien": "https://www.caf.fr/", "titre": "4. Aides et budget" },
@@ -709,6 +761,7 @@
           ]
         },
         {
+          "code": "SGP09-02",
           "nom": "Aides logement",
           "sites": [
             { "lien": "https://www.mesdroitssociaux.gouv.fr/", "titre": "Mes droits sociaux" },
@@ -718,6 +771,7 @@
           ]
         },
         {
+          "code": "SGP09-03",
           "nom": "Location",
           "sites": [
             { "lien": "https://www.seloger.com/", "titre": "SeLoger" },
@@ -732,6 +786,7 @@
           ]
         },
         {
+          "code": "SGP09-04",
           "nom": "Urgence logement",
           "sites": [
             { "lien": "https://www.savoie.fr/web/sw_109920/des-problemes-de-logement-en-savoie-des-solutions-s-offrent-a-vous", "titre": "Savoie – problèmes de logement" },
@@ -742,6 +797,7 @@
           ]
         },
         {
+          "code": "SGP09-05",
           "nom": "Logement local",
           "sites": [
             { "lien": "https://www.mairie-lamotteservolex.fr/vos-demarches/logement-la-motte-servolex/", "titre": "Logement – La Motte-Servolex" },
@@ -753,6 +809,7 @@
           ]
         },
         {
+          "code": "SGP09-06",
           "nom": "Déménagement",
           "sites": [
             { "lien": "https://www.demenageurs.fr/", "titre": "Demenageurs.fr" },
@@ -772,10 +829,11 @@
       ]
     },
     {
+      "code": "SGP10",
       "nom": "Mobilité",
-      "description": "Transports, covoiturage, auto et trajets vers Annecy, Grenoble, Lyon.",
       "groupes": [
         {
+          "code": "SGP10-01",
           "nom": "Transports locaux",
           "sites": [
             { "lien": "https://www.seigle-location.com/agence-chambery/", "titre": "Seigle Location – utilitaires" },
@@ -791,6 +849,7 @@
           ]
         },
         {
+          "code": "SGP10-02",
           "nom": "Covoiturage solidaire",
           "sites": [
             { "lien": "https://www.blablacar.fr/", "titre": "BlaBlaCar" },
@@ -802,6 +861,7 @@
           ]
         },
         {
+          "code": "SGP10-03",
           "nom": "Transports",
           "sites": [
             { "lien": "https://www.waze.com/fr/live-map/", "titre": "Waze" },
@@ -811,6 +871,7 @@
           ]
         },
         {
+          "code": "SGP10-04",
           "nom": "Auto",
           "sites": [
             { "lien": "https://www.largus.fr/", "titre": "L'Argus" },
@@ -822,10 +883,11 @@
       ]
     },
     {
+      "code": "SGP11",
       "nom": "Santé",
-      "description": "Soins, urgences, météo, risques et animaux.",
       "groupes": [
         {
+          "code": "SGP11-01",
           "nom": "Météo et risques",
           "sites": [
             { "lien": "https://meteofrance.com/previsions-meteo-france/chambery/73000", "titre": "Météo Chambéry" },
@@ -837,6 +899,7 @@
           ]
         },
         {
+          "code": "SGP11-02",
           "nom": "Soins remboursés",
           "sites": [
             { "lien": "https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/lunettes-lentilles", "titre": "Remboursement lunettes" },
@@ -847,6 +910,7 @@
           ]
         },
         {
+          "code": "SGP11-03",
           "nom": "Soins et urgences",
           "sites": [
             { "lien": "https://www.sante.fr/", "titre": "Santé.fr" },
@@ -866,6 +930,7 @@
           ]
         },
         {
+          "code": "SGP11-04",
           "nom": "Animaux",
           "sites": [
             { "lien": "https://www.service-public.fr/particuliers/vosdroits/F2693", "titre": "Animaux en location" },
@@ -884,10 +949,11 @@
       ]
     },
     {
+      "code": "SGP12",
       "nom": "Art de vivre",
-      "description": "Parfums, luxe, gastronomie et vin.",
       "groupes": [
         {
+          "code": "SGP12-01",
           "nom": "Parfums",
           "sites": [
             { "lien": "https://www.fragrantica.fr/", "titre": "Fragrantica" },
@@ -901,6 +967,7 @@
           ]
         },
         {
+          "code": "SGP12-02",
           "nom": "Luxe et mode",
           "sites": [
             { "lien": "https://www.mrporter.com/fr-fr/", "titre": "Mr Porter" },
@@ -913,6 +980,7 @@
           ]
         },
         {
+          "code": "SGP12-03",
           "nom": "Gastronomie et vin",
           "sites": [
             { "lien": "https://guide.michelin.com/fr/fr", "titre": "Guide Michelin" },
@@ -929,10 +997,11 @@
       ]
     },
     {
+      "code": "SGP13",
       "nom": "Loisirs",
-      "description": "Sorties, spas, montagne, voyages et escapades.",
       "groupes": [
         {
+          "code": "SGP13-01",
           "nom": "Voyages",
           "sites": [
             { "lien": "https://www.booking.com", "titre": "Booking" },
@@ -951,6 +1020,7 @@
           ]
         },
         {
+          "code": "SGP13-02",
           "nom": "Escapades luxe",
           "sites": [
             { "lien": "https://www.relaischateaux.com/fr/", "titre": "Relais et Châteaux" },
@@ -962,6 +1032,7 @@
           ]
         },
         {
+          "code": "SGP13-03",
           "nom": "Spa et thermes",
           "sites": [
             { "lien": "https://www.aixlesbains-rivieradesalpes.com/", "titre": "Aix-les-Bains – thermes" },
@@ -974,6 +1045,7 @@
           ]
         },
         {
+          "code": "SGP13-04",
           "nom": "Sorties culture",
           "sites": [
             { "lien": "https://www.fnacspectacles.com/", "titre": "Fnac Spectacles" },
@@ -987,6 +1059,7 @@
           ]
         },
         {
+          "code": "SGP13-05",
           "nom": "Montagne et sport",
           "sites": [
             { "lien": "https://www.savoie-mont-blanc.com/", "titre": "Savoie Mont Blanc" },
@@ -1004,10 +1077,11 @@
       ]
     },
     {
+      "code": "SGP14",
       "nom": "Médias",
-      "description": "Actualité, presse, vidéo, musique, réseaux sociaux et info locale.",
       "groupes": [
         {
+          "code": "SGP14-01",
           "nom": "Musique et radio",
           "sites": [
             { "lien": "https://youtube.com/playlist?list=PLZROkT1-_ZH7foL13UK6BjI0NzUIDJ35c&si=Fy_9QLUUTRaWjohk", "titre": "Album JJ" },
@@ -1020,6 +1094,7 @@
           ]
         },
         {
+          "code": "SGP14-02",
           "nom": "Réseaux sociaux",
           "sites": [
             { "lien": "https://www.facebook.com/", "titre": "Facebook" },
@@ -1029,6 +1104,7 @@
           ]
         },
         {
+          "code": "SGP14-03",
           "nom": "Vidéo et streaming",
           "sites": [
             { "lien": "https://www.youtube.com/", "titre": "YouTube" },
@@ -1046,6 +1122,7 @@
           ]
         },
         {
+          "code": "SGP14-04",
           "nom": "Info locale",
           "sites": [
             { "lien": "https://www.youtube.com/@SavoieNews/videos", "titre": "Savoie News" },
@@ -1053,6 +1130,7 @@
           ]
         },
         {
+          "code": "SGP14-05",
           "nom": "Presse",
           "sites": [
             { "lien": "https://www.ledauphine.com/", "titre": "Le Dauphiné Libéré" },
@@ -1073,6 +1151,7 @@
           ]
         },
         {
+          "code": "SGP14-06",
           "nom": "Actualité",
           "sites": [
             { "lien": "https://www.franceinfo.fr/", "titre": "franceinfo" },
@@ -1090,10 +1169,11 @@
       ]
     },
     {
+      "code": "SGP15",
       "nom": "Savoirs",
-      "description": "Recherche scientifique, cours et culture.",
       "groupes": [
         {
+          "code": "SGP15-01",
           "nom": "Sciences et recherche",
           "sites": [
             { "lien": "https://arxiv.org/", "titre": "arXiv" },
@@ -1113,6 +1193,7 @@
           ]
         },
         {
+          "code": "SGP15-02",
           "nom": "Cours et culture",
           "sites": [
             { "lien": "https://www.coursera.org/", "titre": "Coursera" },
@@ -1133,10 +1214,11 @@
       ]
     },
     {
+      "code": "SGP16",
       "nom": "Outils",
-      "description": "Messagerie, création graphique, PDF.",
       "groupes": [
         {
+          "code": "SGP16-01",
           "nom": "Messagerie",
           "sites": [
             { "lien": "https://web.whatsapp.com/", "titre": "WhatsApp" },
@@ -1152,6 +1234,7 @@
           ]
         },
         {
+          "code": "SGP16-02",
           "nom": "Création",
           "sites": [
             { "lien": "https://www.photopea.com/", "titre": "Photopea" },
@@ -1167,6 +1250,7 @@
           ]
         },
         {
+          "code": "SGP16-03",
           "nom": "PDF et documents",
           "sites": [
             { "lien": "https://tools.pdf24.org/fr/", "titre": "PDF24" },
@@ -1182,10 +1266,11 @@
       ]
     },
     {
+      "code": "SGP17",
       "nom": "Vie personnelle Damien",
-      "description": "Sites personnels regroupés par thème.",
       "groupes": [
         {
+          "code": "SGP17-01",
           "nom": "Recherche et intelligence artificielle",
           "sites": [
             { "lien": "https://www.google.com", "titre": "Google" },
@@ -1197,6 +1282,7 @@
           ]
         },
         {
+          "code": "SGP17-02",
           "nom": "Création et bureautique",
           "sites": [
             { "lien": "https://www.canva.com/fr_fr/login/", "titre": "Canva" },
@@ -1206,6 +1292,7 @@
           ]
         },
         {
+          "code": "SGP17-03",
           "nom": "Achats et magasins",
           "sites": [
             { "lien": "https://www.amazon.fr/", "titre": "Amazon" },
@@ -1222,6 +1309,7 @@
           ]
         },
         {
+          "code": "SGP17-04",
           "nom": "Vie pratique et déplacements",
           "sites": [
             { "lien": "https://synchro.grandchambery.fr/", "titre": "Synchro" },
@@ -1233,6 +1321,7 @@
           ]
         },
         {
+          "code": "SGP17-05",
           "nom": "Banque et téléphonie",
           "sites": [
             { "lien": "https://mabanque.bnpparibas/", "titre": "BNP Paribas – Ma banque" },
@@ -1241,6 +1330,7 @@
           ]
         },
         {
+          "code": "SGP17-06",
           "nom": "Réseaux et communication",
           "sites": [
             { "lien": "https://www.facebook.com/", "titre": "Facebook" },
@@ -1248,6 +1338,7 @@
           ]
         },
         {
+          "code": "SGP17-07",
           "nom": "Actualités et presse",
           "sites": [
             { "lien": "https://www.20minutes.fr/", "titre": "20 Minutes" },
@@ -1262,6 +1353,7 @@
           ]
         },
         {
+          "code": "SGP17-08",
           "nom": "Télévision et streaming",
           "sites": [
             { "lien": "https://www.canalplus.com/", "titre": "Canal+" },
@@ -1272,12 +1364,14 @@
           ]
         },
         {
+          "code": "SGP17-09",
           "nom": "Immobilier et logement",
           "sites": [
             { "lien": "https://www.seloger.com", "titre": "SeLoger" }
           ]
         },
         {
+          "code": "SGP17-10",
           "nom": "Voyages et loisirs",
           "sites": [
             { "lien": "https://all.accor.com/", "titre": "Accor" },
@@ -1289,6 +1383,7 @@
           ]
         },
         {
+          "code": "SGP17-11",
           "nom": "Santé et rendez-vous",
           "sites": [
             { "lien": "https://www.doctolib.fr/", "titre": "Doctolib" },
@@ -1298,6 +1393,7 @@
           ]
         },
         {
+          "code": "SGP17-12",
           "nom": "Services publics et emploi",
           "sites": [
             { "lien": "https://franceconnect.gouv.fr/", "titre": "FranceConnect" },
@@ -1309,6 +1405,7 @@
           ]
         },
         {
+          "code": "SGP17-13",
           "nom": "Informatique et jeux vidéo",
           "sites": [
             { "lien": "https://github.com/", "titre": "GitHub" },
@@ -1320,12 +1417,14 @@
           ]
         },
         {
+          "code": "SGP17-14",
           "nom": "Maison et bricolage",
           "sites": [
             { "lien": "https://www.castorama.fr/", "titre": "Castorama" }
           ]
         },
         {
+          "code": "SGP17-15",
           "nom": "Cuisine, santé et magazines",
           "sites": [
             { "lien": "https://www.femmeactuelle.fr/", "titre": "Femme Actuelle" },
