@@ -1,24 +1,4 @@
 {
- "format": "mesliens-v3",
- "version": 3.1,
- "base_geographique": {
-  "commune_code_postal": "73290",
-  "secteur_prioritaire": [
-   "La Motte-Servolex",
-   "Chambéry",
-   "Aix-les-Bains"
-  ],
-  "secteurs_elargis": [
-   "Annecy",
-   "Grenoble",
-   "Lyon"
-  ],
-  "reperes_deplacement_fournis_par_utilisateur": {
-   "voiture": "environ 30 minutes vers Grenoble et Annecy",
-   "train": "environ 60 minutes vers Lyon"
-  },
-  "note": "Temps indicatifs fournis par l'utilisateur ; ils varient selon le trafic, les horaires, la gare et l'adresse exacte."
- },
  "sur_groupes": [
   {
    "nom": "Repères",
