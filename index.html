@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mes liens</title>
 <style>
-  :root { --tuile: #3f6fb5; }
+  :root { --tuile: #3f6fb5; --bouton: 96px; }
   * { box-sizing: border-box; }
   body { margin: 0; font-family: system-ui, sans-serif; color: #223; min-height: 100vh; transition: background .4s; }
 
@@ -35,19 +35,26 @@
   summary small { opacity: .8; font-weight: 400; font-size: .75rem; white-space: nowrap; }
 
   .pavet { padding: 10px 14px 12px; border-radius: 0 0 10px 10px; transition: background .3s; }
-  .pavet h4 { margin: 10px 0 6px; font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; color: #445; }
-  .boutons { display: flex; flex-wrap: wrap; gap: 6px; }
+  .pavet h4 { margin: 12px 0 8px; font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; color: #445; }
+  .boutons { display: flex; flex-wrap: wrap; gap: 8px; }
+
   .lien {
-    display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px;
-    background: rgba(255,255,255,.85); color: #223; text-decoration: none;
-    border: 1px solid rgba(0,0,0,.1); border-radius: 8px; font-size: .88rem;
+    width: var(--bouton); height: var(--bouton); padding: 8px 6px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+    background: rgba(255,255,255,.88); color: #223; text-decoration: none; text-align: center;
+    border: 1px solid rgba(0,0,0,.1); border-radius: 12px; font-size: .78rem; line-height: 1.15;
     transition: transform .15s, box-shadow .15s;
   }
-  .lien:hover, .lien:focus-visible { transform: translateY(-3px) rotate(-1deg) scale(1.04); box-shadow: 0 4px 8px rgba(0,0,0,.18); outline: none; }
-  .lien img { width: 16px; height: 16px; flex: none; }
+  .lien:hover, .lien:focus-visible { transform: translateY(-4px) rotate(-1.5deg) scale(1.05); box-shadow: 0 5px 10px rgba(0,0,0,.2); outline: none; }
+  .lien img { width: 32px; height: 32px; flex: none; }
+  .lien .emoji { font-size: 28px; line-height: 32px; }
+  .lien span {
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+    overflow: hidden; width: 100%; overflow-wrap: anywhere;
+  }
 
   .detail {
-    margin-top: 12px; padding: 8px 10px; min-height: 3.4em; background: rgba(255,255,255,.7);
+    margin-top: 14px; padding: 8px 10px; min-height: 3.4em; background: rgba(255,255,255,.7);
     border-radius: 8px; font-size: .82rem; line-height: 1.35; word-break: break-all;
   }
   .detail .u { font-family: ui-monospace, monospace; color: #1a4f9c; }
@@ -55,7 +62,11 @@
   .detail.vide { color: #778; font-style: italic; }
 
   #erreur { color: #a00; text-align: center; }
-  @media (max-width: 480px) { main { grid-template-columns: repeat(2, 1fr); } form { max-width: none; } }
+  @media (max-width: 480px) {
+    main { grid-template-columns: repeat(2, 1fr); }
+    form { max-width: none; }
+    :root { --bouton: 88px; }
+  }
 </style>
 </head>
 <body>
@@ -138,8 +149,7 @@ function descriptionSite(url) {
     .then(j => {
       const doc = new DOMParser().parseFromString(j.contents || "", "text/html");
       const m = doc.querySelector('meta[name="description" i], meta[property="og:description" i]');
-      const txt = m?.getAttribute("content")?.trim();
-      return txt || null;
+      return m?.getAttribute("content")?.trim() || null;
     })
     .catch(() => null)
     .finally(() => clearTimeout(t));
@@ -148,7 +158,7 @@ function descriptionSite(url) {
 }
 
 function favicon(url) {
-  try { return "https://www.google.com/s2/favicons?sz=32&domain=" + new URL(url).hostname; }
+  try { return "https://www.google.com/s2/favicons?sz=64&domain=" + new URL(url).hostname; }
   catch { return ""; }
 }
 
@@ -156,9 +166,14 @@ function creeLien(url, titre, desc, detail) {
   const a = document.createElement("a");
   a.className = "lien";
   a.href = url; a.target = "_blank"; a.rel = "noopener";
+  a.title = titre || url;
   const img = document.createElement("img");
   img.alt = ""; img.loading = "lazy"; img.src = favicon(url);
-  img.onerror = () => { img.replaceWith(document.createTextNode("🔗")); };
+  img.onerror = () => {
+    const e = document.createElement("div");
+    e.className = "emoji"; e.textContent = "🔗";
+    img.replaceWith(e);
+  };
   const span = document.createElement("span");
   span.textContent = titre || url;
   a.append(img, span);
@@ -167,8 +182,7 @@ function creeLien(url, titre, desc, detail) {
     detail.classList.remove("vide");
     detail.innerHTML = "";
     const u = document.createElement("span"); u.className = "u"; u.textContent = url;
-    const d = document.createElement("span"); d.className = "d";
-    d.textContent = desc || "";
+    const d = document.createElement("span"); d.className = "d"; d.textContent = desc || "";
     detail.append(u, d);
     detail.dataset.url = url;
     const reelle = await descriptionSite(url);
