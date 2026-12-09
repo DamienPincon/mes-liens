@@ -576,7 +576,7 @@
         a.title = s.titre;
 
         const img = document.createElement("img");
-        img.src = faviconUrl(s.lien);
+        img.src = faviconUrl("https://"+s.lien);
         img.alt = "";
         img.loading = "lazy";
         img.onerror = function () { this.style.visibility = "hidden"; };
@@ -591,7 +591,7 @@
         const siteDesc = (s.note || "").trim();
         a.addEventListener("mouseenter", () => {
           ZH3.textContent = siteDesc ? siteDesc : ZH3_DEFAULT;
-          ZH4.innerHTML = '<a href="' + s.lien + '" target="_blank" rel="noopener noreferrer">' +
+          ZH4.innerHTML = '<a href="https://' + s.lien + '" target="_blank" rel="noopener noreferrer">' +
             s.titre + " — " + s.lien + "</a>";
         });
         a.addEventListener("mouseleave", () => {
