@@ -1628,19 +1628,9 @@
           "nom": "Réparation",
           "sites": [
             {
-              "titre": "Emmaüs – réseau national",
-              "lien": "https://www.emmaus-france.org/",
-              "description": "Acheter d'occasion et soutenir l'accueil des personnes en difficulté."
-            },
-            {
               "titre": "Geev – dons locaux",
               "lien": "https://www.geev.com/",
               "description": "Donner ou récupérer gratuitement objets et nourriture près de chez soi."
-            },
-            {
-              "titre": "Ressourceries",
-              "lien": "https://www.ressourcerie.fr/",
-              "description": "Trouver une ressourcerie qui répare et revend des objets d'occasion."
             },
             {
               "titre": "Longue Vie Aux Objets",
@@ -1689,69 +1679,9 @@
           "nom": "Boutiques",
           "sites": [
             {
-              "titre": "Cdiscount",
-              "lien": "https://www.cdiscount.com",
-              "description": "Acheter high-tech, maison et électroménager à prix discount."
-            },
-            {
-              "titre": "Amazon",
-              "lien": "https://www.amazon.fr/",
-              "description": "Commander livres, matériel et produits du quotidien, livrés à domicile."
-            },
-            {
               "titre": "Temu",
               "lien": "https://www.temu.com/fr",
               "description": "Articles très bon marché, livrés depuis l'étranger avec délais variables."
-            },
-            {
-              "titre": "Darty",
-              "lien": "https://www.darty.com",
-              "description": "Acheter électroménager et électronique, avec livraison et service après-vente."
-            },
-            {
-              "titre": "AliExpress",
-              "lien": "https://fr.aliexpress.com",
-              "description": "Produits variés à bas prix, livrés directement depuis la Chine."
-            },
-            {
-              "titre": "Boulanger",
-              "lien": "https://www.boulanger.com",
-              "description": "Électroménager, informatique et audio, avec installation et réparation à domicile."
-            },
-            {
-              "titre": "Super U",
-              "lien": "https://www.coursesu.com",
-              "description": "Courses en ligne et drive des magasins Super U."
-            },
-            {
-              "titre": "Super U La Motte-Servolex",
-              "lien": "https://www.coursesu.com/drive-superu-lamotteservolex",
-              "description": "Drive du Super U de La Motte-Servolex : courses et retrait."
-            },
-            {
-              "titre": "Carrefour",
-              "lien": "https://www.carrefour.fr",
-              "description": "Courses en ligne, drives et promotions Carrefour."
-            },
-            {
-              "titre": "B&M",
-              "lien": "https://www.bmstores.fr",
-              "description": "Magasin discount : maison, déco, cuisine et petits articles."
-            },
-            {
-              "titre": "Shein",
-              "lien": "https://fr.shein.com/",
-              "description": "Vêtements et accessoires à bas prix, livraison depuis l'étranger."
-            },
-            {
-              "titre": "LDLC",
-              "lien": "https://www.ldlc.com/",
-              "description": "Acheter composants informatiques et matériel pour monter un PC."
-            },
-            {
-              "titre": "Materiel.net",
-              "lien": "https://www.materiel.net/",
-              "description": "Acheter du matériel informatique et des périphériques en ligne."
             },
             {
               "titre": "Idealo",
@@ -1765,44 +1695,14 @@
           "nom": "Occasion",
           "sites": [
             {
-              "titre": "Leboncoin",
-              "lien": "https://www.leboncoin.fr/",
-              "description": "Acheter et vendre entre particuliers, avec annonces locales."
-            },
-            {
-              "titre": "Vinted",
-              "lien": "https://www.vinted.fr/",
-              "description": "Vendre et acheter vêtements de seconde main entre particuliers."
-            },
-            {
-              "titre": "Back Market",
-              "lien": "https://www.backmarket.fr/",
-              "description": "Acheter smartphones et appareils reconditionnés moins cher."
-            },
-            {
               "titre": "Dealabs",
               "lien": "https://www.dealabs.com/",
               "description": "Repérer les bons plans et promotions signalés par la communauté."
             },
             {
-              "titre": "Label Emmaüs",
-              "lien": "https://www.label-emmaus.co/",
-              "description": "Boutique en ligne d'objets de seconde main issus d'Emmaüs."
-            },
-            {
-              "titre": "Ding Fring",
-              "lien": "https://www.envie.org/",
-              "description": "Chaîne de magasins de vêtements d'occasion à petits prix."
-            },
-            {
               "titre": "Le Relais",
               "lien": "https://www.lerelais.org/",
               "description": "Collecter et recycler les textiles, avec boutiques Ding Fring."
-            },
-            {
-              "titre": "eBay",
-              "lien": "https://www.ebay.fr/",
-              "description": "Enchères et ventes en ligne entre particuliers et professionnels."
             }
           ]
         },
@@ -1810,31 +1710,6 @@
           "code": "SGP08-04",
           "nom": "Courses",
           "sites": [
-            {
-              "titre": "E.Leclerc Drive",
-              "lien": "https://www.e.leclerc/",
-              "description": "Courses en ligne et retrait en drive chez E.Leclerc."
-            },
-            {
-              "titre": "Lidl",
-              "lien": "https://www.lidl.fr/",
-              "description": "Promotions et produits du quotidien de l'enseigne Lidl."
-            },
-            {
-              "titre": "Action",
-              "lien": "https://www.action.com/fr-fr/",
-              "description": "Produits ménagers, déco et petits articles à petit prix, près de Chambéry."
-            },
-            {
-              "titre": "Too Good To Go",
-              "lien": "https://www.toogoodtogo.com/fr",
-              "description": "Réserver des paniers d'invendus à prix réduit près de chez soi."
-            },
-            {
-              "titre": "Phenix",
-              "lien": "https://www.wearephenix.com/",
-              "description": "Sauver des produits proches de la date limite, contre le gaspillage."
-            },
             {
               "titre": "Banques Alimentaires",
               "lien": "https://www.banquealimentaire.org/",
@@ -2140,27 +2015,6 @@
           ]
         },
         {
-          "code": "SGP08-12",
-          "nom": "Bricolage",
-          "sites": [
-            {
-              "titre": "Leroy Merlin",
-              "lien": "https://www.leroymerlin.fr/",
-              "description": "Bricolage, matériaux, outillage et jardin, avec retrait en magasin."
-            },
-            {
-              "titre": "Castorama",
-              "lien": "https://www.castorama.fr/",
-              "description": "Bricolage, outillage et matériaux pour travaux et jardin."
-            },
-            {
-              "titre": "ManoMano",
-              "lien": "https://www.manomano.fr/",
-              "description": "Acheter matériel de bricolage, jardin et ameublement en ligne."
-            }
-          ]
-        },
-        {
           "code": "SGP08-13",
           "nom": "Patrimoine",
           "sites": [
@@ -2279,11 +2133,6 @@
           "nom": "Location",
           "sites": [
             {
-              "titre": "SeLoger",
-              "lien": "https://www.seloger.com/",
-              "description": "Rechercher un logement à vendre ou à louer près de chez soi."
-            },
-            {
               "titre": "Bienveo",
               "lien": "https://www.bienveo.fr/",
               "description": "Trouver un logement social disponible dans les organismes HLM."
@@ -2297,11 +2146,6 @@
               "titre": "PAP",
               "lien": "https://www.pap.fr/",
               "description": "Annonces immobilières de particuliers à particuliers."
-            },
-            {
-              "titre": "Leboncoin – locations",
-              "lien": "https://www.leboncoin.fr/locations",
-              "description": "Annonces de locations entre particuliers, filtrées par ville."
             },
             {
               "titre": "Jinka",
@@ -2371,16 +2215,6 @@
               "description": "Démarches pour demander un logement social dans l'agglomération."
             },
             {
-              "titre": "Baobab Immobilier – annonces locatives",
-              "lien": "https://www.baobab-immobilier.com/locations/",
-              "description": "Annonces locatives d'une agence immobilière savoyarde."
-            },
-            {
-              "titre": "Nestenn – locations 73290",
-              "lien": "https://nestenn.com/location/la-motte-servolex-73290",
-              "description": "Locations disponibles à La Motte-Servolex chez Nestenn."
-            },
-            {
               "titre": "Ville de Chambéry – logement social",
               "lien": "https://www.chambery.fr/462-logement-social.htm",
               "description": "Présentation de l'offre de logement social de la ville."
@@ -2434,16 +2268,6 @@
           "nom": "Transports",
           "sites": [
             {
-              "titre": "SNCF Connect",
-              "lien": "https://www.sncf-connect.com/",
-              "description": "Réserver billets de train et comparer horaires pour ses trajets."
-            },
-            {
-              "titre": "TER Auvergne-Rhône-Alpes",
-              "lien": "https://www.ter.sncf.com/auvergne-rhone-alpes",
-              "description": "Horaires et billets des trains régionaux Auvergne-Rhône-Alpes."
-            },
-            {
               "titre": "Synchro – bus et horaires",
               "lien": "https://synchro.grandchambery.fr/bus/horaires-bus/",
               "description": "Horaires et plans des lignes de bus de Grand Chambéry."
@@ -2472,16 +2296,6 @@
               "titre": "Synchro Grand Chambéry",
               "lien": "https://synchro.grandchambery.fr/",
               "description": "Consulter horaires et itinéraires des bus du réseau Grand Chambéry."
-            },
-            {
-              "titre": "Ouigo",
-              "lien": "https://www.ouigo.com/",
-              "description": "Billets de TGV à petit prix vers les grandes villes."
-            },
-            {
-              "titre": "Trainline",
-              "lien": "https://www.thetrainline.com/fr",
-              "description": "Comparer et réserver des billets de train en Europe."
             }
           ]
         },
@@ -2557,11 +2371,6 @@
               "description": "Cotes, essais et actualité de l'automobile d'occasion."
             },
             {
-              "titre": "LaCentrale",
-              "lien": "https://www.lacentrale.fr/",
-              "description": "Annonces de voitures d'occasion, neuves et utilitaires."
-            },
-            {
               "titre": "Autosur",
               "lien": "https://www.autosur.fr/",
               "description": "Contrôle technique automobile : centres et prise de rendez-vous."
@@ -2570,37 +2379,6 @@
               "titre": "Vroomly",
               "lien": "https://www.vroomly.com/",
               "description": "Comparer les garages et réserver un entretien auto."
-            }
-          ]
-        },
-        {
-          "code": "SGP10-05",
-          "nom": "Location",
-          "sites": [
-            {
-              "titre": "E.Leclerc – location utilitaire",
-              "lien": "https://www.location.leclerc/",
-              "description": "Réserver un utilitaire à la journée chez E.Leclerc."
-            },
-            {
-              "titre": "ADA Location",
-              "lien": "https://www.ada.fr/",
-              "description": "Louer une voiture ou un utilitaire pour quelques jours."
-            },
-            {
-              "titre": "France Cars",
-              "lien": "https://www.francecars.fr/",
-              "description": "Location de véhicules utilitaires et de tourisme."
-            },
-            {
-              "titre": "Seigle Location – utilitaires",
-              "lien": "https://www.seigle-location.com/nos-vehicules-utilitaires/",
-              "description": "Utilitaires disponibles à la location, avec tarifs et agences."
-            },
-            {
-              "titre": "Seigle Location – agence Chambéry",
-              "lien": "https://www.seigle-location.com/agence-chambery/",
-              "description": "Agence Seigle Location de Chambéry, horaires et contact."
             }
           ]
         }
@@ -2731,19 +2509,9 @@
               "description": "Réserver un pet-sitter ou une pension près de chez soi."
             },
             {
-              "titre": "Zooplus",
-              "lien": "https://www.zooplus.fr/",
-              "description": "Animalerie en ligne : alimentation et accessoires pour animaux."
-            },
-            {
               "titre": "Maxi Zoo",
               "lien": "https://www.maxizoo.fr/",
               "description": "Animalerie : nourriture, accessoires et conseils pour ses animaux."
-            },
-            {
-              "titre": "Animalis",
-              "lien": "https://www.animalis.com/",
-              "description": "Magasins et site d'alimentation et d'accessoires pour animaux."
             },
             {
               "titre": "SantéVet",
@@ -2807,26 +2575,6 @@
               "titre": "Jovoy",
               "lien": "https://www.jovoyparis.com/",
               "description": "Parfumerie de niche à Paris et en ligne."
-            },
-            {
-              "titre": "Sephora",
-              "lien": "https://www.sephora.fr/",
-              "description": "Parfums, cosmétiques et soins, en ligne et en magasin."
-            },
-            {
-              "titre": "Nocibé",
-              "lien": "https://www.nocibe.fr/",
-              "description": "Parfumerie et soins de beauté en ligne et en magasin."
-            },
-            {
-              "titre": "Origines Parfums",
-              "lien": "https://www.my-origines.com/fr",
-              "description": "Parfums de marque à prix réduit, parfumerie en ligne."
-            },
-            {
-              "titre": "Notino",
-              "lien": "https://www.notino.fr/",
-              "description": "Parfums et cosmétiques à prix discount, livrés à domicile."
             }
           ]
         },
@@ -2838,36 +2586,6 @@
               "titre": "Mr Porter",
               "lien": "https://www.mrporter.com/fr-fr/",
               "description": "Mode masculine de luxe, sélections et conseils de style."
-            },
-            {
-              "titre": "Farfetch",
-              "lien": "https://www.farfetch.com/fr/",
-              "description": "Boutique en ligne de mode de luxe multimarque."
-            },
-            {
-              "titre": "Vestiaire Collective",
-              "lien": "https://www.vestiairecollective.com/",
-              "description": "Acheter et revendre des pièces de mode de seconde main."
-            },
-            {
-              "titre": "Galeries Lafayette",
-              "lien": "https://www.galerieslafayette.com/",
-              "description": "Grand magasin : mode, beauté et maison, en ligne et à Paris."
-            },
-            {
-              "titre": "Printemps",
-              "lien": "https://www.printemps.com/",
-              "description": "Grand magasin parisien : mode, beauté et décoration."
-            },
-            {
-              "titre": "Chrono24",
-              "lien": "https://www.chrono24.fr/",
-              "description": "Marché mondial de montres de luxe, neuves et d'occasion."
-            },
-            {
-              "titre": "Hodinkee",
-              "lien": "https://www.hodinkee.com/",
-              "description": "Magazine et boutique consacrés aux montres de collection."
             }
           ]
         },
@@ -2901,11 +2619,6 @@
               "description": "Réserver une table dans un restaurant, avec avis et promotions."
             },
             {
-              "titre": "Vivino",
-              "lien": "https://www.vivino.com/",
-              "description": "Identifier un vin, lire des avis et comparer les prix."
-            },
-            {
               "titre": "Vinatis",
               "lien": "https://www.vinatis.com/",
               "description": "Caviste en ligne : vins, spiritueux et conseils de dégustation."
@@ -2914,11 +2627,6 @@
               "titre": "Nicolas",
               "lien": "https://www.nicolas.com/",
               "description": "Caviste de proximité : vins, champagnes et conseils."
-            },
-            {
-              "titre": "La Grande Épicerie",
-              "lien": "https://www.lagrandeepicerie.com/",
-              "description": "Épicerie fine parisienne : produits rares, thés et douceurs."
             }
           ]
         }
@@ -2933,19 +2641,9 @@
           "nom": "Voyages",
           "sites": [
             {
-              "titre": "Booking",
-              "lien": "https://www.booking.com",
-              "description": "Réserver hôtels et appartements, avec comparatif prix et avis."
-            },
-            {
               "titre": "Skyscanner",
               "lien": "https://www.skyscanner.fr/",
               "description": "Comparer les vols et trouver les dates les moins chères."
-            },
-            {
-              "titre": "Google Flights",
-              "lien": "https://www.google.com/travel/flights",
-              "description": "Chercher des vols et suivre l'évolution des prix."
             },
             {
               "titre": "Airbnb",
@@ -2983,50 +2681,9 @@
               "description": "Idées de séjours et sorties autour de Grenoble."
             },
             {
-              "titre": "Accor",
-              "lien": "https://all.accor.com/",
-              "description": "Réserver un hôtel Ibis, Novotel ou Mercure, en France comme ailleurs."
-            },
-            {
               "titre": "Center Parcs",
               "lien": "https://www.centerparcs.fr/",
               "description": "Réserver un séjour nature en cottage avec piscine et activités familiales."
-            }
-          ]
-        },
-        {
-          "code": "SGP13-02",
-          "nom": "Escapades",
-          "sites": [
-            {
-              "titre": "Relais et Châteaux",
-              "lien": "https://www.relaischateaux.com/fr/",
-              "description": "Hôtels et restaurants d'exception sélectionnés en France et ailleurs."
-            },
-            {
-              "titre": "Les Collectionneurs",
-              "lien": "https://www.lescollectionneurs.com/",
-              "description": "Hôtels et tables de caractère, sélection d'adresses indépendantes."
-            },
-            {
-              "titre": "Small Luxury Hotels",
-              "lien": "https://www.slh.com/",
-              "description": "Hôtels de charme indépendants, avec réservation en ligne."
-            },
-            {
-              "titre": "Mr and Mrs Smith",
-              "lien": "https://www.mrandmrssmith.com/",
-              "description": "Hôtels de caractère et séjours soignés, réservation en ligne."
-            },
-            {
-              "titre": "Voyage Privé",
-              "lien": "https://www.voyage-prive.com/",
-              "description": "Ventes privées de séjours et hôtels à prix réduit."
-            },
-            {
-              "titre": "Evian Resort",
-              "lien": "https://www.evianresort.com/",
-              "description": "Hôtels et golf du complexe Evian Resort au bord du lac."
             }
           ]
         },
@@ -3076,34 +2733,9 @@
           "nom": "Sorties",
           "sites": [
             {
-              "titre": "Fnac Spectacles",
-              "lien": "https://www.fnacspectacles.com/",
-              "description": "Billetterie pour concerts, spectacles et festivals."
-            },
-            {
-              "titre": "Ticketmaster",
-              "lien": "https://www.ticketmaster.fr/",
-              "description": "Acheter des billets pour concerts et grands événements."
-            },
-            {
-              "titre": "Billet Réduc",
-              "lien": "https://www.billetreduc.com/",
-              "description": "Places de spectacle à prix réduit, notamment à Paris."
-            },
-            {
-              "titre": "Opéra de Lyon",
-              "lien": "https://www.opera-lyon.com/",
-              "description": "Saison lyrique lyonnaise : programmes et billetterie."
-            },
-            {
               "titre": "Nuits de Fourvière",
               "lien": "https://www.nuitsdefourviere.com/",
               "description": "Festival de musique et de théâtre aux arènes de Lyon."
-            },
-            {
-              "titre": "Walibi",
-              "lien": "https://www.walibi.fr/fr",
-              "description": "Billets, horaires et attractions du parc Walibi Rhône-Alpes."
             }
           ]
         },
@@ -3150,11 +2782,6 @@
               "titre": "Flashscore",
               "lien": "https://www.flashscore.fr/",
               "description": "Résultats sportifs en direct, tous sports confondus."
-            },
-            {
-              "titre": "Decathlon",
-              "lien": "https://www.decathlon.fr/",
-              "description": "Équipement sportif et outdoor, avec conseils et retrait en magasin."
             }
           ]
         },
@@ -3166,11 +2793,6 @@
               "titre": "Jeuxvideo.com",
               "lien": "https://www.jeuxvideo.com/",
               "description": "Actualité des jeux vidéo, tests et forums communautaires."
-            },
-            {
-              "titre": "Steam",
-              "lien": "https://store.steampowered.com/",
-              "description": "Acheter et lancer des jeux vidéo sur PC, Mac et Linux."
             }
           ]
         }
@@ -3721,11 +3343,6 @@
               "description": "Créer organigrammes, schémas et diagrammes techniques gratuitement."
             },
             {
-              "titre": "Vistaprint",
-              "lien": "https://www.vistaprint.com/",
-              "description": "Imprimer cartes de visite, flyers et objets personnalisés pour un événement."
-            },
-            {
               "titre": "Canva",
               "lien": "https://www.canva.com/",
               "description": "Créer visuels, affiches et supports de communication sans compétence graphique."
@@ -3801,6 +3418,431 @@
               "titre": "PagesJaunes",
               "lien": "https://www.pagesjaunes.fr/",
               "description": "Trouver un professionnel, un commerce ou un numéro près de chez soi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP17",
+      "nom": "Achats",
+      "groupes": [
+        {
+          "code": "SGP17-01",
+          "nom": "Courses alimentaires",
+          "sites": [
+            {
+              "titre": "Super U",
+              "lien": "https://www.coursesu.com",
+              "description": "Courses en ligne et drive des magasins Super U."
+            },
+            {
+              "titre": "Super U La Motte-Servolex",
+              "lien": "https://www.coursesu.com/drive-superu-lamotteservolex",
+              "description": "Drive du Super U de La Motte-Servolex : courses et retrait."
+            },
+            {
+              "titre": "Carrefour",
+              "lien": "https://www.carrefour.fr",
+              "description": "Courses en ligne, drives et promotions Carrefour."
+            },
+            {
+              "titre": "E.Leclerc Drive",
+              "lien": "https://www.e.leclerc/",
+              "description": "Courses en ligne et retrait en drive chez E.Leclerc."
+            },
+            {
+              "titre": "Lidl",
+              "lien": "https://www.lidl.fr/",
+              "description": "Promotions et produits du quotidien de l'enseigne Lidl."
+            },
+            {
+              "titre": "Too Good To Go",
+              "lien": "https://www.toogoodtogo.com/fr",
+              "description": "Réserver des paniers d'invendus à prix réduit près de chez soi."
+            },
+            {
+              "titre": "Phenix",
+              "lien": "https://www.wearephenix.com/",
+              "description": "Sauver des produits proches de la date limite, contre le gaspillage."
+            }
+          ]
+        },
+        {
+          "code": "SGP17-02",
+          "nom": "Boutiques et achats",
+          "sites": [
+            {
+              "titre": "Cdiscount",
+              "lien": "https://www.cdiscount.com",
+              "description": "Acheter high-tech, maison et électroménager à prix discount."
+            },
+            {
+              "titre": "Amazon",
+              "lien": "https://www.amazon.fr/",
+              "description": "Commander livres, matériel et produits du quotidien, livrés à domicile."
+            },
+            {
+              "titre": "Darty",
+              "lien": "https://www.darty.com",
+              "description": "Acheter électroménager et électronique, avec livraison et service après-vente."
+            },
+            {
+              "titre": "AliExpress",
+              "lien": "https://fr.aliexpress.com",
+              "description": "Produits variés à bas prix, livrés directement depuis la Chine."
+            },
+            {
+              "titre": "Boulanger",
+              "lien": "https://www.boulanger.com",
+              "description": "Électroménager, informatique et audio, avec installation et réparation à domicile."
+            },
+            {
+              "titre": "B&M",
+              "lien": "https://www.bmstores.fr",
+              "description": "Magasin discount : maison, déco, cuisine et petits articles."
+            },
+            {
+              "titre": "Shein",
+              "lien": "https://fr.shein.com/",
+              "description": "Vêtements et accessoires à bas prix, livraison depuis l'étranger."
+            },
+            {
+              "titre": "LDLC",
+              "lien": "https://www.ldlc.com/",
+              "description": "Acheter composants informatiques et matériel pour monter un PC."
+            },
+            {
+              "titre": "Materiel.net",
+              "lien": "https://www.materiel.net/",
+              "description": "Acheter du matériel informatique et des périphériques en ligne."
+            },
+            {
+              "titre": "Action",
+              "lien": "https://www.action.com/fr-fr/",
+              "description": "Produits ménagers, déco et petits articles à petit prix, près de Chambéry."
+            },
+            {
+              "titre": "Zooplus",
+              "lien": "https://www.zooplus.fr/",
+              "description": "Animalerie en ligne : alimentation et accessoires pour animaux."
+            },
+            {
+              "titre": "Animalis",
+              "lien": "https://www.animalis.com/",
+              "description": "Magasins et site d'alimentation et d'accessoires pour animaux."
+            },
+            {
+              "titre": "Sephora",
+              "lien": "https://www.sephora.fr/",
+              "description": "Parfums, cosmétiques et soins, en ligne et en magasin."
+            },
+            {
+              "titre": "Nocibé",
+              "lien": "https://www.nocibe.fr/",
+              "description": "Parfumerie et soins de beauté en ligne et en magasin."
+            },
+            {
+              "titre": "Origines Parfums",
+              "lien": "https://www.my-origines.com/fr",
+              "description": "Parfums de marque à prix réduit, parfumerie en ligne."
+            },
+            {
+              "titre": "Notino",
+              "lien": "https://www.notino.fr/",
+              "description": "Parfums et cosmétiques à prix discount, livrés à domicile."
+            },
+            {
+              "titre": "Farfetch",
+              "lien": "https://www.farfetch.com/fr/",
+              "description": "Boutique en ligne de mode de luxe multimarque."
+            },
+            {
+              "titre": "Galeries Lafayette",
+              "lien": "https://www.galerieslafayette.com/",
+              "description": "Grand magasin : mode, beauté et maison, en ligne et à Paris."
+            },
+            {
+              "titre": "Printemps",
+              "lien": "https://www.printemps.com/",
+              "description": "Grand magasin parisien : mode, beauté et décoration."
+            },
+            {
+              "titre": "Chrono24",
+              "lien": "https://www.chrono24.fr/",
+              "description": "Marché mondial de montres de luxe, neuves et d'occasion."
+            },
+            {
+              "titre": "Hodinkee",
+              "lien": "https://www.hodinkee.com/",
+              "description": "Magazine et boutique consacrés aux montres de collection."
+            },
+            {
+              "titre": "La Grande Épicerie",
+              "lien": "https://www.lagrandeepicerie.com/",
+              "description": "Épicerie fine parisienne : produits rares, thés et douceurs."
+            },
+            {
+              "titre": "Decathlon",
+              "lien": "https://www.decathlon.fr/",
+              "description": "Équipement sportif et outdoor, avec conseils et retrait en magasin."
+            },
+            {
+              "titre": "Steam",
+              "lien": "https://store.steampowered.com/",
+              "description": "Acheter et lancer des jeux vidéo sur PC, Mac et Linux."
+            },
+            {
+              "titre": "Vistaprint",
+              "lien": "https://www.vistaprint.com/",
+              "description": "Imprimer cartes de visite, flyers et objets personnalisés pour un événement."
+            }
+          ]
+        },
+        {
+          "code": "SGP17-03",
+          "nom": "Occasion et seconde main",
+          "sites": [
+            {
+              "titre": "Emmaüs – réseau national",
+              "lien": "https://www.emmaus-france.org/",
+              "description": "Acheter d'occasion et soutenir l'accueil des personnes en difficulté."
+            },
+            {
+              "titre": "Ressourceries",
+              "lien": "https://www.ressourcerie.fr/",
+              "description": "Trouver une ressourcerie qui répare et revend des objets d'occasion."
+            },
+            {
+              "titre": "Leboncoin",
+              "lien": "https://www.leboncoin.fr/",
+              "description": "Acheter et vendre entre particuliers, avec annonces locales."
+            },
+            {
+              "titre": "Vinted",
+              "lien": "https://www.vinted.fr/",
+              "description": "Vendre et acheter vêtements de seconde main entre particuliers."
+            },
+            {
+              "titre": "Back Market",
+              "lien": "https://www.backmarket.fr/",
+              "description": "Acheter smartphones et appareils reconditionnés moins cher."
+            },
+            {
+              "titre": "Label Emmaüs",
+              "lien": "https://www.label-emmaus.co/",
+              "description": "Boutique en ligne d'objets de seconde main issus d'Emmaüs."
+            },
+            {
+              "titre": "Ding Fring",
+              "lien": "https://www.envie.org/",
+              "description": "Chaîne de magasins de vêtements d'occasion à petits prix."
+            },
+            {
+              "titre": "eBay",
+              "lien": "https://www.ebay.fr/",
+              "description": "Enchères et ventes en ligne entre particuliers et professionnels."
+            },
+            {
+              "titre": "LaCentrale",
+              "lien": "https://www.lacentrale.fr/",
+              "description": "Annonces de voitures d'occasion, neuves et utilitaires."
+            },
+            {
+              "titre": "Vestiaire Collective",
+              "lien": "https://www.vestiairecollective.com/",
+              "description": "Acheter et revendre des pièces de mode de seconde main."
+            }
+          ]
+        },
+        {
+          "code": "SGP17-04",
+          "nom": "Maison et bricolage",
+          "sites": [
+            {
+              "titre": "Leroy Merlin",
+              "lien": "https://www.leroymerlin.fr/",
+              "description": "Bricolage, matériaux, outillage et jardin, avec retrait en magasin."
+            },
+            {
+              "titre": "Castorama",
+              "lien": "https://www.castorama.fr/",
+              "description": "Bricolage, outillage et matériaux pour travaux et jardin."
+            },
+            {
+              "titre": "ManoMano",
+              "lien": "https://www.manomano.fr/",
+              "description": "Acheter matériel de bricolage, jardin et ameublement en ligne."
+            }
+          ]
+        },
+        {
+          "code": "SGP17-05",
+          "nom": "Transports et véhicules",
+          "sites": [
+            {
+              "titre": "SNCF Connect",
+              "lien": "https://www.sncf-connect.com/",
+              "description": "Réserver billets de train et comparer horaires pour ses trajets."
+            },
+            {
+              "titre": "TER Auvergne-Rhône-Alpes",
+              "lien": "https://www.ter.sncf.com/auvergne-rhone-alpes",
+              "description": "Horaires et billets des trains régionaux Auvergne-Rhône-Alpes."
+            },
+            {
+              "titre": "Ouigo",
+              "lien": "https://www.ouigo.com/",
+              "description": "Billets de TGV à petit prix vers les grandes villes."
+            },
+            {
+              "titre": "Trainline",
+              "lien": "https://www.thetrainline.com/fr",
+              "description": "Comparer et réserver des billets de train en Europe."
+            },
+            {
+              "titre": "E.Leclerc – location utilitaire",
+              "lien": "https://www.location.leclerc/",
+              "description": "Réserver un utilitaire à la journée chez E.Leclerc."
+            },
+            {
+              "titre": "ADA Location",
+              "lien": "https://www.ada.fr/",
+              "description": "Louer une voiture ou un utilitaire pour quelques jours."
+            },
+            {
+              "titre": "France Cars",
+              "lien": "https://www.francecars.fr/",
+              "description": "Location de véhicules utilitaires et de tourisme."
+            },
+            {
+              "titre": "Seigle Location – utilitaires",
+              "lien": "https://www.seigle-location.com/nos-vehicules-utilitaires/",
+              "description": "Utilitaires disponibles à la location, avec tarifs et agences."
+            },
+            {
+              "titre": "Seigle Location – agence Chambéry",
+              "lien": "https://www.seigle-location.com/agence-chambery/",
+              "description": "Agence Seigle Location de Chambéry, horaires et contact."
+            }
+          ]
+        },
+        {
+          "code": "SGP17-06",
+          "nom": "Logement et hébergement",
+          "sites": [
+            {
+              "titre": "SeLoger",
+              "lien": "https://www.seloger.com/",
+              "description": "Rechercher un logement à vendre ou à louer près de chez soi."
+            },
+            {
+              "titre": "Leboncoin – locations",
+              "lien": "https://www.leboncoin.fr/locations",
+              "description": "Annonces de locations entre particuliers, filtrées par ville."
+            },
+            {
+              "titre": "Baobab Immobilier – annonces locatives",
+              "lien": "https://www.baobab-immobilier.com/locations/",
+              "description": "Annonces locatives d'une agence immobilière savoyarde."
+            },
+            {
+              "titre": "Nestenn – locations 73290",
+              "lien": "https://nestenn.com/location/la-motte-servolex-73290",
+              "description": "Locations disponibles à La Motte-Servolex chez Nestenn."
+            },
+            {
+              "titre": "Booking",
+              "lien": "https://www.booking.com",
+              "description": "Réserver hôtels et appartements, avec comparatif prix et avis."
+            },
+            {
+              "titre": "Accor",
+              "lien": "https://all.accor.com/",
+              "description": "Réserver un hôtel Ibis, Novotel ou Mercure, en France comme ailleurs."
+            },
+            {
+              "titre": "Relais et Châteaux",
+              "lien": "https://www.relaischateaux.com/fr/",
+              "description": "Hôtels et restaurants d'exception sélectionnés en France et ailleurs."
+            },
+            {
+              "titre": "Les Collectionneurs",
+              "lien": "https://www.lescollectionneurs.com/",
+              "description": "Hôtels et tables de caractère, sélection d'adresses indépendantes."
+            },
+            {
+              "titre": "Small Luxury Hotels",
+              "lien": "https://www.slh.com/",
+              "description": "Hôtels de charme indépendants, avec réservation en ligne."
+            },
+            {
+              "titre": "Mr and Mrs Smith",
+              "lien": "https://www.mrandmrssmith.com/",
+              "description": "Hôtels de caractère et séjours soignés, réservation en ligne."
+            },
+            {
+              "titre": "Voyage Privé",
+              "lien": "https://www.voyage-prive.com/",
+              "description": "Ventes privées de séjours et hôtels à prix réduit."
+            },
+            {
+              "titre": "Evian Resort",
+              "lien": "https://www.evianresort.com/",
+              "description": "Hôtels et golf du complexe Evian Resort au bord du lac."
+            }
+          ]
+        },
+        {
+          "code": "SGP17-07",
+          "nom": "Voyages et activités",
+          "sites": [
+            {
+              "titre": "Google Flights",
+              "lien": "https://www.google.com/travel/flights",
+              "description": "Chercher des vols et suivre l'évolution des prix."
+            },
+            {
+              "titre": "Walibi",
+              "lien": "https://www.walibi.fr/fr",
+              "description": "Billets, horaires et attractions du parc Walibi Rhône-Alpes."
+            }
+          ]
+        },
+        {
+          "code": "SGP17-08",
+          "nom": "Billetterie et spectacles",
+          "sites": [
+            {
+              "titre": "Fnac Spectacles",
+              "lien": "https://www.fnacspectacles.com/",
+              "description": "Billetterie pour concerts, spectacles et festivals."
+            },
+            {
+              "titre": "Ticketmaster",
+              "lien": "https://www.ticketmaster.fr/",
+              "description": "Acheter des billets pour concerts et grands événements."
+            },
+            {
+              "titre": "Billet Réduc",
+              "lien": "https://www.billetreduc.com/",
+              "description": "Places de spectacle à prix réduit, notamment à Paris."
+            },
+            {
+              "titre": "Opéra de Lyon",
+              "lien": "https://www.opera-lyon.com/",
+              "description": "Saison lyrique lyonnaise : programmes et billetterie."
+            }
+          ]
+        },
+        {
+          "code": "SGP17-09",
+          "nom": "Gastronomie et parfums",
+          "sites": [
+            {
+              "titre": "Vivino",
+              "lien": "https://www.vivino.com/",
+              "description": "Identifier un vin, lire des avis et comparer les prix."
             }
           ]
         }
