@@ -335,10 +335,10 @@
 </div>
 
 <!-- ZH3 : description du site au survol d'un bouton lien -->
-<div class="zh" id="ZH3">coucou</div>
+<div class="zh" id="ZH3"></div>
 
 <!-- ZH4 : lien du site au survol -->
-<div class="zh" id="ZH4">coucou coucou</div>
+<div class="zh" id="ZH4"></div>
 
 <!-- Zone principale -->
 <div id="ZP">
@@ -468,8 +468,8 @@
   const ColB = document.getElementById("ColB");
   const ZH3 = document.getElementById("ZH3");
   const ZH4 = document.getElementById("ZH4");
-  const ZH3_DEFAULT = "coucou";
-  const ZH4_DEFAULT = "coucou coucou";
+  const ZH3_DEFAULT = "";
+  const ZH4_DEFAULT = "";
   let surGroups = [];
   let activeCode = null;
 
@@ -588,7 +588,7 @@
         a.appendChild(span);
 
         // Survol du bouton lien → description du site en ZH3
-        const siteDesc = (s.description || "").trim();
+        const siteDesc = (s.note || "").trim();
         a.addEventListener("mouseenter", () => {
           ZH3.textContent = siteDesc ? siteDesc : ZH3_DEFAULT;
           ZH4.innerHTML = '<a href="' + s.lien + '" target="_blank" rel="noopener noreferrer">' +
