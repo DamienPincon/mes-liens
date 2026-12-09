@@ -11,57 +11,57 @@
             {
               "titre": "Google Search",
               "lien": "www.google.com",
-              "description": "Moteur de recherche principal pour trouver une page, un service ou une réponse rapide"
+              "note": "Moteur de recherche principal pour trouver une page, un service ou une réponse rapide"
             },
             {
               "titre": "Canva",
               "lien": "www.canva.com/fr_fr/login",
-              "description": "Créer et modifier visuels, affiches et présentations en ligne depuis son compte"
+              "note": "Créer et modifier visuels, affiches et présentations en ligne depuis son compte"
             },
             {
               "titre": "Google Agenda",
               "lien": "calendar.google.com/calendar/u/0/r",
-              "description": "Voir et gérer son agenda Google, partagé entre ordinateur et téléphone"
+              "note": "Voir et gérer son agenda Google, partagé entre ordinateur et téléphone"
             },
             {
               "titre": "Facebook",
               "lien": "www.facebook.com",
-              "description": "Garder le contact avec proches et groupes locaux"
+              "note": "Garder le contact avec proches et groupes locaux"
             },
             {
               "titre": "Google Docs",
               "lien": "docs.google.com",
-              "description": "Rédiger et stocker documents en ligne, accessibles depuis tout appareil"
+              "note": "Rédiger et stocker documents en ligne, accessibles depuis tout appareil"
             },
             {
               "titre": "Wikipédia",
               "lien": "fr.wikipedia.org",
-              "description": "Encyclopédie libre pour vérifier un fait ou préparer un cours"
+              "note": "Encyclopédie libre pour vérifier un fait ou préparer un cours"
             },
             {
               "titre": "Bing",
               "lien": "www.bing.com",
-              "description": "Moteur de recherche alternatif, utile pour comparer les résultats de Google"
+              "note": "Moteur de recherche alternatif, utile pour comparer les résultats de Google"
             },
             {
               "titre": "PagesJaunes",
               "lien": "www.pagesjaunes.fr",
-              "description": "Trouver un professionnel, un commerce ou un numéro près de chez soi"
+              "note": "Trouver un professionnel, un commerce ou un numéro près de chez soi"
             },
             {
               "titre": "GitHub",
               "lien": "github.com",
-              "description": "Héberger et versionner du code, suivre des projets open source"
+              "note": "Héberger et versionner du code, suivre des projets open source"
             },
             {
               "titre": "L'Internaute",
               "lien": "www.linternaute.com",
-              "description": "Actualité, dictionnaire, météo et fiches pratiques du quotidien"
+              "note": "Actualité, dictionnaire, météo et fiches pratiques du quotidien"
             },
             {
               "titre": "Comment Ça Marche",
               "lien": "www.commentcamarche.net",
-              "description": "Tutoriels informatiques et dépannage pour débutants et avancés"
+              "note": "Tutoriels informatiques et dépannage pour débutants et avancés"
             }
           ]
         },
@@ -72,17 +72,17 @@
             {
               "titre": "Gemini",
               "lien": "gemini.google.com",
-              "description": "Assistant de Google pour rédiger, résumer ou répondre à des questions"
+              "note": "Assistant de Google pour rédiger, résumer ou répondre à des questions"
             },
             {
               "titre": "ChatGPT",
               "lien": "chatgpt.com",
-              "description": "Assistant pour rédiger, traduire, coder ou réfléchir à un problème"
+              "note": "Assistant pour rédiger, traduire, coder ou réfléchir à un problème"
             },
             {
               "titre": "Claude",
               "lien": "claude.ai",
-              "description": "Assistant d'Anthropic pour rédiger, analyser et travailler sur documents"
+              "note": "Assistant d'Anthropic pour rédiger, analyser et travailler sur documents"
             }
           ]
         },
@@ -93,87 +93,87 @@
             {
               "titre": "Amazon",
               "lien": "www.amazon.fr",
-              "description": "Commander livres, matériel et produits du quotidien, livrés à domicile"
+              "note": "Commander livres, matériel et produits du quotidien, livrés à domicile"
             },
             {
               "titre": "Temu",
               "lien": "www.temu.com",
-              "description": "Petits articles et accessoires à prix cassés, livraison plus lente"
+              "note": "Petits articles et accessoires à prix cassés, livraison plus lente"
             },
             {
               "titre": "Action",
               "lien": "www.action.com/fr-fr",
-              "description": "Produits ménagers, déco et petits articles à petit prix, près de Chambéry"
+              "note": "Produits ménagers, déco et petits articles à petit prix, près de Chambéry"
             },
             {
               "titre": "Darty",
               "lien": "www.darty.com",
-              "description": "Acheter électroménager et électronique, avec livraison et service après - vente"
+              "note": "Acheter électroménager et électronique, avec livraison et service après - vente"
             },
             {
               "titre": "Boulanger",
               "lien": "www.boulanger.com",
-              "description": "Électroménager, informatique et audio, avec installation et réparation à domicile"
+              "note": "Électroménager, informatique et audio, avec installation et réparation à domicile"
             },
             {
               "titre": "Vistaprint",
               "lien": "www.vistaprint.com",
-              "description": "Imprimer cartes de visite, flyers et objets personnalisés pour un événement"
+              "note": "Imprimer cartes de visite, flyers et objets personnalisés pour un événement"
             },
             {
               "titre": "Cdiscount",
               "lien": "www.cdiscount.com",
-              "description": "Acheter high - tech, maison et électroménager à prix discount"
+              "note": "Acheter high - tech, maison et électroménager à prix discount"
             },
             {
               "titre": "Lidl",
               "lien": "www.lidl.fr",
-              "description": "Promotions et produits du quotidien de l'enseigne Lidl"
+              "note": "Promotions et produits du quotidien de l'enseigne Lidl"
             },
             {
               "titre": "Carrefour",
               "lien": "www.carrefour.fr",
-              "description": "Courses en ligne, drives et promotions Carrefour"
+              "note": "Courses en ligne, drives et promotions Carrefour"
             },
             {
               "titre": "Castorama",
               "lien": "www.castorama.fr",
-              "description": "Bricolage, outillage et matériaux pour travaux et jardin"
+              "note": "Bricolage, outillage et matériaux pour travaux et jardin"
             },
             {
               "titre": "Super U",
               "lien": "www.coursesu.com",
-              "description": "Courses en ligne et drive des magasins Super U"
+              "note": "Courses en ligne et drive des magasins Super U"
             },
             {
               "titre": "Shein",
               "lien": "fr.shein.com",
-              "description": "Vêtements et accessoires à bas prix, livraison depuis l'étranger"
+              "note": "Vêtements et accessoires à bas prix, livraison depuis l'étranger"
             },
             {
               "titre": "LDLC",
               "lien": "www.ldlc.com",
-              "description": "Acheter composants informatiques et matériel pour monter un PC"
+              "note": "Acheter composants informatiques et matériel pour monter un PC"
             },
             {
               "titre": "Jeuxvideo.com",
               "lien": "www.jeuxvideo.com",
-              "description": "Actualité des jeux vidéo, tests et forums communautaires"
+              "note": "Actualité des jeux vidéo, tests et forums communautaires"
             },
             {
               "titre": "Steam",
               "lien": "store.steampowered.com",
-              "description": "Acheter et lancer des jeux vidéo sur PC, Mac et Linux"
+              "note": "Acheter et lancer des jeux vidéo sur PC, Mac et Linux"
             },
             {
               "titre": "Materiel.net",
               "lien": "www.materiel.net",
-              "description": "Acheter du matériel informatique et des périphériques en ligne"
+              "note": "Acheter du matériel informatique et des périphériques en ligne"
             },
             {
               "titre": "Decathlon",
               "lien": "www.decathlon.fr",
-              "description": "Équipement sportif et outdoor, avec conseils et retrait en magasin"
+              "note": "Équipement sportif et outdoor, avec conseils et retrait en magasin"
             }
           ]
         },
@@ -184,92 +184,92 @@
             {
               "titre": "20 Minutes",
               "lien": "www.20minutes.fr",
-              "description": "Actualité nationale et locale en bref, mise à jour en continu"
+              "note": "Actualité nationale et locale en bref, mise à jour en continu"
             },
             {
               "titre": "Canal+",
               "lien": "www.canalplus.com",
-              "description": "Regarder séries, films et sport en streaming avec abonnement Canal +"
+              "note": "Regarder séries, films et sport en streaming avec abonnement Canal +"
             },
             {
               "titre": "Netflix",
               "lien": "www.netflix.com",
-              "description": "Regarder films, séries et documentaires en streaming"
+              "note": "Regarder films, séries et documentaires en streaming"
             },
             {
               "titre": "Le Figaro",
               "lien": "www.lefigaro.fr",
-              "description": "Actualité politique, économique et internationale de centre droit"
+              "note": "Actualité politique, économique et internationale de centre droit"
             },
             {
               "titre": "BFMTV",
               "lien": "www.bfmtv.com",
-              "description": "Info en continu, vidéos et direct sur l'actualité française"
+              "note": "Info en continu, vidéos et direct sur l'actualité française"
             },
             {
               "titre": "Le Parisien",
               "lien": "www.leparisien.fr",
-              "description": "Actualité francilienne et nationale, faits divers et enquêtes"
+              "note": "Actualité francilienne et nationale, faits divers et enquêtes"
             },
             {
               "titre": "TF1+",
               "lien": "www.tf1.fr",
-              "description": "Replay des programmes TF1, séries, information et divertissement"
+              "note": "Replay des programmes TF1, séries, information et divertissement"
             },
             {
               "titre": "France.tv",
               "lien": "www.france.tv",
-              "description": "Replay et direct des chaînes publiques France Télévisions"
+              "note": "Replay et direct des chaînes publiques France Télévisions"
             },
             {
               "titre": "M6+ / 6play",
               "lien": "www.6play.fr",
-              "description": "Replay des chaînes M6, séries et émissions en streaming"
+              "note": "Replay des chaînes M6, séries et émissions en streaming"
             },
             {
               "titre": "Sud Ouest",
               "lien": "www.sudouest.fr",
-              "description": "Actualité du Grand Sud - Ouest, quotidienne régionale bordelaise"
+              "note": "Actualité du Grand Sud - Ouest, quotidienne régionale bordelaise"
             },
             {
               "titre": "Libération",
               "lien": "www.liberation.fr",
-              "description": "Quotidien national de gauche, enquêtes et analyses"
+              "note": "Quotidien national de gauche, enquêtes et analyses"
             },
             {
               "titre": "Le Point",
               "lien": "www.lepoint.fr",
-              "description": "Hebdomadaire d'actualité et d'opinion, analyses politiques"
+              "note": "Hebdomadaire d'actualité et d'opinion, analyses politiques"
             },
             {
               "titre": "Femme Actuelle",
               "lien": "www.femmeactuelle.fr",
-              "description": "Magazine féminin: actualité, cuisine, santé et conseils pratiques"
+              "note": "Magazine féminin: actualité, cuisine, santé et conseils pratiques"
             },
             {
               "titre": "Journal des Femmes",
               "lien": "www.journaldesfemmes.fr",
-              "description": "Conseils pratique, beauté, cuisine et forum pour la vie quotidienne"
+              "note": "Conseils pratique, beauté, cuisine et forum pour la vie quotidienne"
             },
             {
               "titre": "Science & Vie",
               "lien": "www.science-et-vie.com",
-              "description": "Magazine de vulgarisation scientifique: découvertes, technologie et santé"
+              "note": "Magazine de vulgarisation scientifique: découvertes, technologie et santé"
             },
             {
               "titre": "Historia",
               "lien": "www.historia.fr",
-              "description": "Magazine d'histoire: dossiers, récits et actualité historique"
+              "note": "Magazine d'histoire: dossiers, récits et actualité historique"
             },
             {
               "titre": "Raids",
               "lien": "raids.fr",
-              "description": "Magazine consacré aux sports nature, aventure et raids outdoor"
+              "note": "Magazine consacré aux sports nature, aventure et raids outdoor"
             },
             {
               "titre": "Sciences et Avenir",
               "lien": "www.sciencesetavenir.fr",
-              "description": "Actualité scientifique et médicale, vulgarisée et illustrée"
+              "note": "Actualité scientifique et médicale, vulgarisée et illustrée"
             }
           ]
         },
@@ -280,77 +280,77 @@
             {
               "titre": "BNP Paribas",
               "lien": "mabanque.bnpparibas",
-              "description": "Consulter ses comptes et virements BNP Paribas en ligne"
+              "note": "Consulter ses comptes et virements BNP Paribas en ligne"
             },
             {
               "titre": "NRJ Mobile – espace client",
               "lien": "espace-client.nrjmobile.fr",
-              "description": "Suivre sa consommation et gérer sa ligne mobile NRJ Mobile"
+              "note": "Suivre sa consommation et gérer sa ligne mobile NRJ Mobile"
             },
             {
               "titre": "Sosh",
               "lien": "www.sosh.fr",
-              "description": "Offres et gestion de ligne mobile et fibre chez Sosh"
+              "note": "Offres et gestion de ligne mobile et fibre chez Sosh"
             },
             {
               "titre": "SeLoger",
               "lien": "www.seloger.com",
-              "description": "Rechercher un logement à vendre ou à louer près de chez soi"
+              "note": "Rechercher un logement à vendre ou à louer près de chez soi"
             },
             {
               "titre": "LinkedIn",
               "lien": "www.linkedin.com",
-              "description": "Réseau professionnel: profil, offres d'emploi et contacts de recherche"
+              "note": "Réseau professionnel: profil, offres d'emploi et contacts de recherche"
             },
             {
               "titre": "Doctolib",
               "lien": "www.doctolib.fr",
-              "description": "Prendre rendez - vous chez un médecin ou un spécialiste près de chez soi"
+              "note": "Prendre rendez - vous chez un médecin ou un spécialiste près de chez soi"
             },
             {
               "titre": "FranceConnect",
               "lien": "franceconnect.gouv.fr",
-              "description": "Se connecter aux publics avec un seul identifiant"
+              "note": "Se connecter aux publics avec un seul identifiant"
             },
             {
               "titre": "Impots.gouv.fr",
               "lien": "www.impots.gouv.fr",
-              "description": "Déclarer ses revenus, payer ses impôts et suivre son dossier fiscal"
+              "note": "Déclarer ses revenus, payer ses impôts et suivre son dossier fiscal"
             },
             {
               "titre": "France Travail",
               "lien": "www.francetravail.fr",
-              "description": "S'inscrire, chercher un emploi et gérer ses allocations chômage"
+              "note": "S'inscrire, chercher un emploi et gérer ses allocations chômage"
             },
             {
               "titre": "Indeed",
               "lien": "fr.indeed.com",
-              "description": "Chercher des offres d'emploi et déposer son CV en ligne"
+              "note": "Chercher des offres d'emploi et déposer son CV en ligne"
             },
             {
               "titre": "HelloWork",
               "lien": "www.hellowork.com",
-              "description": "Offres d'emploi et conseils carrière pour tous les secteurs"
+              "note": "Offres d'emploi et conseils carrière pour tous les secteurs"
             },
             {
               "titre": "Welcome to the Jungle",
               "lien": "www.welcometothejungle.com/fr",
-              "description": "Offres en start - up et entreprises, avec fiches sur leur culture"
+              "note": "Offres en start - up et entreprises, avec fiches sur leur culture"
             },
             {
               "titre": "Mon Espace Santé",
               "lien": "www.monespacesante.fr",
-              "description": "Consulter son dossier médical partagé et ses documents de santé"
+              "note": "Consulter son dossier médical partagé et ses documents de santé"
             },
             {
               "titre": "Ubiclic – cabinet local",
               "lien": "www.ubiclic.com/autre/la-motte-servolex/baillet-geoffroy-stephanie",
-              "description": "Prendre rendez - vous avec un professionnel local de La Motte - Servolex"
+              "note": "Prendre rendez - vous avec un professionnel local de La Motte - Servolex"
             },
             {
               "titre": "Biogroup – prise de rendez-vous",
               "lien": "monespace.biogroup.fr/rdv",
-              "description": "Prendre rendez - vous en ligne pour analyses et examens Biogroup"
+              "note": "Prendre rendez - vous en ligne pour analyses et examens Biogroup"
             }
           ]
         },
@@ -361,37 +361,37 @@
             {
               "titre": "Accor",
               "lien": "all.accor.com",
-              "description": "Réserver un hôtel Ibis, Novotel ou Mercure, en France comme ailleurs"
+              "note": "Réserver un hôtel Ibis, Novotel ou Mercure, en France comme ailleurs"
             },
             {
               "titre": "Center Parcs",
               "lien": "www.centerparcs.fr",
-              "description": "Réserver un séjour nature en cottage avec piscine et activités familiales"
+              "note": "Réserver un séjour nature en cottage avec piscine et activités familiales"
             },
             {
               "titre": "Walibi",
               "lien": "www.walibi.fr/fr",
-              "description": "Billets, horaires et attractions du parc Walibi Rhône - Alpes"
+              "note": "Billets, horaires et attractions du parc Walibi Rhône - Alpes"
             },
             {
               "titre": "UCPA Vitam – aquatique",
               "lien": "www.ucpavitam.fr/fr/aquatique",
-              "description": "Réserver cours et séances à l'espace aquatique UCPA Vitam"
+              "note": "Réserver cours et séances à l'espace aquatique UCPA Vitam"
             },
             {
               "titre": "SNCF Connect",
               "lien": "www.sncf-connect.com",
-              "description": "Réserver billets de train et comparer horaires pour ses trajets"
+              "note": "Réserver billets de train et comparer horaires pour ses trajets"
             },
             {
               "titre": "Booking",
               "lien": "www.booking.com",
-              "description": "Réserver hôtels et appartements, avec comparatif prix et avis"
+              "note": "Réserver hôtels et appartements, avec comparatif prix et avis"
             },
             {
               "titre": "Mappy",
               "lien": "fr.mappy.com",
-              "description": "Calculer itinéraires et trouver adresses, avec cartes et plans"
+              "note": "Calculer itinéraires et trouver adresses, avec cartes et plans"
             }
           ]
         },
@@ -402,27 +402,27 @@
             {
               "titre": "Synchro Grand Chambéry",
               "lien": "synchro.grandchambery.fr",
-              "description": "Consulter horaires et itinéraires des bus du réseau Grand Chambéry"
+              "note": "Consulter horaires et itinéraires des bus du réseau Grand Chambéry"
             },
             {
               "titre": "Almanach Free",
               "lien": "almanach-free.fr",
-              "description": "Calendrier, saints du jour, lune et dictons au"
+              "note": "Calendrier, saints du jour, lune et dictons au"
             },
             {
               "titre": "Calendrier lunaire",
               "lien": "www.calendrier-365.fr/lune/calendrier-lunaire.html",
-              "description": "Suivre les phases de la lune, jour par jour, pour jardiner ou observer"
+              "note": "Suivre les phases de la lune, jour par jour, pour jardiner ou observer"
             },
             {
               "titre": "Marées – port 153",
               "lien": "maree.info/153",
-              "description": "Horaires de marées du port 153, utiles en bord de mer"
+              "note": "Horaires de marées du port 153, utiles en bord de mer"
             },
             {
               "titre": "Cuisine AZ",
               "lien": "www.cuisineaz.com",
-              "description": "Recettes de cuisine illustrées, par ingrédient ou par thème"
+              "note": "Recettes de cuisine illustrées, par ingrédient ou par thème"
             }
           ]
         }
@@ -439,12 +439,12 @@
             {
               "titre": "Météo Chambéry",
               "lien": "www.meteofrance.com/previsions-meteo-france/chambery/73000",
-              "description": "Prévisions détaillées pour Chambéry, heure par heure sur sept jours"
+              "note": "Prévisions détaillées pour Chambéry, heure par heure sur sept jours"
             },
             {
               "titre": "Météo France",
               "lien": "www.meteofrance.com",
-              "description": "Prévisions nationales locales de - France, avec vigilance incluse"
+              "note": "Prévisions nationales locales de - France, avec vigilance incluse"
             }
           ]
         },
@@ -455,17 +455,17 @@
             {
               "titre": "Qualité de l'air ARA",
               "lien": "www.atmo-auvergnerhonealpes.fr",
-              "description": "Indice de qualité de l'air en Auvergne - Rhône - Alpes, commune par commune"
+              "note": "Indice de qualité de l'air en Auvergne - Rhône - Alpes, commune par commune"
             },
             {
               "titre": "Géorisques",
               "lien": "www.georisques.gouv.fr",
-              "description": "Connaître les risques naturels technologiques de son adresse"
+              "note": "Connaître les risques naturels technologiques de son adresse"
             },
             {
               "titre": "Vigicrues",
               "lien": "www.vigicrues.gouv.fr",
-              "description": "Suivre le niveau des cours d'eau les risques de crue"
+              "note": "Suivre le niveau des cours d'eau les risques de crue"
             }
           ]
         },
@@ -476,12 +476,12 @@
             {
               "titre": "Calendrier lunaire",
               "lien": "www.calendrier-365.fr/lune/calendrier-lunaire.html",
-              "description": "Suivre les phases de la lune, jour par jour, pour jardiner ou observer"
+              "note": "Suivre les phases de la lune, jour par jour, pour jardiner ou observer"
             },
             {
               "titre": "Almanach Free",
               "lien": "almanach-free.fr",
-              "description": "Calendrier, saints du jour, lune dictons au quotidien"
+              "note": "Calendrier, saints du jour, lune dictons au quotidien"
             }
           ]
         },
@@ -492,12 +492,12 @@
             {
               "titre": "Google Agenda",
               "lien": "calendar.google.com/calendar/u/0/r",
-              "description": "Voir gérer son Google, partagé entre ordinateur téléphone"
+              "note": "Voir gérer son Google, partagé entre ordinateur téléphone"
             },
             {
               "titre": "Calendly",
               "lien": "calendly.com",
-              "description": "Partager un lien de prise de rendez - vous sans échanges de courriels"
+              "note": "Partager un lien de prise de rendez - vous sans échanges de courriels"
             }
           ]
         },
@@ -508,57 +508,57 @@
             {
               "titre": "Trello",
               "lien": "trello.com",
-              "description": "Organiser tâches projets en tableaux de cartes déplaçables"
+              "note": "Organiser tâches projets en tableaux de cartes déplaçables"
             },
             {
               "titre": "Notion",
               "lien": "www.notion.com",
-              "description": "Base de notes documents structurés, mêlant texte, tableaux tâches"
+              "note": "Base de notes documents structurés, mêlant texte, tableaux tâches"
             },
             {
               "titre": "Todoist",
               "lien": "todoist.com",
-              "description": "Tenir des listes de tâches avec échéances rappels"
+              "note": "Tenir des listes de tâches avec échéances rappels"
             },
             {
               "titre": "ClickUp",
               "lien": "clickup.com",
-              "description": "Gérer projets, tâches documents dans un espace unique"
+              "note": "Gérer projets, tâches documents dans un espace unique"
             },
             {
               "titre": "Asana",
               "lien": "asana.com",
-              "description": "Suivre l'avancement de projets d'équipe, tâches échéances"
+              "note": "Suivre l'avancement de projets d'équipe, tâches échéances"
             },
             {
               "titre": "Microsoft To Do",
               "lien": "to-do.office.com",
-              "description": "Listes de tâches synchronisées avec le compte Microsoft"
+              "note": "Listes de tâches synchronisées avec le compte Microsoft"
             },
             {
               "titre": "Google Keep",
               "lien": "keep.google.com",
-              "description": "Prendre des notes rapides, listes pense - bêtes synchronisés"
+              "note": "Prendre des notes rapides, listes pense - bêtes synchronisés"
             },
             {
               "titre": "Clockify",
               "lien": "clockify.me",
-              "description": "Chronométrer son temps de travail par projet éditer des rapports"
+              "note": "Chronométrer son temps de travail par projet éditer des rapports"
             },
             {
               "titre": "Toggl",
               "lien": "toggl.com/track",
-              "description": "Mesurer le temps passé sur chaque tâche, seul ou en équipe"
+              "note": "Mesurer le temps passé sur chaque tâche, seul ou en équipe"
             },
             {
               "titre": "Joplin",
               "lien": "joplinapp.org",
-              "description": "Prendre des notes libres chiffrées, synchronisables entre appareils"
+              "note": "Prendre des notes libres chiffrées, synchronisables entre appareils"
             },
             {
               "titre": "Obsidian",
               "lien": "obsidian.md",
-              "description": "Écrire des notes reliées entre elles, stockées en fichiers locaux"
+              "note": "Écrire des notes reliées entre elles, stockées en fichiers locaux"
             }
           ]
         }
@@ -575,47 +575,47 @@
             {
               "titre": "Jira",
               "lien": "www.atlassian.com/software/jira",
-              "description": "Suivre tickets, sprints et bugs d'un projet logiciel agile"
+              "note": "Suivre tickets, sprints et bugs d'un projet logiciel agile"
             },
             {
               "titre": "Confluence",
               "lien": "www.atlassian.com/software/confluence",
-              "description": "Rédiger et partager la documentation d'équipe, pages et espaces"
+              "note": "Rédiger et partager la documentation d'équipe, pages et espaces"
             },
             {
               "titre": "Miro",
               "lien": "miro.com",
-              "description": "Tableau blanc collaboratif pour cartes mentales, ateliers et schémas"
+              "note": "Tableau blanc collaboratif pour cartes mentales, ateliers et schémas"
             },
             {
               "titre": "Smartsheet",
               "lien": "www.smartsheet.com",
-              "description": "Planifier projets sous forme de tableaux, avec dépendances et rapports"
+              "note": "Planifier projets sous forme de tableaux, avec dépendances et rapports"
             },
             {
               "titre": "PMI",
               "lien": "www.pmi.org",
-              "description": "Référentiel et certifications internationales en de projet"
+              "note": "Référentiel et certifications internationales en de projet"
             },
             {
               "titre": "AFITEP",
               "lien": "www.afitep.fr",
-              "description": "Association française des professionnels de la de projet et programmes"
+              "note": "Association française des professionnels de la de projet et programmes"
             },
             {
               "titre": "Scrum.org",
               "lien": "www.scrum.org",
-              "description": "Ressources, formations et certifications officielles de la méthode Scrum"
+              "note": "Ressources, formations et certifications officielles de la méthode Scrum"
             },
             {
               "titre": "SAFe",
               "lien": "scaledagileframework.com",
-              "description": "Cadre de pour faire collaborer plusieurs équipes agiles à grande échelle"
+              "note": "Cadre de pour faire collaborer plusieurs équipes agiles à grande échelle"
             },
             {
               "titre": "Harvard Business Review France",
               "lien": "www.hbrfrance.fr",
-              "description": "Articles de management, stratégie et leadership traduits de Harvard Business Review"
+              "note": "Articles de management, stratégie et leadership traduits de Harvard Business Review"
             }
           ]
         },
@@ -626,27 +626,27 @@
             {
               "titre": "Michael Page",
               "lien": "www.michaelpage.fr",
-              "description": "Cabinet de pour cadres et experts, offres par secteur"
+              "note": "Cabinet de pour cadres et experts, offres par secteur"
             },
             {
               "titre": "Hays",
               "lien": "www.hays.fr",
-              "description": "Offres d'emploi et missions d'intérim dans de nombreux secteurs"
+              "note": "Offres d'emploi et missions d'intérim dans de nombreux secteurs"
             },
             {
               "titre": "Glassdoor",
               "lien": "www.glassdoor.fr",
-              "description": "Avis de salariés et niveaux de salaire avant de postuler quelque part"
+              "note": "Avis de salariés et niveaux de salaire avant de postuler quelque part"
             },
             {
               "titre": "Welcome to the Jungle",
               "lien": "www.welcometothejungle.com/fr",
-              "description": "Offres en start - up et entreprises, avec fiches sur leur culture"
+              "note": "Offres en start - up et entreprises, avec fiches sur leur culture"
             },
             {
               "titre": "LinkedIn",
               "lien": "www.linkedin.com",
-              "description": "Réseau professionnel: profil, offres d'emploi et contacts de recherche"
+              "note": "Réseau professionnel: profil, offres d'emploi et contacts de recherche"
             }
           ]
         },
@@ -657,67 +657,67 @@
             {
               "titre": "France Travail",
               "lien": "www.francetravail.fr",
-              "description": "S'inscrire, chercher un emploi et gérer ses allocations chômage"
+              "note": "S'inscrire, chercher un emploi et gérer ses allocations chômage"
             },
             {
               "titre": "France Travail – recherche d'offres",
               "lien": "candidat.francetravail.fr/offres/recherche",
-              "description": "Rechercher des d'emploi par métier, lieu et type de contrat"
+              "note": "Rechercher des d'emploi par métier, lieu et type de contrat"
             },
             {
               "titre": "France Travail – espace personnel",
               "lien": "candidat.francetravail.fr/espacepersonnel",
-              "description": "Suivre ses candidatures, actualiser son profil et ses allocations"
+              "note": "Suivre ses candidatures, actualiser son profil et ses allocations"
             },
             {
               "titre": "France Travail – événements",
               "lien": "mesevenementsemploi.francetravail.fr/mes-evenements-emploi",
-              "description": "Trouver les forums et ateliers emploi organisés près de chez soi"
+              "note": "Trouver les forums et ateliers emploi organisés près de chez soi"
             },
             {
               "titre": "France Travail – offres locales",
               "lien": "candidat.francetravail.fr/offres/recherche?emission=1&lieux=73179&offresPartenaires=true&rayon=5&tri=2",
-              "description": "D'emploi dans un rayon de cinq kilomètres autour de La Motte - Servolex"
+              "note": "D'emploi dans un rayon de cinq kilomètres autour de La Motte - Servolex"
             },
             {
               "titre": "La Bonne Boite",
               "lien": "labonneboite.francetravail.fr",
-              "description": "Repérer les entreprises locales susceptibles de recruter prochainement"
+              "note": "Repérer les entreprises locales susceptibles de recruter prochainement"
             },
             {
               "titre": "Apec",
               "lien": "www.apec.fr",
-              "description": "D'emploi pour cadres et conseils de carrière"
+              "note": "D'emploi pour cadres et conseils de carrière"
             },
             {
               "titre": "Apec – événements",
               "lien": "www.apec.fr/nos-evenements.html",
-              "description": "Agenda des forums et rencontres emploi cadres de l'Apec"
+              "note": "Agenda des forums et rencontres emploi cadres de l'Apec"
             },
             {
               "titre": "Indeed",
               "lien": "fr.indeed.com",
-              "description": "Chercher des d'emploi et déposer son CV en ligne"
+              "note": "Chercher des d'emploi et déposer son CV en ligne"
             },
             {
               "titre": "HelloWork",
               "lien": "www.hellowork.com",
-              "description": "D'emploi et conseils carrière pour tous les secteurs"
+              "note": "D'emploi et conseils carrière pour tous les secteurs"
             },
             {
               "titre": "Cadremploi",
               "lien": "www.cadremploi.fr",
-              "description": "D'emploi cadres, salaires et conseils pour évoluer"
+              "note": "D'emploi cadres, salaires et conseils pour évoluer"
             },
             {
               "titre": "Mission Locale",
               "lien": "www.missionlocale.fr",
-              "description": "Accompagnement des jeunes de 16 à 25 ans vers emploi et formation"
+              "note": "Accompagnement des jeunes de 16 à 25 ans vers emploi et formation"
             },
             {
               "titre": "Choisir le service public",
               "lien": "choisirleservicepublic.gouv.fr",
-              "description": "D'emploi de la fonction publique, par concours ou contrat"
+              "note": "D'emploi de la fonction publique, par concours ou contrat"
             }
           ]
         },
@@ -728,62 +728,62 @@
             {
               "titre": "SNCF – emploi",
               "lien": "emploi.sncf.com",
-              "description": "Offres d'emploi et alternance du groupe SNCF"
+              "note": "Offres d'emploi et alternance du groupe SNCF"
             },
             {
               "titre": "Éducation nationale – recrutement",
               "lien": "www.education.gouv.fr/rejoignez-le-ministere",
-              "description": "Concours, recrutements et métiers de l'Éducation nationale"
+              "note": "Concours, recrutements et métiers de l'Éducation nationale"
             },
             {
               "titre": "CH Métropole Savoie – recrutement",
               "lien": "www.ch-metropole-savoie.fr/5032-offres-d-emploi.htm",
-              "description": "Offres d'emploi du centre hospitalier de Chambéry et Aix"
+              "note": "Offres d'emploi du centre hospitalier de Chambéry et Aix"
             },
             {
               "titre": "Département de la Savoie – recrutement",
               "lien": "www.savoie.fr/web/sw_171680/Recrutement/Desengagements",
-              "description": "Offres d'emploi et concours du Département de la Savoie"
+              "note": "Offres d'emploi et concours du Département de la Savoie"
             },
             {
               "titre": "Ville de Chambéry – offres",
               "lien": "www.chambery.fr/356-offres-d-emploi.htm",
-              "description": "Offres d'emploi et stages de la ville de Chambéry"
+              "note": "Offres d'emploi et stages de la ville de Chambéry"
             },
             {
               "titre": "Grand Chambéry – recrutement",
               "lien": "simplici.grandchambery.fr/recrutement",
-              "description": "Candidatures et offres d'emploi de l'agglomération Grand Chambéry"
+              "note": "Candidatures et offres d'emploi de l'agglomération Grand Chambéry"
             },
             {
               "titre": "Université Savoie Mont Blanc – recrutement",
               "lien": "univ-smb.nous-recrutons.fr",
-              "description": "Offres d'emploi et concours de l'Université Savoie Mont Blanc"
+              "note": "Offres d'emploi et concours de l'Université Savoie Mont Blanc"
             },
             {
               "titre": "Crédit Agricole Savoie – recrutement",
               "lien": "recrutement.ca-des-savoie.fr",
-              "description": "Offres d'emploi et stages de la caisse régionale des Savoie"
+              "note": "Offres d'emploi et stages de la caisse régionale des Savoie"
             },
             {
               "titre": "Jean Lain – offres d'emploi",
               "lien": "mobilite.jeanlain.com/carriere/nos-offres-emploi",
-              "description": "Offres d'emploi du groupe de concessions automobiles savoyard"
+              "note": "Offres d'emploi du groupe de concessions automobiles savoyard"
             },
             {
               "titre": "Armée – s'engager",
               "lien": "www.sengager.fr",
-              "description": "Métiers, conditions et candidatures pour s'engager dans l'armée"
+              "note": "Métiers, conditions et candidatures pour s'engager dans l'armée"
             },
             {
               "titre": "CCI Savoie",
               "lien": "www.savoie.cci.fr",
-              "description": "Services et actualités de la chambre de commerce de Savoie"
+              "note": "Services et actualités de la chambre de commerce de Savoie"
             },
             {
               "titre": "CCI Savoie – événements",
               "lien": "www.savoie.cci.fr/evenements",
-              "description": "Agenda des rencontres et formations pour entrepreneurs savoyards"
+              "note": "Agenda des rencontres et formations pour entrepreneurs savoyards"
             }
           ]
         },
@@ -794,37 +794,37 @@
             {
               "titre": "IESF",
               "lien": "www.iesf.fr",
-              "description": "Association des ingénieurs et scientifiques de France, annuaire et événements"
+              "note": "Association des ingénieurs et scientifiques de France, annuaire et événements"
             },
             {
               "titre": "Réseau Entreprendre",
               "lien": "www.reseau-entreprendre.org",
-              "description": "Accompagnement et prêts d'honneur pour créer ou reprendre une entreprise"
+              "note": "Accompagnement et prêts d'honneur pour créer ou reprendre une entreprise"
             },
             {
               "titre": "Initiative France",
               "lien": "www.initiative-france.fr",
-              "description": "Financer et accompagner la création d'entreprise par des prêts d'honneur"
+              "note": "Financer et accompagner la création d'entreprise par des prêts d'honneur"
             },
             {
               "titre": "1 Jeune 1 Mentor",
               "lien": "www.1jeune1mentor.fr",
-              "description": "Trouver un mentor pour être accompagné dans ses études ou son projet"
+              "note": "Trouver un mentor pour être accompagné dans ses études ou son projet"
             },
             {
               "titre": "BNI",
               "lien": "www.bni.fr",
-              "description": "Réseau d'échanges de recommandations entre dirigeants et indépendants"
+              "note": "Réseau d'échanges de recommandations entre dirigeants et indépendants"
             },
             {
               "titre": "Savoie Technolac",
               "lien": "www.savoie-technolac.com",
-              "description": "Parc technologique de Savoie Technolac: entreprises, formation et services"
+              "note": "Parc technologique de Savoie Technolac: entreprises, formation et services"
             },
             {
               "titre": "Université Savoie Mont Blanc",
               "lien": "www.univ-smb.fr",
-              "description": "Site de l'Université Savoie Mont Blanc: formations, laboratoires et actualités"
+              "note": "Site de l'Université Savoie Mont Blanc: formations, laboratoires et actualités"
             }
           ]
         },
@@ -835,42 +835,42 @@
             {
               "titre": "Mon Compte Formation",
               "lien": "www.moncompteformation.gouv.fr",
-              "description": "Consulter son crédit et financer une éligible"
+              "note": "Consulter son crédit et financer une éligible"
             },
             {
               "titre": "Emploi Store",
               "lien": "www.emploi-store.fr",
-              "description": "Portail des services numériques pour l'emploi et la"
+              "note": "Portail des services numériques pour l'emploi et la"
             },
             {
               "titre": "1 Jeune 1 Solution",
               "lien": "www.1jeune1solution.gouv.fr",
-              "description": "Dispositifs d'aide aux jeunes: emploi, stage, logement"
+              "note": "Dispositifs d'aide aux jeunes: emploi, stage, logement"
             },
             {
               "titre": "Pix",
               "lien": "www.pix.fr",
-              "description": "Évaluer et certifier ses compétences numériques en ligne"
+              "note": "Évaluer et certifier ses compétences numériques en ligne"
             },
             {
               "titre": "FUN MOOC",
               "lien": "www.fun-mooc.fr",
-              "description": "Cours en ligne gratuits des universités et grandes écoles françaises"
+              "note": "Cours en ligne gratuits des universités et grandes écoles françaises"
             },
             {
               "titre": "SecNumAcadémie",
               "lien": "secnumacademie.gouv.fr",
-              "description": "Gratuite de l'ANSSI aux bonnes pratiques de cybersécurité"
+              "note": "Gratuite de l'ANSSI aux bonnes pratiques de cybersécurité"
             },
             {
               "titre": "France Compétences",
               "lien": "www.francecompetences.fr",
-              "description": "Référentiels, certifications et financement de la professionnelle"
+              "note": "Référentiels, certifications et financement de la professionnelle"
             },
             {
               "titre": "OpenClassrooms",
               "lien": "openclassrooms.edu/fr",
-              "description": "Diplômantes en ligne, avec parcours accompagnés et alternance"
+              "note": "Diplômantes en ligne, avec parcours accompagnés et alternance"
             }
           ]
         },
@@ -881,77 +881,77 @@
             {
               "titre": "Microsoft 365",
               "lien": "m365.cloud.microsoft",
-              "description": "Accéder à la suite en ligne et à ses applications"
+              "note": "Accéder à la suite en ligne et à ses applications"
             },
             {
               "titre": "Word",
               "lien": "word.cloud.microsoft",
-              "description": "Rédiger et mettre en forme des documents en ligne"
+              "note": "Rédiger et mettre en forme des documents en ligne"
             },
             {
               "titre": "Excel",
               "lien": "excel.cloud.microsoft",
-              "description": "Créer tableaux et calculs dans un classeur en ligne"
+              "note": "Créer tableaux et calculs dans un classeur en ligne"
             },
             {
               "titre": "PowerPoint",
               "lien": "powerpoint.cloud.microsoft",
-              "description": "Préparer et présenter des diaporamas en ligne"
+              "note": "Préparer et présenter des diaporamas en ligne"
             },
             {
               "titre": "Outlook",
               "lien": "outlook.live.com",
-              "description": "Consulter courriels, agenda et contacts de sa boîte Microsoft"
+              "note": "Consulter courriels, agenda et contacts de sa boîte Microsoft"
             },
             {
               "titre": "OneDrive",
               "lien": "onedrive.live.com",
-              "description": "Stocker et partager fichiers et dossiers dans le cloud Microsoft"
+              "note": "Stocker et partager fichiers et dossiers dans le cloud Microsoft"
             },
             {
               "titre": "OneNote",
               "lien": "www.onenote.com",
-              "description": "Prendre des notes structurées en cahiers et sections"
+              "note": "Prendre des notes structurées en cahiers et sections"
             },
             {
               "titre": "Teams",
               "lien": "teams.microsoft.com",
-              "description": "Échanger messages, appels et visioconférences au sein d'une équipe"
+              "note": "Échanger messages, appels et visioconférences au sein d'une équipe"
             },
             {
               "titre": "Google Docs",
               "lien": "docs.google.com",
-              "description": "Rédiger et stocker documents en ligne, accessibles depuis tout appareil"
+              "note": "Rédiger et stocker documents en ligne, accessibles depuis tout appareil"
             },
             {
               "titre": "Google Sheets",
               "lien": "sheets.google.com",
-              "description": "Créer tableurs collaboratifs en ligne, avec formules et graphiques"
+              "note": "Créer tableurs collaboratifs en ligne, avec formules et graphiques"
             },
             {
               "titre": "Google Slides",
               "lien": "slides.google.com",
-              "description": "Préparer des présentations collaboratives en ligne"
+              "note": "Préparer des présentations collaboratives en ligne"
             },
             {
               "titre": "Google Drive",
               "lien": "drive.google.com",
-              "description": "Stocker et partager fichiers, accessibles depuis tout appareil"
+              "note": "Stocker et partager fichiers, accessibles depuis tout appareil"
             },
             {
               "titre": "Google Forms",
               "lien": "forms.google.com",
-              "description": "Créer formulaires et questionnaires, puis collecter les réponses"
+              "note": "Créer formulaires et questionnaires, puis collecter les réponses"
             },
             {
               "titre": "Google Meet",
               "lien": "meet.google.com",
-              "description": "Organiser visioconférences et réunions en ligne"
+              "note": "Organiser visioconférences et réunions en ligne"
             },
             {
               "titre": "Google Traduction",
               "lien": "translate.google.com/?hl=fr&sl=auto&tl=fr&op=translate",
-              "description": "Traduire textes et pages entre le français et de nombreuses langues"
+              "note": "Traduire textes et pages entre le français et de nombreuses langues"
             }
           ]
         }
@@ -968,7 +968,7 @@
             {
               "titre": "Techniques de l'Ingénieur",
               "lien": "www.techniques-ingenieur.fr",
-              "description": "Encyclopédie technique de référence pour les ingénieurs"
+              "note": "Encyclopédie technique de référence pour les ingénieurs"
             }
           ]
         },
@@ -989,62 +989,62 @@
             {
               "titre": "01net",
               "lien": "www.01net.com",
-              "description": "High - tech, tests de produits et conseils pratiques"
+              "note": "High - tech, tests de produits et conseils pratiques"
             },
             {
               "titre": "Frandroid",
               "lien": "www.frandroid.com",
-              "description": "Android, smartphones et objets connectés en français"
+              "note": "Android, smartphones et objets connectés en français"
             },
             {
               "titre": "Les Numériques",
               "lien": "www.lesnumeriques.com",
-              "description": "Tests et comparatifs indépendants de produits électroniques"
+              "note": "Tests et comparatifs indépendants de produits électroniques"
             },
             {
               "titre": "Numerama",
               "lien": "www.numerama.com",
-              "description": "Numérique, culture web et enjeux technologiques"
+              "note": "Numérique, culture web et enjeux technologiques"
             },
             {
               "titre": "Journal du Geek",
               "lien": "www.journaldugeek.com",
-              "description": "Geek: high - tech, jeux, séries et culture populaire"
+              "note": "Geek: high - tech, jeux, séries et culture populaire"
             },
             {
               "titre": "Tom's Guide",
               "lien": "www.tomsguide.fr",
-              "description": "Tests et guides d'achat pour smartphones, ordinateurs et gadgets"
+              "note": "Tests et guides d'achat pour smartphones, ordinateurs et gadgets"
             },
             {
               "titre": "Next",
               "lien": "www.next.ink",
-              "description": "Média spécialisé sur les technologies, l'innovation et le numérique"
+              "note": "Média spécialisé sur les technologies, l'innovation et le numérique"
             },
             {
               "titre": "Clubic",
               "lien": "www.clubic.com",
-              "description": "Informatique, logiciels et téléchargements"
+              "note": "Informatique, logiciels et téléchargements"
             },
             {
               "titre": "Programmez!",
               "lien": "www.programmez.com",
-              "description": "Magazine et site pour développeurs: langages, outils et bonnes pratiques"
+              "note": "Magazine et site pour développeurs: langages, outils et bonnes pratiques"
             },
             {
               "titre": "Développez",
               "lien": "www.developpez.com",
-              "description": "Ressources, tutoriels et forums pour développeurs francophones"
+              "note": "Ressources, tutoriels et forums pour développeurs francophones"
             },
             {
               "titre": "Le Monde Informatique",
               "lien": "www.lemondeinformatique.fr",
-              "description": "Informatique pour les professionnels et décideurs du secteur"
+              "note": "Informatique pour les professionnels et décideurs du secteur"
             },
             {
               "titre": "Comment Ça Marche",
               "lien": "www.commentcamarche.net",
-              "description": "Tutoriels informatiques et dépannage pour débutants et avancés"
+              "note": "Tutoriels informatiques et dépannage pour débutants et avancés"
             }
           ]
         }
@@ -1061,52 +1061,52 @@
             {
               "titre": "ChatGPT",
               "lien": "chatgpt.com",
-              "description": "Pour rédiger, traduire, coder ou réfléchir à un problème"
+              "note": "Pour rédiger, traduire, coder ou réfléchir à un problème"
             },
             {
               "titre": "Gemini",
               "lien": "gemini.google.com",
-              "description": "De Google pour rédiger, résumer ou répondre à des questions"
+              "note": "De Google pour rédiger, résumer ou répondre à des questions"
             },
             {
               "titre": "Claude",
               "lien": "claude.ai",
-              "description": "D'Anthropic pour rédiger, analyser et travailler sur documents"
+              "note": "D'Anthropic pour rédiger, analyser et travailler sur documents"
             },
             {
               "titre": "Grok",
               "lien": "grok.com",
-              "description": "Chatbot de xAI, connecté aux publications du réseau X"
+              "note": "Chatbot de xAI, connecté aux publications du réseau X"
             },
             {
               "titre": "DeepSeek",
               "lien": "chat.deepseek.com",
-              "description": "Chinois réputé pour ses raisonnements et son code"
+              "note": "Chinois réputé pour ses raisonnements et son code"
             },
             {
               "titre": "Qwen",
               "lien": "chat.qwen.ai",
-              "description": "Chatbot d'Alibaba, multilingue et performant sur le code"
+              "note": "Chatbot d'Alibaba, multilingue et performant sur le code"
             },
             {
               "titre": "Kimi",
               "lien": "www.kimi.com",
-              "description": "À très long contexte, pratique pour de gros documents"
+              "note": "À très long contexte, pratique pour de gros documents"
             },
             {
               "titre": "Mistral",
               "lien": "chat.mistral.ai",
-              "description": "Chatbot de l'entreprise française Mistral AI, rapide et multilingue"
+              "note": "Chatbot de l'entreprise française Mistral AI, rapide et multilingue"
             },
             {
               "titre": "Copilot",
               "lien": "copilot.microsoft.com",
-              "description": "De Microsoft intégré à la recherche et à Office"
+              "note": "De Microsoft intégré à la recherche et à Office"
             },
             {
               "titre": "Meta AI",
               "lien": "www.meta.ai",
-              "description": "De Meta, accessible avec un compte Facebook ou Instagram"
+              "note": "De Meta, accessible avec un compte Facebook ou Instagram"
             }
           ]
         },
@@ -1117,22 +1117,22 @@
             {
               "titre": "Perplexity",
               "lien": "www.perplexity.ai",
-              "description": "Moteur de conversationnel qui cite ses sources"
+              "note": "Moteur de conversationnel qui cite ses sources"
             },
             {
               "titre": "NotebookLM",
               "lien": "notebooklm.google.com",
-              "description": "Analyser ses propres documents et en tirer synthèses et questions"
+              "note": "Analyser ses propres documents et en tirer synthèses et questions"
             },
             {
               "titre": "Elicit",
               "lien": "elicit.com",
-              "description": "Chercher dans la littérature scientifique et extraire les résultats"
+              "note": "Chercher dans la littérature scientifique et extraire les résultats"
             },
             {
               "titre": "Consensus",
               "lien": "consensus.app",
-              "description": "Chercher des réponses scientifiques appuyées sur des publications évaluées"
+              "note": "Chercher des réponses scientifiques appuyées sur des publications évaluées"
             }
           ]
         },
@@ -1143,37 +1143,37 @@
             {
               "titre": "Cursor",
               "lien": "cursor.com",
-              "description": "Éditeur de intégrant une pour écrire et corriger"
+              "note": "Éditeur de intégrant une pour écrire et corriger"
             },
             {
               "titre": "GitHub Copilot",
               "lien": "github.com/features/copilot",
-              "description": "Assistant de programmation qui complète le dans l'éditeur"
+              "note": "Assistant de programmation qui complète le dans l'éditeur"
             },
             {
               "titre": "Lovable",
               "lien": "lovable.dev",
-              "description": "Générer une application web complète à partir d'une description"
+              "note": "Générer une application web complète à partir d'une description"
             },
             {
               "titre": "Replit",
               "lien": "replit.com",
-              "description": "Coder, exécuter et héberger des projets directement dans le navigateur"
+              "note": "Coder, exécuter et héberger des projets directement dans le navigateur"
             },
             {
               "titre": "v0",
               "lien": "v0.app",
-              "description": "Générer des interfaces web et composants React par description"
+              "note": "Générer des interfaces web et composants React par description"
             },
             {
               "titre": "Windsurf",
               "lien": "devin.ai",
-              "description": "Environnement de développement assisté par, devenu Devin"
+              "note": "Environnement de développement assisté par, devenu Devin"
             },
             {
               "titre": "Bolt",
               "lien": "bolt.new",
-              "description": "Créer et déployer une application web depuis une simple consigne"
+              "note": "Créer et déployer une application web depuis une simple consigne"
             }
           ]
         },
@@ -1184,22 +1184,22 @@
             {
               "titre": "Hugging Face",
               "lien": "huggingface.co",
-              "description": "De modèles, jeux de données et démonstrations"
+              "note": "De modèles, jeux de données et démonstrations"
             },
             {
               "titre": "OpenRouter",
               "lien": "openrouter.ai",
-              "description": "Accéder à de nombreux modèles par une interface unique"
+              "note": "Accéder à de nombreux modèles par une interface unique"
             },
             {
               "titre": "Ollama",
               "lien": "ollama.com",
-              "description": "Faire tourner des modèles de langage en local sur son ordinateur"
+              "note": "Faire tourner des modèles de langage en local sur son ordinateur"
             },
             {
               "titre": "Poe",
               "lien": "poe.com",
-              "description": "Discuter avec plusieurs chatbots depuis une seule application"
+              "note": "Discuter avec plusieurs chatbots depuis une seule application"
             }
           ]
         },
@@ -1210,27 +1210,27 @@
             {
               "titre": "Midjourney",
               "lien": "www.midjourney.com",
-              "description": "Générer des artistiques à partir de descriptions texte"
+              "note": "Générer des artistiques à partir de descriptions texte"
             },
             {
               "titre": "Ideogram",
               "lien": "ideogram.ai",
-              "description": "Créer des avec texte lisible, affiches et logos"
+              "note": "Créer des avec texte lisible, affiches et logos"
             },
             {
               "titre": "Adobe Firefly",
               "lien": "firefly.adobe.com",
-              "description": "Générer et retoucher des avec l'IA d'Adobe"
+              "note": "Générer et retoucher des avec l'IA d'Adobe"
             },
             {
               "titre": "Freepik AI",
               "lien": "www.freepik.com/ai",
-              "description": "Générer et visuels, avec bibliothèque de ressources graphiques"
+              "note": "Générer et visuels, avec bibliothèque de ressources graphiques"
             },
             {
               "titre": "Leonardo AI",
               "lien": "leonardo.ai",
-              "description": "Générer des, personnages et éléments pour jeux"
+              "note": "Générer des, personnages et éléments pour jeux"
             }
           ]
         },
@@ -1241,17 +1241,17 @@
             {
               "titre": "Google Flow",
               "lien": "labs.google/flow/about",
-              "description": "Créer des par avec l'outil de Google Labs"
+              "note": "Créer des par avec l'outil de Google Labs"
             },
             {
               "titre": "Kling AI",
               "lien": "kling.ai",
-              "description": "Générer des courtes à partir de texte ou d'images"
+              "note": "Générer des courtes à partir de texte ou d'images"
             },
             {
               "titre": "Runway",
               "lien": "runway.com",
-              "description": "Monter et générer des avec des outils avancés"
+              "note": "Monter et générer des avec des outils avancés"
             }
           ]
         },
@@ -1262,22 +1262,22 @@
             {
               "titre": "ElevenLabs",
               "lien": "elevenlabs.io",
-              "description": "Synthétiser des voix réalistes et doubler des vidéos en plusieurs langues"
+              "note": "Synthétiser des voix réalistes et doubler des vidéos en plusieurs langues"
             },
             {
               "titre": "Suno",
               "lien": "suno.com",
-              "description": "Composer chansons et musiques complètes à partir d'une description"
+              "note": "Composer chansons et musiques complètes à partir d'une description"
             },
             {
               "titre": "Descript",
               "lien": "www.descript.com",
-              "description": "Monter et vidéo en éditant simplement la transcription"
+              "note": "Monter et vidéo en éditant simplement la transcription"
             },
             {
               "titre": "Udio",
               "lien": "www.udio.com",
-              "description": "Générer des morceaux musicaux par, avec voix et arrangements"
+              "note": "Générer des morceaux musicaux par, avec voix et arrangements"
             }
           ]
         },
@@ -1288,17 +1288,17 @@
             {
               "titre": "DeepL",
               "lien": "www.deepl.com/fr",
-              "description": "Traduire textes et documents avec une qualité réputée supérieure"
+              "note": "Traduire textes et documents avec une qualité réputée supérieure"
             },
             {
               "titre": "Gamma",
               "lien": "www.gamma.app",
-              "description": "Créer présentations et documents à partir d'un simple plan"
+              "note": "Créer présentations et documents à partir d'un simple plan"
             },
             {
               "titre": "Zapier",
               "lien": "zapier.com",
-              "description": "Automatiser des tâches en reliant entre elles différentes applications"
+              "note": "Automatiser des tâches en reliant entre elles différentes applications"
             }
           ]
         }
@@ -1315,32 +1315,32 @@
             {
               "titre": "Service-Public.fr",
               "lien": "www.service-public.fr",
-              "description": "Portail officiel des administratives et des droits des particuliers"
+              "note": "Portail officiel des administratives et des droits des particuliers"
             },
             {
               "titre": "Aides factures urgence",
               "lien": "www.service-public.fr/particuliers/vosdroits/F38589",
-              "description": "Fiche officielle sur les aides pour payer factures eau, énergie et téléphone"
+              "note": "Fiche officielle sur les aides pour payer factures eau, énergie et téléphone"
             },
             {
               "titre": "FranceConnect",
               "lien": "www.franceconnect.gouv.fr",
-              "description": "Se connecter aux services publics avec un seul identifiant"
+              "note": "Se connecter aux services publics avec un seul identifiant"
             },
             {
               "titre": "Impots.gouv.fr",
               "lien": "www.impots.gouv.fr",
-              "description": "Déclarer ses revenus, payer ses impôts et suivre son dossier fiscal"
+              "note": "Déclarer ses revenus, payer ses impôts et suivre son dossier fiscal"
             },
             {
               "titre": "Ameli",
               "lien": "www.ameli.fr",
-              "description": "Compte Assurance maladie: remboursements, attestations et santé"
+              "note": "Compte Assurance maladie: remboursements, attestations et santé"
             },
             {
               "titre": "ANTS",
               "lien": "ants.gouv.fr",
-              "description": "En ligne pour permis, carte grise et titres d'identité"
+              "note": "En ligne pour permis, carte grise et titres d'identité"
             }
           ]
         },
@@ -1351,22 +1351,22 @@
             {
               "titre": "Mes droits sociaux",
               "lien": "www.mesdroitssociaux.gouv.fr",
-              "description": "Simuler et connaître les sociales auxquelles on a droit"
+              "note": "Simuler et connaître les sociales auxquelles on a droit"
             },
             {
               "titre": "Mes Aides",
               "lien": "www.mes-aides.gouv.fr",
-              "description": "Estimer en quelques minutes les sociales mobilisables"
+              "note": "Estimer en quelques minutes les sociales mobilisables"
             },
             {
               "titre": "FSL Savoie – CAF",
               "lien": "www.caf.fr/allocataires/caf-de-la-savoie/offre-de-service/logement/le-fonds-de-solidarite-logement",
-              "description": "Fonds de solidarité logement de Savoie: pour loyer et énergie"
+              "note": "Fonds de solidarité logement de Savoie: pour loyer et énergie"
             },
             {
               "titre": "Complémentaire santé solidaire",
               "lien": "www.service-public.fr/particuliers/vosdroits/F10027",
-              "description": "Fiche officielle sur l'aide au paiement d'une complémentaire santé"
+              "note": "Fiche officielle sur l'aide au paiement d'une complémentaire santé"
             }
           ]
         }
@@ -1383,32 +1383,32 @@
             {
               "titre": "JeVeuxAider – Savoie",
               "lien": "www.jeveuxaider.gouv.fr/departements/savoie",
-              "description": "Missions bénévoles disponibles dans le département de la Savoie"
+              "note": "Missions bénévoles disponibles dans le département de la Savoie"
             },
             {
               "titre": "France Bénévolat",
               "lien": "www.francebenevolat.org",
-              "description": "Mettre en relation bénévoles et associations qui recrutent"
+              "note": "Mettre en relation bénévoles et associations qui recrutent"
             },
             {
               "titre": "France Bénévolat Savoie",
               "lien": "www.jeveuxaider.gouv.fr/organisations/12979-france-benevolat-savoie",
-              "description": "Antenne savoyarde de France: missions et accompagnement"
+              "note": "Antenne savoyarde de France: missions et accompagnement"
             },
             {
               "titre": "Banque Alimentaire Savoie",
               "lien": "www.jeveuxaider.gouv.fr/organisations/5621-banque-alimentaire-de-savoie",
-              "description": "Devenir bénévole à la Banque alimentaire de Savoie"
+              "note": "Devenir bénévole à la Banque alimentaire de Savoie"
             },
             {
               "titre": "Secours Catholique Savoie",
               "lien": "www.jeveuxaider.gouv.fr/organisations/31343-secours-catholique-delegation-de-savoie",
-              "description": "Missions bénévoles du Secours catholique en Savoie"
+              "note": "Missions bénévoles du Secours catholique en Savoie"
             },
             {
               "titre": "Cultures du Cœur Savoie",
               "lien": "www.jeveuxaider.gouv.fr/organisations/10045-cultures-du-coeur-savoie",
-              "description": "Pour faciliter l'accès à la culture des personnes fragiles"
+              "note": "Pour faciliter l'accès à la culture des personnes fragiles"
             }
           ]
         },
@@ -1419,32 +1419,32 @@
             {
               "titre": "Restos du Cœur",
               "lien": "www.restosducoeur.org",
-              "description": "Présentation des Restos du Cœur, aides et façons d'aider"
+              "note": "Présentation des Restos du Cœur, aides et façons d'aider"
             },
             {
               "titre": "Petits Frères des Pauvres",
               "lien": "www.petitsfreresdespauvres.fr",
-              "description": "Lutter contre l'isolement des personnes âgées, bénévolat et dons"
+              "note": "Lutter contre l'isolement des personnes âgées, bénévolat et dons"
             },
             {
               "titre": "Habitat et Humanisme",
               "lien": "www.habitat-humanisme.org",
-              "description": "Loger et accompagner les personnes en difficulté, bénévolat possible"
+              "note": "Loger et accompagner les personnes en difficulté, bénévolat possible"
             },
             {
               "titre": "SOS Amitié",
               "lien": "www.sos-amitie.com",
-              "description": "Écoute anonyme et gratuite des personnes en détresse, vingt - quatre heures sur vingt - quatre"
+              "note": "Écoute anonyme et gratuite des personnes en détresse, vingt - quatre heures sur vingt - quatre"
             },
             {
               "titre": "Amnesty International",
               "lien": "www.amnesty.fr",
-              "description": "Défendre les droits humains: pétitions, campagnes et actualités"
+              "note": "Défendre les droits humains: pétitions, campagnes et actualités"
             },
             {
               "titre": "LDH",
               "lien": "www.ldh-france.org",
-              "description": "Ligue des droits de l'homme: actions, publications et permanences juridiques"
+              "note": "Ligue des droits de l'homme: actions, publications et permanences juridiques"
             }
           ]
         },
@@ -1455,32 +1455,32 @@
             {
               "titre": "Passerelles et Compétences",
               "lien": "www.passerellesetcompetences.org",
-              "description": "Bénévolat de compétences pour associations, par des professionnels en activité"
+              "note": "Bénévolat de compétences pour associations, par des professionnels en activité"
             },
             {
               "titre": "Pro Bono Lab",
               "lien": "www.jeveuxaider.gouv.fr/organisations/8263-pro-bono-lab-auvergne-rhone-alpes",
-              "description": "Mobiliser les compétences des entreprises au service d'associations"
+              "note": "Mobiliser les compétences des entreprises au service d'associations"
             },
             {
               "titre": "NQT",
               "lien": "www.nqt.fr",
-              "description": "Réseau d'accompagnement des jeunes diplômés issus de quartiers populaires"
+              "note": "Réseau d'accompagnement des jeunes diplômés issus de quartiers populaires"
             },
             {
               "titre": "Les Petits Débrouillards",
               "lien": "www.lespetitsdebrouillards.org",
-              "description": "Éveiller les enfants aux sciences par l'expérimentation et le jeu"
+              "note": "Éveiller les enfants aux sciences par l'expérimentation et le jeu"
             },
             {
               "titre": "Repair Café",
               "lien": "www.repaircafe.org/fr",
-              "description": "Réparer ses objets avec des bénévoles plutôt que de les jeter"
+              "note": "Réparer ses objets avec des bénévoles plutôt que de les jeter"
             },
             {
               "titre": "Fresque du Climat",
               "lien": "fresqueduclimat.org",
-              "description": "Atelier participatif pour comprendre les mécanismes du changement climatique"
+              "note": "Atelier participatif pour comprendre les mécanismes du changement climatique"
             }
           ]
         },
@@ -1491,32 +1491,32 @@
             {
               "titre": "HelloAsso",
               "lien": "www.helloasso.com",
-              "description": "Collecter des et gérer la vie d'une association gratuitement"
+              "note": "Collecter des et gérer la vie d'une association gratuitement"
             },
             {
               "titre": "Voisins Solidaires",
               "lien": "voisinssolidaires.fr",
-              "description": "Créer des liens d'entraide entre voisins d'un même quartier"
+              "note": "Créer des liens d'entraide entre voisins d'un même quartier"
             },
             {
               "titre": "Framasoft",
               "lien": "framasoft.org/fr",
-              "description": "Outils numériques libres et militants, alternatifs aux grandes plateformes"
+              "note": "Outils numériques libres et militants, alternatifs aux grandes plateformes"
             },
             {
               "titre": "Wikimedia France",
               "lien": "www.wikimedia.fr",
-              "description": "Soutenir Wikipédia et les projets libres de la Wikimedia Foundation"
+              "note": "Soutenir Wikipédia et les projets libres de la Wikimedia Foundation"
             },
             {
               "titre": "Ulule",
               "lien": "fr.ulule.com",
-              "description": "Financer un projet créatif ou associatif par financement participatif"
+              "note": "Financer un projet créatif ou associatif par financement participatif"
             },
             {
               "titre": "Don en Confiance",
               "lien": "www.don-en-confiance.org",
-              "description": "Vérifier qu'une association de respecte une charte de transparence"
+              "note": "Vérifier qu'une association de respecte une charte de transparence"
             }
           ]
         }
@@ -1533,47 +1533,47 @@
             {
               "titre": "Geev – dons locaux",
               "lien": "www.geev.com",
-              "description": "Donner ou récupérer gratuitement objets et nourriture près de chez soi"
+              "note": "Donner ou récupérer gratuitement objets et nourriture près de chez soi"
             },
             {
               "titre": "Longue Vie Aux Objets",
               "lien": "epargnonsnosressources.gouv.fr",
-              "description": "Trouver réparateurs, ressourceries et solutions pour prolonger ses objets"
+              "note": "Trouver réparateurs, ressourceries et solutions pour prolonger ses objets"
             },
             {
               "titre": "QualiRépar",
               "lien": "www.label-qualirepar.fr",
-              "description": "Identifier les réparateurs labellisés et le montant du bonus"
+              "note": "Identifier les réparateurs labellisés et le montant du bonus"
             },
             {
               "titre": "Ecosystem",
               "lien": "www.ecosystem.eco",
-              "description": "Trouver où faire réparer ou recycler appareils et objets du quotidien"
+              "note": "Trouver où faire réparer ou recycler appareils et objets du quotidien"
             },
             {
               "titre": "Bonus réparation",
               "lien": "www.service-public.fr/particuliers/actualites/A16085",
-              "description": "Fiche officielle expliquant le bonus et son fonctionnement"
+              "note": "Fiche officielle expliquant le bonus et son fonctionnement"
             },
             {
               "titre": "Déchèteries fixes – Grand Chambéry",
               "lien": "www.grandchambery.fr/mon-quotidien/dechets/trier-et-jeter-ses-dechets/dechetteries-fixes",
-              "description": "Horaires et adresses des déchèteries fixes de Grand Chambéry"
+              "note": "Horaires et adresses des déchèteries fixes de Grand Chambéry"
             },
             {
               "titre": "Déchèteries mobiles – Grand Chambéry",
               "lien": "www.grandchambery.fr/mon-quotidien/dechets/trier-et-jeter-ses-dechets/dechetteries-mobiles",
-              "description": "Calendrier des déchèteries mobiles passant dans les communes de l'agglomération"
+              "note": "Calendrier des déchèteries mobiles passant dans les communes de l'agglomération"
             },
             {
               "titre": "Zone de réemploi – Bissy",
               "lien": "www.grandchambery.fr/toutes-les-actualites/lancement-et-inauguration-dune-zone-de-reemploi-a-la-dechetterie-de-bissy",
-              "description": "Déposer ou récupérer des objets encore utilisables à la déchèterie"
+              "note": "Déposer ou récupérer des objets encore utilisables à la déchèterie"
             },
             {
               "titre": "Encombrants",
               "lien": "www.service-public.fr/particuliers/vosdroits/F33078",
-              "description": "Comment faire enlever ses encombrants, commune par commune"
+              "note": "Comment faire enlever ses encombrants, commune par commune"
             }
           ]
         },
@@ -1584,12 +1584,12 @@
             {
               "titre": "Temu",
               "lien": "www.temu.com/fr",
-              "description": "Articles très bon marché, livrés depuis l'étranger avec délais variables"
+              "note": "Articles très bon marché, livrés depuis l'étranger avec délais variables"
             },
             {
               "titre": "Idealo",
               "lien": "www.idealo.fr",
-              "description": "Comparer les prix d'un produit avant de l'acheter en ligne"
+              "note": "Comparer les prix d'un produit avant de l'acheter en ligne"
             }
           ]
         },
@@ -1600,12 +1600,12 @@
             {
               "titre": "Dealabs",
               "lien": "www.dealabs.com",
-              "description": "Repérer les bons plans et promotions signalés par la communauté"
+              "note": "Repérer les bons plans et promotions signalés par la communauté"
             },
             {
               "titre": "Le Relais",
               "lien": "www.lerelais.org",
-              "description": "Collecter et recycler les textiles, avec boutiques Ding Fring"
+              "note": "Collecter et recycler les textiles, avec boutiques Ding Fring"
             }
           ]
         },
@@ -1616,17 +1616,17 @@
             {
               "titre": "Banques Alimentaires",
               "lien": "www.banquealimentaire.org",
-              "description": "Dons et bénévolat pour la collecte alimentaire en France"
+              "note": "Dons et bénévolat pour la collecte alimentaire en France"
             },
             {
               "titre": "Open Food Facts",
               "lien": "www.openfoodfacts.org",
-              "description": "Base collaborative sur la composition et la qualité des produits alimentaires"
+              "note": "Base collaborative sur la composition et la qualité des produits alimentaires"
             },
             {
               "titre": "Prixing",
               "lien": "www.prixing.fr",
-              "description": "Scanner et comparer les prix des produits en magasin"
+              "note": "Scanner et comparer les prix des produits en magasin"
             }
           ]
         },
@@ -1637,67 +1637,67 @@
             {
               "titre": "Mes Questions d'Argent",
               "lien": "www.mesquestionsdargent.fr",
-              "description": "Réponses pédagogiques de la de France aux questions d'argent"
+              "note": "Réponses pédagogiques de la de France aux questions d'argent"
             },
             {
               "titre": "Banque de France",
               "lien": "www.banque-france.fr",
-              "description": "Centrale: information, services aux particuliers et actualité"
+              "note": "Centrale: information, services aux particuliers et actualité"
             },
             {
               "titre": "Économie.gouv.fr – particuliers",
               "lien": "www.economie.gouv.fr/particuliers",
-              "description": "Information économique et droits des consommateurs par le ministère"
+              "note": "Information économique et droits des consommateurs par le ministère"
             },
             {
               "titre": "La Finance pour Tous",
               "lien": "www.lafinancepourtous.com",
-              "description": "Site pédagogique pour comprendre, crédit, assurance et épargne"
+              "note": "Site pédagogique pour comprendre, crédit, assurance et épargne"
             },
             {
               "titre": "Signal Conso",
               "lien": "signal.conso.gouv.fr",
-              "description": "Signaler un problème avec un commerçant et suivre le signalement"
+              "note": "Signaler un problème avec un commerçant et suivre le signalement"
             },
             {
               "titre": "Crédit Agricole Savoie",
               "lien": "www.ca-des-savoie.fr",
-              "description": "Site de la régionale: comptes, crédits et agences savoyardes"
+              "note": "Site de la régionale: comptes, crédits et agences savoyardes"
             },
             {
               "titre": "PayPal",
               "lien": "www.paypal.com/fr",
-              "description": "Payer en ligne et envoyer ou recevoir de l'argent"
+              "note": "Payer en ligne et envoyer ou recevoir de l'argent"
             },
             {
               "titre": "Comparateur tarifs bancaires",
               "lien": "www.tarifs-bancaires.gouv.fr",
-              "description": "Comparer officiellement les tarifs des de son département"
+              "note": "Comparer officiellement les tarifs des de son département"
             },
             {
               "titre": "Droit au compte",
               "lien": "www.banque-france.fr/fr/a-votre-service/particuliers/droit-au-compte",
-              "description": "Demander l'ouverture d'un compte bancaire en cas de refus"
+              "note": "Demander l'ouverture d'un compte bancaire en cas de refus"
             },
             {
               "titre": "Banque de France – difficultés financières",
               "lien": "www.banque-france.fr/fr/a-votre-service/particuliers/faire-face-aux-difficultes-financieres",
-              "description": "Solutions et accompagnement en cas de difficultés financières"
+              "note": "Solutions et accompagnement en cas de difficultés financières"
             },
             {
               "titre": "Points Conseil Budget",
               "lien": "www.mesquestionsdargent.fr/points-conseil-budget",
-              "description": "Se faire aider gratuitement pour un en difficulté"
+              "note": "Se faire aider gratuitement pour un en difficulté"
             },
             {
               "titre": "Gérer mon budget et mon épargne",
               "lien": "www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne",
-              "description": "Fiches pratiques pour tenir son et faire fructifier son épargne"
+              "note": "Fiches pratiques pour tenir son et faire fructifier son épargne"
             },
             {
               "titre": "BNP Paribas",
               "lien": "mabanque.bnpparibas",
-              "description": "Consulter ses comptes et virements BNP Paribas en ligne"
+              "note": "Consulter ses comptes et virements BNP Paribas en ligne"
             }
           ]
         },
@@ -1708,37 +1708,37 @@
             {
               "titre": "Energie Info",
               "lien": "www.energie-info.fr",
-              "description": "Service public d'information sur l'énergie, les contrats et les litiges"
+              "note": "Service public d'information sur l'énergie, les contrats et les litiges"
             },
             {
               "titre": "France Rénov'",
               "lien": "www.france-renov.gouv.fr",
-              "description": "Aides et conseils pour rénover son logement et réduire ses factures"
+              "note": "Aides et conseils pour rénover son logement et réduire ses factures"
             },
             {
               "titre": "Chèque Énergie",
               "lien": "www.chequeenergie.gouv.fr",
-              "description": "Vérifier son éligibilité et utiliser son chèque"
+              "note": "Vérifier son éligibilité et utiliser son chèque"
             },
             {
               "titre": "Eau France",
               "lien": "www.eaufrance.fr",
-              "description": "Données publiques sur l'eau, les cours d'eau et leur qualité"
+              "note": "Données publiques sur l'eau, les cours d'eau et leur qualité"
             },
             {
               "titre": "EDF",
               "lien": "www.edf.fr",
-              "description": "Gérer son contrat et son compte EDF, suivre sa consommation"
+              "note": "Gérer son contrat et son compte EDF, suivre sa consommation"
             },
             {
               "titre": "Enedis",
               "lien": "www.enedis.fr",
-              "description": "Gérer le raccordement et signaler une panne d'électricité"
+              "note": "Gérer le raccordement et signaler une panne d'électricité"
             },
             {
               "titre": "Engie",
               "lien": "particuliers.engie.fr",
-              "description": "Souscrire ou gérer un contrat gaz et électricité particulier"
+              "note": "Souscrire ou gérer un contrat gaz et électricité particulier"
             }
           ]
         },
@@ -1749,32 +1749,32 @@
             {
               "titre": "LeLynx",
               "lien": "www.lelynx.fr",
-              "description": "Comparer les et économiser sur ses contrats"
+              "note": "Comparer les et économiser sur ses contrats"
             },
             {
               "titre": "Les Furets",
               "lien": "www.lesfurets.com",
-              "description": "Comparateur d'assurances auto, habitation et santé"
+              "note": "Comparateur d'assurances auto, habitation et santé"
             },
             {
               "titre": "Assurland",
               "lien": "www.assurland.com",
-              "description": "Comparer les offres d'assurance avant de changer de contrat"
+              "note": "Comparer les offres d'assurance avant de changer de contrat"
             },
             {
               "titre": "MeilleurTaux",
               "lien": "www.meilleurtaux.com",
-              "description": "Comparer les crédits immobiliers et simuler sa capacité d'emprunt"
+              "note": "Comparer les crédits immobiliers et simuler sa capacité d'emprunt"
             },
             {
               "titre": "Conseils assurance",
               "lien": "www.economie.gouv.fr/particuliers/assurance",
-              "description": "Fiches officielles sur les et les droits des assurés"
+              "note": "Fiches officielles sur les et les droits des assurés"
             },
             {
               "titre": "ACPR",
               "lien": "www.acpr.banque-france.fr",
-              "description": "Autorité de contrôle des banques et, informations pratiques"
+              "note": "Autorité de contrôle des banques et, informations pratiques"
             }
           ]
         },
@@ -1785,42 +1785,42 @@
             {
               "titre": "Cybermalveillance",
               "lien": "www.cybermalveillance.gouv.fr",
-              "description": "Signaler une cyberattaque et obtenir de l'aide pour s'en protéger"
+              "note": "Signaler une cyberattaque et obtenir de l'aide pour s'en protéger"
             },
             {
               "titre": "Spam 33700",
               "lien": "www.33700.fr",
-              "description": "Signaler un SMS ou un appel indésirable au dispositif 33700"
+              "note": "Signaler un SMS ou un appel indésirable au dispositif 33700"
             },
             {
               "titre": "Bloctel",
               "lien": "www.bloctel.gouv.fr",
-              "description": "S'inscrire gratuitement pour bloquer le démarchage téléphonique"
+              "note": "S'inscrire gratuitement pour bloquer le démarchage téléphonique"
             },
             {
               "titre": "Pharos",
               "lien": "www.internet-signalement.gouv.fr",
-              "description": "Signaler aux autorités un contenu illicite trouvé sur internet"
+              "note": "Signaler aux autorités un contenu illicite trouvé sur internet"
             },
             {
               "titre": "Have I Been Pwned",
               "lien": "haveibeenpwned.com",
-              "description": "Vérifier si une adresse mail a fuité dans une violation"
+              "note": "Vérifier si une adresse mail a fuité dans une violation"
             },
             {
               "titre": "Rappel Conso",
               "lien": "rappel.conso.gouv.fr",
-              "description": "Consulter les rappels de produits dangereux et les procédures"
+              "note": "Consulter les rappels de produits dangereux et les procédures"
             },
             {
               "titre": "Que Choisir",
               "lien": "www.quechoisir.org",
-              "description": "Tests comparatifs et défense des consommateurs"
+              "note": "Tests comparatifs et défense des consommateurs"
             },
             {
               "titre": "CNIL",
               "lien": "www.cnil.fr",
-              "description": "Comprendre ses droits numériques et exercer un recours RGPD"
+              "note": "Comprendre ses droits numériques et exercer un recours RGPD"
             }
           ]
         },
@@ -1831,27 +1831,27 @@
             {
               "titre": "La Poste",
               "lien": "www.laposte.fr",
-              "description": "Suivre un envoi et trouver un bureau de poste"
+              "note": "Suivre un envoi et trouver un bureau de poste"
             },
             {
               "titre": "Colissimo",
               "lien": "www.colissimo.fr",
-              "description": "Suivre un et préparer une expédition en France"
+              "note": "Suivre un et préparer une expédition en France"
             },
             {
               "titre": "Mondial Relay",
               "lien": "www.mondialrelay.fr",
-              "description": "Trouver un point relais et suivre ses"
+              "note": "Trouver un point relais et suivre ses"
             },
             {
               "titre": "Chronopost",
               "lien": "www.chronopost.fr",
-              "description": "Expédier un express et suivre sa livraison"
+              "note": "Expédier un express et suivre sa livraison"
             },
             {
               "titre": "17TRACK",
               "lien": "www.17track.net/fr",
-              "description": "Suivre en un seul endroit des de tous transporteurs"
+              "note": "Suivre en un seul endroit des de tous transporteurs"
             }
           ]
         },
@@ -1862,37 +1862,37 @@
             {
               "titre": "Orange",
               "lien": "www.orange.fr",
-              "description": "Gérer ses abonnements mobile, fibre et son espace client"
+              "note": "Gérer ses abonnements mobile, fibre et son espace client"
             },
             {
               "titre": "Free",
               "lien": "www.free.fr",
-              "description": "Offres mobile et fibre, suivi de consommation et espace abonné"
+              "note": "Offres mobile et fibre, suivi de consommation et espace abonné"
             },
             {
               "titre": "SFR",
               "lien": "www.sfr.fr",
-              "description": "Contrats mobile, fibre et espace client SFR"
+              "note": "Contrats mobile, fibre et espace client SFR"
             },
             {
               "titre": "Bouygues Telecom",
               "lien": "www.bouyguestelecom.fr",
-              "description": "Offres et espace client mobile, fibre et box Bouygues"
+              "note": "Offres et espace client mobile, fibre et box Bouygues"
             },
             {
               "titre": "Downdetector",
               "lien": "downdetector.fr",
-              "description": "Vérifier si une panne internet touche actuellement d'autres utilisateurs"
+              "note": "Vérifier si une panne internet touche actuellement d'autres utilisateurs"
             },
             {
               "titre": "Sosh",
               "lien": "www.sosh.fr",
-              "description": "Offres et gestion de ligne mobile et fibre chez Sosh"
+              "note": "Offres et gestion de ligne mobile et fibre chez Sosh"
             },
             {
               "titre": "NRJ Mobile – espace client",
               "lien": "espace-client.nrjmobile.fr",
-              "description": "Suivre sa consommation et gérer sa ligne mobile NRJ Mobile"
+              "note": "Suivre sa consommation et gérer sa ligne mobile NRJ Mobile"
             }
           ]
         },
@@ -1903,17 +1903,17 @@
             {
               "titre": "Marmiton",
               "lien": "www.marmiton.org",
-              "description": "Recettes de testées, par ingrédient ou par envie"
+              "note": "Recettes de testées, par ingrédient ou par envie"
             },
             {
               "titre": "750g",
               "lien": "www.750g.com",
-              "description": "Recettes de, menus et idées repas pour tous les jours"
+              "note": "Recettes de, menus et idées repas pour tous les jours"
             },
             {
               "titre": "Cuisine AZ",
               "lien": "www.cuisineaz.com",
-              "description": "Recettes de illustrées, par ingrédient ou par thème"
+              "note": "Recettes de illustrées, par ingrédient ou par thème"
             }
           ]
         },
@@ -1924,27 +1924,27 @@
             {
               "titre": "Boursorama",
               "lien": "www.boursorama.com",
-              "description": "Suivre la Bourse et gérer ses comptes bancaires en ligne"
+              "note": "Suivre la Bourse et gérer ses comptes bancaires en ligne"
             },
             {
               "titre": "Finary",
               "lien": "finary.com/fr",
-              "description": "Suivre et analyser l'ensemble de son et de ses placements"
+              "note": "Suivre et analyser l'ensemble de son et de ses placements"
             },
             {
               "titre": "Investir – Les Échos",
               "lien": "investir.lesechos.fr",
-              "description": "Conseils et actualité boursière pour les investisseurs particuliers"
+              "note": "Conseils et actualité boursière pour les investisseurs particuliers"
             },
             {
               "titre": "Valeurs foncières",
               "lien": "app.dvf.etalab.gouv.fr",
-              "description": "Consulter les prix réels des transactions immobilières d'une commune"
+              "note": "Consulter les prix réels des transactions immobilières d'une commune"
             },
             {
               "titre": "Meilleurs Agents",
               "lien": "www.meilleursagents.com",
-              "description": "Estimer un bien immobilier et suivre les prix du marché"
+              "note": "Estimer un bien immobilier et suivre les prix du marché"
             }
           ]
         }
@@ -1961,42 +1961,42 @@
             {
               "titre": "4. Aides et budget",
               "lien": "www.caf.fr",
-              "description": "Gérer ses prestations familiales et, suivre ses paiements"
+              "note": "Gérer ses prestations familiales et, suivre ses paiements"
             },
             {
               "titre": "2. Dossier locataire prêt",
               "lien": "www.dossierfacile.logement.gouv.fr",
-              "description": "Constituer et sécuriser en ligne son dossier de location"
+              "note": "Constituer et sécuriser en ligne son dossier de location"
             },
             {
               "titre": "3. Garanties",
               "lien": "www.visale.fr",
-              "description": "Obtenir gratuitement une caution pour louer un"
+              "note": "Obtenir gratuitement une caution pour louer un"
             },
             {
               "titre": "8. Dépôt de garantie",
               "lien": "www.service-public.fr/particuliers/vosdroits/F1802",
-              "description": "Règles sur le dépôt de garantie et sa restitution au locataire"
+              "note": "Règles sur le dépôt de garantie et sa restitution au locataire"
             },
             {
               "titre": "1. Préavis et congé",
               "lien": "www.service-public.fr/particuliers/vosdroits/F1168",
-              "description": "Règles de préavis et de congé pour quitter un loué"
+              "note": "Règles de préavis et de congé pour quitter un loué"
             },
             {
               "titre": "7. Sortie du logement",
               "lien": "www.service-public.fr/particuliers/vosdroits/F31269",
-              "description": "Démarches et état des lieux lors de la sortie d'un"
+              "note": "Démarches et état des lieux lors de la sortie d'un"
             },
             {
               "titre": "5. Changement d'adresse",
               "lien": "www.service-public.fr/particuliers/vosdroits/F33997",
-              "description": "Déclarer son changement d'adresse auprès des principaux organismes"
+              "note": "Déclarer son changement d'adresse auprès des principaux organismes"
             },
             {
               "titre": "6. Chat",
               "lien": "www.i-cad.fr",
-              "description": "Déclarer, identifier et signaler la perte d'un chat"
+              "note": "Déclarer, identifier et signaler la perte d'un chat"
             }
           ]
         },
@@ -2007,27 +2007,27 @@
             {
               "titre": "Action Logement",
               "lien": "www.actionlogement.fr",
-              "description": "Au des salariés: garantie, avance et mobilité"
+              "note": "Au des salariés: garantie, avance et mobilité"
             },
             {
               "titre": "FSL – Département de la Savoie",
               "lien": "www.savoie.fr/web/sw_64980/le-fonds-de-solidarite-pour-le-logement-fsl",
-              "description": "Du département pour payer loyer, charges et dépôt de garantie"
+              "note": "Du département pour payer loyer, charges et dépôt de garantie"
             },
             {
               "titre": "Avance LOCA-PASS",
               "lien": "www.actionlogement.fr/l-avance-loca-pass",
-              "description": "Obtenir une avance pour financer son dépôt de garantie"
+              "note": "Obtenir une avance pour financer son dépôt de garantie"
             },
             {
               "titre": "ADIL 73",
               "lien": "www.anil.org/adil-73",
-              "description": "Conseil gratuit et neutre sur le en Savoie"
+              "note": "Conseil gratuit et neutre sur le en Savoie"
             },
             {
               "titre": "ANIL",
               "lien": "www.anil.org",
-              "description": "Information juridique nationale sur la location et l'accession"
+              "note": "Information juridique nationale sur la location et l'accession"
             }
           ]
         },
@@ -2038,37 +2038,37 @@
             {
               "titre": "Bienveo",
               "lien": "www.bienveo.fr",
-              "description": "Trouver un social disponible dans les organismes HLM"
+              "note": "Trouver un social disponible dans les organismes HLM"
             },
             {
               "titre": "AL'in – Action Logement",
               "lien": "www.al-in.fr",
-              "description": "Intermédiaire d'Action, entre social et privé"
+              "note": "Intermédiaire d'Action, entre social et privé"
             },
             {
               "titre": "PAP",
               "lien": "www.pap.fr",
-              "description": "Annonces immobilières de particuliers à particuliers"
+              "note": "Annonces immobilières de particuliers à particuliers"
             },
             {
               "titre": "Jinka",
               "lien": "www.jinka.fr",
-              "description": "Agrégateur d'annonces immobilières avec alertes personnalisées"
+              "note": "Agrégateur d'annonces immobilières avec alertes personnalisées"
             },
             {
               "titre": "LocService",
               "lien": "www.locservice.fr",
-              "description": "Mettre en relation locataires et bailleurs, avec dossier vérifié"
+              "note": "Mettre en relation locataires et bailleurs, avec dossier vérifié"
             },
             {
               "titre": "Lokaviz",
               "lien": "www.lokaviz.fr",
-              "description": "Étudiants recensés par les Crous"
+              "note": "Étudiants recensés par les Crous"
             },
             {
               "titre": "Aides au logement – CAF",
               "lien": "www.service-public.fr/particuliers/vosdroits/F33453",
-              "description": "Calcul et conditions des aides personnelles au"
+              "note": "Calcul et conditions des aides personnelles au"
             }
           ]
         },
@@ -2079,27 +2079,27 @@
             {
               "titre": "Savoie – problèmes de logement",
               "lien": "www.savoie.fr/web/sw_109920/des-problemes-de-logement-en-savoie-des-solutions-s-offrent-a-vous",
-              "description": "Solutions proposées par le Département en cas de difficulté de"
+              "note": "Solutions proposées par le Département en cas de difficulté de"
             },
             {
               "titre": "115 – hébergement d'urgence",
               "lien": "www.service-public.fr/particuliers/vosdroits/F17317",
-              "description": "Numéro d'urgence pour demander un hébergement d'urgence"
+              "note": "Numéro d'urgence pour demander un hébergement d'urgence"
             },
             {
               "titre": "Demande de logement social",
               "lien": "www.demande-logement-social.gouv.fr",
-              "description": "Déposer et suivre une demande de social en ligne"
+              "note": "Déposer et suivre une demande de social en ligne"
             },
             {
               "titre": "DALO",
               "lien": "www.service-public.fr/particuliers/vosdroits/F18005",
-              "description": "Recours pour faire valoir son droit au opposable"
+              "note": "Recours pour faire valoir son droit au opposable"
             },
             {
               "titre": "Ville de Chambéry",
               "lien": "www.chambery.fr",
-              "description": "Services, démarches et actualités de la ville de Chambéry"
+              "note": "Services, démarches et actualités de la ville de Chambéry"
             }
           ]
         },
@@ -2110,17 +2110,17 @@
             {
               "titre": "Logement – La Motte-Servolex",
               "lien": "www.mairie-lamotteservolex.fr/vos-demarches/logement-la-motte-servolex",
-              "description": "Informations municipales sur le à La Motte - Servolex"
+              "note": "Informations municipales sur le à La Motte - Servolex"
             },
             {
               "titre": "Grand Chambéry – demande de logement social",
               "lien": "www.grandchambery.fr/mes-demarches/habitat-et-logement/je-cherche-un-logement-social",
-              "description": "Démarches pour demander un social dans l'agglomération"
+              "note": "Démarches pour demander un social dans l'agglomération"
             },
             {
               "titre": "Ville de Chambéry – logement social",
               "lien": "www.chambery.fr/462-logement-social.htm",
-              "description": "Présentation de l'offre de social de la ville"
+              "note": "Présentation de l'offre de social de la ville"
             }
           ]
         },
@@ -2131,32 +2131,32 @@
             {
               "titre": "HOMEBOX – réseau régional",
               "lien": "www.homebox.fr",
-              "description": "Réserver un box de stockage, avec agences régionales"
+              "note": "Réserver un box de stockage, avec agences régionales"
             },
             {
               "titre": "Shurgard – self-stockage",
               "lien": "www.shurgard.com/fr-fr",
-              "description": "Louer un box de self - stockage, avec accès sécurisé"
+              "note": "Louer un box de self - stockage, avec accès sécurisé"
             },
             {
               "titre": "Annexx – garde-meubles",
               "lien": "www.annexx.com",
-              "description": "Garde - meubles et stockage pour particuliers et entreprises"
+              "note": "Garde - meubles et stockage pour particuliers et entreprises"
             },
             {
               "titre": "HOMEBOX Chambéry – box",
               "lien": "www.homebox.fr/liste-des-gardes-meubles/garde-meuble-chambery.html",
-              "description": "Box de stockage disponibles à Chambéry, tailles et tarifs"
+              "note": "Box de stockage disponibles à Chambéry, tailles et tarifs"
             },
             {
               "titre": "VHDS – déménageur Chambéry",
               "lien": "www.vhds.fr/demenageur-chambery",
-              "description": "Entreprise de implantée à Chambéry"
+              "note": "Entreprise de implantée à Chambéry"
             },
             {
               "titre": "DEMETRANS – transport/déménagement",
               "lien": "demetrans.com",
-              "description": "Et transport, entreprise locale dont le site est en panne"
+              "note": "Et transport, entreprise locale dont le site est en panne"
             }
           ]
         }
@@ -2173,32 +2173,32 @@
             {
               "titre": "Synchro – bus et horaires",
               "lien": "synchro.grandchambery.fr/bus/horaires-bus",
-              "description": "Horaires et plans des lignes de bus de Grand Chambéry"
+              "note": "Horaires et plans des lignes de bus de Grand Chambéry"
             },
             {
               "titre": "Cars Région",
               "lien": "synchro.grandchambery.fr/cars-region",
-              "description": "Horaires des cars régionaux desservant la Savoie"
+              "note": "Horaires des cars régionaux desservant la Savoie"
             },
             {
               "titre": "TCL Lyon",
               "lien": "www.tcl.fr",
-              "description": "Réseau de en commun de Lyon et sa métropole"
+              "note": "Réseau de en commun de Lyon et sa métropole"
             },
             {
               "titre": "M réso Grenoble",
               "lien": "www.mobilites-m.fr",
-              "description": "Tramway, bus et vélos du réseau grenoblois M réso"
+              "note": "Tramway, bus et vélos du réseau grenoblois M réso"
             },
             {
               "titre": "Sibra Annecy",
               "lien": "www.sibra.fr",
-              "description": "Bus du réseau annécien: lignes, horaires et titres"
+              "note": "Bus du réseau annécien: lignes, horaires et titres"
             },
             {
               "titre": "Synchro Grand Chambéry",
               "lien": "synchro.grandchambery.fr",
-              "description": "Consulter horaires et itinéraires des bus du réseau Grand Chambéry"
+              "note": "Consulter horaires et itinéraires des bus du réseau Grand Chambéry"
             }
           ]
         },
@@ -2214,32 +2214,32 @@
             {
               "titre": "Waze",
               "lien": "www.waze.com/fr/live-map",
-              "description": "Itinéraires en temps réel avec trafic et signalements d'usagers"
+              "note": "Itinéraires en temps réel avec trafic et signalements d'usagers"
             },
             {
               "titre": "Mappy",
               "lien": "fr.mappy.com",
-              "description": "Calculer itinéraires et trouver adresses, avec cartes et plans"
+              "note": "Calculer itinéraires et trouver adresses, avec cartes et plans"
             },
             {
               "titre": "Prix Carburants",
               "lien": "www.prix-carburants.gouv.fr",
-              "description": "Comparer les prix des carburants dans les stations proches"
+              "note": "Comparer les prix des carburants dans les stations proches"
             },
             {
               "titre": "ViaMichelin",
               "lien": "www.viamichelin.fr",
-              "description": "Calculer un itinéraire avec temps, péages et coût carburant"
+              "note": "Calculer un itinéraire avec temps, péages et coût carburant"
             },
             {
               "titre": "Bison Futé",
               "lien": "www.bison-fute.gouv.fr",
-              "description": "Prévisions de trafic et conseils pour éviter les bouchons"
+              "note": "Prévisions de trafic et conseils pour éviter les bouchons"
             },
             {
               "titre": "Google Maps",
               "lien": "www.google.com/maps",
-              "description": "Cartes, itinéraires et trafic en temps réel"
+              "note": "Cartes, itinéraires et trafic en temps réel"
             }
           ]
         },
@@ -2261,87 +2261,87 @@
             {
               "titre": "Remboursement lunettes",
               "lien": "www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/lunettes-lentilles",
-              "description": "Règles de remboursement des lunettes et lentilles par l'Assurance maladie"
+              "note": "Règles de remboursement des lunettes et lentilles par l'Assurance maladie"
             },
             {
               "titre": "Remboursement audition",
               "lien": "www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/protheses-auditives",
-              "description": "Prise en charge des prothèses auditives et démarches associées"
+              "note": "Prise en charge des prothèses auditives et démarches associées"
             },
             {
               "titre": "100 % Santé",
               "lien": "sante.gouv.fr/systeme-de-sante/100pourcent-sante",
-              "description": "Dispositifs optique, dentaire et auditif remboursés intégralement"
+              "note": "Dispositifs optique, dentaire et auditif remboursés intégralement"
             },
             {
               "titre": "Aides financières Ameli",
               "lien": "www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins/aides-financieres-individuelles",
-              "description": "Aides de l'Assurance maladie en cas de difficultés à payer les"
+              "note": "Aides de l'Assurance maladie en cas de difficultés à payer les"
             },
             {
               "titre": "Devis audioprothèse",
               "lien": "www.economie.gouv.fr/dgccrf/les-fiches-pratiques/aides-auditives-audioprotheses-informations-claires-et-devis-doivent-vous-etre-fournis",
-              "description": "Obligations d'information et de devis chez l'audioprothésiste"
+              "note": "Obligations d'information et de devis chez l'audioprothésiste"
             },
             {
               "titre": "Santé.fr",
               "lien": "www.sante.fr",
-              "description": "Trouver un professionnel de et des informations officielles"
+              "note": "Trouver un professionnel de et des informations officielles"
             },
             {
               "titre": "Doctolib",
               "lien": "www.doctolib.fr",
-              "description": "Prendre rendez - vous chez un médecin ou un spécialiste près de chez soi"
+              "note": "Prendre rendez - vous chez un médecin ou un spécialiste près de chez soi"
             },
             {
               "titre": "Mon Espace Santé",
               "lien": "www.monespacesante.fr",
-              "description": "Consulter son dossier médical partagé et ses documents de"
+              "note": "Consulter son dossier médical partagé et ses documents de"
             },
             {
               "titre": "Annuaire Santé",
               "lien": "annuairesante.ameli.fr",
-              "description": "Annuaire officiel des professionnels et établissements de"
+              "note": "Annuaire officiel des professionnels et établissements de"
             },
             {
               "titre": "Pharmacie de garde",
               "lien": "www.3237.fr",
-              "description": "Trouver la pharmacie de garde la plus proche, jour et nuit"
+              "note": "Trouver la pharmacie de garde la plus proche, jour et nuit"
             },
             {
               "titre": "Base des médicaments",
               "lien": "base-donnees-publique.medicaments.gouv.fr",
-              "description": "Consulter notices, compositions et remboursements des médicaments"
+              "note": "Consulter notices, compositions et remboursements des médicaments"
             },
             {
               "titre": "Vaccination Info Service",
               "lien": "vaccination-info-service.fr",
-              "description": "Informations officielles sur les vaccins et le calendrier vaccinal"
+              "note": "Informations officielles sur les vaccins et le calendrier vaccinal"
             },
             {
               "titre": "Qualiscope",
               "lien": "www.has-sante.fr/jcms/c_1725555/fr/qualiscope",
-              "description": "Consulter les résultats de certification des établissements de"
+              "note": "Consulter les résultats de certification des établissements de"
             },
             {
               "titre": "Ordre des pharmaciens",
               "lien": "www.ordre.pharmacien.fr",
-              "description": "Annuaire et informations de l'Ordre national des pharmaciens"
+              "note": "Annuaire et informations de l'Ordre national des pharmaciens"
             },
             {
               "titre": "Urgences santé",
               "lien": "www.service-public.fr/particuliers/vosdroits/F33954",
-              "description": "Quels numéros appeler selon l'urgence médicale rencontrée"
+              "note": "Quels numéros appeler selon l'urgence médicale rencontrée"
             },
             {
               "titre": "CHMS – urgences Chambéry et Aix",
               "lien": "www.ch-metropole-savoie.fr/9373-adresses-d-urgence.htm",
-              "description": "Adresses et accès des urgences de Chambéry et Aix - les - Bains"
+              "note": "Adresses et accès des urgences de Chambéry et Aix - les - Bains"
             },
             {
               "titre": "Urgences – contacts détaillés",
               "lien": "www.ch-metropole-savoie.fr/10465-urgences.htm",
-              "description": "Contacts détaillés des services d'urgence du centre hospitalier"
+              "note": "Contacts détaillés des services d'urgence du centre hospitalier"
             }
           ]
         },
@@ -2352,47 +2352,47 @@
             {
               "titre": "Animaux en location",
               "lien": "www.service-public.fr/particuliers/vosdroits/F2693",
-              "description": "Règles sur les autorisés dans un logement loué"
+              "note": "Règles sur les autorisés dans un logement loué"
             },
             {
               "titre": "Fondation 30 Millions d'Amis",
               "lien": "www.30millionsdamis.fr",
-              "description": "Protection animale: sauvetages, conseils et pétitions"
+              "note": "Protection animale: sauvetages, conseils et pétitions"
             },
             {
               "titre": "SPA",
               "lien": "www.la-spa.fr",
-              "description": "Adopter un animal et soutenir la Société protectrice des"
+              "note": "Adopter un animal et soutenir la Société protectrice des"
             },
             {
               "titre": "Animal Sitting",
               "lien": "www.animal-sitting.fr",
-              "description": "Trouver une personne pour garder ses à domicile"
+              "note": "Trouver une personne pour garder ses à domicile"
             },
             {
               "titre": "Rover",
               "lien": "www.rover.com/fr",
-              "description": "Réserver un pet - sitter ou une pension près de chez soi"
+              "note": "Réserver un pet - sitter ou une pension près de chez soi"
             },
             {
               "titre": "Maxi Zoo",
               "lien": "www.maxizoo.fr",
-              "description": "Animalerie: nourriture, accessoires et conseils pour ses"
+              "note": "Animalerie: nourriture, accessoires et conseils pour ses"
             },
             {
               "titre": "SantéVet",
               "lien": "www.santevet.com",
-              "description": "Assurance pour chiens et chats, avec devis en ligne"
+              "note": "Assurance pour chiens et chats, avec devis en ligne"
             },
             {
               "titre": "Agria Assurance",
               "lien": "www.agria.fr",
-              "description": "Assurance spécialisée dans les races et les élevages"
+              "note": "Assurance spécialisée dans les races et les élevages"
             },
             {
               "titre": "LOOF",
               "lien": "www.loof.asso.fr",
-              "description": "Livre officiel des origines félines: races et éleveurs de chats"
+              "note": "Livre officiel des origines félines: races et éleveurs de chats"
             }
           ]
         },
@@ -2403,12 +2403,12 @@
             {
               "titre": "Ubiclic – cabinet local",
               "lien": "www.ubiclic.com/autre/la-motte-servolex/baillet-geoffroy-stephanie",
-              "description": "Prendre - avec un professionnel local de La Motte - Servolex"
+              "note": "Prendre - avec un professionnel local de La Motte - Servolex"
             },
             {
               "titre": "Biogroup – prise de rendez-vous",
               "lien": "monespace.biogroup.fr/rdv",
-              "description": "Prendre - en ligne pour analyses et examens Biogroup"
+              "note": "Prendre - en ligne pour analyses et examens Biogroup"
             }
           ]
         }
@@ -2425,22 +2425,22 @@
             {
               "titre": "Fragrantica",
               "lien": "www.fragrantica.fr",
-              "description": "Encyclopédie des: notes, familles et avis"
+              "note": "Encyclopédie des: notes, familles et avis"
             },
             {
               "titre": "Parfumo",
               "lien": "www.parfumo.com",
-              "description": "Base communautaire, avec critiques et comparatifs"
+              "note": "Base communautaire, avec critiques et comparatifs"
             },
             {
               "titre": "Nose",
               "lien": "www.nose.fr",
-              "description": "Parfumerie indépendante parisienne, avec diagnostic olfactif"
+              "note": "Parfumerie indépendante parisienne, avec diagnostic olfactif"
             },
             {
               "titre": "Jovoy",
               "lien": "www.jovoyparis.com",
-              "description": "Parfumerie niche à Paris et en ligne"
+              "note": "Parfumerie niche à Paris et en ligne"
             }
           ]
         },
@@ -2451,7 +2451,7 @@
             {
               "titre": "Mr Porter",
               "lien": "www.mrporter.com/fr-fr",
-              "description": "Mode masculine, sélections et conseils style"
+              "note": "Mode masculine, sélections et conseils style"
             }
           ]
         },
@@ -2462,37 +2462,37 @@
             {
               "titre": "Guide Michelin",
               "lien": "guide.michelin.com/fr/fr",
-              "description": "Restaurants étoilés et bonnes adresses sélectionnées par Michelin"
+              "note": "Restaurants étoilés et bonnes adresses sélectionnées par Michelin"
             },
             {
               "titre": "Gault et Millau",
               "lien": "fr.gaultmillau.com",
-              "description": "Guide gastronomique indépendant, critiques et sélections restaurants"
+              "note": "Guide gastronomique indépendant, critiques et sélections restaurants"
             },
             {
               "titre": "Le Fooding",
               "lien": "lefooding.com",
-              "description": "Guide décalé des restaurants et la cuisine contemporaine"
+              "note": "Guide décalé des restaurants et la cuisine contemporaine"
             },
             {
               "titre": "La Liste",
               "lien": "www.laliste.com",
-              "description": "Classement mondial restaurants établi à partir nombreux guides"
+              "note": "Classement mondial restaurants établi à partir nombreux guides"
             },
             {
               "titre": "TheFork",
               "lien": "www.thefork.fr",
-              "description": "Réserver une table dans un restaurant, avec avis et promotions"
+              "note": "Réserver une table dans un restaurant, avec avis et promotions"
             },
             {
               "titre": "Vinatis",
               "lien": "www.vinatis.com",
-              "description": "Caviste en ligne: vins, spiritueux et conseils dégustation"
+              "note": "Caviste en ligne: vins, spiritueux et conseils dégustation"
             },
             {
               "titre": "Nicolas",
               "lien": "www.nicolas.com",
-              "description": "Caviste proximité: vins, champagnes et conseils"
+              "note": "Caviste proximité: vins, champagnes et conseils"
             }
           ]
         }
@@ -2509,47 +2509,47 @@
             {
               "titre": "Skyscanner",
               "lien": "www.skyscanner.fr",
-              "description": "Comparer les vols et trouver les dates les moins chères"
+              "note": "Comparer les vols et trouver les dates les moins chères"
             },
             {
               "titre": "Airbnb",
               "lien": "www.airbnb.fr",
-              "description": "Louer un logement pour quelques nuits chez des particuliers"
+              "note": "Louer un logement pour quelques nuits chez des particuliers"
             },
             {
               "titre": "Tripadvisor",
               "lien": "www.tripadvisor.fr",
-              "description": "Avis de voyageurs sur hôtels, restaurants et activités"
+              "note": "Avis de voyageurs sur hôtels, restaurants et activités"
             },
             {
               "titre": "Conseils aux voyageurs",
               "lien": "www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs",
-              "description": "Consignes de sécurité du ministère par pays avant de partir"
+              "note": "Consignes de sécurité du ministère par pays avant de partir"
             },
             {
               "titre": "Aéroport Lyon",
               "lien": "www.lyonaeroports.com",
-              "description": "Vols, parkings et accès des aéroports de Lyon"
+              "note": "Vols, parkings et accès des aéroports de Lyon"
             },
             {
               "titre": "Tourisme Annecy",
               "lien": "www.lac-annecy.com",
-              "description": "Que voir et faire autour du lac d'Annecy"
+              "note": "Que voir et faire autour du lac d'Annecy"
             },
             {
               "titre": "Tourisme Lyon",
               "lien": "www.visiterlyon.com",
-              "description": "Visites, événements et séjours à Lyon"
+              "note": "Visites, événements et séjours à Lyon"
             },
             {
               "titre": "Tourisme Grenoble",
               "lien": "www.grenoble-tourisme.com",
-              "description": "Idées de séjours et sorties autour de Grenoble"
+              "note": "Idées de séjours et sorties autour de Grenoble"
             },
             {
               "titre": "Center Parcs",
               "lien": "www.centerparcs.fr",
-              "description": "Réserver un séjour nature en cottage avec piscine et activités familiales"
+              "note": "Réserver un séjour nature en cottage avec piscine et activités familiales"
             }
           ]
         },
@@ -2560,7 +2560,7 @@
             {
               "titre": "UCPA Vitam – aquatique",
               "lien": "www.ucpavitam.fr/fr/aquatique",
-              "description": "Réserver cours et séances à l'espace aquatique UCPA Vitam"
+              "note": "Réserver cours et séances à l'espace aquatique UCPA Vitam"
             }
           ]
         },
@@ -2576,12 +2576,12 @@
             {
               "titre": "Savoie Mont Blanc",
               "lien": "www.savoie-mont-blanc.com",
-              "description": "Site officiel du tourisme en Savoie et Haute - Savoie"
+              "note": "Site officiel du tourisme en Savoie et Haute - Savoie"
             },
             {
               "titre": "Skiinfo",
               "lien": "www.skiinfo.fr",
-              "description": "Enneigement et conditions de ski dans les stations"
+              "note": "Enneigement et conditions de ski dans les stations"
             }
           ]
         },
@@ -2592,7 +2592,7 @@
             {
               "titre": "Jeuxvideo.com",
               "lien": "www.jeuxvideo.com",
-              "description": "Actualité des vidéo, tests et forums communautaires"
+              "note": "Actualité des vidéo, tests et forums communautaires"
             }
           ]
         }
@@ -2609,22 +2609,22 @@
             {
               "titre": "Album JJ",
               "lien": "youtube.com/playlist?list=PLZROkT1-_ZH7foL13UK6BjI0NzUIDJ35c&si=Fy_9QLUUTRaWjohk",
-              "description": "Playlist YouTube personnelle, accessible avec le compte Google"
+              "note": "Playlist YouTube personnelle, accessible avec le compte Google"
             },
             {
               "titre": "YouTube Music",
               "lien": "music.youtube.com",
-              "description": "Écouter et clips sur YouTube, avec compte Google"
+              "note": "Écouter et clips sur YouTube, avec compte Google"
             },
             {
               "titre": "Radio France",
               "lien": "www.radiofrance.fr",
-              "description": "Radios publiques en direct, podcasts et"
+              "note": "Radios publiques en direct, podcasts et"
             },
             {
               "titre": "Radio.fr",
               "lien": "www.radio.fr",
-              "description": "Écouter des radios françaises en direct, par genre ou région"
+              "note": "Écouter des radios françaises en direct, par genre ou région"
             }
           ]
         },
@@ -2635,7 +2635,7 @@
             {
               "titre": "Facebook",
               "lien": "www.facebook.com",
-              "description": "Garder le contact avec proches et groupes locaux"
+              "note": "Garder le contact avec proches et groupes locaux"
             }
           ]
         },
@@ -2646,62 +2646,62 @@
             {
               "titre": "YouTube",
               "lien": "www.youtube.com",
-              "description": "Regarder, tutoriels, chaînes et diffusions en direct"
+              "note": "Regarder, tutoriels, chaînes et diffusions en direct"
             },
             {
               "titre": "Paramount+",
               "lien": "www.canalplus.com/chaines/paramount-plus",
-              "description": "Streaming des séries et films Paramount, via Canal +"
+              "note": "Streaming des séries et films Paramount, via Canal +"
             },
             {
               "titre": "Prime Video",
               "lien": "www.primevideo.com",
-              "description": "Films et séries en streaming avec un abonnement Amazon"
+              "note": "Films et séries en streaming avec un abonnement Amazon"
             },
             {
               "titre": "Netflix",
               "lien": "www.netflix.com",
-              "description": "Regarder films, séries et documentaires en streaming"
+              "note": "Regarder films, séries et documentaires en streaming"
             },
             {
               "titre": "Canal+",
               "lien": "www.canalplus.com",
-              "description": "Regarder séries, films et sport en streaming avec abonnement Canal +"
+              "note": "Regarder séries, films et sport en streaming avec abonnement Canal +"
             },
             {
               "titre": "Disney+",
               "lien": "www.disneyplus.com/fr-fr",
-              "description": "Films et séries Disney, Pixar, Marvel et Star Wars"
+              "note": "Films et séries Disney, Pixar, Marvel et Star Wars"
             },
             {
               "titre": "France.tv",
               "lien": "www.france.tv",
-              "description": "Replay et direct des chaînes publiques France Télévisions"
+              "note": "Replay et direct des chaînes publiques France Télévisions"
             },
             {
               "titre": "Arte",
               "lien": "www.arte.tv/fr",
-              "description": "Documentaires, films et magazines culturels franco - allemands"
+              "note": "Documentaires, films et magazines culturels franco - allemands"
             },
             {
               "titre": "TF1+",
               "lien": "www.tf1.fr",
-              "description": "Replay des programmes TF1, séries, information et divertissement"
+              "note": "Replay des programmes TF1, séries, information et divertissement"
             },
             {
               "titre": "Programme TV",
               "lien": "www.programme-tv.net",
-              "description": "Programmes télé de la soirée, par chaîne et par heure"
+              "note": "Programmes télé de la soirée, par chaîne et par heure"
             },
             {
               "titre": "Allociné",
               "lien": "www.allocine.fr",
-              "description": "Séances cinéma, critiques et actualité des films et séries"
+              "note": "Séances cinéma, critiques et actualité des films et séries"
             },
             {
               "titre": "M6+ / 6play",
               "lien": "www.m6.fr",
-              "description": "Replay et streaming des chaînes du groupe M6"
+              "note": "Replay et streaming des chaînes du groupe M6"
             }
           ]
         },
@@ -2712,12 +2712,12 @@
             {
               "titre": "Savoie News",
               "lien": "www.youtube.com/@SavoieNews/videos",
-              "description": "Vidéos d'actualité locale savoyarde sur YouTube"
+              "note": "Vidéos d'actualité locale savoyarde sur YouTube"
             },
             {
               "titre": "ODS Radio",
               "lien": "www.odsradio.com/radio/webradio/1/ods-radio-en-direct",
-              "description": "Radio locale savoyarde en direct, et musique"
+              "note": "Radio locale savoyarde en direct, et musique"
             }
           ]
         },
@@ -2728,92 +2728,92 @@
             {
               "titre": "Le Dauphiné Libéré",
               "lien": "www.ledauphine.com",
-              "description": "Quotidien régional: actualité de la Savoie et des Alpes"
+              "note": "Quotidien régional: actualité de la Savoie et des Alpes"
             },
             {
               "titre": "France 3 ARA",
               "lien": "france3-regions.franceinfo.fr/auvergne-rhone-alpes",
-              "description": "Actualité régionale Auvergne - Rhône - Alpes en vidéo et articles"
+              "note": "Actualité régionale Auvergne - Rhône - Alpes en vidéo et articles"
             },
             {
               "titre": "Les Échos",
               "lien": "www.lesechos.fr",
-              "description": "Quotidien économique et financier, analyses et marchés"
+              "note": "Quotidien économique et financier, analyses et marchés"
             },
             {
               "titre": "L'Usine Nouvelle",
               "lien": "www.usinenouvelle.com",
-              "description": "Actualité industrielle, entreprises et innovations techniques"
+              "note": "Actualité industrielle, entreprises et innovations techniques"
             },
             {
               "titre": "Le Figaro",
               "lien": "www.lefigaro.fr",
-              "description": "Actualité politique, économique et internationale de centre droit"
+              "note": "Actualité politique, économique et internationale de centre droit"
             },
             {
               "titre": "Le Monde",
               "lien": "www.lemonde.fr",
-              "description": "Quotidien national: actualité, analyses et enquêtes"
+              "note": "Quotidien national: actualité, analyses et enquêtes"
             },
             {
               "titre": "Ouest-France",
               "lien": "www.ouest-france.fr",
-              "description": "Premier quotidien régional français, actualité nationale et de l'Ouest"
+              "note": "Premier quotidien régional français, actualité nationale et de l'Ouest"
             },
             {
               "titre": "Le Parisien",
               "lien": "www.leparisien.fr",
-              "description": "Actualité francilienne et nationale, faits divers et enquêtes"
+              "note": "Actualité francilienne et nationale, faits divers et enquêtes"
             },
             {
               "titre": "Libération",
               "lien": "www.liberation.fr",
-              "description": "Quotidien national de gauche, enquêtes et analyses"
+              "note": "Quotidien national de gauche, enquêtes et analyses"
             },
             {
               "titre": "Le Progrès",
               "lien": "www.leprogres.fr",
-              "description": "Quotidien régional couvrant Lyon, la Loire et l'Ain"
+              "note": "Quotidien régional couvrant Lyon, la Loire et l'Ain"
             },
             {
               "titre": "Le Messager",
               "lien": "www.lemessager.fr",
-              "description": "Hebdomadaire local d'informations des communes savoyardes"
+              "note": "Hebdomadaire local d'informations des communes savoyardes"
             },
             {
               "titre": "Sud Ouest",
               "lien": "www.sudouest.fr",
-              "description": "Actualité du Grand Sud - Ouest, quotidienne régionale bordelaise"
+              "note": "Actualité du Grand Sud - Ouest, quotidienne régionale bordelaise"
             },
             {
               "titre": "Le Point",
               "lien": "www.lepoint.fr",
-              "description": "Hebdomadaire d'actualité et d'opinion, analyses politiques"
+              "note": "Hebdomadaire d'actualité et d'opinion, analyses politiques"
             },
             {
               "titre": "Femme Actuelle",
               "lien": "www.femmeactuelle.fr",
-              "description": "Magazine féminin: actualité, cuisine, santé et conseils pratiques"
+              "note": "Magazine féminin: actualité, cuisine, santé et conseils pratiques"
             },
             {
               "titre": "Journal des Femmes",
               "lien": "www.journaldesfemmes.fr",
-              "description": "Conseils pratique, beauté, cuisine et forum pour la vie quotidienne"
+              "note": "Conseils pratique, beauté, cuisine et forum pour la vie quotidienne"
             },
             {
               "titre": "L'Internaute",
               "lien": "www.linternaute.com",
-              "description": "Actualité, dictionnaire, météo et fiches pratiques du quotidien"
+              "note": "Actualité, dictionnaire, météo et fiches pratiques du quotidien"
             },
             {
               "titre": "Historia",
               "lien": "www.historia.fr",
-              "description": "Magazine d'histoire: dossiers, récits et actualité historique"
+              "note": "Magazine d'histoire: dossiers, récits et actualité historique"
             },
             {
               "titre": "Raids",
               "lien": "raids.fr",
-              "description": "Magazine consacré aux sports nature, aventure et raids outdoor"
+              "note": "Magazine consacré aux sports nature, aventure et raids outdoor"
             }
           ]
         },
@@ -2824,37 +2824,37 @@
             {
               "titre": "franceinfo",
               "lien": "www.franceinfo.fr",
-              "description": "Information en continu du service public, radio, télé et web"
+              "note": "Information en continu du service public, radio, télé et web"
             },
             {
               "titre": "20 Minutes",
               "lien": "www.20minutes.fr",
-              "description": "Nationale et locale en bref, mise à jour en continu"
+              "note": "Nationale et locale en bref, mise à jour en continu"
             },
             {
               "titre": "Google Actualités",
               "lien": "news.google.com",
-              "description": "Agrégateur d'articles de presse, personnalisable par thème"
+              "note": "Agrégateur d'articles de presse, personnalisable par thème"
             },
             {
               "titre": "France 24",
               "lien": "www.france24.com/fr",
-              "description": "Chaîne d'information internationale française, en plusieurs langues"
+              "note": "Chaîne d'information internationale française, en plusieurs langues"
             },
             {
               "titre": "Euronews",
               "lien": "fr.euronews.com",
-              "description": "Information européenne et internationale en continu"
+              "note": "Information européenne et internationale en continu"
             },
             {
               "titre": "BFMTV",
               "lien": "www.bfmtv.com",
-              "description": "Info en continu, vidéos et direct sur l'actualité française"
+              "note": "Info en continu, vidéos et direct sur l'actualité française"
             },
             {
               "titre": "Courrier International",
               "lien": "www.courrierinternational.com",
-              "description": "Traduction d'articles de presse étrangère sur l'actualité mondiale"
+              "note": "Traduction d'articles de presse étrangère sur l'actualité mondiale"
             }
           ]
         }
@@ -2871,62 +2871,62 @@
             {
               "titre": "arXiv",
               "lien": "arxiv.org",
-              "description": "Prépublications scientifiques en physique, mathématiques et informatique"
+              "note": "Prépublications scientifiques en physique, mathématiques et informatique"
             },
             {
               "titre": "HAL",
               "lien": "hal.science",
-              "description": "Archive ouverte française des publications scientifiques et thèses"
+              "note": "Archive ouverte française des publications scientifiques et thèses"
             },
             {
               "titre": "Google Scholar",
               "lien": "scholar.google.com",
-              "description": "Moteur de recherche des publications académiques et des citations"
+              "note": "Moteur de recherche des publications académiques et des citations"
             },
             {
               "titre": "Nature",
               "lien": "www.nature.com",
-              "description": "Revue scientifique internationale de référence, articles et actualités"
+              "note": "Revue scientifique internationale de référence, articles et actualités"
             },
             {
               "titre": "Science",
               "lien": "www.science.org",
-              "description": "Revue scientifique américaine, recherches et actualité des"
+              "note": "Revue scientifique américaine, recherches et actualité des"
             },
             {
               "titre": "Overleaf",
               "lien": "www.overleaf.com",
-              "description": "Rédiger des articles scientifiques en LaTeX, en collaboration"
+              "note": "Rédiger des articles scientifiques en LaTeX, en collaboration"
             },
             {
               "titre": "Zotero",
               "lien": "www.zotero.org",
-              "description": "Gérer ses références bibliographiques et générer des citations"
+              "note": "Gérer ses références bibliographiques et générer des citations"
             },
             {
               "titre": "Futura Sciences",
               "lien": "www.futura-sciences.com",
-              "description": "Vulgarisation scientifique: espace, santé, environnement et technologie"
+              "note": "Vulgarisation scientifique: espace, santé, environnement et technologie"
             },
             {
               "titre": "Pour la Science",
               "lien": "www.pourlascience.fr",
-              "description": "Magazine de vulgarisation scientifique de haut niveau"
+              "note": "Magazine de vulgarisation scientifique de haut niveau"
             },
             {
               "titre": "The Conversation",
               "lien": "theconversation.com/fr",
-              "description": "Articles d'universitaires, édités par des journalistes, en accès libre"
+              "note": "Articles d'universitaires, édités par des journalistes, en accès libre"
             },
             {
               "titre": "Science & Vie",
               "lien": "www.science-et-vie.com",
-              "description": "Magazine de vulgarisation scientifique: découvertes, technologie et santé"
+              "note": "Magazine de vulgarisation scientifique: découvertes, technologie et santé"
             },
             {
               "titre": "Sciences et Avenir",
               "lien": "www.sciencesetavenir.fr",
-              "description": "Actualité scientifique et médicale, vulgarisée et illustrée"
+              "note": "Actualité scientifique et médicale, vulgarisée et illustrée"
             }
           ]
         },
@@ -2937,57 +2937,57 @@
             {
               "titre": "Coursera",
               "lien": "www.coursera.org",
-              "description": "En ligne de grandes universités, avec certificats"
+              "note": "En ligne de grandes universités, avec certificats"
             },
             {
               "titre": "edX",
               "lien": "www.edx.org",
-              "description": "Universitaires en ligne, gratuits ou certifiants"
+              "note": "Universitaires en ligne, gratuits ou certifiants"
             },
             {
               "titre": "MIT OpenCourseWare",
               "lien": "ocw.mit.edu",
-              "description": "Et supports du MIT, librement accessibles en ligne"
+              "note": "Et supports du MIT, librement accessibles en ligne"
             },
             {
               "titre": "TED",
               "lien": "www.ted.com",
-              "description": "Conférences inspirantes sur sciences, société et innovation"
+              "note": "Conférences inspirantes sur sciences, société et innovation"
             },
             {
               "titre": "France Culture",
               "lien": "www.radiofrance.fr/franceculture",
-              "description": "Radio culturelle: débats, documentaires et"
+              "note": "Radio culturelle: débats, documentaires et"
             },
             {
               "titre": "Gallica",
               "lien": "gallica.bnf.fr",
-              "description": "Bibliothèque numérique de la BnF, livres et archives"
+              "note": "Bibliothèque numérique de la BnF, livres et archives"
             },
             {
               "titre": "Archive.org",
               "lien": "archive.org",
-              "description": "Archives du web, livres et médias numérisés librement accessibles"
+              "note": "Archives du web, livres et médias numérisés librement accessibles"
             },
             {
               "titre": "Babelio",
               "lien": "www.babelio.com",
-              "description": "Réseau social du livre: critiques, notes et suggestions de lecture"
+              "note": "Réseau social du livre: critiques, notes et suggestions de lecture"
             },
             {
               "titre": "Philosophie Magazine",
               "lien": "www.philomag.com",
-              "description": "Magazine de philosophie appliquée à l'actualité et au quotidien"
+              "note": "Magazine de philosophie appliquée à l'actualité et au quotidien"
             },
             {
               "titre": "Sciences Humaines",
               "lien": "www.scienceshumaines.com",
-              "description": "Magazine de vulgarisation en sciences humaines et sociales"
+              "note": "Magazine de vulgarisation en sciences humaines et sociales"
             },
             {
               "titre": "Cairn",
               "lien": "www.cairn.info",
-              "description": "Revues de sciences humaines et sociales, articles et ouvrages"
+              "note": "Revues de sciences humaines et sociales, articles et ouvrages"
             }
           ]
         }
@@ -3004,52 +3004,52 @@
             {
               "titre": "WhatsApp",
               "lien": "web.whatsapp.com",
-              "description": "Instantanée depuis l'ordinateur, synchronisée avec le téléphone"
+              "note": "Instantanée depuis l'ordinateur, synchronisée avec le téléphone"
             },
             {
               "titre": "Messenger",
               "lien": "www.messenger.com",
-              "description": "Discuter avec ses contacts Facebook depuis le navigateur"
+              "note": "Discuter avec ses contacts Facebook depuis le navigateur"
             },
             {
               "titre": "Discord",
               "lien": "discord.com/app",
-              "description": "Discuter en salon texte, vocal ou vidéo, par communauté"
+              "note": "Discuter en salon texte, vocal ou vidéo, par communauté"
             },
             {
               "titre": "Slack",
               "lien": "slack.com",
-              "description": "D'équipe organisée par canaux de discussion"
+              "note": "D'équipe organisée par canaux de discussion"
             },
             {
               "titre": "Jitsi",
               "lien": "meet.jit.si",
-              "description": "Visioconférence gratuite et sans compte, dans le navigateur"
+              "note": "Visioconférence gratuite et sans compte, dans le navigateur"
             },
             {
               "titre": "Telegram",
               "lien": "web.telegram.org",
-              "description": "Chiffrée et canaux d'information, depuis le web"
+              "note": "Chiffrée et canaux d'information, depuis le web"
             },
             {
               "titre": "Proton Mail",
               "lien": "proton.me/mail",
-              "description": "Chiffrée suisse, gratuite et respectueuse de la vie privée"
+              "note": "Chiffrée suisse, gratuite et respectueuse de la vie privée"
             },
             {
               "titre": "Tuta",
               "lien": "app.tuta.com",
-              "description": "Et calendrier chiffrés, sans publicité ni pistage"
+              "note": "Et calendrier chiffrés, sans publicité ni pistage"
             },
             {
               "titre": "Element",
               "lien": "app.element.io",
-              "description": "Décentralisée Matrix, alternative chiffrée à Slack"
+              "note": "Décentralisée Matrix, alternative chiffrée à Slack"
             },
             {
               "titre": "Zoom",
               "lien": "zoom.us",
-              "description": "Réunions et visioconférences professionnelles, avec partage d'écran"
+              "note": "Réunions et visioconférences professionnelles, avec partage d'écran"
             }
           ]
         },
@@ -3060,52 +3060,52 @@
             {
               "titre": "Photopea",
               "lien": "www.photopea.com",
-              "description": "Retoucher des images dans le navigateur, compatible fichiers Photoshop"
+              "note": "Retoucher des images dans le navigateur, compatible fichiers Photoshop"
             },
             {
               "titre": "GIMP",
               "lien": "www.gimp.org",
-              "description": "Éditeur d'images libre, alternative gratuite à Photoshop"
+              "note": "Éditeur d'images libre, alternative gratuite à Photoshop"
             },
             {
               "titre": "Krita",
               "lien": "krita.org",
-              "description": "Logiciel libre de peinture numérique et d'illustration"
+              "note": "Logiciel libre de peinture numérique et d'illustration"
             },
             {
               "titre": "Inkscape",
               "lien": "inkscape.org",
-              "description": "Éditeur libre de dessin vectoriel, alternative à Illustrator"
+              "note": "Éditeur libre de dessin vectoriel, alternative à Illustrator"
             },
             {
               "titre": "Penpot",
               "lien": "penpot.app",
-              "description": "Libre de maquettage d'interfaces, collaboratif et dans le navigateur"
+              "note": "Libre de maquettage d'interfaces, collaboratif et dans le navigateur"
             },
             {
               "titre": "Figma",
               "lien": "www.figma.com",
-              "description": "Concevoir et prototyper des interfaces en collaboration"
+              "note": "Concevoir et prototyper des interfaces en collaboration"
             },
             {
               "titre": "Excalidraw",
               "lien": "excalidraw.com",
-              "description": "Dessiner des schémas et croquis collaboratifs au style manuscrit"
+              "note": "Dessiner des schémas et croquis collaboratifs au style manuscrit"
             },
             {
               "titre": "Blender",
               "lien": "www.blender.org",
-              "description": "Logiciel libre de modélisation 3D, animation et rendu"
+              "note": "Logiciel libre de modélisation 3D, animation et rendu"
             },
             {
               "titre": "Diagrams.net",
               "lien": "app.diagrams.net",
-              "description": "Créer organigrammes, schémas et diagrammes techniques gratuitement"
+              "note": "Créer organigrammes, schémas et diagrammes techniques gratuitement"
             },
             {
               "titre": "Canva",
               "lien": "www.canva.com",
-              "description": "Créer visuels, affiches et supports de communication sans compétence graphique"
+              "note": "Créer visuels, affiches et supports de communication sans compétence graphique"
             }
           ]
         },
@@ -3116,7 +3116,7 @@
             {
               "titre": "Smallpdf",
               "lien": "smallpdf.com/fr",
-              "description": "Boîte à en ligne: conversion, signature et édition"
+              "note": "Boîte à en ligne: conversion, signature et édition"
             }
           ]
         },
@@ -3127,22 +3127,22 @@
             {
               "titre": "Google",
               "lien": "www.google.com",
-              "description": "Moteur de principal pour trouver une page, un service ou une réponse rapide"
+              "note": "Moteur de principal pour trouver une page, un service ou une réponse rapide"
             },
             {
               "titre": "Bing",
               "lien": "www.bing.com",
-              "description": "Moteur de alternatif, utile pour comparer les résultats de Google"
+              "note": "Moteur de alternatif, utile pour comparer les résultats de Google"
             },
             {
               "titre": "Wikipédia",
               "lien": "fr.wikipedia.org",
-              "description": "Encyclopédie libre pour vérifier un fait ou préparer un cours"
+              "note": "Encyclopédie libre pour vérifier un fait ou préparer un cours"
             },
             {
               "titre": "PagesJaunes",
               "lien": "www.pagesjaunes.fr",
-              "description": "Trouver un professionnel, un commerce ou un numéro près de chez soi"
+              "note": "Trouver un professionnel, un commerce ou un numéro près de chez soi"
             }
           ]
         }
@@ -3159,37 +3159,37 @@
             {
               "titre": "Super U",
               "lien": "www.coursesu.com",
-              "description": "En ligne et drive des magasins Super U"
+              "note": "En ligne et drive des magasins Super U"
             },
             {
               "titre": "Super U La Motte-Servolex",
               "lien": "www.coursesu.com/drive-superu-lamotteservolex",
-              "description": "Drive du Super U de La Motte - Servolex: et retrait"
+              "note": "Drive du Super U de La Motte - Servolex: et retrait"
             },
             {
               "titre": "Carrefour",
               "lien": "www.carrefour.fr",
-              "description": "En ligne, drives et promotions Carrefour"
+              "note": "En ligne, drives et promotions Carrefour"
             },
             {
               "titre": "E.Leclerc Drive",
               "lien": "www.e.leclerc",
-              "description": "En ligne et retrait en drive chez ELeclerc"
+              "note": "En ligne et retrait en drive chez ELeclerc"
             },
             {
               "titre": "Lidl",
               "lien": "www.lidl.fr",
-              "description": "Promotions et produits du quotidien de l'enseigne Lidl"
+              "note": "Promotions et produits du quotidien de l'enseigne Lidl"
             },
             {
               "titre": "Too Good To Go",
               "lien": "www.toogoodtogo.com/fr",
-              "description": "Réserver des paniers d'invendus à prix réduit près de chez soi"
+              "note": "Réserver des paniers d'invendus à prix réduit près de chez soi"
             },
             {
               "titre": "Phenix",
               "lien": "www.wearephenix.com",
-              "description": "Sauver des produits proches de la date limite, contre le gaspillage"
+              "note": "Sauver des produits proches de la date limite, contre le gaspillage"
             }
           ]
         },
@@ -3200,127 +3200,127 @@
             {
               "titre": "Cdiscount",
               "lien": "www.cdiscount.com",
-              "description": "Acheter high - tech, maison électroménager à prix discount"
+              "note": "Acheter high - tech, maison électroménager à prix discount"
             },
             {
               "titre": "Amazon",
               "lien": "www.amazon.fr",
-              "description": "Commander livres, matériel produits du quotidien, livrés à domicile"
+              "note": "Commander livres, matériel produits du quotidien, livrés à domicile"
             },
             {
               "titre": "Darty",
               "lien": "www.darty.com",
-              "description": "Acheter électroménager électronique, avec livraison service après - vente"
+              "note": "Acheter électroménager électronique, avec livraison service après - vente"
             },
             {
               "titre": "AliExpress",
               "lien": "fr.aliexpress.com",
-              "description": "Produits variés à bas prix, livrés directement depuis la Chine"
+              "note": "Produits variés à bas prix, livrés directement depuis la Chine"
             },
             {
               "titre": "Boulanger",
               "lien": "www.boulanger.com",
-              "description": "Électroménager, informatique audio, avec installation réparation à domicile"
+              "note": "Électroménager, informatique audio, avec installation réparation à domicile"
             },
             {
               "titre": "B&M",
               "lien": "www.bmstores.fr",
-              "description": "Magasin discount: maison, déco, cuisine petits articles"
+              "note": "Magasin discount: maison, déco, cuisine petits articles"
             },
             {
               "titre": "Shein",
               "lien": "fr.shein.com",
-              "description": "Vêtements accessoires à bas prix, livraison depuis l'étranger"
+              "note": "Vêtements accessoires à bas prix, livraison depuis l'étranger"
             },
             {
               "titre": "LDLC",
               "lien": "www.ldlc.com",
-              "description": "Acheter composants informatiques matériel pour monter un PC"
+              "note": "Acheter composants informatiques matériel pour monter un PC"
             },
             {
               "titre": "Materiel.net",
               "lien": "www.materiel.net",
-              "description": "Acheter du matériel informatique des périphériques en ligne"
+              "note": "Acheter du matériel informatique des périphériques en ligne"
             },
             {
               "titre": "Action",
               "lien": "www.action.com/fr-fr",
-              "description": "Produits ménagers, déco petits articles à petit prix, près de Chambéry"
+              "note": "Produits ménagers, déco petits articles à petit prix, près de Chambéry"
             },
             {
               "titre": "Zooplus",
               "lien": "www.zooplus.fr",
-              "description": "Animalerie en ligne: alimentation accessoires pour animaux"
+              "note": "Animalerie en ligne: alimentation accessoires pour animaux"
             },
             {
               "titre": "Animalis",
               "lien": "www.animalis.com",
-              "description": "Magasins site d'alimentation d'accessoires pour animaux"
+              "note": "Magasins site d'alimentation d'accessoires pour animaux"
             },
             {
               "titre": "Sephora",
               "lien": "www.sephora.fr",
-              "description": "Parfums, cosmétiques soins, en ligne en magasin"
+              "note": "Parfums, cosmétiques soins, en ligne en magasin"
             },
             {
               "titre": "Nocibé",
               "lien": "www.nocibe.fr",
-              "description": "Parfumerie soins de beauté en ligne en magasin"
+              "note": "Parfumerie soins de beauté en ligne en magasin"
             },
             {
               "titre": "Origines Parfums",
               "lien": "www.my-origines.com/fr",
-              "description": "Parfums de marque à prix réduit, parfumerie en ligne"
+              "note": "Parfums de marque à prix réduit, parfumerie en ligne"
             },
             {
               "titre": "Notino",
               "lien": "www.notino.fr",
-              "description": "Parfums cosmétiques à prix discount, livrés à domicile"
+              "note": "Parfums cosmétiques à prix discount, livrés à domicile"
             },
             {
               "titre": "Farfetch",
               "lien": "www.farfetch.com/fr",
-              "description": "En ligne de mode de luxe multimarque"
+              "note": "En ligne de mode de luxe multimarque"
             },
             {
               "titre": "Galeries Lafayette",
               "lien": "www.galerieslafayette.com",
-              "description": "Grand magasin: mode, beauté maison, en ligne à Paris"
+              "note": "Grand magasin: mode, beauté maison, en ligne à Paris"
             },
             {
               "titre": "Printemps",
               "lien": "www.printemps.com",
-              "description": "Grand magasin parisien: mode, beauté décoration"
+              "note": "Grand magasin parisien: mode, beauté décoration"
             },
             {
               "titre": "Chrono24",
               "lien": "www.chrono24.fr",
-              "description": "Marché mondial de montres de luxe, neuves d'occasion"
+              "note": "Marché mondial de montres de luxe, neuves d'occasion"
             },
             {
               "titre": "Hodinkee",
               "lien": "www.hodinkee.com",
-              "description": "Magazine consacrés aux montres de collection"
+              "note": "Magazine consacrés aux montres de collection"
             },
             {
               "titre": "La Grande Épicerie",
               "lien": "www.lagrandeepicerie.com",
-              "description": "Épicerie fine parisienne: produits rares, thés douceurs"
+              "note": "Épicerie fine parisienne: produits rares, thés douceurs"
             },
             {
               "titre": "Decathlon",
               "lien": "www.decathlon.fr",
-              "description": "Équipement sportif outdoor, avec conseils retrait en magasin"
+              "note": "Équipement sportif outdoor, avec conseils retrait en magasin"
             },
             {
               "titre": "Steam",
               "lien": "store.steampowered.com",
-              "description": "Acheter lancer des jeux vidéo sur PC, Mac Linux"
+              "note": "Acheter lancer des jeux vidéo sur PC, Mac Linux"
             },
             {
               "titre": "Vistaprint",
               "lien": "www.vistaprint.com",
-              "description": "Imprimer cartes de visite, flyers objets personnalisés pour un événement"
+              "note": "Imprimer cartes de visite, flyers objets personnalisés pour un événement"
             }
           ]
         },
@@ -3331,52 +3331,52 @@
             {
               "titre": "Emmaüs – réseau national",
               "lien": "www.emmaus-france.org",
-              "description": "Acheter d'occasion soutenir l'accueil des personnes en difficulté"
+              "note": "Acheter d'occasion soutenir l'accueil des personnes en difficulté"
             },
             {
               "titre": "Ressourceries",
               "lien": "www.ressourcerie.fr",
-              "description": "Trouver une ressourcerie qui répare revend des objets d'occasion"
+              "note": "Trouver une ressourcerie qui répare revend des objets d'occasion"
             },
             {
               "titre": "Leboncoin",
               "lien": "www.leboncoin.fr",
-              "description": "Acheter vendre entre particuliers, avec annonces locales"
+              "note": "Acheter vendre entre particuliers, avec annonces locales"
             },
             {
               "titre": "Vinted",
               "lien": "www.vinted.fr",
-              "description": "Vendre acheter vêtements de entre particuliers"
+              "note": "Vendre acheter vêtements de entre particuliers"
             },
             {
               "titre": "Back Market",
               "lien": "www.backmarket.fr",
-              "description": "Acheter smartphones appareils reconditionnés moins cher"
+              "note": "Acheter smartphones appareils reconditionnés moins cher"
             },
             {
               "titre": "Label Emmaüs",
               "lien": "www.label-emmaus.co",
-              "description": "Boutique en ligne d'objets de issus d'Emmaüs"
+              "note": "Boutique en ligne d'objets de issus d'Emmaüs"
             },
             {
               "titre": "Ding Fring",
               "lien": "www.envie.org",
-              "description": "Chaîne de magasins de vêtements d'occasion à petits prix"
+              "note": "Chaîne de magasins de vêtements d'occasion à petits prix"
             },
             {
               "titre": "eBay",
               "lien": "www.ebay.fr",
-              "description": "Enchères ventes en ligne entre particuliers professionnels"
+              "note": "Enchères ventes en ligne entre particuliers professionnels"
             },
             {
               "titre": "LaCentrale",
               "lien": "www.lacentrale.fr",
-              "description": "Annonces de voitures d'occasion, neuves utilitaires"
+              "note": "Annonces de voitures d'occasion, neuves utilitaires"
             },
             {
               "titre": "Vestiaire Collective",
               "lien": "www.vestiairecollective.com",
-              "description": "Acheter revendre des pièces de mode de"
+              "note": "Acheter revendre des pièces de mode de"
             }
           ]
         },
@@ -3387,17 +3387,17 @@
             {
               "titre": "Leroy Merlin",
               "lien": "www.leroymerlin.fr",
-              "description": "Matériaux, outillage jardin, avec retrait en magasin"
+              "note": "Matériaux, outillage jardin, avec retrait en magasin"
             },
             {
               "titre": "Castorama",
               "lien": "www.castorama.fr",
-              "description": "Outillage matériaux pour travaux jardin"
+              "note": "Outillage matériaux pour travaux jardin"
             },
             {
               "titre": "ManoMano",
               "lien": "www.manomano.fr",
-              "description": "Acheter matériel de, jardin ameublement en ligne"
+              "note": "Acheter matériel de, jardin ameublement en ligne"
             }
           ]
         },
@@ -3408,47 +3408,47 @@
             {
               "titre": "SNCF Connect",
               "lien": "www.sncf-connect.com",
-              "description": "Réserver billets de train comparer horaires pour ses trajets"
+              "note": "Réserver billets de train comparer horaires pour ses trajets"
             },
             {
               "titre": "TER Auvergne-Rhône-Alpes",
               "lien": "www.ter.sncf.com/auvergne-rhone-alpes",
-              "description": "Horaires billets des trains régionaux Auvergne - Rhône - Alpes"
+              "note": "Horaires billets des trains régionaux Auvergne - Rhône - Alpes"
             },
             {
               "titre": "Ouigo",
               "lien": "www.ouigo.com",
-              "description": "Billets de TGV à petit prix vers les grandes villes"
+              "note": "Billets de TGV à petit prix vers les grandes villes"
             },
             {
               "titre": "Trainline",
               "lien": "www.thetrainline.com/fr",
-              "description": "Comparer réserver des billets de train en Europe"
+              "note": "Comparer réserver des billets de train en Europe"
             },
             {
               "titre": "E.Leclerc – location utilitaire",
               "lien": "www.location.leclerc",
-              "description": "Réserver un utilitaire à la journée chez ELeclerc"
+              "note": "Réserver un utilitaire à la journée chez ELeclerc"
             },
             {
               "titre": "ADA Location",
               "lien": "www.ada.fr",
-              "description": "Louer une voiture ou un utilitaire pour quelques jours"
+              "note": "Louer une voiture ou un utilitaire pour quelques jours"
             },
             {
               "titre": "France Cars",
               "lien": "www.francecars.fr",
-              "description": "Location de utilitaires de tourisme"
+              "note": "Location de utilitaires de tourisme"
             },
             {
               "titre": "Seigle Location – utilitaires",
               "lien": "www.seigle-location.com/nos-vehicules-utilitaires",
-              "description": "Utilitaires disponibles à la location, avec tarifs agences"
+              "note": "Utilitaires disponibles à la location, avec tarifs agences"
             },
             {
               "titre": "Seigle Location – agence Chambéry",
               "lien": "www.seigle-location.com/agence-chambery",
-              "description": "Agence Seigle Location de Chambéry, horaires contact"
+              "note": "Agence Seigle Location de Chambéry, horaires contact"
             }
           ]
         },
@@ -3459,62 +3459,62 @@
             {
               "titre": "SeLoger",
               "lien": "www.seloger.com",
-              "description": "Rechercher un à vendre ou à louer près de chez soi"
+              "note": "Rechercher un à vendre ou à louer près de chez soi"
             },
             {
               "titre": "Leboncoin – locations",
               "lien": "www.leboncoin.fr/locations",
-              "description": "Annonces de locations entre particuliers, filtrées par ville"
+              "note": "Annonces de locations entre particuliers, filtrées par ville"
             },
             {
               "titre": "Baobab Immobilier – annonces locatives",
               "lien": "www.baobab-immobilier.com/locations",
-              "description": "Annonces locatives d'une agence immobilière savoyarde"
+              "note": "Annonces locatives d'une agence immobilière savoyarde"
             },
             {
               "titre": "Nestenn – locations 73290",
               "lien": "nestenn.com/location/la-motte-servolex-73290",
-              "description": "Locations disponibles à La Motte - Servolex chez Nestenn"
+              "note": "Locations disponibles à La Motte - Servolex chez Nestenn"
             },
             {
               "titre": "Booking",
               "lien": "www.booking.com",
-              "description": "Réserver hôtels appartements, avec comparatif prix avis"
+              "note": "Réserver hôtels appartements, avec comparatif prix avis"
             },
             {
               "titre": "Accor",
               "lien": "all.accor.com",
-              "description": "Réserver un hôtel Ibis, Novotel ou Mercure, en France comme ailleurs"
+              "note": "Réserver un hôtel Ibis, Novotel ou Mercure, en France comme ailleurs"
             },
             {
               "titre": "Relais et Châteaux",
               "lien": "www.relaischateaux.com/fr",
-              "description": "Hôtels restaurants d'exception sélectionnés en France ailleurs"
+              "note": "Hôtels restaurants d'exception sélectionnés en France ailleurs"
             },
             {
               "titre": "Les Collectionneurs",
               "lien": "www.lescollectionneurs.com",
-              "description": "Hôtels tables de caractère, sélection d'adresses indépendantes"
+              "note": "Hôtels tables de caractère, sélection d'adresses indépendantes"
             },
             {
               "titre": "Small Luxury Hotels",
               "lien": "www.slh.com",
-              "description": "Hôtels de charme indépendants, avec réservation en ligne"
+              "note": "Hôtels de charme indépendants, avec réservation en ligne"
             },
             {
               "titre": "Mr and Mrs Smith",
               "lien": "www.mrandmrssmith.com",
-              "description": "Hôtels de caractère séjours soignés, réservation en ligne"
+              "note": "Hôtels de caractère séjours soignés, réservation en ligne"
             },
             {
               "titre": "Voyage Privé",
               "lien": "www.voyage-prive.com",
-              "description": "Ventes privées de séjours hôtels à prix réduit"
+              "note": "Ventes privées de séjours hôtels à prix réduit"
             },
             {
               "titre": "Evian Resort",
               "lien": "www.evianresort.com",
-              "description": "Hôtels golf du complexe Evian Resort au bord du lac"
+              "note": "Hôtels golf du complexe Evian Resort au bord du lac"
             }
           ]
         },
@@ -3525,12 +3525,12 @@
             {
               "titre": "Google Flights",
               "lien": "www.google.com/travel/flights",
-              "description": "Chercher des vols suivre l'évolution des prix"
+              "note": "Chercher des vols suivre l'évolution des prix"
             },
             {
               "titre": "Walibi",
               "lien": "www.walibi.fr/fr",
-              "description": "Billets, horaires attractions du parc Walibi Rhône - Alpes"
+              "note": "Billets, horaires attractions du parc Walibi Rhône - Alpes"
             }
           ]
         },
@@ -3541,22 +3541,22 @@
             {
               "titre": "Fnac Spectacles",
               "lien": "www.fnacspectacles.com",
-              "description": "Pour concerts, festivals"
+              "note": "Pour concerts, festivals"
             },
             {
               "titre": "Ticketmaster",
               "lien": "www.ticketmaster.fr",
-              "description": "Acheter des billets pour concerts grands événements"
+              "note": "Acheter des billets pour concerts grands événements"
             },
             {
               "titre": "Billet Réduc",
               "lien": "www.billetreduc.com",
-              "description": "Places de à prix réduit, notamment à Paris"
+              "note": "Places de à prix réduit, notamment à Paris"
             },
             {
               "titre": "Opéra de Lyon",
               "lien": "www.opera-lyon.com",
-              "description": "Saison lyrique lyonnaise: programmes"
+              "note": "Saison lyrique lyonnaise: programmes"
             }
           ]
         },
@@ -3567,7 +3567,7 @@
             {
               "titre": "Vivino",
               "lien": "www.vivino.com",
-              "description": "Identifier un vin, lire des avis comparer les prix"
+              "note": "Identifier un vin, lire des avis comparer les prix"
             }
           ]
         }
