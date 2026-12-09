@@ -7,11 +7,10 @@
 <style>
   :root {
     --tuile: #3f6fb5;
-    --bouton: 96px;
+    --bouton: 92px;
   }
-  * { box-sizing: border-box; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
-    margin: 0;
     font-family: system-ui, sans-serif;
     color: #223;
     min-height: 100vh;
@@ -20,13 +19,14 @@
     transition: background .4s;
   }
 
+  /* ===== HEADER ===== */
   header {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 10px;
     padding: 10px 14px;
-    background: rgba(255,255,255,.6);
+    background: rgba(255,255,255,.65);
     border-bottom: 1px solid rgba(0,0,0,.08);
   }
   .ligne-infos {
@@ -79,67 +79,79 @@
     border-bottom-style: solid;
   }
 
+  /* ===== LAYOUT 2 COLONNES ===== */
   main {
-    max-width: 1100px;
-    margin: 18px auto;
-    padding: 0 12px 30px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
     flex: 1;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 0;
+    max-width: 1400px;
     width: 100%;
+    margin: 0 auto;
+    min-height: 0;
   }
 
-  /* ===== Groupes principaux ===== */
-  details.tuile {
+  /* ===== COLONNE A – Groupes principaux ===== */
+  #colonne-a {
+    background: rgba(255,255,255,.35);
+    border-right: 1px solid rgba(0,0,0,.08);
+    padding: 18px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;          /* alignés à droite */
+    gap: 8px;
+    overflow-y: auto;
+  }
+
+  .groupe-principal {
+    width: 66%;                     /* ~1/3 de la colonne */
+    max-width: 180px;
+    padding: 11px 14px;
     background: var(--tuile);
     color: #fff;
+    border: none;
     border-radius: 10px;
-    box-shadow: 0 1px 4px rgba(0,0,0,.18);
-    overflow: hidden;
-    width: 100%;
-  }
-  details.tuile > summary {
-    list-style: none;
+    font-size: .95rem;
+    font-weight: 600;
     cursor: pointer;
-    padding: 12px 16px;
+    text-align: left;
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 8px;
-    font-size: 1rem;
-    font-weight: 600;
-    transition: background .2s;
+    transition: background .2s, transform .15s, box-shadow .2s;
+    box-shadow: 0 1px 4px rgba(0,0,0,.18);
   }
-  details.tuile > summary:hover {
-    background: rgba(0,0,0,.12);
+  .groupe-principal:hover {
+    background: #355f9c;
+    transform: translateX(-3px);
   }
-  details.tuile > summary::-webkit-details-marker {
-    display: none;
+  .groupe-principal.selected {
+    background: #1e3a6e;
+    box-shadow: 0 0 0 3px rgba(63,111,181,.45);
   }
-  summary small {
+  .groupe-principal small {
     opacity: .85;
     font-weight: 400;
-    font-size: .8rem;
+    font-size: .78rem;
   }
 
-  /* Contenu ouvert du groupe principal */
-  .contenu-principal {
-    padding: 14px 16px 18px;
+  /* ===== COLONNE B – Sous-groupes ===== */
+  #colonne-b {
+    padding: 18px 20px 40px;
+    overflow-y: auto;
     display: flex;
     flex-direction: column;
-    gap: 14px;
-    background: rgba(255,255,255,.08);
+    gap: 16px;
   }
 
-  /* ===== Pavet (sous-groupe) ===== */
   .pavet {
     display: flex;
-    background: rgba(255,255,255,.92);
-    border-radius: 10px;
+    background: #f0f4f8;
+    border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 1px 3px rgba(0,0,0,.12);
-    min-height: 90px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.08);
+    min-height: 100px;
   }
 
   .titre-vertical {
@@ -147,28 +159,28 @@
     transform: rotate(180deg);
     background: #2c5282;
     color: #fff;
-    padding: 12px 8px;
-    font-size: .85rem;
+    padding: 14px 9px;
+    font-size: .88rem;
     font-weight: 600;
-    letter-spacing: .04em;
+    letter-spacing: .05em;
     text-transform: uppercase;
     display: flex;
     align-items: center;
     justify-content: center;
     white-space: nowrap;
-    min-width: 36px;
+    min-width: 38px;
   }
 
   .zone-liens {
     flex: 1;
-    padding: 12px 14px;
+    padding: 14px 16px;
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 10px;
     align-content: flex-start;
   }
 
-  /* ===== Boutons / liens ===== */
+  /* ===== LIENS ===== */
   .lien {
     width: var(--bouton);
     height: var(--bouton);
@@ -177,40 +189,36 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 6px;
+    gap: 5px;
     background: #fff;
     color: #223;
     text-decoration: none;
     text-align: center;
-    border: 1px solid rgba(0,0,0,.12);
+    border: 2px solid transparent;
     border-radius: 12px;
-    font-size: .78rem;
+    font-size: .76rem;
     line-height: 1.15;
-    transition: transform .25s cubic-bezier(.22,1,.36,1), box-shadow .25s ease, border-color .25s ease;
+    cursor: pointer;
+    transition: transform .2s, box-shadow .2s, border-color .2s, background .2s;
+    user-select: none;
   }
-  .lien:hover,
-  .lien:focus-visible {
+  .lien:hover {
     transform: translateY(-3px) scale(1.04);
-    box-shadow: 0 10px 18px -6px rgba(20,40,90,.35);
-    border-color: rgba(63,111,181,.5);
-    outline: none;
+    box-shadow: 0 8px 16px -6px rgba(20,40,90,.3);
   }
-  .lien:active {
-    transform: translateY(-1px) scale(1.01);
-    transition-duration: .08s;
+  .lien.selected {
+    border-color: #3f6fb5;
+    background: #e8f0fe;
+    box-shadow: 0 0 0 2px rgba(63,111,181,.25);
   }
   .lien img {
-    width: 32px;
-    height: 32px;
+    width: 30px;
+    height: 30px;
     flex: none;
-    transition: transform .25s;
-  }
-  .lien:hover img {
-    transform: scale(1.1);
   }
   .lien .emoji {
-    font-size: 28px;
-    line-height: 32px;
+    font-size: 26px;
+    line-height: 30px;
   }
   .lien span {
     display: -webkit-box;
@@ -221,37 +229,10 @@
     overflow-wrap: anywhere;
   }
 
-  /* Zone de détail */
-  .detail {
-    margin-top: 6px;
-    padding: 10px 12px;
-    min-height: 3.2em;
-    background: rgba(255,255,255,.85);
-    border-radius: 8px;
-    font-size: .82rem;
-    line-height: 1.35;
-    word-break: break-all;
-    color: #223;
-  }
-  .detail .u {
-    font-family: ui-monospace, monospace;
-    color: #1a4f9c;
-  }
-  .detail .d {
-    display: block;
-    margin-top: 4px;
-    color: #334;
-    word-break: normal;
-  }
-  .detail.vide {
-    color: #778;
-    font-style: italic;
-  }
-
   #erreur {
     color: #a00;
     text-align: center;
-    margin: 20px;
+    margin: 30px;
   }
 
   footer {
@@ -263,12 +244,21 @@
     border-top: 1px solid rgba(0,0,0,.08);
   }
 
-  @media (max-width: 520px) {
-    :root { --bouton: 86px; }
-    .titre-vertical {
-      font-size: .78rem;
-      min-width: 32px;
-      padding: 10px 6px;
+  @media (max-width: 700px) {
+    main {
+      grid-template-columns: 1fr;
+    }
+    #colonne-a {
+      align-items: center;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      border-right: none;
+      border-bottom: 1px solid rgba(0,0,0,.08);
+    }
+    .groupe-principal {
+      width: auto;
+      min-width: 140px;
     }
   }
 </style>
@@ -287,19 +277,23 @@
   </form>
 </header>
 
-<main id="liste"></main>
+<main>
+  <div id="colonne-a"></div>
+  <div id="colonne-b"></div>
+</main>
+
 <p id="erreur"></p>
 
 <footer>Page modifiée le <b id="maj"></b></footer>
 
 <script>
 const URLS = ["data.json", "https://damienpincon.github.io/mes-liens/data.json"];
-const pastel = () => `hsl(${Math.floor(Math.random()*360)}, ${50 + Math.random()*30}%, ${90 + Math.random()*5}%)`;
+const pastel = () => `hsl(${Math.floor(Math.random()*360)}, ${55 + Math.random()*25}%, ${92 + Math.random()*4}%)`;
 
 document.body.style.background = pastel();
 
-/* Date de modification */
-document.getElementById("maj").textContent = "9 décembre 2026 à 11:50";
+/* Date de modification – mise à jour à chaque édition */
+document.getElementById("maj").textContent = "9 décembre 2026 à 12:43";
 
 /* Navigateur */
 async function detecteNavigateur() {
@@ -340,37 +334,21 @@ function dessineLune(p) {
 }
 dessineLune(phaseLune(maintenant));
 
-/* Description des sites */
-const cacheDesc = new Map();
-function descriptionSite(url) {
-  if (cacheDesc.has(url)) return cacheDesc.get(url);
-  const ctrl = new AbortController();
-  const t = setTimeout(() => ctrl.abort(), 5000);
-  const p = fetch("https://api.allorigins.win/get?url=" + encodeURIComponent(url), {signal: ctrl.signal})
-    .then(r => r.json())
-    .then(j => {
-      const doc = new DOMParser().parseFromString(j.contents || "", "text/html");
-      const m = doc.querySelector('meta[name="description" i], meta[property="og:description" i]');
-      return m?.getAttribute("content")?.trim() || null;
-    })
-    .catch(() => null)
-    .finally(() => clearTimeout(t));
-  cacheDesc.set(url, p);
-  return p;
-}
+/* ===== État ===== */
+let groupeSelectionne = null;
+const fenetresOuvertes = new Map(); // url → window
 
+/* Favicon */
 function favicon(url) {
   try { return "https://www.google.com/s2/favicons?sz=64&domain=" + new URL(url).hostname; }
   catch { return ""; }
 }
 
-function creeLien(url, titre, desc, detail) {
-  const a = document.createElement("a");
-  a.className = "lien";
-  a.href = url;
-  a.target = "_blank";
-  a.rel = "noopener";
-  a.title = titre || url;
+/* Création d’un bouton lien */
+function creeLien(url, titre) {
+  const btn = document.createElement("button");
+  btn.className = "lien";
+  btn.title = titre || url;
 
   const img = document.createElement("img");
   img.alt = "";
@@ -385,82 +363,107 @@ function creeLien(url, titre, desc, detail) {
 
   const span = document.createElement("span");
   span.textContent = titre || url;
-  a.append(img, span);
+  btn.append(img, span);
 
-  const montre = async () => {
-    detail.classList.remove("vide");
-    detail.innerHTML = "";
-    const u = document.createElement("span");
-    u.className = "u";
-    u.textContent = url;
-    const d = document.createElement("span");
-    d.className = "d";
-    d.textContent = desc || "";
-    detail.append(u, d);
-    detail.dataset.url = url;
-    const reelle = await descriptionSite(url);
-    if (reelle && detail.dataset.url === url) d.textContent = reelle;
-  };
-  a.addEventListener("mouseenter", montre);
-  a.addEventListener("focus", montre);
-  return a;
+  btn.addEventListener("click", () => {
+    // Vibration
+    if (navigator.vibrate) navigator.vibrate(40);
+
+    if (fenetresOuvertes.has(url)) {
+      // Déjà ouvert → on ferme et on désélectionne
+      try { fenetresOuvertes.get(url).close(); } catch(e) {}
+      fenetresOuvertes.delete(url);
+      btn.classList.remove("selected");
+    } else {
+      // Ouvre dans un nouvel onglet et sélectionne
+      const w = window.open(url, "_blank");
+      if (w) {
+        fenetresOuvertes.set(url, w);
+        btn.classList.add("selected");
+      }
+    }
+  });
+
+  return btn;
 }
 
-function affiche(data) {
-  const liste = document.getElementById("liste");
-  const sgs = [...data.sur_groupes].sort((a, b) => a.nom.localeCompare(b.nom, "fr", {sensitivity: "base"}));
+/* Affichage des sous-groupes dans la colonne B */
+function afficheSousGroupes(sg) {
+  const cb = document.getElementById("colonne-b");
+  cb.innerHTML = "";
 
-  for (const sg of sgs) {
-    const d = document.createElement("details");
-    d.className = "tuile";
+  // Couleur pastel différente à chaque sélection
+  const fondPastel = pastel();
 
-    const summary = document.createElement("summary");
-    summary.title = sg.description || "";
-    summary.innerHTML = `<span>${sg.nom}</span><small>${sg.nombre_de_liens} liens</small>`;
-    d.appendChild(summary);
+  // Tri alphabétique des sous-groupes
+  const groupes = [...sg.groupes].sort((a, b) =>
+    a.nom.localeCompare(b.nom, "fr", {sensitivity: "base"})
+  );
 
-    const contenu = document.createElement("div");
-    contenu.className = "contenu-principal";
+  for (const g of groupes) {
+    const pavet = document.createElement("div");
+    pavet.className = "pavet";
+    pavet.style.background = fondPastel;
 
-    const detail = document.createElement("div");
-    detail.className = "detail vide";
-    detail.textContent = "Survole un lien pour voir son adresse et sa description.";
+    const titre = document.createElement("div");
+    titre.className = "titre-vertical";
+    titre.textContent = g.nom;
 
-    for (const g of sg.groupes) {
-      const pavet = document.createElement("div");
-      pavet.className = "pavet";
+    const zone = document.createElement("div");
+    zone.className = "zone-liens";
 
-      const titre = document.createElement("div");
-      titre.className = "titre-vertical";
-      titre.textContent = g.nom;
+    // Tri alphabétique des liens
+    const sites = [...g.sites].sort((a, b) =>
+      (a[1] || a[0]).localeCompare(b[1] || b[0], "fr", {sensitivity: "base"})
+    );
 
-      const zone = document.createElement("div");
-      zone.className = "zone-liens";
-
-      for (const [url, titreLien, desc] of g.sites) {
-        zone.appendChild(creeLien(url, titreLien, desc, detail));
-      }
-
-      pavet.append(titre, zone);
-      contenu.appendChild(pavet);
+    for (const [url, titreLien] of sites) {
+      zone.appendChild(creeLien(url, titreLien));
     }
 
-    contenu.appendChild(detail);
-    d.appendChild(contenu);
-
-    /* Accordéon */
-    d.addEventListener("toggle", () => {
-      if (d.open) {
-        for (const autre of liste.querySelectorAll("details.tuile")) {
-          if (autre !== d && autre.open) autre.open = false;
-        }
-      }
-    });
-
-    liste.appendChild(d);
+    pavet.append(titre, zone);
+    cb.appendChild(pavet);
   }
 }
 
+/* Construction de la colonne A */
+function affiche(data) {
+  const ca = document.getElementById("colonne-a");
+  ca.innerHTML = "";
+
+  // Tri alphabétique des groupes principaux
+  const sgs = [...data.sur_groupes].sort((a, b) =>
+    a.nom.localeCompare(b.nom, "fr", {sensitivity: "base"})
+  );
+
+  for (const sg of sgs) {
+    const btn = document.createElement("button");
+    btn.className = "groupe-principal";
+    btn.innerHTML = `<span>${sg.nom}</span><small>${sg.nombre_de_liens}</small>`;
+
+    btn.addEventListener("click", () => {
+      // Nettoie toujours la colonne B
+      document.getElementById("colonne-b").innerHTML = "";
+
+      // Désélectionne tous les autres
+      document.querySelectorAll(".groupe-principal").forEach(b => b.classList.remove("selected"));
+
+      if (groupeSelectionne === sg) {
+        // Déjà sélectionné → on désélectionne
+        groupeSelectionne = null;
+      } else {
+        // Sélectionne et affiche
+        groupeSelectionne = sg;
+        btn.classList.add("selected");
+        afficheSousGroupes(sg);
+      }
+    });
+
+    ca.appendChild(btn);
+  }
+}
+
+/* Chargement des données */
 (async () => {
   for (const u of URLS) {
     try {
