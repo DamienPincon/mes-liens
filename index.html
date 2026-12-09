@@ -20,7 +20,7 @@
   header { flex-direction: column; }
   .ligne-infos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 24px; }
   header form {
-    flex: 0 1 420px; margin: 0 auto; display: flex; gap: 6px;
+    flex: 0 0 auto; margin: 0 auto; display: flex; gap: 6px; width: 300px; max-width: 100%;
   }
   input[type=search] { flex: 1; min-width: 0; padding: 7px 10px; border: 1px solid #bbb; border-radius: 8px; font-size: 1rem; }
   form button { padding: 7px 12px; border: 0; border-radius: 8px; cursor: pointer; background: var(--tuile); color: #fff; font-size: 1rem; }
@@ -33,7 +33,7 @@
     display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start;
     flex: 1; width: 100%;
   }
-  details.tuile { flex: 1 1 170px; min-width: 150px; background: var(--tuile); color: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.18); overflow: hidden; }
+  details.tuile { flex: 1 1 170px; min-width: 150px; max-width: 170px; background: var(--tuile); color: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.18); overflow: hidden; }
   details.tuile[open] { flex: 1 1 100%; order: 99; }
   details.tuile > summary {
     list-style: none; cursor: pointer; padding: 9px 12px; width: 100%;
