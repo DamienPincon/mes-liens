@@ -8,132 +8,118 @@
           "code": "SGP01-01",
           "nom": "Météo",
           "sites": [
-            { "lien": "https://meteofrance.com/previsions-meteo-france/chambery/73000", "titre": "Météo Chambéry" },
-            { "lien": "https://meteofrance.com/", "titre": "Météo France" },
-            { "lien": "https://vigilance.meteofrance.fr/", "titre": "Vigilance météo" },
-            { "lien": "https://meteofrance.com/meteo-montagne", "titre": "Météo montagne" }
+            {
+              "titre": "Météo Chambéry",
+              "lien": "https://www.meteofrance.com/previsions-meteo-france/chambery/73000"
+            },
+            {
+              "titre": "Météo France",
+              "lien": "https://www.meteofrance.com/"
+            },
+            {
+              "titre": "Vigilance météo",
+              "lien": "https://vigilance.meteofrance.fr/"
+            },
+            {
+              "titre": "Météo montagne",
+              "lien": "https://www.meteofrance.com/meteo-montagne"
+            }
           ]
         },
         {
           "code": "SGP01-02",
-          "nom": "Environnement",
+          "nom": "Environnement et risques",
           "sites": [
-            { "lien": "https://www.atmo-auvergnerhonealpes.fr/", "titre": "Qualité de l'air ARA" },
-            { "lien": "https://www.georisques.gouv.fr/", "titre": "Géorisques" },
-            { "lien": "https://www.vigicrues.gouv.fr/", "titre": "Vigicrues" },
-            { "lien": "https://www.calendrier-365.fr/lune/calendrier-lunaire.html", "titre": "Calendrier lunaire" },
-            { "lien": "https://almanach-free.fr/", "titre": "Almanach Free" },
-            { "lien": "http://www.almanach.free.fr/index.html#google_vignette", "titre": "Almanach" },
-            { "lien": "https://maree.info/153", "titre": "Marées – port 153" }
+            {
+              "titre": "Qualité de l'air ARA",
+              "lien": "https://www.atmo-auvergnerhonealpes.fr/"
+            },
+            {
+              "titre": "Géorisques",
+              "lien": "https://www.georisques.gouv.fr/"
+            },
+            {
+              "titre": "Vigicrues",
+              "lien": "https://www.vigicrues.gouv.fr/"
+            }
           ]
         },
         {
           "code": "SGP01-03",
-          "nom": "Actualités nationales",
+          "nom": "Repères du jour",
           "sites": [
-            { "lien": "https://www.franceinfo.fr/", "titre": "franceinfo" },
-            { "lien": "https://www.20minutes.fr/", "titre": "20 Minutes" },
-            { "lien": "https://news.google.com/", "titre": "Google Actualités" },
-            { "lien": "https://www.france24.com/fr/", "titre": "France 24" },
-            { "lien": "https://fr.euronews.com/", "titre": "Euronews" },
-            { "lien": "https://www.bfmtv.com/", "titre": "BFMTV" },
-            { "lien": "https://www.courrierinternational.com/", "titre": "Courrier International" },
-            { "lien": "https://www.reuters.com/", "titre": "Reuters" },
-            { "lien": "https://www.bbc.com/news", "titre": "BBC News" }
+            {
+              "titre": "Calendrier lunaire",
+              "lien": "https://www.calendrier-365.fr/lune/calendrier-lunaire.html"
+            },
+            {
+              "titre": "Almanach Free",
+              "lien": "https://almanach-free.fr/"
+            }
           ]
         },
         {
           "code": "SGP01-04",
-          "nom": "Presse quotidienne",
+          "nom": "Agenda",
           "sites": [
-            { "lien": "https://www.ledauphine.com/", "titre": "Le Dauphiné Libéré" },
-            { "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes", "titre": "France 3 ARA" },
-            { "lien": "https://www.lefigaro.fr/", "titre": "Le Figaro" },
-            { "lien": "https://www.lemonde.fr/", "titre": "Le Monde" },
-            { "lien": "https://www.lesechos.fr/", "titre": "Les Échos" },
-            { "lien": "https://www.usinenouvelle.com/", "titre": "L'Usine Nouvelle" },
-            { "lien": "https://www.leparisien.fr/", "titre": "Le Parisien" },
-            { "lien": "https://www.liberation.fr/", "titre": "Libération" },
-            { "lien": "https://www.leprogres.fr/", "titre": "Le Progrès" },
-            { "lien": "https://www.ouest-france.fr/", "titre": "Ouest-France" },
-            { "lien": "https://www.sudouest.fr/", "titre": "Sud Ouest" },
-            { "lien": "https://www.lepoint.fr/", "titre": "Le Point" },
-            { "lien": "https://www.lemessager.fr/", "titre": "Le Messager" },
-            { "lien": "https://www.linternaute.com/", "titre": "L'Internaute" },
-            { "lien": "https://www.historia.fr/", "titre": "Historia" },
-            { "lien": "https://raids.fr/", "titre": "Raids" }
+            {
+              "titre": "Google Agenda",
+              "lien": "https://calendar.google.com/calendar/u/0/r"
+            },
+            {
+              "titre": "Calendly",
+              "lien": "https://calendly.com/"
+            }
           ]
         },
         {
           "code": "SGP01-05",
-          "nom": "Info locale",
-          "sites": [
-            { "lien": "https://www.youtube.com/@SavoieNews/videos", "titre": "Savoie News" },
-            { "lien": "https://www.odsradio.com/radio/webradio/1/ods-radio-en-direct", "titre": "ODS Radio" }
-          ]
-        },
-        {
-          "code": "SGP01-06",
-          "nom": "Agenda",
-          "sites": [
-            { "lien": "https://calendar.google.com/calendar/u/0/r", "titre": "Google Agenda" },
-            { "lien": "https://calendly.com/", "titre": "Calendly" }
-          ]
-        },
-        {
-          "code": "SGP01-07",
           "nom": "Organisation personnelle",
           "sites": [
-            { "lien": "https://trello.com/", "titre": "Trello" },
-            { "lien": "https://www.notion.so/", "titre": "Notion" },
-            { "lien": "https://todoist.com/", "titre": "Todoist" },
-            { "lien": "https://clickup.com/", "titre": "ClickUp" },
-            { "lien": "https://asana.com/", "titre": "Asana" },
-            { "lien": "https://to-do.office.com/", "titre": "Microsoft To Do" },
-            { "lien": "https://keep.google.com/", "titre": "Google Keep" },
-            { "lien": "https://clockify.me/", "titre": "Clockify" },
-            { "lien": "https://toggl.com/track/", "titre": "Toggl" },
-            { "lien": "https://joplinapp.org/", "titre": "Joplin" },
-            { "lien": "https://obsidian.md/", "titre": "Obsidian" }
-          ]
-        },
-        {
-          "code": "SGP01-08",
-          "nom": "Transports en commun",
-          "sites": [
-            { "lien": "https://synchro.grandchambery.fr/", "titre": "Synchro Grand Chambéry" },
-            { "lien": "https://synchro.grandchambery.fr/bus/horaires-bus/", "titre": "Synchro – bus et horaires" },
-            { "lien": "https://synchro.grandchambery.fr/cars-region/", "titre": "Cars Région" },
-            { "lien": "https://www.synchro-bus.fr/", "titre": "SynchroBus" },
-            { "lien": "https://www.sncf-connect.com/", "titre": "SNCF Connect" },
-            { "lien": "https://www.ter.sncf.com/auvergne-rhone-alpes", "titre": "TER Auvergne-Rhône-Alpes" },
-            { "lien": "https://www.ouigo.com/", "titre": "Ouigo" },
-            { "lien": "https://www.thetrainline.com/fr", "titre": "Trainline" },
-            { "lien": "https://www.tcl.fr/", "titre": "TCL Lyon" },
-            { "lien": "https://www.mobilites-m.fr/", "titre": "M réso Grenoble" },
-            { "lien": "https://www.sibra.fr/", "titre": "Sibra Annecy" }
-          ]
-        },
-        {
-          "code": "SGP01-09",
-          "nom": "Mobilité partagée",
-          "sites": [
-            { "lien": "https://www.blablacar.fr/", "titre": "BlaBlaCar" },
-            { "lien": "https://www.mobicoop.fr/", "titre": "Mobicoop" },
-            { "lien": "https://www.oura.com/", "titre": "Oura" },
-            { "lien": "https://www.savoie.fr/web/sw_70192/MDPH/Sedeplaceretconduire", "titre": "Mobilité Savoie" }
-          ]
-        },
-        {
-          "code": "SGP01-10",
-          "nom": "Route",
-          "sites": [
-            { "lien": "https://www.prix-carburants.gouv.fr/", "titre": "Prix Carburants" },
-            { "lien": "https://www.viamichelin.fr/", "titre": "ViaMichelin" },
-            { "lien": "https://www.bison-fute.gouv.fr/", "titre": "Bison Futé" },
-            { "lien": "https://www.waze.com/fr/live-map/", "titre": "Waze" },
-            { "lien": "https://fr.mappy.com/", "titre": "Mappy" },
-            { "lien": "https://transport.data.gouv.fr/", "titre": "Transport Data" }
+            {
+              "titre": "Trello",
+              "lien": "https://trello.com/"
+            },
+            {
+              "titre": "Notion",
+              "lien": "https://www.notion.com/"
+            },
+            {
+              "titre": "Todoist",
+              "lien": "https://todoist.com/"
+            },
+            {
+              "titre": "ClickUp",
+              "lien": "https://clickup.com/"
+            },
+            {
+              "titre": "Asana",
+              "lien": "https://asana.com/"
+            },
+            {
+              "titre": "Microsoft To Do",
+              "lien": "https://to-do.office.com/"
+            },
+            {
+              "titre": "Google Keep",
+              "lien": "https://keep.google.com/"
+            },
+            {
+              "titre": "Clockify",
+              "lien": "https://clockify.me/"
+            },
+            {
+              "titre": "Toggl",
+              "lien": "https://toggl.com/track/"
+            },
+            {
+              "titre": "Joplin",
+              "lien": "https://joplinapp.org/"
+            },
+            {
+              "titre": "Obsidian",
+              "lien": "https://obsidian.md/"
+            }
           ]
         }
       ]
@@ -146,161 +132,330 @@
           "code": "SGP02-01",
           "nom": "Gestion de projet",
           "sites": [
-            { "lien": "https://www.atlassian.com/software/jira", "titre": "Jira" },
-            { "lien": "https://www.atlassian.com/software/confluence", "titre": "Confluence" },
-            { "lien": "https://miro.com/", "titre": "Miro" },
-            { "lien": "https://www.smartsheet.com/", "titre": "Smartsheet" }
+            {
+              "titre": "Jira",
+              "lien": "https://www.atlassian.com/software/jira"
+            },
+            {
+              "titre": "Confluence",
+              "lien": "https://www.atlassian.com/software/confluence"
+            },
+            {
+              "titre": "Miro",
+              "lien": "https://miro.com/"
+            },
+            {
+              "titre": "Smartsheet",
+              "lien": "https://www.smartsheet.com/"
+            }
           ]
         },
         {
           "code": "SGP02-02",
           "nom": "Gestion de programmes",
           "sites": [
-            { "lien": "https://www.pmi.org/", "titre": "PMI" },
-            { "lien": "https://www.afitep.fr/", "titre": "AFITEP" },
-            { "lien": "https://www.scrum.org/", "titre": "Scrum.org" },
-            { "lien": "https://scaledagileframework.com/", "titre": "SAFe" },
-            { "lien": "https://www.hbrfrance.fr/", "titre": "Harvard Business Review France" }
+            {
+              "titre": "PMI",
+              "lien": "https://www.pmi.org/"
+            },
+            {
+              "titre": "AFITEP",
+              "lien": "https://www.afitep.fr/"
+            },
+            {
+              "titre": "Scrum.org",
+              "lien": "https://www.scrum.org/"
+            },
+            {
+              "titre": "SAFe",
+              "lien": "https://scaledagileframework.com/"
+            },
+            {
+              "titre": "Harvard Business Review France",
+              "lien": "https://www.hbrfrance.fr/"
+            }
           ]
         },
         {
           "code": "SGP02-03",
           "nom": "Recrutement",
           "sites": [
-            { "lien": "https://www.michaelpage.fr/", "titre": "Michael Page" },
-            { "lien": "https://www.hays.fr/", "titre": "Hays" },
-            { "lien": "https://www.glassdoor.fr/", "titre": "Glassdoor" },
-            { "lien": "https://www.welcometothejungle.com/fr", "titre": "Welcome to the Jungle" },
-            { "lien": "https://www.linkedin.com/", "titre": "LinkedIn" }
+            {
+              "titre": "Michael Page",
+              "lien": "https://www.michaelpage.fr/"
+            },
+            {
+              "titre": "Hays",
+              "lien": "https://www.hays.fr/"
+            },
+            {
+              "titre": "Glassdoor",
+              "lien": "https://www.glassdoor.fr/"
+            },
+            {
+              "titre": "Welcome to the Jungle",
+              "lien": "https://www.welcometothejungle.com/fr"
+            },
+            {
+              "titre": "LinkedIn",
+              "lien": "https://www.linkedin.com/"
+            }
           ]
         },
         {
           "code": "SGP02-04",
           "nom": "Offres d'emploi",
           "sites": [
-            { "lien": "https://www.francetravail.fr/", "titre": "France Travail" },
-            { "lien": "https://candidat.francetravail.fr/offres/recherche", "titre": "France Travail – recherche d'offres" },
-            { "lien": "https://candidat.francetravail.fr/espacepersonnel/", "titre": "France Travail – espace personnel" },
-            { "lien": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/", "titre": "France Travail – événements" },
-            { "lien": "https://candidat.francetravail.fr/offres/recherche?emission=1&lieux=73179&offresPartenaires=true&rayon=5&tri=2", "titre": "France Travail – offres locales" },
-            { "lien": "https://labonneboite.francetravail.fr/", "titre": "La Bonne Boite" },
-            { "lien": "https://www.apec.fr/", "titre": "Apec" },
-            { "lien": "https://www.apec.fr/nos-evenements.html/", "titre": "Apec – événements" },
-            { "lien": "https://fr.indeed.com/", "titre": "Indeed" },
-            { "lien": "https://www.hellowork.com/", "titre": "HelloWork" },
-            { "lien": "https://www.cadremploi.fr/", "titre": "Cadremploi" },
-            { "lien": "https://www.missionlocale.fr/", "titre": "Mission Locale" },
-            { "lien": "https://choisirleservicepublic.gouv.fr/", "titre": "Choisir le service public" }
+            {
+              "titre": "France Travail",
+              "lien": "https://www.francetravail.fr/"
+            },
+            {
+              "titre": "France Travail – recherche d'offres",
+              "lien": "https://candidat.francetravail.fr/offres/recherche"
+            },
+            {
+              "titre": "France Travail – espace personnel",
+              "lien": "https://candidat.francetravail.fr/espacepersonnel/"
+            },
+            {
+              "titre": "France Travail – événements",
+              "lien": "https://mesevenementsemploi.francetravail.fr/mes-evenements-emploi/"
+            },
+            {
+              "titre": "France Travail – offres locales",
+              "lien": "https://candidat.francetravail.fr/offres/recherche?emission=1&lieux=73179&offresPartenaires=true&rayon=5&tri=2"
+            },
+            {
+              "titre": "La Bonne Boite",
+              "lien": "https://labonneboite.francetravail.fr/"
+            },
+            {
+              "titre": "Apec",
+              "lien": "https://www.apec.fr/"
+            },
+            {
+              "titre": "Apec – événements",
+              "lien": "https://www.apec.fr/nos-evenements.html/"
+            },
+            {
+              "titre": "Indeed",
+              "lien": "https://fr.indeed.com/"
+            },
+            {
+              "titre": "HelloWork",
+              "lien": "https://www.hellowork.com/"
+            },
+            {
+              "titre": "Cadremploi",
+              "lien": "https://www.cadremploi.fr/"
+            },
+            {
+              "titre": "Mission Locale",
+              "lien": "https://www.missionlocale.fr/"
+            },
+            {
+              "titre": "Choisir le service public",
+              "lien": "https://choisirleservicepublic.gouv.fr/"
+            }
           ]
         },
         {
           "code": "SGP02-05",
           "nom": "Employeurs locaux",
           "sites": [
-            { "lien": "https://www.sncf.com/fr/emploi", "titre": "SNCF – emploi" },
-            { "lien": "https://www.education.gouv.fr/rejoignez-le-ministere", "titre": "Éducation nationale – recrutement" },
-            { "lien": "https://www.ch-metropole-savoie.fr/5032-offres-d-emploi.htm", "titre": "CH Métropole Savoie – recrutement" },
-            { "lien": "https://www.savoie.fr/web/sw_171680/Recrutement/Desengagements", "titre": "Département de la Savoie – recrutement" },
-            { "lien": "https://www.chambery.fr/356-offres-d-emploi.htm", "titre": "Ville de Chambéry – offres" },
-            { "lien": "https://simplici.grandchambery.fr/recrutement/", "titre": "Grand Chambéry – recrutement" },
-            { "lien": "https://univ-smb.nous-recrutons.fr/", "titre": "Université Savoie Mont Blanc – recrutement" },
-            { "lien": "https://recrutement.ca-des-savoie.fr/", "titre": "Crédit Agricole Savoie – recrutement" },
-            { "lien": "https://mobilite.jeanlain.com/carriere/nos-offres-emploi/", "titre": "Jean Lain – offres d'emploi" },
-            { "lien": "https://www.sengager.fr", "titre": "Armée – s'engager" },
-            { "lien": "https://www.savoie.cci.fr/", "titre": "CCI Savoie" },
-            { "lien": "https://www.savoie.cci.fr/evenements", "titre": "CCI Savoie – événements" },
-            { "lien": "https://archieapp.co/fr/o79/sign-in", "titre": "O79 – événements" }
+            {
+              "titre": "SNCF – emploi",
+              "lien": "https://emploi.sncf.com/"
+            },
+            {
+              "titre": "Éducation nationale – recrutement",
+              "lien": "https://www.education.gouv.fr/rejoignez-le-ministere"
+            },
+            {
+              "titre": "CH Métropole Savoie – recrutement",
+              "lien": "https://www.ch-metropole-savoie.fr/5032-offres-d-emploi.htm"
+            },
+            {
+              "titre": "Département de la Savoie – recrutement",
+              "lien": "https://www.savoie.fr/web/sw_171680/Recrutement/Desengagements"
+            },
+            {
+              "titre": "Ville de Chambéry – offres",
+              "lien": "https://www.chambery.fr/356-offres-d-emploi.htm"
+            },
+            {
+              "titre": "Grand Chambéry – recrutement",
+              "lien": "https://simplici.grandchambery.fr/recrutement/"
+            },
+            {
+              "titre": "Université Savoie Mont Blanc – recrutement",
+              "lien": "https://univ-smb.nous-recrutons.fr/"
+            },
+            {
+              "titre": "Crédit Agricole Savoie – recrutement",
+              "lien": "https://recrutement.ca-des-savoie.fr/"
+            },
+            {
+              "titre": "Jean Lain – offres d'emploi",
+              "lien": "https://mobilite.jeanlain.com/carriere/nos-offres-emploi/"
+            },
+            {
+              "titre": "Armée – s'engager",
+              "lien": "https://www.sengager.fr"
+            },
+            {
+              "titre": "CCI Savoie",
+              "lien": "https://www.savoie.cci.fr/"
+            },
+            {
+              "titre": "CCI Savoie – événements",
+              "lien": "https://www.savoie.cci.fr/evenements"
+            }
           ]
         },
         {
           "code": "SGP02-06",
           "nom": "Réseaux professionnels",
           "sites": [
-            { "lien": "https://www.iesf.fr/", "titre": "IESF" },
-            { "lien": "https://www.reseau-entreprendre.org/", "titre": "Réseau Entreprendre" },
-            { "lien": "https://www.initiative-france.fr/", "titre": "Initiative France" },
-            { "lien": "https://www.1jeune1mentor.fr/", "titre": "1 Jeune 1 Mentor" },
-            { "lien": "https://www.bni.fr/", "titre": "BNI" },
-            { "lien": "https://www.savoie-technolac.com/", "titre": "Savoie Technolac" },
-            { "lien": "https://www.univ-smb.fr/", "titre": "Université Savoie Mont Blanc" }
+            {
+              "titre": "IESF",
+              "lien": "https://www.iesf.fr/"
+            },
+            {
+              "titre": "Réseau Entreprendre",
+              "lien": "https://www.reseau-entreprendre.org/"
+            },
+            {
+              "titre": "Initiative France",
+              "lien": "https://www.initiative-france.fr/"
+            },
+            {
+              "titre": "1 Jeune 1 Mentor",
+              "lien": "https://www.1jeune1mentor.fr/"
+            },
+            {
+              "titre": "BNI",
+              "lien": "https://www.bni.fr/"
+            },
+            {
+              "titre": "Savoie Technolac",
+              "lien": "https://www.savoie-technolac.com/"
+            },
+            {
+              "titre": "Université Savoie Mont Blanc",
+              "lien": "https://www.univ-smb.fr/"
+            }
           ]
         },
         {
           "code": "SGP02-07",
           "nom": "Formation professionnelle",
           "sites": [
-            { "lien": "https://www.moncompteformation.gouv.fr/", "titre": "Mon Compte Formation" },
-            { "lien": "https://www.emploi-store.fr/", "titre": "Emploi Store" },
-            { "lien": "https://www.1jeune1solution.gouv.fr/", "titre": "1 Jeune 1 Solution" },
-            { "lien": "https://www.pix.fr/", "titre": "Pix" },
-            { "lien": "https://www.fun-mooc.fr/", "titre": "FUN MOOC" },
-            { "lien": "https://secnumacademie.gouv.fr/", "titre": "SecNumAcadémie" },
-            { "lien": "https://www.francecompetences.fr/", "titre": "France Compétences" },
-            { "lien": "https://www.openclassrooms.com/", "titre": "OpenClassrooms" },
-            { "lien": "https://www.coursera.org/", "titre": "Coursera" },
-            { "lien": "https://www.edx.org/", "titre": "edX" },
-            { "lien": "https://ocw.mit.edu/", "titre": "MIT OpenCourseWare" }
+            {
+              "titre": "Mon Compte Formation",
+              "lien": "https://www.moncompteformation.gouv.fr/"
+            },
+            {
+              "titre": "Emploi Store",
+              "lien": "https://www.emploi-store.fr/"
+            },
+            {
+              "titre": "1 Jeune 1 Solution",
+              "lien": "https://www.1jeune1solution.gouv.fr/"
+            },
+            {
+              "titre": "Pix",
+              "lien": "https://www.pix.fr/"
+            },
+            {
+              "titre": "FUN MOOC",
+              "lien": "https://www.fun-mooc.fr/"
+            },
+            {
+              "titre": "SecNumAcadémie",
+              "lien": "https://secnumacademie.gouv.fr/"
+            },
+            {
+              "titre": "France Compétences",
+              "lien": "https://www.francecompetences.fr/"
+            },
+            {
+              "titre": "OpenClassrooms",
+              "lien": "https://openclassrooms.edu/fr/"
+            }
           ]
         },
         {
           "code": "SGP02-08",
           "nom": "Bureautique Microsoft",
           "sites": [
-            { "lien": "https://www.microsoft365.com/", "titre": "Microsoft 365" },
-            { "lien": "https://word.cloud.microsoft/", "titre": "Word" },
-            { "lien": "https://excel.cloud.microsoft/", "titre": "Excel" },
-            { "lien": "https://powerpoint.cloud.microsoft/", "titre": "PowerPoint" },
-            { "lien": "https://outlook.live.com/", "titre": "Outlook" },
-            { "lien": "https://onedrive.live.com/", "titre": "OneDrive" },
-            { "lien": "https://www.onenote.com/", "titre": "OneNote" },
-            { "lien": "https://teams.microsoft.com/", "titre": "Teams" }
+            {
+              "titre": "Microsoft 365",
+              "lien": "https://m365.cloud.microsoft/"
+            },
+            {
+              "titre": "Word",
+              "lien": "https://word.cloud.microsoft/"
+            },
+            {
+              "titre": "Excel",
+              "lien": "https://excel.cloud.microsoft/"
+            },
+            {
+              "titre": "PowerPoint",
+              "lien": "https://powerpoint.cloud.microsoft/"
+            },
+            {
+              "titre": "Outlook",
+              "lien": "https://outlook.live.com/"
+            },
+            {
+              "titre": "OneDrive",
+              "lien": "https://onedrive.live.com/"
+            },
+            {
+              "titre": "OneNote",
+              "lien": "https://www.onenote.com/"
+            },
+            {
+              "titre": "Teams",
+              "lien": "https://teams.microsoft.com/"
+            }
           ]
         },
         {
           "code": "SGP02-09",
           "nom": "Bureautique Google",
           "sites": [
-            { "lien": "https://docs.google.com", "titre": "Google Docs" },
-            { "lien": "https://sheets.google.com/", "titre": "Google Sheets" },
-            { "lien": "https://slides.google.com/", "titre": "Google Slides" },
-            { "lien": "https://drive.google.com/", "titre": "Google Drive" },
-            { "lien": "https://forms.google.com/", "titre": "Google Forms" },
-            { "lien": "https://meet.google.com/", "titre": "Google Meet" },
-            { "lien": "https://www.google.com", "titre": "Google Search" },
-            { "lien": "https://www.bing.com/", "titre": "Bing" },
-            { "lien": "https://translate.google.com/?hl=fr&sl=auto&tl=fr&op=translate", "titre": "Google Traduction" },
-            { "lien": "https://www.google.fr/maps/@45.5933952,5.866866,10859m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D", "titre": "Google Maps" },
-            { "lien": "https://www.google.com/travel/flights", "titre": "Google Flights" }
-          ]
-        }
-      ]
-    },
-    {
-      "code": "SGP03",
-      "nom": "Science",
-      "groupes": [
-        {
-          "code": "SGP03-01",
-          "nom": "Recherche",
-          "sites": [
-            { "lien": "https://arxiv.org/", "titre": "arXiv" },
-            { "lien": "https://hal.science/", "titre": "HAL" },
-            { "lien": "https://scholar.google.com/", "titre": "Google Scholar" },
-            { "lien": "https://www.nature.com/", "titre": "Nature" },
-            { "lien": "https://www.science.org/", "titre": "Science" },
-            { "lien": "https://www.overleaf.com/", "titre": "Overleaf" },
-            { "lien": "https://www.zotero.org/", "titre": "Zotero" }
-          ]
-        },
-        {
-          "code": "SGP03-02",
-          "nom": "Vulgarisation",
-          "sites": [
-            { "lien": "https://www.futura-sciences.com/", "titre": "Futura Sciences" },
-            { "lien": "https://www.pourlascience.fr/", "titre": "Pour la Science" },
-            { "lien": "https://theconversation.com/fr", "titre": "The Conversation" },
-            { "lien": "https://www.science-et-vie.com/", "titre": "Science & Vie" },
-            { "lien": "https://www.sciencesetavenir.fr/", "titre": "Sciences et Avenir" }
+            {
+              "titre": "Google Docs",
+              "lien": "https://docs.google.com"
+            },
+            {
+              "titre": "Google Sheets",
+              "lien": "https://sheets.google.com/"
+            },
+            {
+              "titre": "Google Slides",
+              "lien": "https://slides.google.com/"
+            },
+            {
+              "titre": "Google Drive",
+              "lien": "https://drive.google.com/"
+            },
+            {
+              "titre": "Google Forms",
+              "lien": "https://forms.google.com/"
+            },
+            {
+              "titre": "Google Meet",
+              "lien": "https://meet.google.com/"
+            },
+            {
+              "titre": "Google Traduction",
+              "lien": "https://translate.google.com/?hl=fr&sl=auto&tl=fr&op=translate"
+            }
           ]
         }
       ]
@@ -313,54 +468,144 @@
           "code": "SGP04-01",
           "nom": "Mécanique",
           "sites": [
-            { "lien": "https://www.engineeringtoolbox.com/", "titre": "Engineering Toolbox" },
-            { "lien": "https://grabcad.com/", "titre": "GrabCAD" },
-            { "lien": "https://www.onshape.com/", "titre": "Onshape" },
-            { "lien": "https://www.freecad.org/", "titre": "FreeCAD" },
-            { "lien": "https://www.techniques-ingenieur.fr/", "titre": "Techniques de l'Ingénieur" },
-            { "lien": "https://www.wolframalpha.com/", "titre": "WolframAlpha" }
+            {
+              "titre": "Engineering Toolbox",
+              "lien": "https://www.engineeringtoolbox.com/"
+            },
+            {
+              "titre": "GrabCAD",
+              "lien": "https://grabcad.com/"
+            },
+            {
+              "titre": "Onshape",
+              "lien": "https://www.onshape.com/"
+            },
+            {
+              "titre": "FreeCAD",
+              "lien": "https://www.freecad.org/"
+            },
+            {
+              "titre": "Techniques de l'Ingénieur",
+              "lien": "https://www.techniques-ingenieur.fr/"
+            },
+            {
+              "titre": "WolframAlpha",
+              "lien": "https://www.wolframalpha.com/"
+            }
           ]
         },
         {
           "code": "SGP04-02",
           "nom": "Électronique",
           "sites": [
-            { "lien": "https://www.kicad.org/", "titre": "KiCad" }
+            {
+              "titre": "KiCad",
+              "lien": "https://www.kicad.org/"
+            }
           ]
         },
         {
           "code": "SGP04-03",
           "nom": "Développement logiciel",
           "sites": [
-            { "lien": "https://github.com/", "titre": "GitHub" },
-            { "lien": "https://gitlab.com/", "titre": "GitLab" },
-            { "lien": "https://stackoverflow.com/", "titre": "Stack Overflow" },
-            { "lien": "https://developer.mozilla.org/", "titre": "MDN" },
-            { "lien": "https://devdocs.io/", "titre": "DevDocs" },
-            { "lien": "https://hub.docker.com/", "titre": "Docker Hub" },
-            { "lien": "https://news.ycombinator.com/", "titre": "Hacker News" },
-            { "lien": "https://www.kaggle.com/", "titre": "Kaggle" },
-            { "lien": "https://regex101.com/", "titre": "Regex101" },
-            { "lien": "https://jupyter.org/try", "titre": "Jupyter" },
-            { "lien": "https://docs.python.org/3/", "titre": "Python Docs" }
+            {
+              "titre": "GitHub",
+              "lien": "https://github.com/"
+            },
+            {
+              "titre": "GitLab",
+              "lien": "https://gitlab.com/"
+            },
+            {
+              "titre": "Stack Overflow",
+              "lien": "https://stackoverflow.com/"
+            },
+            {
+              "titre": "MDN",
+              "lien": "https://developer.mozilla.org/"
+            },
+            {
+              "titre": "DevDocs",
+              "lien": "https://devdocs.io/"
+            },
+            {
+              "titre": "Docker Hub",
+              "lien": "https://hub.docker.com/"
+            },
+            {
+              "titre": "Hacker News",
+              "lien": "https://news.ycombinator.com/"
+            },
+            {
+              "titre": "Kaggle",
+              "lien": "https://www.kaggle.com/"
+            },
+            {
+              "titre": "Regex101",
+              "lien": "https://regex101.com/"
+            },
+            {
+              "titre": "Jupyter",
+              "lien": "https://jupyter.org/try"
+            },
+            {
+              "titre": "Python Docs",
+              "lien": "https://docs.python.org/3/"
+            }
           ]
         },
         {
           "code": "SGP04-04",
           "nom": "Actualité tech",
           "sites": [
-            { "lien": "https://www.01net.com/", "titre": "01net" },
-            { "lien": "https://www.frandroid.com/", "titre": "Frandroid" },
-            { "lien": "https://www.lesnumeriques.com/", "titre": "Les Numériques" },
-            { "lien": "https://www.numerama.com/", "titre": "Numerama" },
-            { "lien": "https://www.journaldugeek.com/", "titre": "Journal du Geek" },
-            { "lien": "https://www.tomsguide.fr/", "titre": "Tom's Guide" },
-            { "lien": "https://www.next.ink/", "titre": "Next" },
-            { "lien": "https://www.clubic.com/", "titre": "Clubic" },
-            { "lien": "https://www.programmez.com/", "titre": "Programmez!" },
-            { "lien": "https://www.developpez.com/", "titre": "Développez" },
-            { "lien": "https://www.lemondeinformatique.fr/", "titre": "Le Monde Informatique" },
-            { "lien": "https://www.commentcamarche.net/", "titre": "Comment Ça Marche" }
+            {
+              "titre": "01net",
+              "lien": "https://www.01net.com/"
+            },
+            {
+              "titre": "Frandroid",
+              "lien": "https://www.frandroid.com/"
+            },
+            {
+              "titre": "Les Numériques",
+              "lien": "https://www.lesnumeriques.com/"
+            },
+            {
+              "titre": "Numerama",
+              "lien": "https://www.numerama.com/"
+            },
+            {
+              "titre": "Journal du Geek",
+              "lien": "https://www.journaldugeek.com/"
+            },
+            {
+              "titre": "Tom's Guide",
+              "lien": "https://www.tomsguide.fr/"
+            },
+            {
+              "titre": "Next",
+              "lien": "https://www.next.ink/"
+            },
+            {
+              "titre": "Clubic",
+              "lien": "https://www.clubic.com/"
+            },
+            {
+              "titre": "Programmez!",
+              "lien": "https://www.programmez.com/"
+            },
+            {
+              "titre": "Développez",
+              "lien": "https://www.developpez.com/"
+            },
+            {
+              "titre": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/"
+            },
+            {
+              "titre": "Comment Ça Marche",
+              "lien": "https://www.commentcamarche.net/"
+            }
           ]
         }
       ]
@@ -373,89 +618,208 @@
           "code": "SGP05-01",
           "nom": "Assistants chat",
           "sites": [
-            { "lien": "https://chatgpt.com/", "titre": "ChatGPT" },
-            { "lien": "https://gemini.google.com/", "titre": "Gemini" },
-            { "lien": "https://claude.ai/", "titre": "Claude" },
-            { "lien": "https://grok.com/", "titre": "Grok" },
-            { "lien": "https://chat.deepseek.com/", "titre": "DeepSeek" },
-            { "lien": "https://chat.qwen.ai/", "titre": "Qwen" },
-            { "lien": "https://www.kimi.com/", "titre": "Kimi" },
-            { "lien": "https://chat.mistral.ai/", "titre": "Mistral" },
-            { "lien": "https://copilot.microsoft.com/", "titre": "Copilot" },
-            { "lien": "https://www.meta.ai/", "titre": "Meta AI" }
+            {
+              "titre": "ChatGPT",
+              "lien": "https://chatgpt.com/"
+            },
+            {
+              "titre": "Gemini",
+              "lien": "https://gemini.google.com/"
+            },
+            {
+              "titre": "Claude",
+              "lien": "https://claude.ai/"
+            },
+            {
+              "titre": "Grok",
+              "lien": "https://grok.com/"
+            },
+            {
+              "titre": "DeepSeek",
+              "lien": "https://chat.deepseek.com/"
+            },
+            {
+              "titre": "Qwen",
+              "lien": "https://chat.qwen.ai/"
+            },
+            {
+              "titre": "Kimi",
+              "lien": "https://www.kimi.com/"
+            },
+            {
+              "titre": "Mistral",
+              "lien": "https://chat.mistral.ai/"
+            },
+            {
+              "titre": "Copilot",
+              "lien": "https://copilot.microsoft.com/"
+            },
+            {
+              "titre": "Meta AI",
+              "lien": "https://www.meta.ai/"
+            }
           ]
         },
         {
           "code": "SGP05-02",
           "nom": "Recherche IA",
           "sites": [
-            { "lien": "https://www.perplexity.ai/", "titre": "Perplexity" },
-            { "lien": "https://notebooklm.google/", "titre": "NotebookLM" },
-            { "lien": "https://elicit.com/", "titre": "Elicit" },
-            { "lien": "https://consensus.app/", "titre": "Consensus" }
+            {
+              "titre": "Perplexity",
+              "lien": "https://www.perplexity.ai/"
+            },
+            {
+              "titre": "NotebookLM",
+              "lien": "https://notebooklm.google.com/"
+            },
+            {
+              "titre": "Elicit",
+              "lien": "https://elicit.com/"
+            },
+            {
+              "titre": "Consensus",
+              "lien": "https://consensus.app/"
+            }
           ]
         },
         {
           "code": "SGP05-03",
           "nom": "Code IA",
           "sites": [
-            { "lien": "https://cursor.com/", "titre": "Cursor" },
-            { "lien": "https://github.com/features/copilot", "titre": "GitHub Copilot" },
-            { "lien": "https://lovable.dev/", "titre": "Lovable" },
-            { "lien": "https://replit.com/", "titre": "Replit" },
-            { "lien": "https://v0.dev/", "titre": "v0" },
-            { "lien": "https://windsurf.com/", "titre": "Windsurf" },
-            { "lien": "https://bolt.new/", "titre": "Bolt" }
+            {
+              "titre": "Cursor",
+              "lien": "https://cursor.com/"
+            },
+            {
+              "titre": "GitHub Copilot",
+              "lien": "https://github.com/features/copilot"
+            },
+            {
+              "titre": "Lovable",
+              "lien": "https://lovable.dev/"
+            },
+            {
+              "titre": "Replit",
+              "lien": "https://replit.com/"
+            },
+            {
+              "titre": "v0",
+              "lien": "https://v0.app/"
+            },
+            {
+              "titre": "Windsurf",
+              "lien": "https://devin.ai/"
+            },
+            {
+              "titre": "Bolt",
+              "lien": "https://bolt.new/"
+            }
           ]
         },
         {
           "code": "SGP05-04",
           "nom": "Plateformes IA",
           "sites": [
-            { "lien": "https://huggingface.co/", "titre": "Hugging Face" },
-            { "lien": "https://openrouter.ai/", "titre": "OpenRouter" },
-            { "lien": "https://ollama.com/", "titre": "Ollama" },
-            { "lien": "https://poe.com/", "titre": "Poe" }
+            {
+              "titre": "Hugging Face",
+              "lien": "https://huggingface.co/"
+            },
+            {
+              "titre": "OpenRouter",
+              "lien": "https://openrouter.ai/"
+            },
+            {
+              "titre": "Ollama",
+              "lien": "https://ollama.com/"
+            },
+            {
+              "titre": "Poe",
+              "lien": "https://poe.com/"
+            }
           ]
         },
         {
           "code": "SGP05-05",
           "nom": "Image IA",
           "sites": [
-            { "lien": "https://www.midjourney.com/", "titre": "Midjourney" },
-            { "lien": "https://ideogram.ai/", "titre": "Ideogram" },
-            { "lien": "https://firefly.adobe.com/", "titre": "Adobe Firefly" },
-            { "lien": "https://www.freepik.com/ai", "titre": "Freepik AI" },
-            { "lien": "https://leonardo.ai/", "titre": "Leonardo AI" }
+            {
+              "titre": "Midjourney",
+              "lien": "https://www.midjourney.com/"
+            },
+            {
+              "titre": "Ideogram",
+              "lien": "https://ideogram.ai/"
+            },
+            {
+              "titre": "Adobe Firefly",
+              "lien": "https://firefly.adobe.com/"
+            },
+            {
+              "titre": "Freepik AI",
+              "lien": "https://www.freepik.com/ai"
+            },
+            {
+              "titre": "Leonardo AI",
+              "lien": "https://leonardo.ai/"
+            }
           ]
         },
         {
           "code": "SGP05-06",
           "nom": "Vidéo IA",
           "sites": [
-            { "lien": "https://labs.google/flow/about", "titre": "Google Flow" },
-            { "lien": "https://klingai.com/", "titre": "Kling AI" },
-            { "lien": "https://runwayml.com/", "titre": "Runway" }
+            {
+              "titre": "Google Flow",
+              "lien": "https://labs.google/flow/about"
+            },
+            {
+              "titre": "Kling AI",
+              "lien": "https://kling.ai/"
+            },
+            {
+              "titre": "Runway",
+              "lien": "https://runway.com/"
+            }
           ]
         },
         {
           "code": "SGP05-07",
           "nom": "Audio IA",
           "sites": [
-            { "lien": "https://elevenlabs.io/", "titre": "ElevenLabs" },
-            { "lien": "https://suno.com/", "titre": "Suno" },
-            { "lien": "https://www.descript.com/", "titre": "Descript" },
-            { "lien": "https://www.udio.com/", "titre": "Udio" }
+            {
+              "titre": "ElevenLabs",
+              "lien": "https://elevenlabs.io/"
+            },
+            {
+              "titre": "Suno",
+              "lien": "https://suno.com/"
+            },
+            {
+              "titre": "Descript",
+              "lien": "https://www.descript.com/"
+            },
+            {
+              "titre": "Udio",
+              "lien": "https://www.udio.com/"
+            }
           ]
         },
         {
           "code": "SGP05-08",
           "nom": "Productivité IA",
           "sites": [
-            { "lien": "https://www.deepl.com/", "titre": "DeepL" },
-            { "lien": "https://www.canva.com/", "titre": "Canva AI" },
-            { "lien": "https://www.gamma.app/", "titre": "Gamma" },
-            { "lien": "https://zapier.com/", "titre": "Zapier" }
+            {
+              "titre": "DeepL",
+              "lien": "https://www.deepl.com/fr"
+            },
+            {
+              "titre": "Gamma",
+              "lien": "https://www.gamma.app/"
+            },
+            {
+              "titre": "Zapier",
+              "lien": "https://zapier.com/"
+            }
           ]
         }
       ]
@@ -468,44 +832,52 @@
           "code": "SGP06-01",
           "nom": "Démarches en ligne",
           "sites": [
-            { "lien": "https://www.service-public.fr/", "titre": "Service-Public.fr" },
-            { "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F38589", "titre": "Aides factures urgence" },
-            { "lien": "https://www.service-public.gouv.fr/particuliers/actualites/A16085", "titre": "Bonus réparation" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F33078", "titre": "Encombrants" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F1802", "titre": "Dépôt de garantie" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F1168", "titre": "Préavis et congé" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F31269", "titre": "Sortie du logement" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F33997", "titre": "Changement d'adresse" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F33453", "titre": "Aides au logement – CAF" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F17317", "titre": "115 – hébergement d'urgence" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F18005", "titre": "DALO" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F2693", "titre": "Animaux en location" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F33954", "titre": "Urgences santé" },
-            { "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10027", "titre": "Complémentaire santé solidaire" },
-            { "lien": "https://www.franceconnect.gouv.fr/", "titre": "FranceConnect" },
-            { "lien": "https://www.impots.gouv.fr/", "titre": "Impots.gouv.fr" },
-            { "lien": "https://www.ameli.fr/", "titre": "Ameli" },
-            { "lien": "https://ants.gouv.fr/", "titre": "ANTS" }
+            {
+              "titre": "Service-Public.fr",
+              "lien": "https://www.service-public.fr/"
+            },
+            {
+              "titre": "Aides factures urgence",
+              "lien": "https://www.service-public.fr/particuliers/vosdroits/F38589"
+            },
+            {
+              "titre": "FranceConnect",
+              "lien": "https://www.franceconnect.gouv.fr/"
+            },
+            {
+              "titre": "Impots.gouv.fr",
+              "lien": "https://www.impots.gouv.fr/"
+            },
+            {
+              "titre": "Ameli",
+              "lien": "https://www.ameli.fr/"
+            },
+            {
+              "titre": "ANTS",
+              "lien": "https://ants.gouv.fr/"
+            }
           ]
         },
         {
           "code": "SGP06-02",
           "nom": "Aides sociales",
           "sites": [
-            { "lien": "https://www.mesdroitssociaux.gouv.fr/", "titre": "Mes droits sociaux" },
-            { "lien": "https://www.mes-aides.gouv.fr/", "titre": "Mes Aides" },
-            { "lien": "https://www.caf.fr/", "titre": "CAF" },
-            { "lien": "https://www.caf.fr/allocataires/caf-de-la-savoie/offre-de-service/logement/le-fonds-de-solidarite-logement", "titre": "FSL Savoie – CAF" },
-            { "lien": "https://www.actionlogement.fr/", "titre": "Action Logement" },
-            { "lien": "https://www.actionlogement.fr/l-avance-loca-pass", "titre": "Avance LOCA-PASS" },
-            { "lien": "https://www.al-in.fr/", "titre": "AL'in – Action Logement" },
-            { "lien": "https://www.visale.fr/", "titre": "Visale" },
-            { "lien": "https://www.dossierfacile.logement.gouv.fr/", "titre": "Dossier Facile" },
-            { "lien": "https://www.demande-logement-social.gouv.fr/", "titre": "Demande de logement social" },
-            { "lien": "https://www.savoie.fr/web/sw_64980/le-fonds-de-solidarite-pour-le-logement-fsl", "titre": "FSL – Département de la Savoie" },
-            { "lien": "https://www.savoie.fr/web/sw_109920/des-problemes-de-logement-en-savoie-des-solutions-s-offrent-a-vous", "titre": "Savoie – problèmes de logement" },
-            { "lien": "https://www.adil73.org/", "titre": "ADIL 73" },
-            { "lien": "https://www.anil.org/", "titre": "ANIL" }
+            {
+              "titre": "Mes droits sociaux",
+              "lien": "https://www.mesdroitssociaux.gouv.fr/"
+            },
+            {
+              "titre": "Mes Aides",
+              "lien": "https://www.mes-aides.gouv.fr/"
+            },
+            {
+              "titre": "FSL Savoie – CAF",
+              "lien": "https://www.caf.fr/allocataires/caf-de-la-savoie/offre-de-service/logement/le-fonds-de-solidarite-logement"
+            },
+            {
+              "titre": "Complémentaire santé solidaire",
+              "lien": "https://www.service-public.fr/particuliers/vosdroits/F10027"
+            }
           ]
         }
       ]
@@ -518,48 +890,120 @@
           "code": "SGP07-01",
           "nom": "Bénévolat",
           "sites": [
-            { "lien": "https://www.jeveuxaider.gouv.fr/departements/savoie", "titre": "JeVeuxAider – Savoie" },
-            { "lien": "https://www.francebenevolat.org/", "titre": "France Bénévolat" },
-            { "lien": "https://www.jeveuxaider.gouv.fr/organisations/12979-france-benevolat-savoie", "titre": "France Bénévolat Savoie" },
-            { "lien": "https://www.jeveuxaider.gouv.fr/organisations/5621-banque-alimentaire-de-savoie", "titre": "Banque Alimentaire Savoie" },
-            { "lien": "https://www.jeveuxaider.gouv.fr/organisations/31343-secours-catholique-delegation-de-savoie", "titre": "Secours Catholique Savoie" },
-            { "lien": "https://www.jeveuxaider.gouv.fr/organisations/10045-cultures-du-coeur-savoie", "titre": "Cultures du Cœur Savoie" }
+            {
+              "titre": "JeVeuxAider – Savoie",
+              "lien": "https://www.jeveuxaider.gouv.fr/departements/savoie"
+            },
+            {
+              "titre": "France Bénévolat",
+              "lien": "https://www.francebenevolat.org/"
+            },
+            {
+              "titre": "France Bénévolat Savoie",
+              "lien": "https://www.jeveuxaider.gouv.fr/organisations/12979-france-benevolat-savoie"
+            },
+            {
+              "titre": "Banque Alimentaire Savoie",
+              "lien": "https://www.jeveuxaider.gouv.fr/organisations/5621-banque-alimentaire-de-savoie"
+            },
+            {
+              "titre": "Secours Catholique Savoie",
+              "lien": "https://www.jeveuxaider.gouv.fr/organisations/31343-secours-catholique-delegation-de-savoie"
+            },
+            {
+              "titre": "Cultures du Cœur Savoie",
+              "lien": "https://www.jeveuxaider.gouv.fr/organisations/10045-cultures-du-coeur-savoie"
+            }
           ]
         },
         {
           "code": "SGP07-02",
           "nom": "Associations",
           "sites": [
-            { "lien": "https://www.restosducoeur.org/", "titre": "Restos du Cœur" },
-            { "lien": "https://www.petitsfreresdespauvres.fr/", "titre": "Petits Frères des Pauvres" },
-            { "lien": "https://www.habitat-humanisme.org/", "titre": "Habitat et Humanisme" },
-            { "lien": "https://www.sos-amitie.com/", "titre": "SOS Amitié" },
-            { "lien": "https://www.amnesty.fr/", "titre": "Amnesty International" },
-            { "lien": "https://www.ldh-france.org/", "titre": "LDH" }
+            {
+              "titre": "Restos du Cœur",
+              "lien": "https://www.restosducoeur.org/"
+            },
+            {
+              "titre": "Petits Frères des Pauvres",
+              "lien": "https://www.petitsfreresdespauvres.fr/"
+            },
+            {
+              "titre": "Habitat et Humanisme",
+              "lien": "https://www.habitat-humanisme.org/"
+            },
+            {
+              "titre": "SOS Amitié",
+              "lien": "https://www.sos-amitie.com/"
+            },
+            {
+              "titre": "Amnesty International",
+              "lien": "https://www.amnesty.fr/"
+            },
+            {
+              "titre": "LDH",
+              "lien": "https://www.ldh-france.org/"
+            }
           ]
         },
         {
           "code": "SGP07-03",
           "nom": "Entraide",
           "sites": [
-            { "lien": "https://www.passerellesetcompetences.org/", "titre": "Passerelles et Compétences" },
-            { "lien": "https://www.probonolab.org/", "titre": "Pro Bono Lab" },
-            { "lien": "https://www.nqt.fr/", "titre": "NQT" },
-            { "lien": "https://www.lespetitsdebrouillards.org/", "titre": "Les Petits Débrouillards" },
-            { "lien": "https://www.repaircafe.org/fr/", "titre": "Repair Café" },
-            { "lien": "https://fresqueduclimat.org/", "titre": "Fresque du Climat" }
+            {
+              "titre": "Passerelles et Compétences",
+              "lien": "https://www.passerellesetcompetences.org/"
+            },
+            {
+              "titre": "Pro Bono Lab",
+              "lien": "https://www.jeveuxaider.gouv.fr/organisations/8263-pro-bono-lab-auvergne-rhone-alpes"
+            },
+            {
+              "titre": "NQT",
+              "lien": "https://www.nqt.fr/"
+            },
+            {
+              "titre": "Les Petits Débrouillards",
+              "lien": "https://www.lespetitsdebrouillards.org/"
+            },
+            {
+              "titre": "Repair Café",
+              "lien": "https://www.repaircafe.org/fr/"
+            },
+            {
+              "titre": "Fresque du Climat",
+              "lien": "https://fresqueduclimat.org/"
+            }
           ]
         },
         {
           "code": "SGP07-04",
           "nom": "Dons et communauté",
           "sites": [
-            { "lien": "https://www.helloasso.com/", "titre": "HelloAsso" },
-            { "lien": "https://voisinssolidaires.fr/", "titre": "Voisins Solidaires" },
-            { "lien": "https://framasoft.org/fr/", "titre": "Framasoft" },
-            { "lien": "https://www.wikimedia.fr/", "titre": "Wikimedia France" },
-            { "lien": "https://fr.ulule.com/", "titre": "Ulule" },
-            { "lien": "https://www.don-en-confiance.org/", "titre": "Don en Confiance" }
+            {
+              "titre": "HelloAsso",
+              "lien": "https://www.helloasso.com/"
+            },
+            {
+              "titre": "Voisins Solidaires",
+              "lien": "https://voisinssolidaires.fr/"
+            },
+            {
+              "titre": "Framasoft",
+              "lien": "https://framasoft.org/fr/"
+            },
+            {
+              "titre": "Wikimedia France",
+              "lien": "https://www.wikimedia.fr/"
+            },
+            {
+              "titre": "Ulule",
+              "lien": "https://fr.ulule.com/"
+            },
+            {
+              "titre": "Don en Confiance",
+              "lien": "https://www.don-en-confiance.org/"
+            }
           ]
         }
       ]
@@ -572,172 +1016,470 @@
           "code": "SGP08-01",
           "nom": "Réparation et réemploi",
           "sites": [
-            { "lien": "https://www.emmaus-france.org/", "titre": "Emmaüs – réseau national" },
-            { "lien": "https://www.geev.com/", "titre": "Geev – dons locaux" },
-            { "lien": "https://www.ressourcerie.fr/", "titre": "Ressourceries" },
-            { "lien": "https://longuevieauxobjets.gouv.fr/", "titre": "Longue Vie Aux Objets" },
-            { "lien": "https://www.label-qualirepar.fr/", "titre": "QualiRépar" },
-            { "lien": "https://www.ecosystem.eco/", "titre": "Ecosystem" },
-            { "lien": "https://www.service-public.gouv.fr/particuliers/actualites/A16085", "titre": "Bonus réparation" },
-            { "lien": "https://www.grandchambery.fr/mon-quotidien/dechets/trier-et-jeter-ses-dechets/dechetteries-fixes", "titre": "Déchèteries fixes – Grand Chambéry" },
-            { "lien": "https://www.grandchambery.fr/mon-quotidien/dechets/trier-et-jeter-ses-dechets/dechetteries-mobiles", "titre": "Déchèteries mobiles – Grand Chambéry" },
-            { "lien": "https://www.grandchambery.fr/toutes-les-actualites/lancement-et-inauguration-dune-zone-de-reemploi-a-la-dechetterie-de-bissy", "titre": "Zone de réemploi – Bissy" }
+            {
+              "titre": "Emmaüs – réseau national",
+              "lien": "https://www.emmaus-france.org/"
+            },
+            {
+              "titre": "Geev – dons locaux",
+              "lien": "https://www.geev.com/"
+            },
+            {
+              "titre": "Ressourceries",
+              "lien": "https://www.ressourcerie.fr/"
+            },
+            {
+              "titre": "Longue Vie Aux Objets",
+              "lien": "https://epargnonsnosressources.gouv.fr/"
+            },
+            {
+              "titre": "QualiRépar",
+              "lien": "https://www.label-qualirepar.fr/"
+            },
+            {
+              "titre": "Ecosystem",
+              "lien": "https://www.ecosystem.eco/"
+            },
+            {
+              "titre": "Bonus réparation",
+              "lien": "https://www.service-public.fr/particuliers/actualites/A16085"
+            },
+            {
+              "titre": "Déchèteries fixes – Grand Chambéry",
+              "lien": "https://www.grandchambery.fr/mon-quotidien/dechets/trier-et-jeter-ses-dechets/dechetteries-fixes"
+            },
+            {
+              "titre": "Déchèteries mobiles – Grand Chambéry",
+              "lien": "https://www.grandchambery.fr/mon-quotidien/dechets/trier-et-jeter-ses-dechets/dechetteries-mobiles"
+            },
+            {
+              "titre": "Zone de réemploi – Bissy",
+              "lien": "https://www.grandchambery.fr/toutes-les-actualites/lancement-et-inauguration-dune-zone-de-reemploi-a-la-dechetterie-de-bissy"
+            },
+            {
+              "titre": "Encombrants",
+              "lien": "https://www.service-public.fr/particuliers/vosdroits/F33078"
+            }
           ]
         },
         {
           "code": "SGP08-02",
           "nom": "Boutiques",
           "sites": [
-            { "lien": "https://www.cdiscount.com", "titre": "Cdiscount" },
-            { "lien": "https://www.amazon.fr", "titre": "Amazon" },
-            { "lien": "https://www.temu.com/fr", "titre": "Temu" },
-            { "lien": "https://www.darty.com", "titre": "Darty" },
-            { "lien": "https://fr.aliexpress.com", "titre": "AliExpress" },
-            { "lien": "https://www.boulanger.com", "titre": "Boulanger" },
-            { "lien": "https://www.coursesu.com", "titre": "Super U" },
-            { "lien": "https://www.coursesu.com/drive-superu-lamotteservolex", "titre": "Super U La Motte-Servolex" },
-            { "lien": "https://www.carrefour.fr", "titre": "Carrefour" },
-            { "lien": "https://www.bmstores.fr", "titre": "B&M" },
-            { "lien": "https://fr.shein.com/", "titre": "Shein" },
-            { "lien": "https://www.ldlc.com/", "titre": "LDLC" },
-            { "lien": "https://www.materiel.net/", "titre": "Materiel.net" }
+            {
+              "titre": "Cdiscount",
+              "lien": "https://www.cdiscount.com"
+            },
+            {
+              "titre": "Amazon",
+              "lien": "https://www.amazon.fr/"
+            },
+            {
+              "titre": "Temu",
+              "lien": "https://www.temu.com/fr"
+            },
+            {
+              "titre": "Darty",
+              "lien": "https://www.darty.com"
+            },
+            {
+              "titre": "AliExpress",
+              "lien": "https://fr.aliexpress.com"
+            },
+            {
+              "titre": "Boulanger",
+              "lien": "https://www.boulanger.com"
+            },
+            {
+              "titre": "Super U",
+              "lien": "https://www.coursesu.com"
+            },
+            {
+              "titre": "Super U La Motte-Servolex",
+              "lien": "https://www.coursesu.com/drive-superu-lamotteservolex"
+            },
+            {
+              "titre": "Carrefour",
+              "lien": "https://www.carrefour.fr"
+            },
+            {
+              "titre": "B&M",
+              "lien": "https://www.bmstores.fr"
+            },
+            {
+              "titre": "Shein",
+              "lien": "https://fr.shein.com/"
+            },
+            {
+              "titre": "LDLC",
+              "lien": "https://www.ldlc.com/"
+            },
+            {
+              "titre": "Materiel.net",
+              "lien": "https://www.materiel.net/"
+            },
+            {
+              "titre": "Idealo",
+              "lien": "https://www.idealo.fr/"
+            }
           ]
         },
         {
           "code": "SGP08-03",
           "nom": "Occasion",
           "sites": [
-            { "lien": "https://www.leboncoin.fr/", "titre": "Leboncoin" },
-            { "lien": "https://www.vinted.fr/", "titre": "Vinted" },
-            { "lien": "https://www.backmarket.fr/", "titre": "Back Market" },
-            { "lien": "https://www.idealo.fr/", "titre": "Idealo" },
-            { "lien": "https://www.dealabs.com/", "titre": "Dealabs" },
-            { "lien": "https://www.label-emmaus.co/", "titre": "Label Emmaüs" },
-            { "lien": "https://www.dingfring.fr/", "titre": "Ding Fring" },
-            { "lien": "https://www.lerelais.org/", "titre": "Le Relais" },
-            { "lien": "https://www.ebay.fr/", "titre": "eBay" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F33078", "titre": "Encombrants" }
+            {
+              "titre": "Leboncoin",
+              "lien": "https://www.leboncoin.fr/"
+            },
+            {
+              "titre": "Vinted",
+              "lien": "https://www.vinted.fr/"
+            },
+            {
+              "titre": "Back Market",
+              "lien": "https://www.backmarket.fr/"
+            },
+            {
+              "titre": "Dealabs",
+              "lien": "https://www.dealabs.com/"
+            },
+            {
+              "titre": "Label Emmaüs",
+              "lien": "https://www.label-emmaus.co/"
+            },
+            {
+              "titre": "Ding Fring",
+              "lien": "https://www.envie.org/"
+            },
+            {
+              "titre": "Le Relais",
+              "lien": "https://www.lerelais.org/"
+            },
+            {
+              "titre": "eBay",
+              "lien": "https://www.ebay.fr/"
+            }
           ]
         },
         {
           "code": "SGP08-04",
           "nom": "Courses",
           "sites": [
-            { "lien": "https://www.e.leclerc/", "titre": "Leclerc Drive" },
-            { "lien": "https://www.lidl.fr/", "titre": "Lidl" },
-            { "lien": "https://www.action.com/fr-fr/", "titre": "Action" },
-            { "lien": "https://www.toogoodtogo.com/fr", "titre": "Too Good To Go" },
-            { "lien": "https://www.wearephenix.com/", "titre": "Phenix" },
-            { "lien": "https://www.banquealimentaire.org/", "titre": "Banques Alimentaires" },
-            { "lien": "https://www.openfoodfacts.org/", "titre": "Open Food Facts" },
-            { "lien": "https://www.prixing.fr/", "titre": "Prixing" }
+            {
+              "titre": "E.Leclerc Drive",
+              "lien": "https://www.e.leclerc/"
+            },
+            {
+              "titre": "Lidl",
+              "lien": "https://www.lidl.fr/"
+            },
+            {
+              "titre": "Action",
+              "lien": "https://www.action.com/fr-fr/"
+            },
+            {
+              "titre": "Too Good To Go",
+              "lien": "https://www.toogoodtogo.com/fr"
+            },
+            {
+              "titre": "Phenix",
+              "lien": "https://www.wearephenix.com/"
+            },
+            {
+              "titre": "Banques Alimentaires",
+              "lien": "https://www.banquealimentaire.org/"
+            },
+            {
+              "titre": "Open Food Facts",
+              "lien": "https://www.openfoodfacts.org/"
+            },
+            {
+              "titre": "Prixing",
+              "lien": "https://www.prixing.fr/"
+            }
           ]
         },
         {
           "code": "SGP08-05",
           "nom": "Banque et budget",
           "sites": [
-            { "lien": "https://www.mesquestionsdargent.fr/", "titre": "Mes Questions d'Argent" },
-            { "lien": "https://www.banque-france.fr/", "titre": "Banque de France" },
-            { "lien": "https://www.economie.gouv.fr/particuliers", "titre": "Économie.gouv.fr – particuliers" },
-            { "lien": "https://www.lafinancepourtous.com/", "titre": "La Finance pour Tous" },
-            { "lien": "https://signal.conso.gouv.fr/", "titre": "Signal Conso" },
-            { "lien": "https://www.ca-des-savoie.fr/", "titre": "Crédit Agricole Savoie" },
-            { "lien": "https://www.paypal.com/fr", "titre": "PayPal" },
-            { "lien": "https://www.tarifs-bancaires.gouv.fr/", "titre": "Comparateur tarifs bancaires" },
-            { "lien": "https://www.banque-france.fr/fr/a-votre-service/particuliers/droit-au-compte", "titre": "Droit au compte" },
-            { "lien": "https://www.banque-france.fr/fr/a-votre-service/particuliers/faire-face-aux-difficultes-financieres", "titre": "Banque de France – difficultés financières" },
-            { "lien": "https://www.mesquestionsdargent.fr/points-conseil-budget", "titre": "Points Conseil Budget" },
-            { "lien": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne", "titre": "Gérer mon budget et mon épargne" },
-            { "lien": "https://mabanque.bnpparibas/", "titre": "BNP Paribas" }
+            {
+              "titre": "Mes Questions d'Argent",
+              "lien": "https://www.mesquestionsdargent.fr/"
+            },
+            {
+              "titre": "Banque de France",
+              "lien": "https://www.banque-france.fr/"
+            },
+            {
+              "titre": "Économie.gouv.fr – particuliers",
+              "lien": "https://www.economie.gouv.fr/particuliers"
+            },
+            {
+              "titre": "La Finance pour Tous",
+              "lien": "https://www.lafinancepourtous.com/"
+            },
+            {
+              "titre": "Signal Conso",
+              "lien": "https://signal.conso.gouv.fr/"
+            },
+            {
+              "titre": "Crédit Agricole Savoie",
+              "lien": "https://www.ca-des-savoie.fr/"
+            },
+            {
+              "titre": "PayPal",
+              "lien": "https://www.paypal.com/fr"
+            },
+            {
+              "titre": "Comparateur tarifs bancaires",
+              "lien": "https://www.tarifs-bancaires.gouv.fr/"
+            },
+            {
+              "titre": "Droit au compte",
+              "lien": "https://www.banque-france.fr/fr/a-votre-service/particuliers/droit-au-compte"
+            },
+            {
+              "titre": "Banque de France – difficultés financières",
+              "lien": "https://www.banque-france.fr/fr/a-votre-service/particuliers/faire-face-aux-difficultes-financieres"
+            },
+            {
+              "titre": "Points Conseil Budget",
+              "lien": "https://www.mesquestionsdargent.fr/points-conseil-budget"
+            },
+            {
+              "titre": "Gérer mon budget et mon épargne",
+              "lien": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne"
+            },
+            {
+              "titre": "BNP Paribas",
+              "lien": "https://mabanque.bnpparibas/"
+            }
           ]
         },
         {
           "code": "SGP08-06",
           "nom": "Énergie et factures",
           "sites": [
-            { "lien": "https://www.energie-info.fr/", "titre": "Energie Info" },
-            { "lien": "https://www.france-renov.gouv.fr/", "titre": "France Rénov'" },
-            { "lien": "https://www.chequeenergie.gouv.fr/", "titre": "Chèque Énergie" },
-            { "lien": "https://www.anil.org/", "titre": "ANIL" },
-            { "lien": "https://www.eaufrance.fr/", "titre": "Eau France" }
+            {
+              "titre": "Energie Info",
+              "lien": "https://www.energie-info.fr/"
+            },
+            {
+              "titre": "France Rénov'",
+              "lien": "https://www.france-renov.gouv.fr/"
+            },
+            {
+              "titre": "Chèque Énergie",
+              "lien": "https://www.chequeenergie.gouv.fr/"
+            },
+            {
+              "titre": "Eau France",
+              "lien": "https://www.eaufrance.fr/"
+            },
+            {
+              "titre": "EDF",
+              "lien": "https://www.edf.fr/"
+            },
+            {
+              "titre": "Enedis",
+              "lien": "https://www.enedis.fr/"
+            },
+            {
+              "titre": "Engie",
+              "lien": "https://particuliers.engie.fr/"
+            }
           ]
         },
         {
           "code": "SGP08-07",
           "nom": "Assurances",
           "sites": [
-            { "lien": "https://www.lelynx.fr/", "titre": "LeLynx" },
-            { "lien": "https://www.lesfurets.com/", "titre": "Les Furets" },
-            { "lien": "https://www.assurland.com/", "titre": "Assurland" },
-            { "lien": "https://www.meilleurtaux.com/", "titre": "MeilleurTaux" },
-            { "lien": "https://www.economie.gouv.fr/particuliers/assurance", "titre": "Conseils assurance" },
-            { "lien": "https://www.acpr.banque-france.fr/", "titre": "ACPR" },
-            { "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10027", "titre": "Complémentaire santé solidaire" }
+            {
+              "titre": "LeLynx",
+              "lien": "https://www.lelynx.fr/"
+            },
+            {
+              "titre": "Les Furets",
+              "lien": "https://www.lesfurets.com/"
+            },
+            {
+              "titre": "Assurland",
+              "lien": "https://www.assurland.com/"
+            },
+            {
+              "titre": "MeilleurTaux",
+              "lien": "https://www.meilleurtaux.com/"
+            },
+            {
+              "titre": "Conseils assurance",
+              "lien": "https://www.economie.gouv.fr/particuliers/assurance"
+            },
+            {
+              "titre": "ACPR",
+              "lien": "https://www.acpr.banque-france.fr/"
+            }
           ]
         },
         {
           "code": "SGP08-08",
           "nom": "Arnaques et sécurité",
           "sites": [
-            { "lien": "https://www.cybermalveillance.gouv.fr/", "titre": "Cybermalveillance" },
-            { "lien": "https://www.33700-spam-sms.fr/", "titre": "Spam 33700" },
-            { "lien": "https://www.bloctel.gouv.fr/", "titre": "Bloctel" },
-            { "lien": "https://www.internet-signalement.gouv.fr/", "titre": "Pharos" },
-            { "lien": "https://haveibeenpwned.com/", "titre": "Have I Been Pwned" },
-            { "lien": "https://rappel.conso.gouv.fr/", "titre": "Rappel Conso" },
-            { "lien": "https://www.quechoisir.org/", "titre": "Que Choisir" },
-            { "lien": "https://www.cnil.fr/", "titre": "CNIL" }
+            {
+              "titre": "Cybermalveillance",
+              "lien": "https://www.cybermalveillance.gouv.fr/"
+            },
+            {
+              "titre": "Spam 33700",
+              "lien": "https://www.33700.fr/"
+            },
+            {
+              "titre": "Bloctel",
+              "lien": "https://www.bloctel.gouv.fr/"
+            },
+            {
+              "titre": "Pharos",
+              "lien": "https://www.internet-signalement.gouv.fr/"
+            },
+            {
+              "titre": "Have I Been Pwned",
+              "lien": "https://haveibeenpwned.com/"
+            },
+            {
+              "titre": "Rappel Conso",
+              "lien": "https://rappel.conso.gouv.fr/"
+            },
+            {
+              "titre": "Que Choisir",
+              "lien": "https://www.quechoisir.org/"
+            },
+            {
+              "titre": "CNIL",
+              "lien": "https://www.cnil.fr/"
+            }
           ]
         },
         {
           "code": "SGP08-09",
           "nom": "Colis et poste",
           "sites": [
-            { "lien": "https://www.laposte.fr/", "titre": "La Poste" },
-            { "lien": "https://www.colissimo.fr/", "titre": "Colissimo" },
-            { "lien": "https://www.mondialrelay.fr/", "titre": "Mondial Relay" },
-            { "lien": "https://www.chronopost.fr/", "titre": "Chronopost" },
-            { "lien": "https://www.17track.net/fr", "titre": "17TRACK" }
+            {
+              "titre": "La Poste",
+              "lien": "https://www.laposte.fr/"
+            },
+            {
+              "titre": "Colissimo",
+              "lien": "https://www.colissimo.fr/"
+            },
+            {
+              "titre": "Mondial Relay",
+              "lien": "https://www.mondialrelay.fr/"
+            },
+            {
+              "titre": "Chronopost",
+              "lien": "https://www.chronopost.fr/"
+            },
+            {
+              "titre": "17TRACK",
+              "lien": "https://www.17track.net/fr"
+            }
           ]
         },
         {
           "code": "SGP08-10",
-          "nom": "Abonnements",
+          "nom": "Télécom et abonnements",
           "sites": [
-            { "lien": "https://www.edf.fr/", "titre": "EDF" },
-            { "lien": "https://www.enedis.fr/", "titre": "Enedis" },
-            { "lien": "https://particuliers.engie.fr/", "titre": "Engie" },
-            { "lien": "https://www.orange.fr/", "titre": "Orange" },
-            { "lien": "https://www.free.fr/", "titre": "Free" },
-            { "lien": "https://www.sfr.fr/", "titre": "SFR" },
-            { "lien": "https://www.bouyguestelecom.fr/", "titre": "Bouygues Telecom" },
-            { "lien": "https://downdetector.fr/", "titre": "Downdetector" },
-            { "lien": "https://www.sosh.fr", "titre": "Sosh" },
-            { "lien": "https://espace-client.nrjmobile.fr/", "titre": "NRJ Mobile – espace client" }
+            {
+              "titre": "Orange",
+              "lien": "https://www.orange.fr/"
+            },
+            {
+              "titre": "Free",
+              "lien": "https://www.free.fr/"
+            },
+            {
+              "titre": "SFR",
+              "lien": "https://www.sfr.fr/"
+            },
+            {
+              "titre": "Bouygues Telecom",
+              "lien": "https://www.bouyguestelecom.fr/"
+            },
+            {
+              "titre": "Downdetector",
+              "lien": "https://downdetector.fr/"
+            },
+            {
+              "titre": "Sosh",
+              "lien": "https://www.sosh.fr"
+            },
+            {
+              "titre": "NRJ Mobile – espace client",
+              "lien": "https://espace-client.nrjmobile.fr/"
+            }
           ]
         },
         {
           "code": "SGP08-11",
-          "nom": "Cuisine et bricolage",
+          "nom": "Cuisine",
           "sites": [
-            { "lien": "https://www.marmiton.org/", "titre": "Marmiton" },
-            { "lien": "https://www.750g.com/", "titre": "750g" },
-            { "lien": "https://www.cuisineaz.com/", "titre": "Cuisine AZ" },
-            { "lien": "https://www.leroymerlin.fr/", "titre": "Leroy Merlin" },
-            { "lien": "https://www.castorama.fr/", "titre": "Castorama" },
-            { "lien": "https://www.manomano.fr/", "titre": "ManoMano" }
+            {
+              "titre": "Marmiton",
+              "lien": "https://www.marmiton.org/"
+            },
+            {
+              "titre": "750g",
+              "lien": "https://www.750g.com/"
+            },
+            {
+              "titre": "Cuisine AZ",
+              "lien": "https://www.cuisineaz.com/"
+            }
           ]
         },
         {
           "code": "SGP08-12",
+          "nom": "Bricolage et maison",
+          "sites": [
+            {
+              "titre": "Leroy Merlin",
+              "lien": "https://www.leroymerlin.fr/"
+            },
+            {
+              "titre": "Castorama",
+              "lien": "https://www.castorama.fr/"
+            },
+            {
+              "titre": "ManoMano",
+              "lien": "https://www.manomano.fr/"
+            }
+          ]
+        },
+        {
+          "code": "SGP08-13",
           "nom": "Patrimoine",
           "sites": [
-            { "lien": "https://www.boursorama.com/", "titre": "Boursorama" },
-            { "lien": "https://finary.com/fr", "titre": "Finary" },
-            { "lien": "https://investir.lesechos.fr/", "titre": "Investir – Les Échos" },
-            { "lien": "https://app.dvf.etalab.gouv.fr/", "titre": "Valeurs foncières" },
-            { "lien": "https://www.meilleursagents.com/", "titre": "Meilleurs Agents" }
+            {
+              "titre": "Boursorama",
+              "lien": "https://www.boursorama.com/"
+            },
+            {
+              "titre": "Finary",
+              "lien": "https://finary.com/fr"
+            },
+            {
+              "titre": "Investir – Les Échos",
+              "lien": "https://investir.lesechos.fr/"
+            },
+            {
+              "titre": "Valeurs foncières",
+              "lien": "https://app.dvf.etalab.gouv.fr/"
+            },
+            {
+              "titre": "Meilleurs Agents",
+              "lien": "https://www.meilleursagents.com/"
+            }
           ]
         }
       ]
@@ -750,80 +1492,188 @@
           "code": "SGP09-01",
           "nom": "Checklist départ",
           "sites": [
-            { "lien": "https://www.caf.fr/", "titre": "4. Aides et budget" },
-            { "lien": "https://www.dossierfacile.logement.gouv.fr/", "titre": "2. Dossier locataire prêt" },
-            { "lien": "https://www.visale.fr/", "titre": "3. Garanties" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F1802", "titre": "8. Dépôt de garantie" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F1168", "titre": "1. Préavis et congé" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F31269", "titre": "7. Sortie du logement" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F33997", "titre": "5. Changement d'adresse" },
-            { "lien": "https://www.i-cad.fr/", "titre": "6. Chat" }
+            {
+              "titre": "4. Aides et budget",
+              "lien": "https://www.caf.fr/"
+            },
+            {
+              "titre": "2. Dossier locataire prêt",
+              "lien": "https://www.dossierfacile.logement.gouv.fr/"
+            },
+            {
+              "titre": "3. Garanties",
+              "lien": "https://www.visale.fr/"
+            },
+            {
+              "titre": "8. Dépôt de garantie",
+              "lien": "https://www.service-public.fr/particuliers/vosdroits/F1802"
+            },
+            {
+              "titre": "1. Préavis et congé",
+              "lien": "https://www.service-public.fr/particuliers/vosdroits/F1168"
+            },
+            {
+              "titre": "7. Sortie du logement",
+              "lien": "https://www.service-public.fr/particuliers/vosdroits/F31269"
+            },
+            {
+              "titre": "5. Changement d'adresse",
+              "lien": "https://www.service-public.fr/particuliers/vosdroits/F33997"
+            },
+            {
+              "titre": "6. Chat",
+              "lien": "https://www.i-cad.fr/"
+            }
           ]
         },
         {
           "code": "SGP09-02",
-          "nom": "Aides logement",
+          "nom": "Aides au logement",
           "sites": [
-            { "lien": "https://www.mesdroitssociaux.gouv.fr/", "titre": "Mes droits sociaux" },
-            { "lien": "https://www.actionlogement.fr/", "titre": "Action Logement" },
-            { "lien": "https://www.savoie.fr/web/sw_64980/le-fonds-de-solidarite-pour-le-logement-fsl", "titre": "FSL – Département de la Savoie" },
-            { "lien": "https://www.actionlogement.fr/l-avance-loca-pass", "titre": "Avance LOCA-PASS" }
+            {
+              "titre": "Action Logement",
+              "lien": "https://www.actionlogement.fr/"
+            },
+            {
+              "titre": "FSL – Département de la Savoie",
+              "lien": "https://www.savoie.fr/web/sw_64980/le-fonds-de-solidarite-pour-le-logement-fsl"
+            },
+            {
+              "titre": "Avance LOCA-PASS",
+              "lien": "https://www.actionlogement.fr/l-avance-loca-pass"
+            },
+            {
+              "titre": "ADIL 73",
+              "lien": "https://www.anil.org/adil-73/"
+            },
+            {
+              "titre": "ANIL",
+              "lien": "https://www.anil.org/"
+            }
           ]
         },
         {
           "code": "SGP09-03",
           "nom": "Location",
           "sites": [
-            { "lien": "https://www.seloger.com/", "titre": "SeLoger" },
-            { "lien": "https://www.bienveo.fr/", "titre": "Bienveo" },
-            { "lien": "https://www.al-in.fr/", "titre": "AL'in – Action Logement" },
-            { "lien": "https://www.pap.fr/", "titre": "PAP" },
-            { "lien": "https://www.leboncoin.fr/locations", "titre": "Leboncoin – locations" },
-            { "lien": "https://www.jinka.fr/", "titre": "Jinka" },
-            { "lien": "https://www.locservice.fr/", "titre": "LocService" },
-            { "lien": "https://www.lokaviz.fr/", "titre": "Lokaviz" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F33453", "titre": "Aides au logement – CAF" }
+            {
+              "titre": "SeLoger",
+              "lien": "https://www.seloger.com/"
+            },
+            {
+              "titre": "Bienveo",
+              "lien": "https://www.bienveo.fr/"
+            },
+            {
+              "titre": "AL'in – Action Logement",
+              "lien": "https://www.al-in.fr/"
+            },
+            {
+              "titre": "PAP",
+              "lien": "https://www.pap.fr/"
+            },
+            {
+              "titre": "Leboncoin – locations",
+              "lien": "https://www.leboncoin.fr/locations"
+            },
+            {
+              "titre": "Jinka",
+              "lien": "https://www.jinka.fr/"
+            },
+            {
+              "titre": "LocService",
+              "lien": "https://www.locservice.fr/"
+            },
+            {
+              "titre": "Lokaviz",
+              "lien": "https://www.lokaviz.fr/"
+            },
+            {
+              "titre": "Aides au logement – CAF",
+              "lien": "https://www.service-public.fr/particuliers/vosdroits/F33453"
+            }
           ]
         },
         {
           "code": "SGP09-04",
           "nom": "Urgence logement",
           "sites": [
-            { "lien": "https://www.savoie.fr/web/sw_109920/des-problemes-de-logement-en-savoie-des-solutions-s-offrent-a-vous", "titre": "Savoie – problèmes de logement" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F17317", "titre": "115 – hébergement d'urgence" },
-            { "lien": "https://www.demande-logement-social.gouv.fr/", "titre": "Demande de logement social" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F18005", "titre": "DALO" },
-            { "lien": "https://www.chambery.fr/", "titre": "Ville de Chambéry" }
+            {
+              "titre": "Savoie – problèmes de logement",
+              "lien": "https://www.savoie.fr/web/sw_109920/des-problemes-de-logement-en-savoie-des-solutions-s-offrent-a-vous"
+            },
+            {
+              "titre": "115 – hébergement d'urgence",
+              "lien": "https://www.service-public.fr/particuliers/vosdroits/F17317"
+            },
+            {
+              "titre": "Demande de logement social",
+              "lien": "https://www.demande-logement-social.gouv.fr/"
+            },
+            {
+              "titre": "DALO",
+              "lien": "https://www.service-public.fr/particuliers/vosdroits/F18005"
+            },
+            {
+              "titre": "Ville de Chambéry",
+              "lien": "https://www.chambery.fr/"
+            }
           ]
         },
         {
           "code": "SGP09-05",
           "nom": "Logement local",
           "sites": [
-            { "lien": "https://www.mairie-lamotteservolex.fr/vos-demarches/logement-la-motte-servolex/", "titre": "Logement – La Motte-Servolex" },
-            { "lien": "https://www.grandchambery.fr/mes-demarches/habitat-et-logement/je-cherche-un-logement-social", "titre": "Grand Chambéry – demande de logement social" },
-            { "lien": "https://www.anil.org/adil-73/", "titre": "ADIL 73 – conseil logement" },
-            { "lien": "https://www.baobab-immobilier.com/locations/", "titre": "Baobab Immobilier – annonces locatives" },
-            { "lien": "https://nestenn.com/location/la-motte-servolex-73290", "titre": "Nestenn – locations 73290" },
-            { "lien": "https://www.chambery.fr/462-logement-social.htm", "titre": "Ville de Chambéry – logement social" }
+            {
+              "titre": "Logement – La Motte-Servolex",
+              "lien": "https://www.mairie-lamotteservolex.fr/vos-demarches/logement-la-motte-servolex/"
+            },
+            {
+              "titre": "Grand Chambéry – demande de logement social",
+              "lien": "https://www.grandchambery.fr/mes-demarches/habitat-et-logement/je-cherche-un-logement-social"
+            },
+            {
+              "titre": "Baobab Immobilier – annonces locatives",
+              "lien": "https://www.baobab-immobilier.com/locations/"
+            },
+            {
+              "titre": "Nestenn – locations 73290",
+              "lien": "https://nestenn.com/location/la-motte-servolex-73290"
+            },
+            {
+              "titre": "Ville de Chambéry – logement social",
+              "lien": "https://www.chambery.fr/462-logement-social.htm"
+            }
           ]
         },
         {
           "code": "SGP09-06",
-          "nom": "Déménagement",
+          "nom": "Déménagement et stockage",
           "sites": [
-            { "lien": "https://www.demenageurs.fr/", "titre": "Demenageurs.fr" },
-            { "lien": "https://www.movinga.fr/", "titre": "Movinga" },
-            { "lien": "https://www.leclercdrive.fr/", "titre": "E.Leclerc – location utilitaire" },
-            { "lien": "https://www.ada.fr/", "titre": "ADA Location" },
-            { "lien": "https://www.francecars.fr/", "titre": "France Cars" },
-            { "lien": "https://www.homebox.fr/", "titre": "HOMEBOX – réseau régional" },
-            { "lien": "https://www.shurgard.com/fr-fr", "titre": "Shurgard – self-stockage" },
-            { "lien": "https://www.annexx.com/", "titre": "Annexx – garde-meubles" },
-            { "lien": "https://www.homebox.fr/liste-des-gardes-meubles/garde-meuble-chambery.html", "titre": "HOMEBOX Chambéry – box" },
-            { "lien": "https://www.vhds.fr/demenageur-chambery/", "titre": "VHDS – déménageur Chambéry" },
-            { "lien": "https://demetrans.com/", "titre": "DEMETRANS – transport/déménagement" },
-            { "lien": "https://www.seigle-location.com/nos-vehicules-utilitaires/", "titre": "Seigle Location – tailles d'utilitaires" }
+            {
+              "titre": "HOMEBOX – réseau régional",
+              "lien": "https://www.homebox.fr/"
+            },
+            {
+              "titre": "Shurgard – self-stockage",
+              "lien": "https://www.shurgard.com/fr-fr"
+            },
+            {
+              "titre": "Annexx – garde-meubles",
+              "lien": "https://www.annexx.com/"
+            },
+            {
+              "titre": "HOMEBOX Chambéry – box",
+              "lien": "https://www.homebox.fr/liste-des-gardes-meubles/garde-meuble-chambery.html"
+            },
+            {
+              "titre": "VHDS – déménageur Chambéry",
+              "lien": "https://www.vhds.fr/demenageur-chambery/"
+            },
+            {
+              "titre": "DEMETRANS – transport/déménagement",
+              "lien": "https://demetrans.com/"
+            }
           ]
         }
       ]
@@ -834,50 +1684,148 @@
       "groupes": [
         {
           "code": "SGP10-01",
-          "nom": "Transports locaux",
+          "nom": "Transports en commun",
           "sites": [
-            { "lien": "https://www.seigle-location.com/agence-chambery/", "titre": "Seigle Location – utilitaires" },
-            { "lien": "https://www.sncf-connect.com/", "titre": "SNCF Connect" },
-            { "lien": "https://www.ter.sncf.com/auvergne-rhone-alpes", "titre": "TER – départ Chambéry/Aix" },
-            { "lien": "https://www.viamichelin.fr/", "titre": "Annecy et Grenoble en voiture" },
-            { "lien": "https://www.bison-fute.gouv.fr/", "titre": "Trafic routier" },
-            { "lien": "https://synchro.grandchambery.fr/bus/horaires-bus/", "titre": "Synchro – bus et horaires" },
-            { "lien": "https://synchro.grandchambery.fr/cars-region/", "titre": "Cars Région" },
-            { "lien": "https://www.tcl.fr/", "titre": "TCL Lyon" },
-            { "lien": "https://www.mobilites-m.fr/", "titre": "M réso Grenoble" },
-            { "lien": "https://www.sibra.fr/", "titre": "Sibra Annecy" }
+            {
+              "titre": "SNCF Connect",
+              "lien": "https://www.sncf-connect.com/"
+            },
+            {
+              "titre": "TER Auvergne-Rhône-Alpes",
+              "lien": "https://www.ter.sncf.com/auvergne-rhone-alpes"
+            },
+            {
+              "titre": "Synchro – bus et horaires",
+              "lien": "https://synchro.grandchambery.fr/bus/horaires-bus/"
+            },
+            {
+              "titre": "Cars Région",
+              "lien": "https://synchro.grandchambery.fr/cars-region/"
+            },
+            {
+              "titre": "TCL Lyon",
+              "lien": "https://www.tcl.fr/"
+            },
+            {
+              "titre": "M réso Grenoble",
+              "lien": "https://www.mobilites-m.fr/"
+            },
+            {
+              "titre": "Sibra Annecy",
+              "lien": "https://www.sibra.fr/"
+            },
+            {
+              "titre": "Synchro Grand Chambéry",
+              "lien": "https://synchro.grandchambery.fr/"
+            },
+            {
+              "titre": "Ouigo",
+              "lien": "https://www.ouigo.com/"
+            },
+            {
+              "titre": "Trainline",
+              "lien": "https://www.thetrainline.com/fr"
+            }
           ]
         },
         {
           "code": "SGP10-02",
-          "nom": "Covoiturage solidaire",
+          "nom": "Covoiturage et mobilité partagée",
           "sites": [
-            { "lien": "https://www.blablacar.fr/", "titre": "BlaBlaCar" },
-            { "lien": "https://www.prix-carburants.gouv.fr/", "titre": "Prix Carburants" },
-            { "lien": "https://www.oura.com/", "titre": "Oura" },
-            { "lien": "https://www.savoie.fr/web/sw_70192/MDPH/Sedeplaceretconduire", "titre": "Mobilité Savoie" },
-            { "lien": "https://www.synchro-bus.fr/", "titre": "SynchroBus" },
-            { "lien": "https://www.mobicoop.fr/", "titre": "Mobicoop" }
+            {
+              "titre": "BlaBlaCar",
+              "lien": "https://www.blablacar.fr/"
+            },
+            {
+              "titre": "Mobilité Savoie (MDPH)",
+              "lien": "https://www.savoie.fr/web/sw_70192/MDPH/Sedeplaceretconduire"
+            },
+            {
+              "titre": "Mobicoop",
+              "lien": "https://www.mobicoop.fr/"
+            }
           ]
         },
         {
           "code": "SGP10-03",
-          "nom": "Transports",
+          "nom": "Route et trafic",
           "sites": [
-            { "lien": "https://www.waze.com/fr/live-map/", "titre": "Waze" },
-            { "lien": "https://fr.mappy.com/", "titre": "Mappy" },
-            { "lien": "https://transport.data.gouv.fr/", "titre": "Transport Data" },
-            { "lien": "https://www.thetrainline.com/fr", "titre": "Trainline" }
+            {
+              "titre": "Waze",
+              "lien": "https://www.waze.com/fr/live-map/"
+            },
+            {
+              "titre": "Mappy",
+              "lien": "https://fr.mappy.com/"
+            },
+            {
+              "titre": "Transport Data",
+              "lien": "https://transport.data.gouv.fr/"
+            },
+            {
+              "titre": "Prix Carburants",
+              "lien": "https://www.prix-carburants.gouv.fr/"
+            },
+            {
+              "titre": "ViaMichelin",
+              "lien": "https://www.viamichelin.fr/"
+            },
+            {
+              "titre": "Bison Futé",
+              "lien": "https://www.bison-fute.gouv.fr/"
+            },
+            {
+              "titre": "Google Maps",
+              "lien": "https://www.google.com/maps"
+            }
           ]
         },
         {
           "code": "SGP10-04",
           "nom": "Auto",
           "sites": [
-            { "lien": "https://www.largus.fr/", "titre": "L'Argus" },
-            { "lien": "https://www.lacentrale.fr/", "titre": "LaCentrale" },
-            { "lien": "https://www.autosur.fr/", "titre": "Autosur" },
-            { "lien": "https://www.vroomly.com/", "titre": "Vroomly" }
+            {
+              "titre": "L'Argus",
+              "lien": "https://www.largus.fr/"
+            },
+            {
+              "titre": "LaCentrale",
+              "lien": "https://www.lacentrale.fr/"
+            },
+            {
+              "titre": "Autosur",
+              "lien": "https://www.autosur.fr/"
+            },
+            {
+              "titre": "Vroomly",
+              "lien": "https://www.vroomly.com/"
+            }
+          ]
+        },
+        {
+          "code": "SGP10-05",
+          "nom": "Location d'utilitaires",
+          "sites": [
+            {
+              "titre": "E.Leclerc – location utilitaire",
+              "lien": "https://www.location.leclerc/"
+            },
+            {
+              "titre": "ADA Location",
+              "lien": "https://www.ada.fr/"
+            },
+            {
+              "titre": "France Cars",
+              "lien": "https://www.francecars.fr/"
+            },
+            {
+              "titre": "Seigle Location – utilitaires",
+              "lien": "https://www.seigle-location.com/nos-vehicules-utilitaires/"
+            },
+            {
+              "titre": "Seigle Location – agence Chambéry",
+              "lien": "https://www.seigle-location.com/agence-chambery/"
+            }
           ]
         }
       ]
@@ -888,62 +1836,146 @@
       "groupes": [
         {
           "code": "SGP11-01",
-          "nom": "Météo et risques",
+          "nom": "Soins remboursés",
           "sites": [
-            { "lien": "https://meteofrance.com/previsions-meteo-france/chambery/73000", "titre": "Météo Chambéry" },
-            { "lien": "https://meteofrance.com/", "titre": "Météo France" },
-            { "lien": "https://vigilance.meteofrance.fr/", "titre": "Vigilance météo" },
-            { "lien": "https://www.georisques.gouv.fr/", "titre": "Géorisques" },
-            { "lien": "https://www.vigicrues.gouv.fr/", "titre": "Vigicrues" },
-            { "lien": "https://www.atmo-auvergnerhonealpes.fr/", "titre": "Qualité de l'air ARA" }
+            {
+              "titre": "Remboursement lunettes",
+              "lien": "https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/lunettes-lentilles"
+            },
+            {
+              "titre": "Remboursement audition",
+              "lien": "https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/protheses-auditives"
+            },
+            {
+              "titre": "100 % Santé",
+              "lien": "https://sante.gouv.fr/systeme-de-sante/100pourcent-sante/"
+            },
+            {
+              "titre": "Aides financières Ameli",
+              "lien": "https://www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins/aides-financieres-individuelles"
+            },
+            {
+              "titre": "Devis audioprothèse",
+              "lien": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/aides-auditives-audioprotheses-informations-claires-et-devis-doivent-vous-etre-fournis"
+            }
           ]
         },
         {
           "code": "SGP11-02",
-          "nom": "Soins remboursés",
+          "nom": "Soins et urgences",
           "sites": [
-            { "lien": "https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/lunettes-lentilles", "titre": "Remboursement lunettes" },
-            { "lien": "https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/protheses-auditives", "titre": "Remboursement audition" },
-            { "lien": "https://www.sante.gouv.fr/systeme-de-sante/100pourcent-sante", "titre": "100 % Santé" },
-            { "lien": "https://www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins/aides-financieres-individuelles", "titre": "Aides financières Ameli" },
-            { "lien": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/aides-auditives-audioprotheses-informations-claires-et-devis-doivent-vous-etre-fournis", "titre": "Devis audioprothèse" }
+            {
+              "titre": "Santé.fr",
+              "lien": "https://www.sante.fr/"
+            },
+            {
+              "titre": "Doctolib",
+              "lien": "https://www.doctolib.fr/"
+            },
+            {
+              "titre": "Mon Espace Santé",
+              "lien": "https://www.monespacesante.fr/"
+            },
+            {
+              "titre": "Annuaire Santé",
+              "lien": "https://annuairesante.ameli.fr/"
+            },
+            {
+              "titre": "Pharmacie de garde",
+              "lien": "https://www.3237.fr/"
+            },
+            {
+              "titre": "Base des médicaments",
+              "lien": "https://base-donnees-publique.medicaments.gouv.fr/"
+            },
+            {
+              "titre": "Vaccination Info Service",
+              "lien": "https://vaccination-info-service.fr/"
+            },
+            {
+              "titre": "Qualiscope",
+              "lien": "https://www.has-sante.fr/jcms/c_1725555/fr/qualiscope"
+            },
+            {
+              "titre": "Ordre des pharmaciens",
+              "lien": "https://www.ordre.pharmacien.fr/"
+            },
+            {
+              "titre": "Urgences santé",
+              "lien": "https://www.service-public.fr/particuliers/vosdroits/F33954"
+            },
+            {
+              "titre": "CHMS – urgences Chambéry et Aix",
+              "lien": "https://www.ch-metropole-savoie.fr/9373-adresses-d-urgence.htm"
+            },
+            {
+              "titre": "Urgences – contacts détaillés",
+              "lien": "https://www.ch-metropole-savoie.fr/10465-urgences.htm"
+            }
           ]
         },
         {
           "code": "SGP11-03",
-          "nom": "Soins et urgences",
+          "nom": "Animaux",
           "sites": [
-            { "lien": "https://www.sante.fr/", "titre": "Santé.fr" },
-            { "lien": "https://www.doctolib.fr/", "titre": "Doctolib" },
-            { "lien": "https://www.monespacesante.fr/", "titre": "Mon Espace Santé" },
-            { "lien": "https://annuaire.sante.fr/", "titre": "Annuaire Santé" },
-            { "lien": "https://www.3237.fr/", "titre": "Pharmacie de garde" },
-            { "lien": "https://base-donnees-publique.medicaments.gouv.fr/", "titre": "Base des médicaments" },
-            { "lien": "https://vaccination-info-service.fr/", "titre": "Vaccination Info Service" },
-            { "lien": "https://www.has-sante.fr/jcms/c_1725555/fr/qualiscope", "titre": "Qualiscope" },
-            { "lien": "https://www.ordre.pharmacien.fr/", "titre": "Ordre des pharmaciens" },
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F33954", "titre": "Urgences santé" },
-            { "lien": "https://www.ch-metropole-savoie.fr/9373-adresses-d-urgence.htm", "titre": "CHMS – urgences Chambéry et Aix" },
-            { "lien": "https://www.ch-metropole-savoie.fr/10465-urgences.htm", "titre": "Urgences – contacts détaillés" },
-            { "lien": "https://www.ubiclic.com/autre/la-motte-servolex/baillet-geoffroy-stephanie", "titre": "Ubiclic – cabinet local" },
-            { "lien": "https://monespace.biogroup.fr/rdv/", "titre": "Biogroup – prise de rendez-vous" }
+            {
+              "titre": "Animaux en location",
+              "lien": "https://www.service-public.fr/particuliers/vosdroits/F2693"
+            },
+            {
+              "titre": "Fondation 30 Millions d'Amis",
+              "lien": "https://www.30millionsdamis.fr/"
+            },
+            {
+              "titre": "SPA",
+              "lien": "https://www.la-spa.fr/"
+            },
+            {
+              "titre": "Animal Sitting",
+              "lien": "https://www.animal-sitting.fr/"
+            },
+            {
+              "titre": "Rover",
+              "lien": "https://www.rover.com/fr/"
+            },
+            {
+              "titre": "Zooplus",
+              "lien": "https://www.zooplus.fr/"
+            },
+            {
+              "titre": "Maxi Zoo",
+              "lien": "https://www.maxizoo.fr/"
+            },
+            {
+              "titre": "Animalis",
+              "lien": "https://www.animalis.com/"
+            },
+            {
+              "titre": "SantéVet",
+              "lien": "https://www.santevet.com/"
+            },
+            {
+              "titre": "Agria Assurance",
+              "lien": "https://www.agria.fr/"
+            },
+            {
+              "titre": "LOOF",
+              "lien": "https://www.loof.asso.fr/"
+            }
           ]
         },
         {
           "code": "SGP11-04",
-          "nom": "Animaux",
+          "nom": "Rendez-vous locaux",
           "sites": [
-            { "lien": "https://www.service-public.fr/particuliers/vosdroits/F2693", "titre": "Animaux en location" },
-            { "lien": "https://www.30millionsdamis.fr/", "titre": "Fondation 30 Millions d'Amis" },
-            { "lien": "https://www.la-spa.fr/", "titre": "SPA" },
-            { "lien": "https://www.animal-sitting.fr/", "titre": "Animal Sitting" },
-            { "lien": "https://www.rover.com/fr/", "titre": "Rover" },
-            { "lien": "https://www.zooplus.fr/", "titre": "Zooplus" },
-            { "lien": "https://www.maxizoo.fr/", "titre": "Maxi Zoo" },
-            { "lien": "https://www.animalis.com/", "titre": "Animalis" },
-            { "lien": "https://www.santevet.com/", "titre": "SantéVet" },
-            { "lien": "https://www.agria.fr/", "titre": "Agria Assurance" },
-            { "lien": "https://www.loof.asso.fr/", "titre": "LOOF" }
+            {
+              "titre": "Ubiclic – cabinet local",
+              "lien": "https://www.ubiclic.com/autre/la-motte-servolex/baillet-geoffroy-stephanie"
+            },
+            {
+              "titre": "Biogroup – prise de rendez-vous",
+              "lien": "https://monespace.biogroup.fr/rdv/"
+            }
           ]
         }
       ]
@@ -956,42 +1988,114 @@
           "code": "SGP12-01",
           "nom": "Parfums",
           "sites": [
-            { "lien": "https://www.fragrantica.fr/", "titre": "Fragrantica" },
-            { "lien": "https://www.parfumo.com/", "titre": "Parfumo" },
-            { "lien": "https://www.nose.fr/", "titre": "Nose" },
-            { "lien": "https://www.jovoyparis.com/", "titre": "Jovoy" },
-            { "lien": "https://www.sephora.fr/", "titre": "Sephora" },
-            { "lien": "https://www.nocibe.fr/", "titre": "Nocibé" },
-            { "lien": "https://www.origines-parfums.com/", "titre": "Origines Parfums" },
-            { "lien": "https://www.notino.fr/", "titre": "Notino" }
+            {
+              "titre": "Fragrantica",
+              "lien": "https://www.fragrantica.fr/"
+            },
+            {
+              "titre": "Parfumo",
+              "lien": "https://www.parfumo.com/"
+            },
+            {
+              "titre": "Nose",
+              "lien": "https://www.nose.fr/"
+            },
+            {
+              "titre": "Jovoy",
+              "lien": "https://www.jovoyparis.com/"
+            },
+            {
+              "titre": "Sephora",
+              "lien": "https://www.sephora.fr/"
+            },
+            {
+              "titre": "Nocibé",
+              "lien": "https://www.nocibe.fr/"
+            },
+            {
+              "titre": "Origines Parfums",
+              "lien": "https://www.my-origines.com/fr"
+            },
+            {
+              "titre": "Notino",
+              "lien": "https://www.notino.fr/"
+            }
           ]
         },
         {
           "code": "SGP12-02",
           "nom": "Luxe et mode",
           "sites": [
-            { "lien": "https://www.mrporter.com/fr-fr/", "titre": "Mr Porter" },
-            { "lien": "https://www.farfetch.com/fr/", "titre": "Farfetch" },
-            { "lien": "https://www.vestiairecollective.com/", "titre": "Vestiaire Collective" },
-            { "lien": "https://www.galerieslafayette.com/", "titre": "Galeries Lafayette" },
-            { "lien": "https://www.printemps.com/", "titre": "Printemps" },
-            { "lien": "https://www.chrono24.fr/", "titre": "Chrono24" },
-            { "lien": "https://www.hodinkee.com/", "titre": "Hodinkee" }
+            {
+              "titre": "Mr Porter",
+              "lien": "https://www.mrporter.com/fr-fr/"
+            },
+            {
+              "titre": "Farfetch",
+              "lien": "https://www.farfetch.com/fr/"
+            },
+            {
+              "titre": "Vestiaire Collective",
+              "lien": "https://www.vestiairecollective.com/"
+            },
+            {
+              "titre": "Galeries Lafayette",
+              "lien": "https://www.galerieslafayette.com/"
+            },
+            {
+              "titre": "Printemps",
+              "lien": "https://www.printemps.com/"
+            },
+            {
+              "titre": "Chrono24",
+              "lien": "https://www.chrono24.fr/"
+            },
+            {
+              "titre": "Hodinkee",
+              "lien": "https://www.hodinkee.com/"
+            }
           ]
         },
         {
           "code": "SGP12-03",
           "nom": "Gastronomie et vin",
           "sites": [
-            { "lien": "https://guide.michelin.com/fr/fr", "titre": "Guide Michelin" },
-            { "lien": "https://fr.gaultmillau.com/", "titre": "Gault et Millau" },
-            { "lien": "https://lefooding.com/", "titre": "Le Fooding" },
-            { "lien": "https://www.laliste.com/", "titre": "La Liste" },
-            { "lien": "https://www.thefork.fr/", "titre": "TheFork" },
-            { "lien": "https://www.vivino.com/", "titre": "Vivino" },
-            { "lien": "https://www.vinatis.com/", "titre": "Vinatis" },
-            { "lien": "https://www.nicolas.com/", "titre": "Nicolas" },
-            { "lien": "https://www.lagrandeepicerie.com/", "titre": "La Grande Épicerie" }
+            {
+              "titre": "Guide Michelin",
+              "lien": "https://guide.michelin.com/fr/fr"
+            },
+            {
+              "titre": "Gault et Millau",
+              "lien": "https://fr.gaultmillau.com/"
+            },
+            {
+              "titre": "Le Fooding",
+              "lien": "https://lefooding.com/"
+            },
+            {
+              "titre": "La Liste",
+              "lien": "https://www.laliste.com/"
+            },
+            {
+              "titre": "TheFork",
+              "lien": "https://www.thefork.fr/"
+            },
+            {
+              "titre": "Vivino",
+              "lien": "https://www.vivino.com/"
+            },
+            {
+              "titre": "Vinatis",
+              "lien": "https://www.vinatis.com/"
+            },
+            {
+              "titre": "Nicolas",
+              "lien": "https://www.nicolas.com/"
+            },
+            {
+              "titre": "La Grande Épicerie",
+              "lien": "https://www.lagrandeepicerie.com/"
+            }
           ]
         }
       ]
@@ -1004,74 +2108,204 @@
           "code": "SGP13-01",
           "nom": "Voyages",
           "sites": [
-            { "lien": "https://www.booking.com", "titre": "Booking" },
-            { "lien": "https://www.skyscanner.fr/", "titre": "Skyscanner" },
-            { "lien": "https://www.google.com/travel/flights", "titre": "Google Flights" },
-            { "lien": "https://www.airbnb.fr/", "titre": "Airbnb" },
-            { "lien": "https://www.ouigo.com/", "titre": "Ouigo" },
-            { "lien": "https://www.tripadvisor.fr/", "titre": "Tripadvisor" },
-            { "lien": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/", "titre": "Conseils aux voyageurs" },
-            { "lien": "https://www.lyonaeroports.com/", "titre": "Aéroport Lyon" },
-            { "lien": "https://www.lac-annecy.com/", "titre": "Tourisme Annecy" },
-            { "lien": "https://www.lyon-france.com/", "titre": "Tourisme Lyon" },
-            { "lien": "https://www.grenoble-tourisme.com/", "titre": "Tourisme Grenoble" },
-            { "lien": "https://all.accor.com/", "titre": "Accor" },
-            { "lien": "https://www.centerparcs.fr/", "titre": "Center Parcs" }
+            {
+              "titre": "Booking",
+              "lien": "https://www.booking.com"
+            },
+            {
+              "titre": "Skyscanner",
+              "lien": "https://www.skyscanner.fr/"
+            },
+            {
+              "titre": "Google Flights",
+              "lien": "https://www.google.com/travel/flights"
+            },
+            {
+              "titre": "Airbnb",
+              "lien": "https://www.airbnb.fr/"
+            },
+            {
+              "titre": "Tripadvisor",
+              "lien": "https://www.tripadvisor.fr/"
+            },
+            {
+              "titre": "Conseils aux voyageurs",
+              "lien": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/"
+            },
+            {
+              "titre": "Aéroport Lyon",
+              "lien": "https://www.lyonaeroports.com/"
+            },
+            {
+              "titre": "Tourisme Annecy",
+              "lien": "https://www.lac-annecy.com/"
+            },
+            {
+              "titre": "Tourisme Lyon",
+              "lien": "https://www.visiterlyon.com/"
+            },
+            {
+              "titre": "Tourisme Grenoble",
+              "lien": "https://www.grenoble-tourisme.com/"
+            },
+            {
+              "titre": "Accor",
+              "lien": "https://all.accor.com/"
+            },
+            {
+              "titre": "Center Parcs",
+              "lien": "https://www.centerparcs.fr/"
+            }
           ]
         },
         {
           "code": "SGP13-02",
           "nom": "Escapades luxe",
           "sites": [
-            { "lien": "https://www.relaischateaux.com/fr/", "titre": "Relais et Châteaux" },
-            { "lien": "https://www.lescollectionneurs.com/", "titre": "Les Collectionneurs" },
-            { "lien": "https://www.slh.com/", "titre": "Small Luxury Hotels" },
-            { "lien": "https://www.mrandmrssmith.com/", "titre": "Mr and Mrs Smith" },
-            { "lien": "https://www.voyage-prive.com/", "titre": "Voyage Privé" },
-            { "lien": "https://www.evianresort.com/", "titre": "Evian Resort" }
+            {
+              "titre": "Relais et Châteaux",
+              "lien": "https://www.relaischateaux.com/fr/"
+            },
+            {
+              "titre": "Les Collectionneurs",
+              "lien": "https://www.lescollectionneurs.com/"
+            },
+            {
+              "titre": "Small Luxury Hotels",
+              "lien": "https://www.slh.com/"
+            },
+            {
+              "titre": "Mr and Mrs Smith",
+              "lien": "https://www.mrandmrssmith.com/"
+            },
+            {
+              "titre": "Voyage Privé",
+              "lien": "https://www.voyage-prive.com/"
+            },
+            {
+              "titre": "Evian Resort",
+              "lien": "https://www.evianresort.com/"
+            }
           ]
         },
         {
           "code": "SGP13-03",
           "nom": "Spa et thermes",
           "sites": [
-            { "lien": "https://www.aixlesbains-rivieradesalpes.com/", "titre": "Aix-les-Bains – thermes" },
-            { "lien": "https://courchevel.com/en/activites/aquamotion", "titre": "Aquamotion Courchevel" },
-            { "lien": "https://www.aquaparc.ch/", "titre": "Aquaparc Bouveret" },
-            { "lien": "https://www.qcterme.com/", "titre": "QC Terme Pré-Saint-Didier" },
-            { "lien": "https://www.chainethermale.fr/", "titre": "Chaîne thermale du Soleil" },
-            { "lien": "https://www.chamberymontagnes.com/", "titre": "Chambéry Montagnes" },
-            { "lien": "https://www.ucpavitam.fr/fr/aquatique", "titre": "UCPA Vitam – aquatique" }
+            {
+              "titre": "Aix-les-Bains – thermes",
+              "lien": "https://www.aixlesbains-rivieradesalpes.com/"
+            },
+            {
+              "titre": "Aquamotion Courchevel",
+              "lien": "https://courchevel.com/en/activites/aquamotion"
+            },
+            {
+              "titre": "Aquaparc Bouveret",
+              "lien": "https://www.aquaparc.ch/"
+            },
+            {
+              "titre": "QC Terme Pré-Saint-Didier",
+              "lien": "https://www.qcterme.com/"
+            },
+            {
+              "titre": "Chaîne thermale du Soleil",
+              "lien": "https://www.chainethermale.fr/"
+            },
+            {
+              "titre": "Chambéry Montagnes",
+              "lien": "https://www.chamberymontagnes.com/"
+            },
+            {
+              "titre": "UCPA Vitam – aquatique",
+              "lien": "https://www.ucpavitam.fr/fr/aquatique"
+            }
           ]
         },
         {
           "code": "SGP13-04",
           "nom": "Sorties culture",
           "sites": [
-            { "lien": "https://www.fnacspectacles.com/", "titre": "Fnac Spectacles" },
-            { "lien": "https://www.ticketmaster.fr/", "titre": "Ticketmaster" },
-            { "lien": "https://www.billetreduc.com/", "titre": "Billet Réduc" },
-            { "lien": "https://www.opera-lyon.com/", "titre": "Opéra de Lyon" },
-            { "lien": "https://www.nuitsdefourviere.com/", "titre": "Nuits de Fourvière" },
-            { "lien": "https://www.walibi.fr/fr", "titre": "Walibi" },
-            { "lien": "https://www.jeuxvideo.com/", "titre": "Jeuxvideo.com" },
-            { "lien": "https://store.steampowered.com/", "titre": "Steam" }
+            {
+              "titre": "Fnac Spectacles",
+              "lien": "https://www.fnacspectacles.com/"
+            },
+            {
+              "titre": "Ticketmaster",
+              "lien": "https://www.ticketmaster.fr/"
+            },
+            {
+              "titre": "Billet Réduc",
+              "lien": "https://www.billetreduc.com/"
+            },
+            {
+              "titre": "Opéra de Lyon",
+              "lien": "https://www.opera-lyon.com/"
+            },
+            {
+              "titre": "Nuits de Fourvière",
+              "lien": "https://www.nuitsdefourviere.com/"
+            },
+            {
+              "titre": "Walibi",
+              "lien": "https://www.walibi.fr/fr"
+            }
           ]
         },
         {
           "code": "SGP13-05",
           "nom": "Montagne et sport",
           "sites": [
-            { "lien": "https://www.savoie-mont-blanc.com/", "titre": "Savoie Mont Blanc" },
-            { "lien": "https://www.skiinfo.fr/", "titre": "Skiinfo" },
-            { "lien": "https://meteofrance.com/meteo-montagne", "titre": "Météo montagne" },
-            { "lien": "https://www.visorando.com/", "titre": "Visorando" },
-            { "lien": "https://www.camptocamp.org/", "titre": "Camptocamp" },
-            { "lien": "https://www.geoportail.gouv.fr/", "titre": "Géoportail" },
-            { "lien": "https://www.strava.com/", "titre": "Strava" },
-            { "lien": "https://www.lequipe.fr/", "titre": "L'Équipe" },
-            { "lien": "https://www.flashscore.fr/", "titre": "Flashscore" },
-            { "lien": "https://www.decathlon.fr/", "titre": "Decathlon" }
+            {
+              "titre": "Savoie Mont Blanc",
+              "lien": "https://www.savoie-mont-blanc.com/"
+            },
+            {
+              "titre": "Skiinfo",
+              "lien": "https://www.skiinfo.fr/"
+            },
+            {
+              "titre": "Visorando",
+              "lien": "https://www.visorando.com/"
+            },
+            {
+              "titre": "Camptocamp",
+              "lien": "https://www.camptocamp.org/"
+            },
+            {
+              "titre": "Géoportail",
+              "lien": "https://cartes.gouv.fr/"
+            },
+            {
+              "titre": "Strava",
+              "lien": "https://www.strava.com/"
+            },
+            {
+              "titre": "L'Équipe",
+              "lien": "https://www.lequipe.fr/"
+            },
+            {
+              "titre": "Flashscore",
+              "lien": "https://www.flashscore.fr/"
+            },
+            {
+              "titre": "Decathlon",
+              "lien": "https://www.decathlon.fr/"
+            }
+          ]
+        },
+        {
+          "code": "SGP13-06",
+          "nom": "Jeux vidéo",
+          "sites": [
+            {
+              "titre": "Jeuxvideo.com",
+              "lien": "https://www.jeuxvideo.com/"
+            },
+            {
+              "titre": "Steam",
+              "lien": "https://store.steampowered.com/"
+            }
           ]
         }
       ]
@@ -1084,86 +2318,244 @@
           "code": "SGP14-01",
           "nom": "Musique et radio",
           "sites": [
-            { "lien": "https://youtube.com/playlist?list=PLZROkT1-_ZH7foL13UK6BjI0NzUIDJ35c&si=Fy_9QLUUTRaWjohk", "titre": "Album JJ" },
-            { "lien": "https://open.spotify.com/", "titre": "Spotify" },
-            { "lien": "https://www.deezer.com/fr/", "titre": "Deezer" },
-            { "lien": "https://music.youtube.com/", "titre": "YouTube Music" },
-            { "lien": "https://www.qobuz.com/fr-fr", "titre": "Qobuz" },
-            { "lien": "https://www.radiofrance.fr/", "titre": "Radio France" },
-            { "lien": "https://www.radio.fr/", "titre": "Radio.fr" }
+            {
+              "titre": "Album JJ",
+              "lien": "https://youtube.com/playlist?list=PLZROkT1-_ZH7foL13UK6BjI0NzUIDJ35c&si=Fy_9QLUUTRaWjohk"
+            },
+            {
+              "titre": "Spotify",
+              "lien": "https://open.spotify.com/"
+            },
+            {
+              "titre": "Deezer",
+              "lien": "https://www.deezer.com/fr/"
+            },
+            {
+              "titre": "YouTube Music",
+              "lien": "https://music.youtube.com/"
+            },
+            {
+              "titre": "Qobuz",
+              "lien": "https://www.qobuz.com/fr-fr"
+            },
+            {
+              "titre": "Radio France",
+              "lien": "https://www.radiofrance.fr/"
+            },
+            {
+              "titre": "Radio.fr",
+              "lien": "https://www.radio.fr/"
+            }
           ]
         },
         {
           "code": "SGP14-02",
           "nom": "Réseaux sociaux",
           "sites": [
-            { "lien": "https://www.facebook.com/", "titre": "Facebook" },
-            { "lien": "https://www.instagram.com/", "titre": "Instagram" },
-            { "lien": "https://x.com/", "titre": "X" },
-            { "lien": "https://www.reddit.com/", "titre": "Reddit" }
+            {
+              "titre": "Facebook",
+              "lien": "https://www.facebook.com/"
+            },
+            {
+              "titre": "Instagram",
+              "lien": "https://www.instagram.com/"
+            },
+            {
+              "titre": "X",
+              "lien": "https://x.com/"
+            },
+            {
+              "titre": "Reddit",
+              "lien": "https://www.reddit.com/"
+            }
           ]
         },
         {
           "code": "SGP14-03",
           "nom": "Vidéo et streaming",
           "sites": [
-            { "lien": "https://www.youtube.com/", "titre": "YouTube" },
-            { "lien": "https://www.canalplus.com/chaines/paramount-plus/", "titre": "Paramount+" },
-            { "lien": "https://www.primevideo.com/region/eu/movie", "titre": "Prime Video" },
-            { "lien": "https://www.netflix.com/", "titre": "Netflix" },
-            { "lien": "https://www.canalplus.com/", "titre": "Canal+" },
-            { "lien": "https://www.disneyplus.com/fr-fr", "titre": "Disney+" },
-            { "lien": "https://www.france.tv/", "titre": "France.tv" },
-            { "lien": "https://www.arte.tv/fr/", "titre": "Arte" },
-            { "lien": "https://www.tf1.fr/", "titre": "TF1+" },
-            { "lien": "https://www.programme-tv.net/", "titre": "Programme TV" },
-            { "lien": "https://www.allocine.fr/", "titre": "Allociné" },
-            { "lien": "https://www.6play.fr/", "titre": "M6+ / 6play" }
+            {
+              "titre": "YouTube",
+              "lien": "https://www.youtube.com/"
+            },
+            {
+              "titre": "Paramount+",
+              "lien": "https://www.canalplus.com/chaines/paramount-plus/"
+            },
+            {
+              "titre": "Prime Video",
+              "lien": "https://www.primevideo.com/"
+            },
+            {
+              "titre": "Netflix",
+              "lien": "https://www.netflix.com/"
+            },
+            {
+              "titre": "Canal+",
+              "lien": "https://www.canalplus.com/"
+            },
+            {
+              "titre": "Disney+",
+              "lien": "https://www.disneyplus.com/fr-fr"
+            },
+            {
+              "titre": "France.tv",
+              "lien": "https://www.france.tv/"
+            },
+            {
+              "titre": "Arte",
+              "lien": "https://www.arte.tv/fr/"
+            },
+            {
+              "titre": "TF1+",
+              "lien": "https://www.tf1.fr/"
+            },
+            {
+              "titre": "Programme TV",
+              "lien": "https://www.programme-tv.net/"
+            },
+            {
+              "titre": "Allociné",
+              "lien": "https://www.allocine.fr/"
+            },
+            {
+              "titre": "M6+ / 6play",
+              "lien": "https://www.m6.fr/"
+            }
           ]
         },
         {
           "code": "SGP14-04",
           "nom": "Info locale",
           "sites": [
-            { "lien": "https://www.youtube.com/@SavoieNews/videos", "titre": "Savoie News" },
-            { "lien": "https://www.odsradio.com/radio/webradio/1/ods-radio-en-direct", "titre": "ODS Radio" }
+            {
+              "titre": "Savoie News",
+              "lien": "https://www.youtube.com/@SavoieNews/videos"
+            },
+            {
+              "titre": "ODS Radio",
+              "lien": "https://www.odsradio.com/radio/webradio/1/ods-radio-en-direct"
+            }
           ]
         },
         {
           "code": "SGP14-05",
-          "nom": "Presse",
+          "nom": "Presse et magazines",
           "sites": [
-            { "lien": "https://www.ledauphine.com/", "titre": "Le Dauphiné Libéré" },
-            { "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes", "titre": "France 3 ARA" },
-            { "lien": "https://www.lesechos.fr/", "titre": "Les Échos" },
-            { "lien": "https://www.usinenouvelle.com/", "titre": "L'Usine Nouvelle" },
-            { "lien": "https://www.lefigaro.fr/", "titre": "Le Figaro" },
-            { "lien": "https://www.lemonde.fr/", "titre": "Le Monde" },
-            { "lien": "https://www.ouest-france.fr/", "titre": "Ouest-France" },
-            { "lien": "https://www.leparisien.fr/", "titre": "Le Parisien" },
-            { "lien": "https://www.liberation.fr/", "titre": "Libération" },
-            { "lien": "https://www.leprogres.fr/", "titre": "Le Progrès" },
-            { "lien": "https://www.lemessager.fr/", "titre": "Le Messager" },
-            { "lien": "https://www.sudouest.fr/", "titre": "Sud Ouest" },
-            { "lien": "https://www.lepoint.fr/", "titre": "Le Point" },
-            { "lien": "https://www.femmeactuelle.fr/", "titre": "Femme Actuelle" },
-            { "lien": "https://www.journaldesfemmes.fr/", "titre": "Journal des Femmes" }
+            {
+              "titre": "Le Dauphiné Libéré",
+              "lien": "https://www.ledauphine.com/"
+            },
+            {
+              "titre": "France 3 ARA",
+              "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes"
+            },
+            {
+              "titre": "Les Échos",
+              "lien": "https://www.lesechos.fr/"
+            },
+            {
+              "titre": "L'Usine Nouvelle",
+              "lien": "https://www.usinenouvelle.com/"
+            },
+            {
+              "titre": "Le Figaro",
+              "lien": "https://www.lefigaro.fr/"
+            },
+            {
+              "titre": "Le Monde",
+              "lien": "https://www.lemonde.fr/"
+            },
+            {
+              "titre": "Ouest-France",
+              "lien": "https://www.ouest-france.fr/"
+            },
+            {
+              "titre": "Le Parisien",
+              "lien": "https://www.leparisien.fr/"
+            },
+            {
+              "titre": "Libération",
+              "lien": "https://www.liberation.fr/"
+            },
+            {
+              "titre": "Le Progrès",
+              "lien": "https://www.leprogres.fr/"
+            },
+            {
+              "titre": "Le Messager",
+              "lien": "https://www.lemessager.fr/"
+            },
+            {
+              "titre": "Sud Ouest",
+              "lien": "https://www.sudouest.fr/"
+            },
+            {
+              "titre": "Le Point",
+              "lien": "https://www.lepoint.fr/"
+            },
+            {
+              "titre": "Femme Actuelle",
+              "lien": "https://www.femmeactuelle.fr/"
+            },
+            {
+              "titre": "Journal des Femmes",
+              "lien": "https://www.journaldesfemmes.fr/"
+            },
+            {
+              "titre": "L'Internaute",
+              "lien": "https://www.linternaute.com/"
+            },
+            {
+              "titre": "Historia",
+              "lien": "https://www.historia.fr/"
+            },
+            {
+              "titre": "Raids",
+              "lien": "https://raids.fr/"
+            }
           ]
         },
         {
           "code": "SGP14-06",
           "nom": "Actualité",
           "sites": [
-            { "lien": "https://www.franceinfo.fr/", "titre": "franceinfo" },
-            { "lien": "https://www.20minutes.fr/", "titre": "20 Minutes" },
-            { "lien": "https://news.google.com/", "titre": "Google Actualités" },
-            { "lien": "https://www.france24.com/fr/", "titre": "France 24" },
-            { "lien": "https://fr.euronews.com/", "titre": "Euronews" },
-            { "lien": "https://www.bfmtv.com/", "titre": "BFMTV" },
-            { "lien": "https://www.courrierinternational.com/", "titre": "Courrier International" },
-            { "lien": "https://www.reuters.com/", "titre": "Reuters" },
-            { "lien": "https://www.bbc.com/news", "titre": "BBC News" },
-            { "lien": "https://www.linternaute.com/", "titre": "L'Internaute" }
+            {
+              "titre": "franceinfo",
+              "lien": "https://www.franceinfo.fr/"
+            },
+            {
+              "titre": "20 Minutes",
+              "lien": "https://www.20minutes.fr/"
+            },
+            {
+              "titre": "Google Actualités",
+              "lien": "https://news.google.com/"
+            },
+            {
+              "titre": "France 24",
+              "lien": "https://www.france24.com/fr/"
+            },
+            {
+              "titre": "Euronews",
+              "lien": "https://fr.euronews.com/"
+            },
+            {
+              "titre": "BFMTV",
+              "lien": "https://www.bfmtv.com/"
+            },
+            {
+              "titre": "Courrier International",
+              "lien": "https://www.courrierinternational.com/"
+            },
+            {
+              "titre": "Reuters",
+              "lien": "https://www.reuters.com/"
+            },
+            {
+              "titre": "BBC News",
+              "lien": "https://www.bbc.com/news"
+            }
           ]
         }
       ]
@@ -1176,39 +2568,104 @@
           "code": "SGP15-01",
           "nom": "Sciences et recherche",
           "sites": [
-            { "lien": "https://arxiv.org/", "titre": "arXiv" },
-            { "lien": "https://hal.science/", "titre": "HAL" },
-            { "lien": "https://scholar.google.com/", "titre": "Google Scholar" },
-            { "lien": "https://www.nature.com/", "titre": "Nature" },
-            { "lien": "https://www.science.org/", "titre": "Science" },
-            { "lien": "https://www.techniques-ingenieur.fr/", "titre": "Techniques de l'Ingénieur" },
-            { "lien": "https://www.wolframalpha.com/", "titre": "WolframAlpha" },
-            { "lien": "https://www.overleaf.com/", "titre": "Overleaf" },
-            { "lien": "https://www.zotero.org/", "titre": "Zotero" },
-            { "lien": "https://www.futura-sciences.com/", "titre": "Futura Sciences" },
-            { "lien": "https://www.pourlascience.fr/", "titre": "Pour la Science" },
-            { "lien": "https://theconversation.com/fr", "titre": "The Conversation" },
-            { "lien": "https://www.science-et-vie.com/", "titre": "Science & Vie" },
-            { "lien": "https://www.sciencesetavenir.fr/", "titre": "Sciences et Avenir" }
+            {
+              "titre": "arXiv",
+              "lien": "https://arxiv.org/"
+            },
+            {
+              "titre": "HAL",
+              "lien": "https://hal.science/"
+            },
+            {
+              "titre": "Google Scholar",
+              "lien": "https://scholar.google.com/"
+            },
+            {
+              "titre": "Nature",
+              "lien": "https://www.nature.com/"
+            },
+            {
+              "titre": "Science",
+              "lien": "https://www.science.org/"
+            },
+            {
+              "titre": "Overleaf",
+              "lien": "https://www.overleaf.com/"
+            },
+            {
+              "titre": "Zotero",
+              "lien": "https://www.zotero.org/"
+            },
+            {
+              "titre": "Futura Sciences",
+              "lien": "https://www.futura-sciences.com/"
+            },
+            {
+              "titre": "Pour la Science",
+              "lien": "https://www.pourlascience.fr/"
+            },
+            {
+              "titre": "The Conversation",
+              "lien": "https://theconversation.com/fr"
+            },
+            {
+              "titre": "Science & Vie",
+              "lien": "https://www.science-et-vie.com/"
+            },
+            {
+              "titre": "Sciences et Avenir",
+              "lien": "https://www.sciencesetavenir.fr/"
+            }
           ]
         },
         {
           "code": "SGP15-02",
           "nom": "Cours et culture",
           "sites": [
-            { "lien": "https://www.coursera.org/", "titre": "Coursera" },
-            { "lien": "https://www.edx.org/", "titre": "edX" },
-            { "lien": "https://ocw.mit.edu/", "titre": "MIT OpenCourseWare" },
-            { "lien": "https://www.ted.com/", "titre": "TED" },
-            { "lien": "https://www.radiofrance.fr/franceculture", "titre": "France Culture" },
-            { "lien": "https://gallica.bnf.fr/", "titre": "Gallica" },
-            { "lien": "https://archive.org/", "titre": "Archive.org" },
-            { "lien": "https://www.babelio.com/", "titre": "Babelio" },
-            { "lien": "https://www.philomag.com/", "titre": "Philosophie Magazine" },
-            { "lien": "https://www.scienceshumaines.com/", "titre": "Sciences Humaines" },
-            { "lien": "https://www.cairn.info/", "titre": "Cairn" },
-            { "lien": "https://www.historia.fr/", "titre": "Historia" },
-            { "lien": "https://raids.fr/", "titre": "Raids" }
+            {
+              "titre": "Coursera",
+              "lien": "https://www.coursera.org/"
+            },
+            {
+              "titre": "edX",
+              "lien": "https://www.edx.org/"
+            },
+            {
+              "titre": "MIT OpenCourseWare",
+              "lien": "https://ocw.mit.edu/"
+            },
+            {
+              "titre": "TED",
+              "lien": "https://www.ted.com/"
+            },
+            {
+              "titre": "France Culture",
+              "lien": "https://www.radiofrance.fr/franceculture"
+            },
+            {
+              "titre": "Gallica",
+              "lien": "https://gallica.bnf.fr/"
+            },
+            {
+              "titre": "Archive.org",
+              "lien": "https://archive.org/"
+            },
+            {
+              "titre": "Babelio",
+              "lien": "https://www.babelio.com/"
+            },
+            {
+              "titre": "Philosophie Magazine",
+              "lien": "https://www.philomag.com/"
+            },
+            {
+              "titre": "Sciences Humaines",
+              "lien": "https://www.scienceshumaines.com/"
+            },
+            {
+              "titre": "Cairn",
+              "lien": "https://www.cairn.info/"
+            }
           ]
         }
       ]
@@ -1221,218 +2678,156 @@
           "code": "SGP16-01",
           "nom": "Messagerie",
           "sites": [
-            { "lien": "https://web.whatsapp.com/", "titre": "WhatsApp" },
-            { "lien": "https://www.messenger.com/", "titre": "Messenger" },
-            { "lien": "https://discord.com/app", "titre": "Discord" },
-            { "lien": "https://slack.com/", "titre": "Slack" },
-            { "lien": "https://meet.jit.si/", "titre": "Jitsi" },
-            { "lien": "https://web.telegram.org/", "titre": "Telegram" },
-            { "lien": "https://proton.me/mail", "titre": "Proton Mail" },
-            { "lien": "https://app.tuta.com/", "titre": "Tuta" },
-            { "lien": "https://app.element.io/", "titre": "Element" },
-            { "lien": "https://zoom.us/", "titre": "Zoom" }
+            {
+              "titre": "WhatsApp",
+              "lien": "https://web.whatsapp.com/"
+            },
+            {
+              "titre": "Messenger",
+              "lien": "https://www.messenger.com/"
+            },
+            {
+              "titre": "Discord",
+              "lien": "https://discord.com/app"
+            },
+            {
+              "titre": "Slack",
+              "lien": "https://slack.com/"
+            },
+            {
+              "titre": "Jitsi",
+              "lien": "https://meet.jit.si/"
+            },
+            {
+              "titre": "Telegram",
+              "lien": "https://web.telegram.org/"
+            },
+            {
+              "titre": "Proton Mail",
+              "lien": "https://proton.me/mail"
+            },
+            {
+              "titre": "Tuta",
+              "lien": "https://app.tuta.com/"
+            },
+            {
+              "titre": "Element",
+              "lien": "https://app.element.io/"
+            },
+            {
+              "titre": "Zoom",
+              "lien": "https://zoom.us/"
+            }
           ]
         },
         {
           "code": "SGP16-02",
           "nom": "Création",
           "sites": [
-            { "lien": "https://www.photopea.com/", "titre": "Photopea" },
-            { "lien": "https://www.gimp.org/", "titre": "GIMP" },
-            { "lien": "https://krita.org/", "titre": "Krita" },
-            { "lien": "https://inkscape.org/", "titre": "Inkscape" },
-            { "lien": "https://penpot.app/", "titre": "Penpot" },
-            { "lien": "https://www.figma.com/", "titre": "Figma" },
-            { "lien": "https://excalidraw.com/", "titre": "Excalidraw" },
-            { "lien": "https://www.blender.org/", "titre": "Blender" },
-            { "lien": "https://app.diagrams.net/", "titre": "Diagrams.net" },
-            { "lien": "https://www.vistaprint.com/", "titre": "Vistaprint" }
+            {
+              "titre": "Photopea",
+              "lien": "https://www.photopea.com/"
+            },
+            {
+              "titre": "GIMP",
+              "lien": "https://www.gimp.org/"
+            },
+            {
+              "titre": "Krita",
+              "lien": "https://krita.org/"
+            },
+            {
+              "titre": "Inkscape",
+              "lien": "https://inkscape.org/"
+            },
+            {
+              "titre": "Penpot",
+              "lien": "https://penpot.app/"
+            },
+            {
+              "titre": "Figma",
+              "lien": "https://www.figma.com/"
+            },
+            {
+              "titre": "Excalidraw",
+              "lien": "https://excalidraw.com/"
+            },
+            {
+              "titre": "Blender",
+              "lien": "https://www.blender.org/"
+            },
+            {
+              "titre": "Diagrams.net",
+              "lien": "https://app.diagrams.net/"
+            },
+            {
+              "titre": "Vistaprint",
+              "lien": "https://www.vistaprint.com/"
+            },
+            {
+              "titre": "Canva",
+              "lien": "https://www.canva.com/"
+            }
           ]
         },
         {
           "code": "SGP16-03",
           "nom": "PDF et documents",
           "sites": [
-            { "lien": "https://tools.pdf24.org/fr/", "titre": "PDF24" },
-            { "lien": "https://www.ilovepdf.com/fr", "titre": "iLovePDF" },
-            { "lien": "https://smallpdf.com/fr", "titre": "Smallpdf" },
-            { "lien": "https://www.pdfgear.com/", "titre": "PDFgear" },
-            { "lien": "https://www.sejda.com/fr", "titre": "Sejda" },
-            { "lien": "https://pdfsam.org/", "titre": "PDFsam" },
-            { "lien": "https://www.adobe.com/acrobat/online.html", "titre": "Adobe PDF" },
-            { "lien": "https://xodo.com/", "titre": "Xodo" }
-          ]
-        }
-      ]
-    },
-    {
-      "code": "SGP17",
-      "nom": "Vie personnelle Damien",
-      "groupes": [
-        {
-          "code": "SGP17-01",
-          "nom": "Recherche et intelligence artificielle",
-          "sites": [
-            { "lien": "https://www.google.com", "titre": "Google" },
-            { "lien": "https://gemini.google.com", "titre": "Gemini" },
-            { "lien": "https://chatgpt.com/", "titre": "ChatGPT" },
-            { "lien": "https://claude.ai/", "titre": "Claude" },
-            { "lien": "https://fr.wikipedia.org/", "titre": "Wikipédia" },
-            { "lien": "https://www.bing.com/", "titre": "Bing" }
-          ]
-        },
-        {
-          "code": "SGP17-02",
-          "nom": "Création et bureautique",
-          "sites": [
-            { "lien": "https://www.canva.com/fr_fr/login/", "titre": "Canva" },
-            { "lien": "https://www.vistaprint.com/", "titre": "Vistaprint" },
-            { "lien": "https://calendar.google.com/calendar/u/0/r", "titre": "Google Agenda" },
-            { "lien": "https://docs.google.com", "titre": "Google Docs" }
+            {
+              "titre": "PDF24",
+              "lien": "https://tools.pdf24.org/fr/"
+            },
+            {
+              "titre": "iLovePDF",
+              "lien": "https://www.ilovepdf.com/fr"
+            },
+            {
+              "titre": "Smallpdf",
+              "lien": "https://smallpdf.com/fr"
+            },
+            {
+              "titre": "PDFgear",
+              "lien": "https://www.pdfgear.com/"
+            },
+            {
+              "titre": "Sejda",
+              "lien": "https://www.sejda.com/fr"
+            },
+            {
+              "titre": "PDFsam",
+              "lien": "https://pdfsam.org/"
+            },
+            {
+              "titre": "Adobe PDF",
+              "lien": "https://www.adobe.com/acrobat/online.html"
+            },
+            {
+              "titre": "Xodo",
+              "lien": "https://xodo.com/"
+            }
           ]
         },
         {
-          "code": "SGP17-03",
-          "nom": "Achats et magasins",
+          "code": "SGP16-04",
+          "nom": "Recherche et annuaires",
           "sites": [
-            { "lien": "https://www.amazon.fr/", "titre": "Amazon" },
-            { "lien": "https://www.temu.com/", "titre": "Temu" },
-            { "lien": "https://www.action.com/fr-fr/", "titre": "Action" },
-            { "lien": "https://www.darty.com/", "titre": "Darty" },
-            { "lien": "https://www.boulanger.com/", "titre": "Boulanger" },
-            { "lien": "https://www.cdiscount.com/", "titre": "Cdiscount" },
-            { "lien": "https://www.lidl.fr/", "titre": "Lidl" },
-            { "lien": "https://www.carrefour.fr/", "titre": "Carrefour" },
-            { "lien": "https://www.coursesu.com/", "titre": "Courses U" },
-            { "lien": "https://fr.shein.com/", "titre": "Shein" },
-            { "lien": "https://www.decathlon.fr/", "titre": "Decathlon" }
-          ]
-        },
-        {
-          "code": "SGP17-04",
-          "nom": "Vie pratique et déplacements",
-          "sites": [
-            { "lien": "https://synchro.grandchambery.fr/", "titre": "Synchro" },
-            { "lien": "https://almanach-free.fr/", "titre": "Almanach Free" },
-            { "lien": "https://www.calendrier-365.fr/lune/calendrier-lunaire.html", "titre": "Calendrier lunaire" },
-            { "lien": "https://maree.info/153", "titre": "Marées – port 153" },
-            { "lien": "https://www.pagesjaunes.fr/", "titre": "PagesJaunes" },
-            { "lien": "https://fr.mappy.com/", "titre": "Mappy" }
-          ]
-        },
-        {
-          "code": "SGP17-05",
-          "nom": "Banque et téléphonie",
-          "sites": [
-            { "lien": "https://mabanque.bnpparibas/", "titre": "BNP Paribas – Ma banque" },
-            { "lien": "https://espace-client.nrjmobile.fr/", "titre": "NRJ Mobile – espace client" },
-            { "lien": "https://www.sosh.fr", "titre": "Sosh" }
-          ]
-        },
-        {
-          "code": "SGP17-06",
-          "nom": "Réseaux et communication",
-          "sites": [
-            { "lien": "https://www.facebook.com/", "titre": "Facebook" },
-            { "lien": "https://www.linkedin.com/", "titre": "LinkedIn" }
-          ]
-        },
-        {
-          "code": "SGP17-07",
-          "nom": "Actualités et presse",
-          "sites": [
-            { "lien": "https://www.20minutes.fr/", "titre": "20 Minutes" },
-            { "lien": "https://www.lefigaro.fr/", "titre": "Le Figaro" },
-            { "lien": "https://www.bfmtv.com/", "titre": "BFMTV" },
-            { "lien": "https://www.leparisien.fr/", "titre": "Le Parisien" },
-            { "lien": "https://www.sudouest.fr/", "titre": "Sud Ouest" },
-            { "lien": "https://www.liberation.fr/", "titre": "Libération" },
-            { "lien": "https://www.lepoint.fr/", "titre": "Le Point" },
-            { "lien": "https://www.historia.fr/", "titre": "Historia" },
-            { "lien": "https://raids.fr/", "titre": "Raids" }
-          ]
-        },
-        {
-          "code": "SGP17-08",
-          "nom": "Télévision et streaming",
-          "sites": [
-            { "lien": "https://www.canalplus.com/", "titre": "Canal+" },
-            { "lien": "https://www.netflix.com/", "titre": "Netflix" },
-            { "lien": "https://www.tf1.fr/", "titre": "TF1+" },
-            { "lien": "https://www.france.tv/", "titre": "France.tv" },
-            { "lien": "https://www.6play.fr/", "titre": "M6+" }
-          ]
-        },
-        {
-          "code": "SGP17-09",
-          "nom": "Immobilier et logement",
-          "sites": [
-            { "lien": "https://www.seloger.com", "titre": "SeLoger" }
-          ]
-        },
-        {
-          "code": "SGP17-10",
-          "nom": "Voyages et loisirs",
-          "sites": [
-            { "lien": "https://all.accor.com/", "titre": "Accor" },
-            { "lien": "https://www.centerparcs.fr/", "titre": "Center Parcs" },
-            { "lien": "https://www.walibi.fr/fr", "titre": "Walibi" },
-            { "lien": "https://www.ucpavitam.fr/fr/aquatique", "titre": "UCPA Vitam – aquatique" },
-            { "lien": "https://www.sncf-connect.com/", "titre": "SNCF Connect" },
-            { "lien": "https://www.booking.com/", "titre": "Booking.com" }
-          ]
-        },
-        {
-          "code": "SGP17-11",
-          "nom": "Santé et rendez-vous",
-          "sites": [
-            { "lien": "https://www.doctolib.fr/", "titre": "Doctolib" },
-            { "lien": "https://www.monespacesante.fr/", "titre": "Mon Espace Santé" },
-            { "lien": "https://www.ubiclic.com/autre/la-motte-servolex/baillet-geoffroy-stephanie", "titre": "Ubiclic – rendez-vous" },
-            { "lien": "https://monespace.biogroup.fr/rdv/", "titre": "Biogroup – prise de rendez-vous" }
-          ]
-        },
-        {
-          "code": "SGP17-12",
-          "nom": "Services publics et emploi",
-          "sites": [
-            { "lien": "https://franceconnect.gouv.fr/", "titre": "FranceConnect" },
-            { "lien": "https://www.impots.gouv.fr/", "titre": "Impots.gouv.fr" },
-            { "lien": "https://www.francetravail.fr/", "titre": "France Travail" },
-            { "lien": "https://fr.indeed.com/", "titre": "Indeed" },
-            { "lien": "https://www.hellowork.com/", "titre": "HelloWork" },
-            { "lien": "https://www.welcometothejungle.com/fr", "titre": "Welcome to the Jungle" }
-          ]
-        },
-        {
-          "code": "SGP17-13",
-          "nom": "Informatique et jeux vidéo",
-          "sites": [
-            { "lien": "https://github.com/", "titre": "GitHub" },
-            { "lien": "https://www.ldlc.com/", "titre": "LDLC" },
-            { "lien": "https://www.jeuxvideo.com/", "titre": "Jeuxvideo.com" },
-            { "lien": "https://store.steampowered.com/", "titre": "Steam" },
-            { "lien": "https://www.materiel.net/", "titre": "Materiel.net" },
-            { "lien": "https://www.commentcamarche.net/", "titre": "Comment Ça Marche" }
-          ]
-        },
-        {
-          "code": "SGP17-14",
-          "nom": "Maison et bricolage",
-          "sites": [
-            { "lien": "https://www.castorama.fr/", "titre": "Castorama" }
-          ]
-        },
-        {
-          "code": "SGP17-15",
-          "nom": "Cuisine, santé et magazines",
-          "sites": [
-            { "lien": "https://www.femmeactuelle.fr/", "titre": "Femme Actuelle" },
-            { "lien": "https://www.journaldesfemmes.fr/", "titre": "Journal des Femmes" },
-            { "lien": "https://www.cuisineaz.com/", "titre": "Cuisine AZ" },
-            { "lien": "https://www.linternaute.com/", "titre": "L'Internaute" },
-            { "lien": "https://www.science-et-vie.com/", "titre": "Science & Vie" },
-            { "lien": "https://www.sciencesetavenir.fr/", "titre": "Sciences et Avenir" }
+            {
+              "titre": "Google",
+              "lien": "https://www.google.com"
+            },
+            {
+              "titre": "Bing",
+              "lien": "https://www.bing.com/"
+            },
+            {
+              "titre": "Wikipédia",
+              "lien": "https://fr.wikipedia.org/"
+            },
+            {
+              "titre": "PagesJaunes",
+              "lien": "https://www.pagesjaunes.fr/"
+            }
           ]
         }
       ]
