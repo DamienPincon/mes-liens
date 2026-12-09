@@ -386,27 +386,89 @@ dessineLune(phaseLune(maintenant));
 let groupeSelectionne = null;
 const fenetresOuvertes = new Map(); // url → window
 
+/* Dictionnaire des métadonnées récupérées sur le Web.
+   Clé : numéro du bouton ; valeur : { title, description }.
+   Il est volontairement réinitialisé à chaque rechargement de la page. */
+const infosBoutons = new Map();
+let numeroBouton = 0;
+let boutonActif = null;
+
 /* Favicon */
 function favicon(url) {
   try { return "https://www.google.com/s2/favicons?sz=64&domain=" + new URL(url).hostname; }
   catch { return ""; }
 }
 
-/* Barre d’information : URL, titre et description du lien */
-function afficheBinfo(url, titre, description) {
+/* Barre d’information : les métadonnées proviennent exclusivement du Web */
+function afficheBinfo(url, infos) {
   const binfo = document.getElementById("binfo");
   binfo.replaceChildren();
+
   const urlEl = document.createElement("span");
   urlEl.className = "binfo-url";
   urlEl.textContent = url;
+
   const titreEl = document.createElement("span");
-  titreEl.textContent = titre || "Sans titre";
+  titreEl.textContent = infos.title;
+
   const descriptionEl = document.createElement("span");
   descriptionEl.className = "binfo-description";
-  descriptionEl.textContent = description || "Aucune description";
+  descriptionEl.textContent = infos.description;
+
   binfo.append(urlEl, titreEl, descriptionEl);
 }
-function effaceBinfo() {
+
+/* Lecture des métadonnées de la page distante.
+   Aucun recours au titre ou au commentaire du JSON. */
+async function recupereInfosWeb(url) {
+  try {
+    const reponse = await fetch(url);
+    if (!reponse.ok) throw new Error(`Réponse HTTP ${reponse.status}`);
+
+    const html = await reponse.text();
+    const doc = new DOMParser().parseFromString(html, "text/html");
+
+    const title =
+      doc.querySelector("title")?.textContent.trim() ||
+      doc.querySelector('meta[property="og:title"]')?.content.trim() ||
+      "";
+
+    const description =
+      doc.querySelector('meta[name="description"]')?.content.trim() ||
+      doc.querySelector('meta[property="og:description"]')?.content.trim() ||
+      "";
+
+    return { title, description };
+  } catch (e) {
+    // CORS, erreur réseau ou métadonnées inaccessibles : champs vides.
+    return { title: "", description: "" };
+  }
+}
+
+/* Survol : consultation du dictionnaire, puis récupération si nécessaire */
+async function survoleBouton(numero, url) {
+  boutonActif = numero;
+
+  if (infosBoutons.has(numero)) {
+    afficheBinfo(url, infosBoutons.get(numero));
+    return;
+  }
+
+  const infos = await recupereInfosWeb(url);
+
+  // Mémorise même un résultat vide : pas de nouvelle requête à chaque survol.
+  infosBoutons.set(numero, infos);
+
+  // Évite qu'une réponse lente remplace les informations d'un autre bouton.
+  if (boutonActif === numero) {
+    afficheBinfo(url, infos);
+  }
+}
+
+function effaceBinfo(numero) {
+  if (boutonActif !== numero) return;
+  boutonActif = null;
+
   const binfo = document.getElementById("binfo");
   binfo.replaceChildren();
   const message = document.createElement("span");
@@ -415,14 +477,16 @@ function effaceBinfo() {
 }
 
 /* Création d’un bouton lien */
-function creeLien(url, titre, description = "") {
+function creeLien(url, titre) {
+  const numero = ++numeroBouton;
   const btn = document.createElement("button");
   btn.className = "lien";
-  btn.title = description || titre || url;
-  btn.addEventListener("mouseenter", () => afficheBinfo(url, titre, description));
-  btn.addEventListener("focus", () => afficheBinfo(url, titre, description));
-  btn.addEventListener("mouseleave", effaceBinfo);
-  btn.addEventListener("blur", effaceBinfo);
+  btn.dataset.numero = numero;
+  btn.title = titre || url;
+  btn.addEventListener("mouseenter", () => survoleBouton(numero, url));
+  btn.addEventListener("focus", () => survoleBouton(numero, url));
+  btn.addEventListener("mouseleave", () => effaceBinfo(numero));
+  btn.addEventListener("blur", () => effaceBinfo(numero));
 
   const img = document.createElement("img");
   img.alt = "";
@@ -492,8 +556,10 @@ function afficheSousGroupes(sg) {
       (a[1] || a[0]).localeCompare(b[1] || b[0], "fr", {sensitivity: "base"})
     );
 
-    for (const [url, titreLien, description] of sites) {
-      zone.appendChild(creeLien(url, titreLien, description));
+    // Le JSON fournit l'URL et le libellé visuel du bouton.
+    // Son éventuel commentaire/description est ignoré.
+    for (const [url, titreLien] of sites) {
+      zone.appendChild(creeLien(url, titreLien));
     }
 
     pavet.append(titre, zone);
