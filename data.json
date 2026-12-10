@@ -73,6 +73,186 @@
               "titre": "Claude",
               "lien": "claude.ai",
               "note": "Assistant d'Anthropic pour rédiger, analyser et travailler sur documents"
+            },
+            {
+              "titre": "Grok",
+              "lien": "grok.com",
+              "note": "Chatbot de xAI, connecté aux publications du réseau X"
+            },
+            {
+              "titre": "DeepSeek",
+              "lien": "chat.deepseek.com",
+              "note": "Chinois réputé pour ses raisonnements et son code"
+            },
+            {
+              "titre": "Qwen",
+              "lien": "chat.qwen.ai",
+              "note": "Chatbot d'Alibaba, multilingue et performant sur le code"
+            },
+            {
+              "titre": "Kimi",
+              "lien": "www.kimi.com",
+              "note": "À très long contexte, pratique pour de gros documents"
+            },
+            {
+              "titre": "Mistral",
+              "lien": "chat.mistral.ai",
+              "note": "Chatbot de l'entreprise française Mistral AI, rapide et multilingue"
+            },
+            {
+              "titre": "Copilot",
+              "lien": "copilot.microsoft.com",
+              "note": "De Microsoft intégré à la recherche et à Office"
+            },
+            {
+              "titre": "Meta AI",
+              "lien": "www.meta.ai",
+              "note": "De Meta, accessible avec un compte Facebook ou Instagram"
+            },
+            {
+              "titre": "Perplexity",
+              "lien": "www.perplexity.ai",
+              "note": "Moteur de conversationnel qui cite ses sources"
+            },
+            {
+              "titre": "NotebookLM",
+              "lien": "notebooklm.google.com",
+              "note": "Analyser ses propres documents et en tirer synthèses et questions"
+            },
+            {
+              "titre": "Elicit",
+              "lien": "elicit.com",
+              "note": "Chercher dans la littérature scientifique et extraire les résultats"
+            },
+            {
+              "titre": "Consensus",
+              "lien": "consensus.app",
+              "note": "Chercher des réponses scientifiques appuyées sur des publications évaluées"
+            },
+            {
+              "titre": "Hugging Face",
+              "lien": "huggingface.co",
+              "note": "De modèles, jeux de données et démonstrations"
+            },
+            {
+              "titre": "OpenRouter",
+              "lien": "openrouter.ai",
+              "note": "Accéder à de nombreux modèles par une interface unique"
+            },
+            {
+              "titre": "Ollama",
+              "lien": "ollama.com",
+              "note": "Faire tourner des modèles de langage en local sur son ordinateur"
+            },
+            {
+              "titre": "Poe",
+              "lien": "poe.com",
+              "note": "Discuter avec plusieurs chatbots depuis une seule application"
+            },
+            {
+              "titre": "DeepL",
+              "lien": "www.deepl.com/fr",
+              "note": "Traduire textes et documents avec une qualité réputée supérieure"
+            },
+            {
+              "titre": "Gamma",
+              "lien": "www.gamma.app",
+              "note": "Créer présentations et documents à partir d'un simple plan"
+            },
+            {
+              "titre": "Cursor",
+              "lien": "cursor.com",
+              "note": "Éditeur de intégrant une pour écrire et corriger"
+            },
+            {
+              "titre": "GitHub Copilot",
+              "lien": "github.com/features/copilot",
+              "note": "Assistant de programmation qui complète le dans l'éditeur"
+            },
+            {
+              "titre": "Lovable",
+              "lien": "lovable.dev",
+              "note": "Générer une application web complète à partir d'une description"
+            },
+            {
+              "titre": "Replit",
+              "lien": "replit.com",
+              "note": "Coder, exécuter et héberger des projets directement dans le navigateur"
+            },
+            {
+              "titre": "v0",
+              "lien": "v0.app",
+              "note": "Générer des interfaces web et composants React par description"
+            },
+            {
+              "titre": "Windsurf",
+              "lien": "devin.ai",
+              "note": "Environnement de développement assisté par, devenu Devin"
+            },
+            {
+              "titre": "Bolt",
+              "lien": "bolt.new",
+              "note": "Créer et déployer une application web depuis une simple consigne"
+            },
+            {
+              "titre": "Midjourney",
+              "lien": "www.midjourney.com",
+              "note": "Générer des artistiques à partir de descriptions texte"
+            },
+            {
+              "titre": "Ideogram",
+              "lien": "ideogram.ai",
+              "note": "Créer des avec texte lisible, affiches et logos"
+            },
+            {
+              "titre": "Adobe Firefly",
+              "lien": "firefly.adobe.com",
+              "note": "Générer et retoucher des avec l'IA d'Adobe"
+            },
+            {
+              "titre": "Freepik AI",
+              "lien": "www.freepik.com/ai",
+              "note": "Générer et visuels, avec bibliothèque de ressources graphiques"
+            },
+            {
+              "titre": "Leonardo AI",
+              "lien": "leonardo.ai",
+              "note": "Générer des, personnages et éléments pour jeux"
+            },
+            {
+              "titre": "Google Flow",
+              "lien": "labs.google/flow/about",
+              "note": "Créer des par avec l'outil de Google Labs"
+            },
+            {
+              "titre": "Kling AI",
+              "lien": "kling.ai",
+              "note": "Générer des courtes à partir de texte ou d'images"
+            },
+            {
+              "titre": "Runway",
+              "lien": "runway.com",
+              "note": "Monter et générer des avec des outils avancés"
+            },
+            {
+              "titre": "ElevenLabs",
+              "lien": "elevenlabs.io",
+              "note": "Synthétiser des voix réalistes et doubler des vidéos en plusieurs langues"
+            },
+            {
+              "titre": "Suno",
+              "lien": "suno.com",
+              "note": "Composer chansons et musiques complètes à partir d'une description"
+            },
+            {
+              "titre": "Descript",
+              "lien": "www.descript.com",
+              "note": "Monter et vidéo en éditant simplement la transcription"
+            },
+            {
+              "titre": "Udio",
+              "lien": "www.udio.com",
+              "note": "Générer des morceaux musicaux par, avec voix et arrangements"
             }
           ]
         },
@@ -348,83 +528,6 @@
               "note": "Calendrier, saints du jour, lune dictons au quotidien"
             }
           ]
-        },
-        {
-          "code": "SGP01-04",
-          "nom": "Agenda",
-          "sites": [
-            {
-              "titre": "Google Agenda",
-              "lien": "calendar.google.com/calendar/u/0/r",
-              "note": "Voir gérer son Google, partagé entre ordinateur téléphone"
-            },
-            {
-              "titre": "Calendly",
-              "lien": "calendly.com",
-              "note": "Partager un lien de prise de rendez - vous sans échanges de courriels"
-            }
-          ]
-        },
-        {
-          "code": "SGP01-05",
-          "nom": "Organisation",
-          "sites": [
-            {
-              "titre": "Trello",
-              "lien": "trello.com",
-              "note": "Organiser tâches projets en tableaux de cartes déplaçables"
-            },
-            {
-              "titre": "Notion",
-              "lien": "www.notion.com",
-              "note": "Base de notes documents structurés, mêlant texte, tableaux tâches"
-            },
-            {
-              "titre": "Todoist",
-              "lien": "todoist.com",
-              "note": "Tenir des listes de tâches avec échéances rappels"
-            },
-            {
-              "titre": "ClickUp",
-              "lien": "clickup.com",
-              "note": "Gérer projets, tâches documents dans un espace unique"
-            },
-            {
-              "titre": "Asana",
-              "lien": "asana.com",
-              "note": "Suivre l'avancement de projets d'équipe, tâches échéances"
-            },
-            {
-              "titre": "Microsoft To Do",
-              "lien": "to-do.office.com",
-              "note": "Listes de tâches synchronisées avec le compte Microsoft"
-            },
-            {
-              "titre": "Google Keep",
-              "lien": "keep.google.com",
-              "note": "Prendre des notes rapides, listes pense - bêtes synchronisés"
-            },
-            {
-              "titre": "Clockify",
-              "lien": "clockify.me",
-              "note": "Chronométrer son temps de travail par projet éditer des rapports"
-            },
-            {
-              "titre": "Toggl",
-              "lien": "toggl.com/track",
-              "note": "Mesurer le temps passé sur chaque tâche, seul ou en équipe"
-            },
-            {
-              "titre": "Joplin",
-              "lien": "joplinapp.org",
-              "note": "Prendre des notes libres chiffrées, synchronisables entre appareils"
-            },
-            {
-              "titre": "Obsidian",
-              "lien": "obsidian.md",
-              "note": "Écrire des notes reliées entre elles, stockées en fichiers locaux"
-            }
-          ]
         }
       ]
     },
@@ -436,26 +539,6 @@
           "code": "SGP02-01",
           "nom": "Gestion",
           "sites": [
-            {
-              "titre": "Jira",
-              "lien": "www.atlassian.com/software/jira",
-              "note": "Suivre tickets, sprints et bugs d'un projet logiciel agile"
-            },
-            {
-              "titre": "Confluence",
-              "lien": "www.atlassian.com/software/confluence",
-              "note": "Rédiger et partager la documentation d'équipe, pages et espaces"
-            },
-            {
-              "titre": "Miro",
-              "lien": "miro.com",
-              "note": "Tableau blanc collaboratif pour cartes mentales, ateliers et schémas"
-            },
-            {
-              "titre": "Smartsheet",
-              "lien": "www.smartsheet.com",
-              "note": "Planifier projets sous forme de tableaux, avec dépendances et rapports"
-            },
             {
               "titre": "PMI",
               "lien": "www.pmi.org",
@@ -737,87 +820,6 @@
               "note": "Diplômantes en ligne, avec parcours accompagnés et alternance"
             }
           ]
-        },
-        {
-          "code": "SGP02-07",
-          "nom": "Bureautique",
-          "sites": [
-            {
-              "titre": "Microsoft 365",
-              "lien": "m365.cloud.microsoft",
-              "note": "Accéder à la suite en ligne et à ses applications"
-            },
-            {
-              "titre": "Word",
-              "lien": "word.cloud.microsoft",
-              "note": "Rédiger et mettre en forme des documents en ligne"
-            },
-            {
-              "titre": "Excel",
-              "lien": "excel.cloud.microsoft",
-              "note": "Créer tableaux et calculs dans un classeur en ligne"
-            },
-            {
-              "titre": "PowerPoint",
-              "lien": "powerpoint.cloud.microsoft",
-              "note": "Préparer et présenter des diaporamas en ligne"
-            },
-            {
-              "titre": "Outlook",
-              "lien": "outlook.live.com",
-              "note": "Consulter courriels, agenda et contacts de sa boîte Microsoft"
-            },
-            {
-              "titre": "OneDrive",
-              "lien": "onedrive.live.com",
-              "note": "Stocker et partager fichiers et dossiers dans le cloud Microsoft"
-            },
-            {
-              "titre": "OneNote",
-              "lien": "www.onenote.com",
-              "note": "Prendre des notes structurées en cahiers et sections"
-            },
-            {
-              "titre": "Teams",
-              "lien": "teams.microsoft.com",
-              "note": "Échanger messages, appels et visioconférences au sein d'une équipe"
-            },
-            {
-              "titre": "Google Docs",
-              "lien": "docs.google.com",
-              "note": "Rédiger et stocker documents en ligne, accessibles depuis tout appareil"
-            },
-            {
-              "titre": "Google Sheets",
-              "lien": "sheets.google.com",
-              "note": "Créer tableurs collaboratifs en ligne, avec formules et graphiques"
-            },
-            {
-              "titre": "Google Slides",
-              "lien": "slides.google.com",
-              "note": "Préparer des présentations collaboratives en ligne"
-            },
-            {
-              "titre": "Google Drive",
-              "lien": "drive.google.com",
-              "note": "Stocker et partager fichiers, accessibles depuis tout appareil"
-            },
-            {
-              "titre": "Google Forms",
-              "lien": "forms.google.com",
-              "note": "Créer formulaires et questionnaires, puis collecter les réponses"
-            },
-            {
-              "titre": "Google Meet",
-              "lien": "meet.google.com",
-              "note": "Organiser visioconférences et réunions en ligne"
-            },
-            {
-              "titre": "Google Traduction",
-              "lien": "translate.google.com/?hl=fr&sl=auto&tl=fr&op=translate",
-              "note": "Traduire textes et pages entre le français et de nombreuses langues"
-            }
-          ]
         }
       ]
     },
@@ -833,260 +835,6 @@
               "titre": "Comment Ça Marche",
               "lien": "www.commentcamarche.net",
               "note": "Tutoriels informatiques et dépannage pour débutants et avancés"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "code": "SGP05",
-      "nom": "IA",
-      "groupes": [
-        {
-          "code": "SGP05-01",
-          "nom": "Assistants",
-          "sites": [
-            {
-              "titre": "ChatGPT",
-              "lien": "chatgpt.com",
-              "note": "Pour rédiger, traduire, coder ou réfléchir à un problème"
-            },
-            {
-              "titre": "Gemini",
-              "lien": "gemini.google.com",
-              "note": "De Google pour rédiger, résumer ou répondre à des questions"
-            },
-            {
-              "titre": "Claude",
-              "lien": "claude.ai",
-              "note": "D'Anthropic pour rédiger, analyser et travailler sur documents"
-            },
-            {
-              "titre": "Grok",
-              "lien": "grok.com",
-              "note": "Chatbot de xAI, connecté aux publications du réseau X"
-            },
-            {
-              "titre": "DeepSeek",
-              "lien": "chat.deepseek.com",
-              "note": "Chinois réputé pour ses raisonnements et son code"
-            },
-            {
-              "titre": "Qwen",
-              "lien": "chat.qwen.ai",
-              "note": "Chatbot d'Alibaba, multilingue et performant sur le code"
-            },
-            {
-              "titre": "Kimi",
-              "lien": "www.kimi.com",
-              "note": "À très long contexte, pratique pour de gros documents"
-            },
-            {
-              "titre": "Mistral",
-              "lien": "chat.mistral.ai",
-              "note": "Chatbot de l'entreprise française Mistral AI, rapide et multilingue"
-            },
-            {
-              "titre": "Copilot",
-              "lien": "copilot.microsoft.com",
-              "note": "De Microsoft intégré à la recherche et à Office"
-            },
-            {
-              "titre": "Meta AI",
-              "lien": "www.meta.ai",
-              "note": "De Meta, accessible avec un compte Facebook ou Instagram"
-            }
-          ]
-        },
-        {
-          "code": "SGP05-02",
-          "nom": "Recherche",
-          "sites": [
-            {
-              "titre": "Perplexity",
-              "lien": "www.perplexity.ai",
-              "note": "Moteur de conversationnel qui cite ses sources"
-            },
-            {
-              "titre": "NotebookLM",
-              "lien": "notebooklm.google.com",
-              "note": "Analyser ses propres documents et en tirer synthèses et questions"
-            },
-            {
-              "titre": "Elicit",
-              "lien": "elicit.com",
-              "note": "Chercher dans la littérature scientifique et extraire les résultats"
-            },
-            {
-              "titre": "Consensus",
-              "lien": "consensus.app",
-              "note": "Chercher des réponses scientifiques appuyées sur des publications évaluées"
-            }
-          ]
-        },
-        {
-          "code": "SGP05-03",
-          "nom": "Code",
-          "sites": [
-            {
-              "titre": "Cursor",
-              "lien": "cursor.com",
-              "note": "Éditeur de intégrant une pour écrire et corriger"
-            },
-            {
-              "titre": "GitHub Copilot",
-              "lien": "github.com/features/copilot",
-              "note": "Assistant de programmation qui complète le dans l'éditeur"
-            },
-            {
-              "titre": "Lovable",
-              "lien": "lovable.dev",
-              "note": "Générer une application web complète à partir d'une description"
-            },
-            {
-              "titre": "Replit",
-              "lien": "replit.com",
-              "note": "Coder, exécuter et héberger des projets directement dans le navigateur"
-            },
-            {
-              "titre": "v0",
-              "lien": "v0.app",
-              "note": "Générer des interfaces web et composants React par description"
-            },
-            {
-              "titre": "Windsurf",
-              "lien": "devin.ai",
-              "note": "Environnement de développement assisté par, devenu Devin"
-            },
-            {
-              "titre": "Bolt",
-              "lien": "bolt.new",
-              "note": "Créer et déployer une application web depuis une simple consigne"
-            }
-          ]
-        },
-        {
-          "code": "SGP05-04",
-          "nom": "Plateformes",
-          "sites": [
-            {
-              "titre": "Hugging Face",
-              "lien": "huggingface.co",
-              "note": "De modèles, jeux de données et démonstrations"
-            },
-            {
-              "titre": "OpenRouter",
-              "lien": "openrouter.ai",
-              "note": "Accéder à de nombreux modèles par une interface unique"
-            },
-            {
-              "titre": "Ollama",
-              "lien": "ollama.com",
-              "note": "Faire tourner des modèles de langage en local sur son ordinateur"
-            },
-            {
-              "titre": "Poe",
-              "lien": "poe.com",
-              "note": "Discuter avec plusieurs chatbots depuis une seule application"
-            }
-          ]
-        },
-        {
-          "code": "SGP05-05",
-          "nom": "Image",
-          "sites": [
-            {
-              "titre": "Midjourney",
-              "lien": "www.midjourney.com",
-              "note": "Générer des artistiques à partir de descriptions texte"
-            },
-            {
-              "titre": "Ideogram",
-              "lien": "ideogram.ai",
-              "note": "Créer des avec texte lisible, affiches et logos"
-            },
-            {
-              "titre": "Adobe Firefly",
-              "lien": "firefly.adobe.com",
-              "note": "Générer et retoucher des avec l'IA d'Adobe"
-            },
-            {
-              "titre": "Freepik AI",
-              "lien": "www.freepik.com/ai",
-              "note": "Générer et visuels, avec bibliothèque de ressources graphiques"
-            },
-            {
-              "titre": "Leonardo AI",
-              "lien": "leonardo.ai",
-              "note": "Générer des, personnages et éléments pour jeux"
-            }
-          ]
-        },
-        {
-          "code": "SGP05-06",
-          "nom": "Vidéo",
-          "sites": [
-            {
-              "titre": "Google Flow",
-              "lien": "labs.google/flow/about",
-              "note": "Créer des par avec l'outil de Google Labs"
-            },
-            {
-              "titre": "Kling AI",
-              "lien": "kling.ai",
-              "note": "Générer des courtes à partir de texte ou d'images"
-            },
-            {
-              "titre": "Runway",
-              "lien": "runway.com",
-              "note": "Monter et générer des avec des outils avancés"
-            }
-          ]
-        },
-        {
-          "code": "SGP05-07",
-          "nom": "Audio",
-          "sites": [
-            {
-              "titre": "ElevenLabs",
-              "lien": "elevenlabs.io",
-              "note": "Synthétiser des voix réalistes et doubler des vidéos en plusieurs langues"
-            },
-            {
-              "titre": "Suno",
-              "lien": "suno.com",
-              "note": "Composer chansons et musiques complètes à partir d'une description"
-            },
-            {
-              "titre": "Descript",
-              "lien": "www.descript.com",
-              "note": "Monter et vidéo en éditant simplement la transcription"
-            },
-            {
-              "titre": "Udio",
-              "lien": "www.udio.com",
-              "note": "Générer des morceaux musicaux par, avec voix et arrangements"
-            }
-          ]
-        },
-        {
-          "code": "SGP05-08",
-          "nom": "Productivité",
-          "sites": [
-            {
-              "titre": "DeepL",
-              "lien": "www.deepl.com/fr",
-              "note": "Traduire textes et documents avec une qualité réputée supérieure"
-            },
-            {
-              "titre": "Gamma",
-              "lien": "www.gamma.app",
-              "note": "Créer présentations et documents à partir d'un simple plan"
-            },
-            {
-              "titre": "Zapier",
-              "lien": "zapier.com",
-              "note": "Automatiser des tâches en reliant entre elles différentes applications"
             }
           ]
         }
@@ -1780,11 +1528,6 @@
               "titre": "5. Changement d'adresse",
               "lien": "www.service-public.fr/particuliers/vosdroits/F33997",
               "note": "Déclarer son changement d'adresse auprès des principaux organismes"
-            },
-            {
-              "titre": "6. Chat",
-              "lien": "www.i-cad.fr",
-              "note": "Déclarer, identifier et signaler la perte d'un chat"
             }
           ]
         },
@@ -2124,57 +1867,6 @@
           ]
         },
         {
-          "code": "SGP11-02",
-          "nom": "Animaux",
-          "sites": [
-            {
-              "titre": "Animaux en location",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F2693",
-              "note": "Règles sur les autorisés dans un logement loué"
-            },
-            {
-              "titre": "Fondation 30 Millions d'Amis",
-              "lien": "www.30millionsdamis.fr",
-              "note": "Protection animale: sauvetages, conseils et pétitions"
-            },
-            {
-              "titre": "SPA",
-              "lien": "www.la-spa.fr",
-              "note": "Adopter un animal et soutenir la Société protectrice des"
-            },
-            {
-              "titre": "Animal Sitting",
-              "lien": "www.animal-sitting.fr",
-              "note": "Trouver une personne pour garder ses à domicile"
-            },
-            {
-              "titre": "Rover",
-              "lien": "www.rover.com/fr",
-              "note": "Réserver un pet - sitter ou une pension près de chez soi"
-            },
-            {
-              "titre": "Maxi Zoo",
-              "lien": "www.maxizoo.fr",
-              "note": "Animalerie: nourriture, accessoires et conseils pour ses"
-            },
-            {
-              "titre": "SantéVet",
-              "lien": "www.santevet.com",
-              "note": "Assurance pour chiens et chats, avec devis en ligne"
-            },
-            {
-              "titre": "Agria Assurance",
-              "lien": "www.agria.fr",
-              "note": "Assurance spécialisée dans les races et les élevages"
-            },
-            {
-              "titre": "LOOF",
-              "lien": "www.loof.asso.fr",
-              "note": "Livre officiel des origines félines: races et éleveurs de chats"
-            }
-          ]
-        },
-        {
           "code": "SGP11-03",
           "nom": "Rendez-vous",
           "sites": [
@@ -2296,21 +1988,6 @@
               "titre": "HAL",
               "lien": "hal.science",
               "note": "Archive ouverte française des publications scientifiques et thèses"
-            },
-            {
-              "titre": "Google Scholar",
-              "lien": "scholar.google.com",
-              "note": "Moteur de recherche des publications académiques et des citations"
-            },
-            {
-              "titre": "Overleaf",
-              "lien": "www.overleaf.com",
-              "note": "Rédiger des articles scientifiques en LaTeX, en collaboration"
-            },
-            {
-              "titre": "Zotero",
-              "lien": "www.zotero.org",
-              "note": "Gérer ses références bibliographiques et générer des citations"
             }
           ]
         },
@@ -2371,16 +2048,6 @@
               "note": "Discuter en salon texte, vocal ou vidéo, par communauté"
             },
             {
-              "titre": "Slack",
-              "lien": "slack.com",
-              "note": "D'équipe organisée par canaux de discussion"
-            },
-            {
-              "titre": "Jitsi",
-              "lien": "meet.jit.si",
-              "note": "Visioconférence gratuite et sans compte, dans le navigateur"
-            },
-            {
               "titre": "Telegram",
               "lien": "web.telegram.org",
               "note": "Chiffrée et canaux d'information, depuis le web"
@@ -2399,99 +2066,6 @@
               "titre": "Element",
               "lien": "app.element.io",
               "note": "Décentralisée Matrix, alternative chiffrée à Slack"
-            },
-            {
-              "titre": "Zoom",
-              "lien": "zoom.us",
-              "note": "Réunions et visioconférences professionnelles, avec partage d'écran"
-            }
-          ]
-        },
-        {
-          "code": "SGP16-02",
-          "nom": "Création",
-          "sites": [
-            {
-              "titre": "Photopea",
-              "lien": "www.photopea.com",
-              "note": "Retoucher des images dans le navigateur, compatible fichiers Photoshop"
-            },
-            {
-              "titre": "GIMP",
-              "lien": "www.gimp.org",
-              "note": "Éditeur d'images libre, alternative gratuite à Photoshop"
-            },
-            {
-              "titre": "Krita",
-              "lien": "krita.org",
-              "note": "Logiciel libre de peinture numérique et d'illustration"
-            },
-            {
-              "titre": "Inkscape",
-              "lien": "inkscape.org",
-              "note": "Éditeur libre de dessin vectoriel, alternative à Illustrator"
-            },
-            {
-              "titre": "Penpot",
-              "lien": "penpot.app",
-              "note": "Libre de maquettage d'interfaces, collaboratif et dans le navigateur"
-            },
-            {
-              "titre": "Figma",
-              "lien": "www.figma.com",
-              "note": "Concevoir et prototyper des interfaces en collaboration"
-            },
-            {
-              "titre": "Excalidraw",
-              "lien": "excalidraw.com",
-              "note": "Dessiner des schémas et croquis collaboratifs au style manuscrit"
-            },
-            {
-              "titre": "Blender",
-              "lien": "www.blender.org",
-              "note": "Logiciel libre de modélisation 3D, animation et rendu"
-            },
-            {
-              "titre": "Diagrams.net",
-              "lien": "app.diagrams.net",
-              "note": "Créer organigrammes, schémas et diagrammes techniques gratuitement"
-            },
-            {
-              "titre": "Canva",
-              "lien": "www.canva.com",
-              "note": "Créer visuels, affiches et supports de communication sans compétence graphique"
-            }
-          ]
-        },
-        {
-          "code": "SGP16-03",
-          "nom": "PDF",
-          "sites": [
-            {
-              "titre": "Smallpdf",
-              "lien": "smallpdf.com/fr",
-              "note": "Boîte à en ligne: conversion, signature et édition"
-            }
-          ]
-        },
-        {
-          "code": "SGP16-04",
-          "nom": "Recherche",
-          "sites": [
-            {
-              "titre": "Google",
-              "lien": "www.google.com",
-              "note": "Moteur de principal pour trouver une page, un service ou une réponse rapide"
-            },
-            {
-              "titre": "Bing",
-              "lien": "www.bing.com",
-              "note": "Moteur de alternatif, utile pour comparer les résultats de Google"
-            },
-            {
-              "titre": "PagesJaunes",
-              "lien": "www.pagesjaunes.fr",
-              "note": "Trouver un professionnel, un commerce ou un numéro près de chez soi"
             }
           ]
         }
@@ -2595,16 +2169,6 @@
               "titre": "Action",
               "lien": "www.action.com/fr-fr",
               "note": "Produits ménagers, déco petits articles à petit prix, près de Chambéry"
-            },
-            {
-              "titre": "Zooplus",
-              "lien": "www.zooplus.fr",
-              "note": "Animalerie en ligne: alimentation accessoires pour animaux"
-            },
-            {
-              "titre": "Animalis",
-              "lien": "www.animalis.com",
-              "note": "Magasins site d'alimentation d'accessoires pour animaux"
             },
             {
               "titre": "Sephora",
@@ -3400,6 +2964,298 @@
               "titre": "TheFork",
               "lien": "www.thefork.fr",
               "note": "Réserver une table dans un restaurant, avec avis et promotions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP20",
+      "nom": "Bureautique",
+      "groupes": [
+        {
+          "code": "BGR20-01",
+          "nom": "Suites bureautiques et documents",
+          "sites": [
+            {
+              "titre": "Microsoft 365",
+              "lien": "m365.cloud.microsoft",
+              "note": "Accéder à la suite en ligne et à ses applications"
+            },
+            {
+              "titre": "Word",
+              "lien": "word.cloud.microsoft",
+              "note": "Rédiger et mettre en forme des documents en ligne"
+            },
+            {
+              "titre": "Excel",
+              "lien": "excel.cloud.microsoft",
+              "note": "Créer tableaux et calculs dans un classeur en ligne"
+            },
+            {
+              "titre": "PowerPoint",
+              "lien": "powerpoint.cloud.microsoft",
+              "note": "Préparer et présenter des diaporamas en ligne"
+            },
+            {
+              "titre": "Outlook",
+              "lien": "outlook.live.com",
+              "note": "Consulter courriels, agenda et contacts de sa boîte Microsoft"
+            },
+            {
+              "titre": "OneDrive",
+              "lien": "onedrive.live.com",
+              "note": "Stocker et partager fichiers et dossiers dans le cloud Microsoft"
+            },
+            {
+              "titre": "OneNote",
+              "lien": "www.onenote.com",
+              "note": "Prendre des notes structurées en cahiers et sections"
+            },
+            {
+              "titre": "Teams",
+              "lien": "teams.microsoft.com",
+              "note": "Échanger messages, appels et visioconférences au sein d'une équipe"
+            },
+            {
+              "titre": "Google Docs",
+              "lien": "docs.google.com",
+              "note": "Rédiger et stocker documents en ligne, accessibles depuis tout appareil"
+            },
+            {
+              "titre": "Google Sheets",
+              "lien": "sheets.google.com",
+              "note": "Créer tableurs collaboratifs en ligne, avec formules et graphiques"
+            },
+            {
+              "titre": "Google Slides",
+              "lien": "slides.google.com",
+              "note": "Préparer des présentations collaboratives en ligne"
+            },
+            {
+              "titre": "Google Drive",
+              "lien": "drive.google.com",
+              "note": "Stocker et partager fichiers, accessibles depuis tout appareil"
+            },
+            {
+              "titre": "Google Forms",
+              "lien": "forms.google.com",
+              "note": "Créer formulaires et questionnaires, puis collecter les réponses"
+            },
+            {
+              "titre": "Google Meet",
+              "lien": "meet.google.com",
+              "note": "Organiser visioconférences et réunions en ligne"
+            },
+            {
+              "titre": "Google Traduction",
+              "lien": "translate.google.com/?hl=fr&sl=auto&tl=fr&op=translate",
+              "note": "Traduire textes et pages entre le français et de nombreuses langues"
+            }
+          ]
+        },
+        {
+          "code": "BGR20-02",
+          "nom": "Organisation et gestion de projets",
+          "sites": [
+            {
+              "titre": "Google Agenda",
+              "lien": "calendar.google.com/calendar/u/0/r",
+              "note": "Voir gérer son Google, partagé entre ordinateur téléphone"
+            },
+            {
+              "titre": "Calendly",
+              "lien": "calendly.com",
+              "note": "Partager un lien de prise de rendez - vous sans échanges de courriels"
+            },
+            {
+              "titre": "Trello",
+              "lien": "trello.com",
+              "note": "Organiser tâches projets en tableaux de cartes déplaçables"
+            },
+            {
+              "titre": "Notion",
+              "lien": "www.notion.com",
+              "note": "Base de notes documents structurés, mêlant texte, tableaux tâches"
+            },
+            {
+              "titre": "Todoist",
+              "lien": "todoist.com",
+              "note": "Tenir des listes de tâches avec échéances rappels"
+            },
+            {
+              "titre": "ClickUp",
+              "lien": "clickup.com",
+              "note": "Gérer projets, tâches documents dans un espace unique"
+            },
+            {
+              "titre": "Asana",
+              "lien": "asana.com",
+              "note": "Suivre l'avancement de projets d'équipe, tâches échéances"
+            },
+            {
+              "titre": "Microsoft To Do",
+              "lien": "to-do.office.com",
+              "note": "Listes de tâches synchronisées avec le compte Microsoft"
+            },
+            {
+              "titre": "Google Keep",
+              "lien": "keep.google.com",
+              "note": "Prendre des notes rapides, listes pense - bêtes synchronisés"
+            },
+            {
+              "titre": "Clockify",
+              "lien": "clockify.me",
+              "note": "Chronométrer son temps de travail par projet éditer des rapports"
+            },
+            {
+              "titre": "Toggl",
+              "lien": "toggl.com/track",
+              "note": "Mesurer le temps passé sur chaque tâche, seul ou en équipe"
+            },
+            {
+              "titre": "Joplin",
+              "lien": "joplinapp.org",
+              "note": "Prendre des notes libres chiffrées, synchronisables entre appareils"
+            },
+            {
+              "titre": "Obsidian",
+              "lien": "obsidian.md",
+              "note": "Écrire des notes reliées entre elles, stockées en fichiers locaux"
+            },
+            {
+              "titre": "Jira",
+              "lien": "www.atlassian.com/software/jira",
+              "note": "Suivre tickets, sprints et bugs d'un projet logiciel agile"
+            },
+            {
+              "titre": "Confluence",
+              "lien": "www.atlassian.com/software/confluence",
+              "note": "Rédiger et partager la documentation d'équipe, pages et espaces"
+            },
+            {
+              "titre": "Miro",
+              "lien": "miro.com",
+              "note": "Tableau blanc collaboratif pour cartes mentales, ateliers et schémas"
+            },
+            {
+              "titre": "Smartsheet",
+              "lien": "www.smartsheet.com",
+              "note": "Planifier projets sous forme de tableaux, avec dépendances et rapports"
+            }
+          ]
+        },
+        {
+          "code": "BGR20-03",
+          "nom": "Communication et collaboration",
+          "sites": [
+            {
+              "titre": "Slack",
+              "lien": "slack.com",
+              "note": "D'équipe organisée par canaux de discussion"
+            },
+            {
+              "titre": "Jitsi",
+              "lien": "meet.jit.si",
+              "note": "Visioconférence gratuite et sans compte, dans le navigateur"
+            },
+            {
+              "titre": "Zoom",
+              "lien": "zoom.us",
+              "note": "Réunions et visioconférences professionnelles, avec partage d'écran"
+            }
+          ]
+        },
+        {
+          "code": "BGR20-04",
+          "nom": "Création graphique et multimédia",
+          "sites": [
+            {
+              "titre": "Photopea",
+              "lien": "www.photopea.com",
+              "note": "Retoucher des images dans le navigateur, compatible fichiers Photoshop"
+            },
+            {
+              "titre": "GIMP",
+              "lien": "www.gimp.org",
+              "note": "Éditeur d'images libre, alternative gratuite à Photoshop"
+            },
+            {
+              "titre": "Krita",
+              "lien": "krita.org",
+              "note": "Logiciel libre de peinture numérique et d'illustration"
+            },
+            {
+              "titre": "Inkscape",
+              "lien": "inkscape.org",
+              "note": "Éditeur libre de dessin vectoriel, alternative à Illustrator"
+            },
+            {
+              "titre": "Penpot",
+              "lien": "penpot.app",
+              "note": "Libre de maquettage d'interfaces, collaboratif et dans le navigateur"
+            },
+            {
+              "titre": "Figma",
+              "lien": "www.figma.com",
+              "note": "Concevoir et prototyper des interfaces en collaboration"
+            },
+            {
+              "titre": "Excalidraw",
+              "lien": "excalidraw.com",
+              "note": "Dessiner des schémas et croquis collaboratifs au style manuscrit"
+            },
+            {
+              "titre": "Blender",
+              "lien": "www.blender.org",
+              "note": "Logiciel libre de modélisation 3D, animation et rendu"
+            },
+            {
+              "titre": "Diagrams.net",
+              "lien": "app.diagrams.net",
+              "note": "Créer organigrammes, schémas et diagrammes techniques gratuitement"
+            },
+            {
+              "titre": "Canva",
+              "lien": "www.canva.com",
+              "note": "Créer visuels, affiches et supports de communication sans compétence graphique"
+            }
+          ]
+        },
+        {
+          "code": "BGR20-05",
+          "nom": "Documents, PDF et automatisation",
+          "sites": [
+            {
+              "titre": "Smallpdf",
+              "lien": "smallpdf.com/fr",
+              "note": "Boîte à en ligne: conversion, signature et édition"
+            },
+            {
+              "titre": "Zapier",
+              "lien": "zapier.com",
+              "note": "Automatiser des tâches en reliant entre elles différentes applications"
+            }
+          ]
+        },
+        {
+          "code": "BGR20-06",
+          "nom": "Recherche et documentation",
+          "sites": [
+            {
+              "titre": "Google Scholar",
+              "lien": "scholar.google.com",
+              "note": "Moteur de recherche des publications académiques et des citations"
+            },
+            {
+              "titre": "Overleaf",
+              "lien": "www.overleaf.com",
+              "note": "Rédiger des articles scientifiques en LaTeX, en collaboration"
+            },
+            {
+              "titre": "Zotero",
+              "lien": "www.zotero.org",
+              "note": "Gérer ses références bibliographiques et générer des citations"
             }
           ]
         }
