@@ -266,11 +266,6 @@
               "note": "Commander livres, matériel et produits du quotidien, livrés à domicile"
             },
             {
-              "titre": "Temu",
-              "lien": "www.temu.com",
-              "note": "Petits articles et accessoires à prix cassés, livraison plus lente"
-            },
-            {
               "titre": "Action",
               "lien": "www.action.com/fr-fr",
               "note": "Produits ménagers, déco et petits articles à petit prix, près de Chambéry"
@@ -602,19 +597,9 @@
           "nom": "Offres",
           "sites": [
             {
-              "titre": "France Travail",
-              "lien": "www.francetravail.fr",
-              "note": "S'inscrire, chercher un emploi et gérer ses allocations chômage"
-            },
-            {
               "titre": "France Travail – recherche d'offres",
               "lien": "candidat.francetravail.fr/offres/recherche",
               "note": "Rechercher des d'emploi par métier, lieu et type de contrat"
-            },
-            {
-              "titre": "France Travail – espace personnel",
-              "lien": "candidat.francetravail.fr/espacepersonnel",
-              "note": "Suivre ses candidatures, actualiser son profil et ses allocations"
             },
             {
               "titre": "France Travail – événements",
@@ -780,11 +765,6 @@
           "nom": "Formation",
           "sites": [
             {
-              "titre": "Mon Compte Formation",
-              "lien": "www.moncompteformation.gouv.fr",
-              "note": "Consulter son crédit et financer une éligible"
-            },
-            {
               "titre": "Emploi Store",
               "lien": "www.emploi-store.fr",
               "note": "Portail des services numériques pour l'emploi et la"
@@ -818,23 +798,6 @@
               "titre": "OpenClassrooms",
               "lien": "openclassrooms.edu/fr",
               "note": "Diplômantes en ligne, avec parcours accompagnés et alternance"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "code": "SGP04",
-      "nom": "Ingénierie",
-      "groupes": [
-        {
-          "code": "SGP04-04",
-          "nom": "Actualité",
-          "sites": [
-            {
-              "titre": "Comment Ça Marche",
-              "lien": "www.commentcamarche.net",
-              "note": "Tutoriels informatiques et dépannage pour débutants et avancés"
             }
           ]
         }
@@ -877,6 +840,26 @@
               "titre": "ANTS",
               "lien": "ants.gouv.fr",
               "note": "En ligne pour permis, carte grise et titres d'identité"
+            },
+            {
+              "titre": "France Travail",
+              "lien": "www.francetravail.fr",
+              "note": "S'inscrire, chercher un emploi et gérer ses allocations chômage"
+            },
+            {
+              "titre": "France Travail – espace personnel",
+              "lien": "candidat.francetravail.fr/espacepersonnel",
+              "note": "Suivre ses candidatures, actualiser son profil et ses allocations"
+            },
+            {
+              "titre": "Mon Compte Formation",
+              "lien": "www.moncompteformation.gouv.fr",
+              "note": "Consulter son crédit et financer une éligible"
+            },
+            {
+              "titre": "Encombrants",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F33078",
+              "note": "Comment faire enlever ses encombrants, commune par commune"
             }
           ]
         },
@@ -903,6 +886,231 @@
               "titre": "Complémentaire santé solidaire",
               "lien": "www.service-public.fr/particuliers/vosdroits/F10027",
               "note": "Fiche officielle sur l'aide au paiement d'une complémentaire santé"
+            },
+            {
+              "titre": "Bonus réparation",
+              "lien": "www.service-public.fr/particuliers/actualites/A16085",
+              "note": "Fiche officielle expliquant le bonus et son fonctionnement"
+            },
+            {
+              "titre": "France Rénov'",
+              "lien": "www.france-renov.gouv.fr",
+              "note": "Aides et conseils pour rénover son logement et réduire ses factures"
+            },
+            {
+              "titre": "Chèque Énergie",
+              "lien": "www.chequeenergie.gouv.fr",
+              "note": "Vérifier son éligibilité et utiliser son chèque"
+            }
+          ]
+        },
+        {
+          "code": "SGP06-03",
+          "nom": "Santé",
+          "sites": [
+            {
+              "titre": "Remboursement lunettes",
+              "lien": "www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/lunettes-lentilles",
+              "note": "Règles de remboursement des lunettes et lentilles par l'Assurance maladie"
+            },
+            {
+              "titre": "Remboursement audition",
+              "lien": "www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/protheses-auditives",
+              "note": "Prise en charge des prothèses auditives et démarches associées"
+            },
+            {
+              "titre": "100 % Santé",
+              "lien": "sante.gouv.fr/systeme-de-sante/100pourcent-sante",
+              "note": "Dispositifs optique, dentaire et auditif remboursés intégralement"
+            },
+            {
+              "titre": "Aides financières Ameli",
+              "lien": "www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins/aides-financieres-individuelles",
+              "note": "Aides de l'Assurance maladie en cas de difficultés à payer les"
+            },
+            {
+              "titre": "Devis audioprothèse",
+              "lien": "www.economie.gouv.fr/dgccrf/les-fiches-pratiques/aides-auditives-audioprotheses-informations-claires-et-devis-doivent-vous-etre-fournis",
+              "note": "Obligations d'information et de devis chez l'audioprothésiste"
+            },
+            {
+              "titre": "Urgences santé",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F33954",
+              "note": "Quels numéros appeler selon l'urgence médicale rencontrée"
+            }
+          ]
+        },
+        {
+          "code": "SGP06-04",
+          "nom": "Logement",
+          "sites": [
+            {
+              "titre": "FSL – Département de la Savoie",
+              "lien": "www.savoie.fr/web/sw_64980/le-fonds-de-solidarite-pour-le-logement-fsl",
+              "note": "Du département pour payer loyer, charges et dépôt de garantie"
+            },
+            {
+              "titre": "Aides au logement – CAF",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F33453",
+              "note": "Calcul et conditions des aides personnelles au"
+            },
+            {
+              "titre": "Savoie – problèmes de logement",
+              "lien": "www.savoie.fr/web/sw_109920/des-problemes-de-logement-en-savoie-des-solutions-s-offrent-a-vous",
+              "note": "Solutions proposées par le Département en cas de difficulté de"
+            },
+            {
+              "titre": "115 – hébergement d'urgence",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F17317",
+              "note": "Numéro d'urgence pour demander un hébergement d'urgence"
+            },
+            {
+              "titre": "Demande de logement social",
+              "lien": "www.demande-logement-social.gouv.fr",
+              "note": "Déposer et suivre une demande de social en ligne"
+            },
+            {
+              "titre": "DALO",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F18005",
+              "note": "Recours pour faire valoir son droit au opposable"
+            },
+            {
+              "titre": "Ville de Chambéry",
+              "lien": "www.chambery.fr",
+              "note": "Services, démarches et actualités de la ville de Chambéry"
+            },
+            {
+              "titre": "Logement – La Motte-Servolex",
+              "lien": "www.mairie-lamotteservolex.fr/vos-demarches/logement-la-motte-servolex",
+              "note": "Informations municipales sur le à La Motte - Servolex"
+            },
+            {
+              "titre": "Grand Chambéry – demande de logement social",
+              "lien": "www.grandchambery.fr/mes-demarches/habitat-et-logement/je-cherche-un-logement-social",
+              "note": "Démarches pour demander un social dans l'agglomération"
+            },
+            {
+              "titre": "Ville de Chambéry – logement social",
+              "lien": "www.chambery.fr/462-logement-social.htm",
+              "note": "Présentation de l'offre de social de la ville"
+            }
+          ]
+        },
+        {
+          "code": "SGP06-05",
+          "nom": "Argent et consommation",
+          "sites": [
+            {
+              "titre": "Banque de France",
+              "lien": "www.banque-france.fr",
+              "note": "Centrale: information, services aux particuliers et actualité"
+            },
+            {
+              "titre": "Économie.gouv.fr – particuliers",
+              "lien": "www.economie.gouv.fr/particuliers",
+              "note": "Information économique et droits des consommateurs par le ministère"
+            },
+            {
+              "titre": "Comparateur tarifs bancaires",
+              "lien": "www.tarifs-bancaires.gouv.fr",
+              "note": "Comparer officiellement les tarifs des de son département"
+            },
+            {
+              "titre": "Droit au compte",
+              "lien": "www.banque-france.fr/fr/a-votre-service/particuliers/droit-au-compte",
+              "note": "Demander l'ouverture d'un compte bancaire en cas de refus"
+            },
+            {
+              "titre": "Banque de France – difficultés financières",
+              "lien": "www.banque-france.fr/fr/a-votre-service/particuliers/faire-face-aux-difficultes-financieres",
+              "note": "Solutions et accompagnement en cas de difficultés financières"
+            },
+            {
+              "titre": "Gérer mon budget et mon épargne",
+              "lien": "www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne",
+              "note": "Fiches pratiques pour tenir son et faire fructifier son épargne"
+            },
+            {
+              "titre": "Conseils assurance",
+              "lien": "www.economie.gouv.fr/particuliers/assurance",
+              "note": "Fiches officielles sur les et les droits des assurés"
+            },
+            {
+              "titre": "ACPR",
+              "lien": "www.acpr.banque-france.fr",
+              "note": "Autorité de contrôle des banques et, informations pratiques"
+            }
+          ]
+        },
+        {
+          "code": "SGP06-06",
+          "nom": "Signalements et protection",
+          "sites": [
+            {
+              "titre": "Signal Conso",
+              "lien": "signal.conso.gouv.fr",
+              "note": "Signaler un problème avec un commerçant et suivre le signalement"
+            },
+            {
+              "titre": "Bloctel",
+              "lien": "www.bloctel.gouv.fr",
+              "note": "S'inscrire gratuitement pour bloquer le démarchage téléphonique"
+            },
+            {
+              "titre": "Pharos",
+              "lien": "www.internet-signalement.gouv.fr",
+              "note": "Signaler aux autorités un contenu illicite trouvé sur internet"
+            },
+            {
+              "titre": "Cybermalveillance",
+              "lien": "www.cybermalveillance.gouv.fr",
+              "note": "Signaler une cyberattaque et obtenir de l'aide pour s'en protéger"
+            },
+            {
+              "titre": "CNIL",
+              "lien": "www.cnil.fr",
+              "note": "Comprendre ses droits numériques et exercer un recours RGPD"
+            }
+          ]
+        },
+        {
+          "code": "SGP06-07",
+          "nom": "Checklist logement",
+          "sites": [
+            {
+              "titre": "4. Aides et budget",
+              "lien": "www.caf.fr",
+              "note": "Gérer ses prestations familiales et, suivre ses paiements"
+            },
+            {
+              "titre": "2. Dossier locataire prêt",
+              "lien": "www.dossierfacile.logement.gouv.fr",
+              "note": "Constituer et sécuriser en ligne son dossier de location"
+            },
+            {
+              "titre": "3. Garanties",
+              "lien": "www.visale.fr",
+              "note": "Obtenir gratuitement une caution pour louer un"
+            },
+            {
+              "titre": "8. Dépôt de garantie",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F1802",
+              "note": "Règles sur le dépôt de garantie et sa restitution au locataire"
+            },
+            {
+              "titre": "1. Préavis et congé",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F1168",
+              "note": "Règles de préavis et de congé pour quitter un loué"
+            },
+            {
+              "titre": "7. Sortie du logement",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F31269",
+              "note": "Démarches et état des lieux lors de la sortie d'un"
+            },
+            {
+              "titre": "5. Changement d'adresse",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F33997",
+              "note": "Déclarer son changement d'adresse auprès des principaux organismes"
             }
           ]
         }
@@ -1087,11 +1295,6 @@
               "note": "Trouver où faire réparer ou recycler appareils et objets du quotidien"
             },
             {
-              "titre": "Bonus réparation",
-              "lien": "www.service-public.fr/particuliers/actualites/A16085",
-              "note": "Fiche officielle expliquant le bonus et son fonctionnement"
-            },
-            {
               "titre": "Déchèteries fixes – Grand Chambéry",
               "lien": "www.grandchambery.fr/mon-quotidien/dechets/trier-et-jeter-ses-dechets/dechetteries-fixes",
               "note": "Horaires et adresses des déchèteries fixes de Grand Chambéry"
@@ -1105,11 +1308,6 @@
               "titre": "Zone de réemploi – Bissy",
               "lien": "www.grandchambery.fr/toutes-les-actualites/lancement-et-inauguration-dune-zone-de-reemploi-a-la-dechetterie-de-bissy",
               "note": "Déposer ou récupérer des objets encore utilisables à la déchèterie"
-            },
-            {
-              "titre": "Encombrants",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F33078",
-              "note": "Comment faire enlever ses encombrants, commune par commune"
             }
           ]
         },
@@ -1117,11 +1315,6 @@
           "code": "SGP08-02",
           "nom": "Boutiques",
           "sites": [
-            {
-              "titre": "Temu",
-              "lien": "www.temu.com/fr",
-              "note": "Articles très bon marché, livrés depuis l'étranger avec délais variables"
-            },
             {
               "titre": "Idealo",
               "lien": "www.idealo.fr",
@@ -1176,24 +1369,9 @@
               "note": "Réponses pédagogiques de la de France aux questions d'argent"
             },
             {
-              "titre": "Banque de France",
-              "lien": "www.banque-france.fr",
-              "note": "Centrale: information, services aux particuliers et actualité"
-            },
-            {
-              "titre": "Économie.gouv.fr – particuliers",
-              "lien": "www.economie.gouv.fr/particuliers",
-              "note": "Information économique et droits des consommateurs par le ministère"
-            },
-            {
               "titre": "La Finance pour Tous",
               "lien": "www.lafinancepourtous.com",
               "note": "Site pédagogique pour comprendre, crédit, assurance et épargne"
-            },
-            {
-              "titre": "Signal Conso",
-              "lien": "signal.conso.gouv.fr",
-              "note": "Signaler un problème avec un commerçant et suivre le signalement"
             },
             {
               "titre": "Crédit Agricole Savoie",
@@ -1206,29 +1384,9 @@
               "note": "Payer en ligne et envoyer ou recevoir de l'argent"
             },
             {
-              "titre": "Comparateur tarifs bancaires",
-              "lien": "www.tarifs-bancaires.gouv.fr",
-              "note": "Comparer officiellement les tarifs des de son département"
-            },
-            {
-              "titre": "Droit au compte",
-              "lien": "www.banque-france.fr/fr/a-votre-service/particuliers/droit-au-compte",
-              "note": "Demander l'ouverture d'un compte bancaire en cas de refus"
-            },
-            {
-              "titre": "Banque de France – difficultés financières",
-              "lien": "www.banque-france.fr/fr/a-votre-service/particuliers/faire-face-aux-difficultes-financieres",
-              "note": "Solutions et accompagnement en cas de difficultés financières"
-            },
-            {
               "titre": "Points Conseil Budget",
               "lien": "www.mesquestionsdargent.fr/points-conseil-budget",
               "note": "Se faire aider gratuitement pour un en difficulté"
-            },
-            {
-              "titre": "Gérer mon budget et mon épargne",
-              "lien": "www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne",
-              "note": "Fiches pratiques pour tenir son et faire fructifier son épargne"
             },
             {
               "titre": "BNP Paribas",
@@ -1245,16 +1403,6 @@
               "titre": "Energie Info",
               "lien": "www.energie-info.fr",
               "note": "Service public d'information sur l'énergie, les contrats et les litiges"
-            },
-            {
-              "titre": "France Rénov'",
-              "lien": "www.france-renov.gouv.fr",
-              "note": "Aides et conseils pour rénover son logement et réduire ses factures"
-            },
-            {
-              "titre": "Chèque Énergie",
-              "lien": "www.chequeenergie.gouv.fr",
-              "note": "Vérifier son éligibilité et utiliser son chèque"
             },
             {
               "titre": "Eau France",
@@ -1301,16 +1449,6 @@
               "titre": "MeilleurTaux",
               "lien": "www.meilleurtaux.com",
               "note": "Comparer les crédits immobiliers et simuler sa capacité d'emprunt"
-            },
-            {
-              "titre": "Conseils assurance",
-              "lien": "www.economie.gouv.fr/particuliers/assurance",
-              "note": "Fiches officielles sur les et les droits des assurés"
-            },
-            {
-              "titre": "ACPR",
-              "lien": "www.acpr.banque-france.fr",
-              "note": "Autorité de contrôle des banques et, informations pratiques"
             }
           ]
         },
@@ -1319,24 +1457,9 @@
           "nom": "Arnaques",
           "sites": [
             {
-              "titre": "Cybermalveillance",
-              "lien": "www.cybermalveillance.gouv.fr",
-              "note": "Signaler une cyberattaque et obtenir de l'aide pour s'en protéger"
-            },
-            {
               "titre": "Spam 33700",
               "lien": "www.33700.fr",
               "note": "Signaler un SMS ou un appel indésirable au dispositif 33700"
-            },
-            {
-              "titre": "Bloctel",
-              "lien": "www.bloctel.gouv.fr",
-              "note": "S'inscrire gratuitement pour bloquer le démarchage téléphonique"
-            },
-            {
-              "titre": "Pharos",
-              "lien": "www.internet-signalement.gouv.fr",
-              "note": "Signaler aux autorités un contenu illicite trouvé sur internet"
             },
             {
               "titre": "Have I Been Pwned",
@@ -1352,11 +1475,6 @@
               "titre": "Que Choisir",
               "lien": "www.quechoisir.org",
               "note": "Tests comparatifs et défense des consommateurs"
-            },
-            {
-              "titre": "CNIL",
-              "lien": "www.cnil.fr",
-              "note": "Comprendre ses droits numériques et exercer un recours RGPD"
             }
           ]
         },
@@ -1491,47 +1609,6 @@
       "nom": "Logement",
       "groupes": [
         {
-          "code": "SGP09-01",
-          "nom": "Checklist",
-          "sites": [
-            {
-              "titre": "4. Aides et budget",
-              "lien": "www.caf.fr",
-              "note": "Gérer ses prestations familiales et, suivre ses paiements"
-            },
-            {
-              "titre": "2. Dossier locataire prêt",
-              "lien": "www.dossierfacile.logement.gouv.fr",
-              "note": "Constituer et sécuriser en ligne son dossier de location"
-            },
-            {
-              "titre": "3. Garanties",
-              "lien": "www.visale.fr",
-              "note": "Obtenir gratuitement une caution pour louer un"
-            },
-            {
-              "titre": "8. Dépôt de garantie",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F1802",
-              "note": "Règles sur le dépôt de garantie et sa restitution au locataire"
-            },
-            {
-              "titre": "1. Préavis et congé",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F1168",
-              "note": "Règles de préavis et de congé pour quitter un loué"
-            },
-            {
-              "titre": "7. Sortie du logement",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F31269",
-              "note": "Démarches et état des lieux lors de la sortie d'un"
-            },
-            {
-              "titre": "5. Changement d'adresse",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F33997",
-              "note": "Déclarer son changement d'adresse auprès des principaux organismes"
-            }
-          ]
-        },
-        {
           "code": "SGP09-02",
           "nom": "Aides",
           "sites": [
@@ -1539,11 +1616,6 @@
               "titre": "Action Logement",
               "lien": "www.actionlogement.fr",
               "note": "Au des salariés: garantie, avance et mobilité"
-            },
-            {
-              "titre": "FSL – Département de la Savoie",
-              "lien": "www.savoie.fr/web/sw_64980/le-fonds-de-solidarite-pour-le-logement-fsl",
-              "note": "Du département pour payer loyer, charges et dépôt de garantie"
             },
             {
               "titre": "Avance LOCA-PASS",
@@ -1595,63 +1667,6 @@
               "titre": "Lokaviz",
               "lien": "www.lokaviz.fr",
               "note": "Étudiants recensés par les Crous"
-            },
-            {
-              "titre": "Aides au logement – CAF",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F33453",
-              "note": "Calcul et conditions des aides personnelles au"
-            }
-          ]
-        },
-        {
-          "code": "SGP09-04",
-          "nom": "Urgence",
-          "sites": [
-            {
-              "titre": "Savoie – problèmes de logement",
-              "lien": "www.savoie.fr/web/sw_109920/des-problemes-de-logement-en-savoie-des-solutions-s-offrent-a-vous",
-              "note": "Solutions proposées par le Département en cas de difficulté de"
-            },
-            {
-              "titre": "115 – hébergement d'urgence",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F17317",
-              "note": "Numéro d'urgence pour demander un hébergement d'urgence"
-            },
-            {
-              "titre": "Demande de logement social",
-              "lien": "www.demande-logement-social.gouv.fr",
-              "note": "Déposer et suivre une demande de social en ligne"
-            },
-            {
-              "titre": "DALO",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F18005",
-              "note": "Recours pour faire valoir son droit au opposable"
-            },
-            {
-              "titre": "Ville de Chambéry",
-              "lien": "www.chambery.fr",
-              "note": "Services, démarches et actualités de la ville de Chambéry"
-            }
-          ]
-        },
-        {
-          "code": "SGP09-05",
-          "nom": "Logement",
-          "sites": [
-            {
-              "titre": "Logement – La Motte-Servolex",
-              "lien": "www.mairie-lamotteservolex.fr/vos-demarches/logement-la-motte-servolex",
-              "note": "Informations municipales sur le à La Motte - Servolex"
-            },
-            {
-              "titre": "Grand Chambéry – demande de logement social",
-              "lien": "www.grandchambery.fr/mes-demarches/habitat-et-logement/je-cherche-un-logement-social",
-              "note": "Démarches pour demander un social dans l'agglomération"
-            },
-            {
-              "titre": "Ville de Chambéry – logement social",
-              "lien": "www.chambery.fr/462-logement-social.htm",
-              "note": "Présentation de l'offre de social de la ville"
             }
           ]
         },
@@ -1780,31 +1795,6 @@
           "nom": "Soins",
           "sites": [
             {
-              "titre": "Remboursement lunettes",
-              "lien": "www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/lunettes-lentilles",
-              "note": "Règles de remboursement des lunettes et lentilles par l'Assurance maladie"
-            },
-            {
-              "titre": "Remboursement audition",
-              "lien": "www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/protheses-auditives",
-              "note": "Prise en charge des prothèses auditives et démarches associées"
-            },
-            {
-              "titre": "100 % Santé",
-              "lien": "sante.gouv.fr/systeme-de-sante/100pourcent-sante",
-              "note": "Dispositifs optique, dentaire et auditif remboursés intégralement"
-            },
-            {
-              "titre": "Aides financières Ameli",
-              "lien": "www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins/aides-financieres-individuelles",
-              "note": "Aides de l'Assurance maladie en cas de difficultés à payer les"
-            },
-            {
-              "titre": "Devis audioprothèse",
-              "lien": "www.economie.gouv.fr/dgccrf/les-fiches-pratiques/aides-auditives-audioprotheses-informations-claires-et-devis-doivent-vous-etre-fournis",
-              "note": "Obligations d'information et de devis chez l'audioprothésiste"
-            },
-            {
               "titre": "Santé.fr",
               "lien": "www.sante.fr",
               "note": "Trouver un professionnel de et des informations officielles"
@@ -1848,11 +1838,6 @@
               "titre": "Ordre des pharmaciens",
               "lien": "www.ordre.pharmacien.fr",
               "note": "Annuaire et informations de l'Ordre national des pharmaciens"
-            },
-            {
-              "titre": "Urgences santé",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F33954",
-              "note": "Quels numéros appeler selon l'urgence médicale rencontrée"
             },
             {
               "titre": "CHMS – urgences Chambéry et Aix",
@@ -2019,6 +2004,11 @@
               "titre": "Babelio",
               "lien": "www.babelio.com",
               "note": "Réseau social du livre: critiques, notes et suggestions de lecture"
+            },
+            {
+              "titre": "Comment Ça Marche",
+              "lien": "www.commentcamarche.net",
+              "note": "Tutoriels informatiques et dépannage pour débutants et avancés"
             }
           ]
         }
@@ -2229,6 +2219,11 @@
               "titre": "Vistaprint",
               "lien": "www.vistaprint.com",
               "note": "Imprimer cartes de visite, flyers objets personnalisés pour un événement"
+            },
+            {
+              "titre": "Temu",
+              "lien": "www.temu.com",
+              "note": "Petits articles et accessoires à prix cassés, livraison plus lente"
             }
           ]
         },
@@ -2928,11 +2923,6 @@
               "titre": "Billet Réduc",
               "lien": "www.billetreduc.com",
               "note": "Places de à prix réduit, notamment à Paris"
-            },
-            {
-              "titre": "Opéra de Lyon",
-              "lien": "www.opera-lyon.com",
-              "note": "Saison lyrique lyonnaise: programmes"
             }
           ]
         },
