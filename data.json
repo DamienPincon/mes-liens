@@ -34,11 +34,6 @@
               "note": "Rédiger et stocker documents en ligne, accessibles depuis tout appareil"
             },
             {
-              "titre": "Wikipédia",
-              "lien": "fr.wikipedia.org",
-              "note": "Encyclopédie libre pour vérifier un fait ou préparer un cours"
-            },
-            {
               "titre": "Bing",
               "lien": "www.bing.com",
               "note": "Moteur de recherche alternatif, utile pour comparer les résultats de Google"
@@ -52,11 +47,6 @@
               "titre": "GitHub",
               "lien": "github.com",
               "note": "Héberger et versionner du code, suivre des projets open source"
-            },
-            {
-              "titre": "L'Internaute",
-              "lien": "www.linternaute.com",
-              "note": "Actualité, dictionnaire, météo et fiches pratiques du quotidien"
             },
             {
               "titre": "Comment Ça Marche",
@@ -156,11 +146,6 @@
               "note": "Acheter composants informatiques et matériel pour monter un PC"
             },
             {
-              "titre": "Jeuxvideo.com",
-              "lien": "www.jeuxvideo.com",
-              "note": "Actualité des jeux vidéo, tests et forums communautaires"
-            },
-            {
               "titre": "Steam",
               "lien": "store.steampowered.com",
               "note": "Acheter et lancer des jeux vidéo sur PC, Mac et Linux"
@@ -174,102 +159,6 @@
               "titre": "Decathlon",
               "lien": "www.decathlon.fr",
               "note": "Équipement sportif et outdoor, avec conseils et retrait en magasin"
-            }
-          ]
-        },
-        {
-          "code": "SGP00-04",
-          "nom": "Presse",
-          "sites": [
-            {
-              "titre": "20 Minutes",
-              "lien": "www.20minutes.fr",
-              "note": "Actualité nationale et locale en bref, mise à jour en continu"
-            },
-            {
-              "titre": "Canal+",
-              "lien": "www.canalplus.com",
-              "note": "Regarder séries, films et sport en streaming avec abonnement Canal +"
-            },
-            {
-              "titre": "Netflix",
-              "lien": "www.netflix.com",
-              "note": "Regarder films, séries et documentaires en streaming"
-            },
-            {
-              "titre": "Le Figaro",
-              "lien": "www.lefigaro.fr",
-              "note": "Actualité politique, économique et internationale de centre droit"
-            },
-            {
-              "titre": "BFMTV",
-              "lien": "www.bfmtv.com",
-              "note": "Info en continu, vidéos et direct sur l'actualité française"
-            },
-            {
-              "titre": "Le Parisien",
-              "lien": "www.leparisien.fr",
-              "note": "Actualité francilienne et nationale, faits divers et enquêtes"
-            },
-            {
-              "titre": "TF1+",
-              "lien": "www.tf1.fr",
-              "note": "Replay des programmes TF1, séries, information et divertissement"
-            },
-            {
-              "titre": "France.tv",
-              "lien": "www.france.tv",
-              "note": "Replay et direct des chaînes publiques France Télévisions"
-            },
-            {
-              "titre": "M6+ / 6play",
-              "lien": "www.6play.fr",
-              "note": "Replay des chaînes M6, séries et émissions en streaming"
-            },
-            {
-              "titre": "Sud Ouest",
-              "lien": "www.sudouest.fr",
-              "note": "Actualité du Grand Sud - Ouest, quotidienne régionale bordelaise"
-            },
-            {
-              "titre": "Libération",
-              "lien": "www.liberation.fr",
-              "note": "Quotidien national de gauche, enquêtes et analyses"
-            },
-            {
-              "titre": "Le Point",
-              "lien": "www.lepoint.fr",
-              "note": "Hebdomadaire d'actualité et d'opinion, analyses politiques"
-            },
-            {
-              "titre": "Femme Actuelle",
-              "lien": "www.femmeactuelle.fr",
-              "note": "Magazine féminin: actualité, cuisine, santé et conseils pratiques"
-            },
-            {
-              "titre": "Journal des Femmes",
-              "lien": "www.journaldesfemmes.fr",
-              "note": "Conseils pratique, beauté, cuisine et forum pour la vie quotidienne"
-            },
-            {
-              "titre": "Science & Vie",
-              "lien": "www.science-et-vie.com",
-              "note": "Magazine de vulgarisation scientifique: découvertes, technologie et santé"
-            },
-            {
-              "titre": "Historia",
-              "lien": "www.historia.fr",
-              "note": "Magazine d'histoire: dossiers, récits et actualité historique"
-            },
-            {
-              "titre": "Raids",
-              "lien": "raids.fr",
-              "note": "Magazine consacré aux sports nature, aventure et raids outdoor"
-            },
-            {
-              "titre": "Sciences et Avenir",
-              "lien": "www.sciencesetavenir.fr",
-              "note": "Actualité scientifique et médicale, vulgarisée et illustrée"
             }
           ]
         },
@@ -359,34 +248,9 @@
           "nom": "Voyages",
           "sites": [
             {
-              "titre": "Accor",
-              "lien": "all.accor.com",
-              "note": "Réserver un hôtel Ibis, Novotel ou Mercure, en France comme ailleurs"
-            },
-            {
-              "titre": "Center Parcs",
-              "lien": "www.centerparcs.fr",
-              "note": "Réserver un séjour nature en cottage avec piscine et activités familiales"
-            },
-            {
-              "titre": "Walibi",
-              "lien": "www.walibi.fr/fr",
-              "note": "Billets, horaires et attractions du parc Walibi Rhône - Alpes"
-            },
-            {
-              "titre": "UCPA Vitam – aquatique",
-              "lien": "www.ucpavitam.fr/fr/aquatique",
-              "note": "Réserver cours et séances à l'espace aquatique UCPA Vitam"
-            },
-            {
               "titre": "SNCF Connect",
               "lien": "www.sncf-connect.com",
               "note": "Réserver billets de train et comparer horaires pour ses trajets"
-            },
-            {
-              "titre": "Booking",
-              "lien": "www.booking.com",
-              "note": "Réserver hôtels et appartements, avec comparatif prix et avis"
             },
             {
               "titre": "Mappy",
@@ -962,85 +826,9 @@
       "nom": "Ingénierie",
       "groupes": [
         {
-          "code": "SGP04-01",
-          "nom": "Mécanique",
-          "sites": [
-            {
-              "titre": "Techniques de l'Ingénieur",
-              "lien": "www.techniques-ingenieur.fr",
-              "note": "Encyclopédie technique de référence pour les ingénieurs"
-            }
-          ]
-        },
-        {
-          "code": "SGP04-02",
-          "nom": "Électronique",
-          "sites": []
-        },
-        {
-          "code": "SGP04-03",
-          "nom": "Développement",
-          "sites": []
-        },
-        {
           "code": "SGP04-04",
           "nom": "Actualité",
           "sites": [
-            {
-              "titre": "01net",
-              "lien": "www.01net.com",
-              "note": "High - tech, tests de produits et conseils pratiques"
-            },
-            {
-              "titre": "Frandroid",
-              "lien": "www.frandroid.com",
-              "note": "Android, smartphones et objets connectés en français"
-            },
-            {
-              "titre": "Les Numériques",
-              "lien": "www.lesnumeriques.com",
-              "note": "Tests et comparatifs indépendants de produits électroniques"
-            },
-            {
-              "titre": "Numerama",
-              "lien": "www.numerama.com",
-              "note": "Numérique, culture web et enjeux technologiques"
-            },
-            {
-              "titre": "Journal du Geek",
-              "lien": "www.journaldugeek.com",
-              "note": "Geek: high - tech, jeux, séries et culture populaire"
-            },
-            {
-              "titre": "Tom's Guide",
-              "lien": "www.tomsguide.fr",
-              "note": "Tests et guides d'achat pour smartphones, ordinateurs et gadgets"
-            },
-            {
-              "titre": "Next",
-              "lien": "www.next.ink",
-              "note": "Média spécialisé sur les technologies, l'innovation et le numérique"
-            },
-            {
-              "titre": "Clubic",
-              "lien": "www.clubic.com",
-              "note": "Informatique, logiciels et téléchargements"
-            },
-            {
-              "titre": "Programmez!",
-              "lien": "www.programmez.com",
-              "note": "Magazine et site pour développeurs: langages, outils et bonnes pratiques"
-            },
-            {
-              "titre": "Développez",
-              "lien": "www.developpez.com",
-              "note": "Ressources, tutoriels et forums pour développeurs francophones"
-            },
-            {
-              "titre": "Le Monde Informatique",
-              "lien": "www.lemondeinformatique.fr",
-              "note": "Informatique pour les professionnels et décideurs du secteur"
-            },
             {
               "titre": "Comment Ça Marche",
               "lien": "www.commentcamarche.net",
@@ -2203,11 +1991,6 @@
           ]
         },
         {
-          "code": "SGP10-02",
-          "nom": "Covoiturage",
-          "sites": []
-        },
-        {
           "code": "SGP10-03",
           "nom": "Route",
           "sites": [
@@ -2242,11 +2025,6 @@
               "note": "Cartes, itinéraires et trafic en temps réel"
             }
           ]
-        },
-        {
-          "code": "SGP10-04",
-          "nom": "Auto",
-          "sites": []
         }
       ]
     },
@@ -2423,11 +2201,6 @@
           "nom": "Parfums",
           "sites": [
             {
-              "titre": "Fragrantica",
-              "lien": "www.fragrantica.fr",
-              "note": "Encyclopédie des: notes, familles et avis"
-            },
-            {
               "titre": "Parfumo",
               "lien": "www.parfumo.com",
               "note": "Base communautaire, avec critiques et comparatifs"
@@ -2460,31 +2233,6 @@
           "nom": "Gastronomie",
           "sites": [
             {
-              "titre": "Guide Michelin",
-              "lien": "guide.michelin.com/fr/fr",
-              "note": "Restaurants étoilés et bonnes adresses sélectionnées par Michelin"
-            },
-            {
-              "titre": "Gault et Millau",
-              "lien": "fr.gaultmillau.com",
-              "note": "Guide gastronomique indépendant, critiques et sélections restaurants"
-            },
-            {
-              "titre": "Le Fooding",
-              "lien": "lefooding.com",
-              "note": "Guide décalé des restaurants et la cuisine contemporaine"
-            },
-            {
-              "titre": "La Liste",
-              "lien": "www.laliste.com",
-              "note": "Classement mondial restaurants établi à partir nombreux guides"
-            },
-            {
-              "titre": "TheFork",
-              "lien": "www.thefork.fr",
-              "note": "Réserver une table dans un restaurant, avec avis et promotions"
-            },
-            {
               "titre": "Vinatis",
               "lien": "www.vinatis.com",
               "note": "Caviste en ligne: vins, spiritueux et conseils dégustation"
@@ -2493,106 +2241,6 @@
               "titre": "Nicolas",
               "lien": "www.nicolas.com",
               "note": "Caviste proximité: vins, champagnes et conseils"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "code": "SGP13",
-      "nom": "Loisirs",
-      "groupes": [
-        {
-          "code": "SGP13-01",
-          "nom": "Voyages",
-          "sites": [
-            {
-              "titre": "Skyscanner",
-              "lien": "www.skyscanner.fr",
-              "note": "Comparer les vols et trouver les dates les moins chères"
-            },
-            {
-              "titre": "Airbnb",
-              "lien": "www.airbnb.fr",
-              "note": "Louer un logement pour quelques nuits chez des particuliers"
-            },
-            {
-              "titre": "Tripadvisor",
-              "lien": "www.tripadvisor.fr",
-              "note": "Avis de voyageurs sur hôtels, restaurants et activités"
-            },
-            {
-              "titre": "Conseils aux voyageurs",
-              "lien": "www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs",
-              "note": "Consignes de sécurité du ministère par pays avant de partir"
-            },
-            {
-              "titre": "Aéroport Lyon",
-              "lien": "www.lyonaeroports.com",
-              "note": "Vols, parkings et accès des aéroports de Lyon"
-            },
-            {
-              "titre": "Tourisme Annecy",
-              "lien": "www.lac-annecy.com",
-              "note": "Que voir et faire autour du lac d'Annecy"
-            },
-            {
-              "titre": "Tourisme Lyon",
-              "lien": "www.visiterlyon.com",
-              "note": "Visites, événements et séjours à Lyon"
-            },
-            {
-              "titre": "Tourisme Grenoble",
-              "lien": "www.grenoble-tourisme.com",
-              "note": "Idées de séjours et sorties autour de Grenoble"
-            },
-            {
-              "titre": "Center Parcs",
-              "lien": "www.centerparcs.fr",
-              "note": "Réserver un séjour nature en cottage avec piscine et activités familiales"
-            }
-          ]
-        },
-        {
-          "code": "SGP13-03",
-          "nom": "Spa",
-          "sites": [
-            {
-              "titre": "UCPA Vitam – aquatique",
-              "lien": "www.ucpavitam.fr/fr/aquatique",
-              "note": "Réserver cours et séances à l'espace aquatique UCPA Vitam"
-            }
-          ]
-        },
-        {
-          "code": "SGP13-04",
-          "nom": "Sorties",
-          "sites": []
-        },
-        {
-          "code": "SGP13-05",
-          "nom": "Montagne",
-          "sites": [
-            {
-              "titre": "Savoie Mont Blanc",
-              "lien": "www.savoie-mont-blanc.com",
-              "note": "Site officiel du tourisme en Savoie et Haute - Savoie"
-            },
-            {
-              "titre": "Skiinfo",
-              "lien": "www.skiinfo.fr",
-              "note": "Enneigement et conditions de ski dans les stations"
-            }
-          ]
-        },
-        {
-          "code": "SGP13-06",
-          "nom": "Jeux",
-          "sites": [
-            {
-              "titre": "Jeuxvideo.com",
-              "lien": "www.jeuxvideo.com",
-              "note": "Actualité des vidéo, tests et forums communautaires"
             }
           ]
         }
@@ -2615,16 +2263,6 @@
               "titre": "YouTube Music",
               "lien": "music.youtube.com",
               "note": "Écouter et clips sur YouTube, avec compte Google"
-            },
-            {
-              "titre": "Radio France",
-              "lien": "www.radiofrance.fr",
-              "note": "Radios publiques en direct, podcasts et"
-            },
-            {
-              "titre": "Radio.fr",
-              "lien": "www.radio.fr",
-              "note": "Écouter des radios françaises en direct, par genre ou région"
             }
           ]
         },
@@ -2636,225 +2274,6 @@
               "titre": "Facebook",
               "lien": "www.facebook.com",
               "note": "Garder le contact avec proches et groupes locaux"
-            }
-          ]
-        },
-        {
-          "code": "SGP14-03",
-          "nom": "Vidéo",
-          "sites": [
-            {
-              "titre": "YouTube",
-              "lien": "www.youtube.com",
-              "note": "Regarder, tutoriels, chaînes et diffusions en direct"
-            },
-            {
-              "titre": "Paramount+",
-              "lien": "www.canalplus.com/chaines/paramount-plus",
-              "note": "Streaming des séries et films Paramount, via Canal +"
-            },
-            {
-              "titre": "Prime Video",
-              "lien": "www.primevideo.com",
-              "note": "Films et séries en streaming avec un abonnement Amazon"
-            },
-            {
-              "titre": "Netflix",
-              "lien": "www.netflix.com",
-              "note": "Regarder films, séries et documentaires en streaming"
-            },
-            {
-              "titre": "Canal+",
-              "lien": "www.canalplus.com",
-              "note": "Regarder séries, films et sport en streaming avec abonnement Canal +"
-            },
-            {
-              "titre": "Disney+",
-              "lien": "www.disneyplus.com/fr-fr",
-              "note": "Films et séries Disney, Pixar, Marvel et Star Wars"
-            },
-            {
-              "titre": "France.tv",
-              "lien": "www.france.tv",
-              "note": "Replay et direct des chaînes publiques France Télévisions"
-            },
-            {
-              "titre": "Arte",
-              "lien": "www.arte.tv/fr",
-              "note": "Documentaires, films et magazines culturels franco - allemands"
-            },
-            {
-              "titre": "TF1+",
-              "lien": "www.tf1.fr",
-              "note": "Replay des programmes TF1, séries, information et divertissement"
-            },
-            {
-              "titre": "Programme TV",
-              "lien": "www.programme-tv.net",
-              "note": "Programmes télé de la soirée, par chaîne et par heure"
-            },
-            {
-              "titre": "Allociné",
-              "lien": "www.allocine.fr",
-              "note": "Séances cinéma, critiques et actualité des films et séries"
-            },
-            {
-              "titre": "M6+ / 6play",
-              "lien": "www.m6.fr",
-              "note": "Replay et streaming des chaînes du groupe M6"
-            }
-          ]
-        },
-        {
-          "code": "SGP14-04",
-          "nom": "Info",
-          "sites": [
-            {
-              "titre": "Savoie News",
-              "lien": "www.youtube.com/@SavoieNews/videos",
-              "note": "Vidéos d'actualité locale savoyarde sur YouTube"
-            },
-            {
-              "titre": "ODS Radio",
-              "lien": "www.odsradio.com/radio/webradio/1/ods-radio-en-direct",
-              "note": "Radio locale savoyarde en direct, et musique"
-            }
-          ]
-        },
-        {
-          "code": "SGP14-05",
-          "nom": "Presse",
-          "sites": [
-            {
-              "titre": "Le Dauphiné Libéré",
-              "lien": "www.ledauphine.com",
-              "note": "Quotidien régional: actualité de la Savoie et des Alpes"
-            },
-            {
-              "titre": "France 3 ARA",
-              "lien": "france3-regions.franceinfo.fr/auvergne-rhone-alpes",
-              "note": "Actualité régionale Auvergne - Rhône - Alpes en vidéo et articles"
-            },
-            {
-              "titre": "Les Échos",
-              "lien": "www.lesechos.fr",
-              "note": "Quotidien économique et financier, analyses et marchés"
-            },
-            {
-              "titre": "L'Usine Nouvelle",
-              "lien": "www.usinenouvelle.com",
-              "note": "Actualité industrielle, entreprises et innovations techniques"
-            },
-            {
-              "titre": "Le Figaro",
-              "lien": "www.lefigaro.fr",
-              "note": "Actualité politique, économique et internationale de centre droit"
-            },
-            {
-              "titre": "Le Monde",
-              "lien": "www.lemonde.fr",
-              "note": "Quotidien national: actualité, analyses et enquêtes"
-            },
-            {
-              "titre": "Ouest-France",
-              "lien": "www.ouest-france.fr",
-              "note": "Premier quotidien régional français, actualité nationale et de l'Ouest"
-            },
-            {
-              "titre": "Le Parisien",
-              "lien": "www.leparisien.fr",
-              "note": "Actualité francilienne et nationale, faits divers et enquêtes"
-            },
-            {
-              "titre": "Libération",
-              "lien": "www.liberation.fr",
-              "note": "Quotidien national de gauche, enquêtes et analyses"
-            },
-            {
-              "titre": "Le Progrès",
-              "lien": "www.leprogres.fr",
-              "note": "Quotidien régional couvrant Lyon, la Loire et l'Ain"
-            },
-            {
-              "titre": "Le Messager",
-              "lien": "www.lemessager.fr",
-              "note": "Hebdomadaire local d'informations des communes savoyardes"
-            },
-            {
-              "titre": "Sud Ouest",
-              "lien": "www.sudouest.fr",
-              "note": "Actualité du Grand Sud - Ouest, quotidienne régionale bordelaise"
-            },
-            {
-              "titre": "Le Point",
-              "lien": "www.lepoint.fr",
-              "note": "Hebdomadaire d'actualité et d'opinion, analyses politiques"
-            },
-            {
-              "titre": "Femme Actuelle",
-              "lien": "www.femmeactuelle.fr",
-              "note": "Magazine féminin: actualité, cuisine, santé et conseils pratiques"
-            },
-            {
-              "titre": "Journal des Femmes",
-              "lien": "www.journaldesfemmes.fr",
-              "note": "Conseils pratique, beauté, cuisine et forum pour la vie quotidienne"
-            },
-            {
-              "titre": "L'Internaute",
-              "lien": "www.linternaute.com",
-              "note": "Actualité, dictionnaire, météo et fiches pratiques du quotidien"
-            },
-            {
-              "titre": "Historia",
-              "lien": "www.historia.fr",
-              "note": "Magazine d'histoire: dossiers, récits et actualité historique"
-            },
-            {
-              "titre": "Raids",
-              "lien": "raids.fr",
-              "note": "Magazine consacré aux sports nature, aventure et raids outdoor"
-            }
-          ]
-        },
-        {
-          "code": "SGP14-06",
-          "nom": "Actualité",
-          "sites": [
-            {
-              "titre": "franceinfo",
-              "lien": "www.franceinfo.fr",
-              "note": "Information en continu du service public, radio, télé et web"
-            },
-            {
-              "titre": "20 Minutes",
-              "lien": "www.20minutes.fr",
-              "note": "Nationale et locale en bref, mise à jour en continu"
-            },
-            {
-              "titre": "Google Actualités",
-              "lien": "news.google.com",
-              "note": "Agrégateur d'articles de presse, personnalisable par thème"
-            },
-            {
-              "titre": "France 24",
-              "lien": "www.france24.com/fr",
-              "note": "Chaîne d'information internationale française, en plusieurs langues"
-            },
-            {
-              "titre": "Euronews",
-              "lien": "fr.euronews.com",
-              "note": "Information européenne et internationale en continu"
-            },
-            {
-              "titre": "BFMTV",
-              "lien": "www.bfmtv.com",
-              "note": "Info en continu, vidéos et direct sur l'actualité française"
-            },
-            {
-              "titre": "Courrier International",
-              "lien": "www.courrierinternational.com",
-              "note": "Traduction d'articles de presse étrangère sur l'actualité mondiale"
             }
           ]
         }
@@ -2884,16 +2303,6 @@
               "note": "Moteur de recherche des publications académiques et des citations"
             },
             {
-              "titre": "Nature",
-              "lien": "www.nature.com",
-              "note": "Revue scientifique internationale de référence, articles et actualités"
-            },
-            {
-              "titre": "Science",
-              "lien": "www.science.org",
-              "note": "Revue scientifique américaine, recherches et actualité des"
-            },
-            {
               "titre": "Overleaf",
               "lien": "www.overleaf.com",
               "note": "Rédiger des articles scientifiques en LaTeX, en collaboration"
@@ -2902,31 +2311,6 @@
               "titre": "Zotero",
               "lien": "www.zotero.org",
               "note": "Gérer ses références bibliographiques et générer des citations"
-            },
-            {
-              "titre": "Futura Sciences",
-              "lien": "www.futura-sciences.com",
-              "note": "Vulgarisation scientifique: espace, santé, environnement et technologie"
-            },
-            {
-              "titre": "Pour la Science",
-              "lien": "www.pourlascience.fr",
-              "note": "Magazine de vulgarisation scientifique de haut niveau"
-            },
-            {
-              "titre": "The Conversation",
-              "lien": "theconversation.com/fr",
-              "note": "Articles d'universitaires, édités par des journalistes, en accès libre"
-            },
-            {
-              "titre": "Science & Vie",
-              "lien": "www.science-et-vie.com",
-              "note": "Magazine de vulgarisation scientifique: découvertes, technologie et santé"
-            },
-            {
-              "titre": "Sciences et Avenir",
-              "lien": "www.sciencesetavenir.fr",
-              "note": "Actualité scientifique et médicale, vulgarisée et illustrée"
             }
           ]
         },
@@ -2950,21 +2334,6 @@
               "note": "Et supports du MIT, librement accessibles en ligne"
             },
             {
-              "titre": "TED",
-              "lien": "www.ted.com",
-              "note": "Conférences inspirantes sur sciences, société et innovation"
-            },
-            {
-              "titre": "France Culture",
-              "lien": "www.radiofrance.fr/franceculture",
-              "note": "Radio culturelle: débats, documentaires et"
-            },
-            {
-              "titre": "Gallica",
-              "lien": "gallica.bnf.fr",
-              "note": "Bibliothèque numérique de la BnF, livres et archives"
-            },
-            {
               "titre": "Archive.org",
               "lien": "archive.org",
               "note": "Archives du web, livres et médias numérisés librement accessibles"
@@ -2973,21 +2342,6 @@
               "titre": "Babelio",
               "lien": "www.babelio.com",
               "note": "Réseau social du livre: critiques, notes et suggestions de lecture"
-            },
-            {
-              "titre": "Philosophie Magazine",
-              "lien": "www.philomag.com",
-              "note": "Magazine de philosophie appliquée à l'actualité et au quotidien"
-            },
-            {
-              "titre": "Sciences Humaines",
-              "lien": "www.scienceshumaines.com",
-              "note": "Magazine de vulgarisation en sciences humaines et sociales"
-            },
-            {
-              "titre": "Cairn",
-              "lien": "www.cairn.info",
-              "note": "Revues de sciences humaines et sociales, articles et ouvrages"
             }
           ]
         }
@@ -3133,11 +2487,6 @@
               "titre": "Bing",
               "lien": "www.bing.com",
               "note": "Moteur de alternatif, utile pour comparer les résultats de Google"
-            },
-            {
-              "titre": "Wikipédia",
-              "lien": "fr.wikipedia.org",
-              "note": "Encyclopédie libre pour vérifier un fait ou préparer un cours"
             },
             {
               "titre": "PagesJaunes",
@@ -3296,11 +2645,6 @@
               "titre": "Chrono24",
               "lien": "www.chrono24.fr",
               "note": "Marché mondial de montres de luxe, neuves d'occasion"
-            },
-            {
-              "titre": "Hodinkee",
-              "lien": "www.hodinkee.com",
-              "note": "Magazine consacrés aux montres de collection"
             },
             {
               "titre": "La Grande Épicerie",
@@ -3475,16 +2819,495 @@
               "titre": "Nestenn – locations 73290",
               "lien": "nestenn.com/location/la-motte-servolex-73290",
               "note": "Locations disponibles à La Motte - Servolex chez Nestenn"
+            }
+          ]
+        },
+        {
+          "code": "SGP17-09",
+          "nom": "Gastronomie et parfums",
+          "sites": [
+            {
+              "titre": "Vivino",
+              "lien": "www.vivino.com",
+              "note": "Identifier un vin, lire des avis comparer les prix"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP18",
+      "nom": "Info",
+      "groupes": [
+        {
+          "code": "SGP18-01",
+          "nom": "Encyclopédies et ouvrages de référence",
+          "sites": [
+            {
+              "titre": "Wikipédia",
+              "lien": "fr.wikipedia.org",
+              "note": "Encyclopédie libre pour vérifier un fait ou préparer un cours"
             },
             {
-              "titre": "Booking",
-              "lien": "www.booking.com",
-              "note": "Réserver hôtels appartements, avec comparatif prix avis"
+              "titre": "L'Internaute",
+              "lien": "www.linternaute.com",
+              "note": "Actualité, dictionnaire, météo et fiches pratiques du quotidien"
             },
+            {
+              "titre": "Techniques de l'Ingénieur",
+              "lien": "www.techniques-ingenieur.fr",
+              "note": "Encyclopédie technique de référence pour les ingénieurs"
+            },
+            {
+              "titre": "Fragrantica",
+              "lien": "www.fragrantica.fr",
+              "note": "Encyclopédie des: notes, familles et avis"
+            },
+            {
+              "titre": "Gallica",
+              "lien": "gallica.bnf.fr",
+              "note": "Bibliothèque numérique de la BnF, livres et archives"
+            }
+          ]
+        },
+        {
+          "code": "SGP18-02",
+          "nom": "Presse et magazines généralistes",
+          "sites": [
+            {
+              "titre": "20 Minutes",
+              "lien": "www.20minutes.fr",
+              "note": "Actualité nationale et locale en bref, mise à jour en continu"
+            },
+            {
+              "titre": "Le Figaro",
+              "lien": "www.lefigaro.fr",
+              "note": "Actualité politique, économique et internationale de centre droit"
+            },
+            {
+              "titre": "Le Parisien",
+              "lien": "www.leparisien.fr",
+              "note": "Actualité francilienne et nationale, faits divers et enquêtes"
+            },
+            {
+              "titre": "Sud Ouest",
+              "lien": "www.sudouest.fr",
+              "note": "Actualité du Grand Sud - Ouest, quotidienne régionale bordelaise"
+            },
+            {
+              "titre": "Libération",
+              "lien": "www.liberation.fr",
+              "note": "Quotidien national de gauche, enquêtes et analyses"
+            },
+            {
+              "titre": "Le Point",
+              "lien": "www.lepoint.fr",
+              "note": "Hebdomadaire d'actualité et d'opinion, analyses politiques"
+            },
+            {
+              "titre": "Femme Actuelle",
+              "lien": "www.femmeactuelle.fr",
+              "note": "Magazine féminin: actualité, cuisine, santé et conseils pratiques"
+            },
+            {
+              "titre": "Journal des Femmes",
+              "lien": "www.journaldesfemmes.fr",
+              "note": "Conseils pratique, beauté, cuisine et forum pour la vie quotidienne"
+            },
+            {
+              "titre": "Historia",
+              "lien": "www.historia.fr",
+              "note": "Magazine d'histoire: dossiers, récits et actualité historique"
+            },
+            {
+              "titre": "Raids",
+              "lien": "raids.fr",
+              "note": "Magazine consacré aux sports nature, aventure et raids outdoor"
+            },
+            {
+              "titre": "Le Dauphiné Libéré",
+              "lien": "www.ledauphine.com",
+              "note": "Quotidien régional: actualité de la Savoie et des Alpes"
+            },
+            {
+              "titre": "Le Monde",
+              "lien": "www.lemonde.fr",
+              "note": "Quotidien national: actualité, analyses et enquêtes"
+            },
+            {
+              "titre": "Ouest-France",
+              "lien": "www.ouest-france.fr",
+              "note": "Premier quotidien régional français, actualité nationale et de l'Ouest"
+            },
+            {
+              "titre": "Le Progrès",
+              "lien": "www.leprogres.fr",
+              "note": "Quotidien régional couvrant Lyon, la Loire et l'Ain"
+            },
+            {
+              "titre": "Le Messager",
+              "lien": "www.lemessager.fr",
+              "note": "Hebdomadaire local d'informations des communes savoyardes"
+            }
+          ]
+        },
+        {
+          "code": "SGP18-03",
+          "nom": "Actualité spécialisée et scientifique",
+          "sites": [
+            {
+              "titre": "Jeuxvideo.com",
+              "lien": "www.jeuxvideo.com",
+              "note": "Actualité des jeux vidéo, tests et forums communautaires"
+            },
+            {
+              "titre": "Science & Vie",
+              "lien": "www.science-et-vie.com",
+              "note": "Magazine de vulgarisation scientifique: découvertes, technologie et santé"
+            },
+            {
+              "titre": "Sciences et Avenir",
+              "lien": "www.sciencesetavenir.fr",
+              "note": "Actualité scientifique et médicale, vulgarisée et illustrée"
+            },
+            {
+              "titre": "01net",
+              "lien": "www.01net.com",
+              "note": "High - tech, tests de produits et conseils pratiques"
+            },
+            {
+              "titre": "Frandroid",
+              "lien": "www.frandroid.com",
+              "note": "Android, smartphones et objets connectés en français"
+            },
+            {
+              "titre": "Les Numériques",
+              "lien": "www.lesnumeriques.com",
+              "note": "Tests et comparatifs indépendants de produits électroniques"
+            },
+            {
+              "titre": "Numerama",
+              "lien": "www.numerama.com",
+              "note": "Numérique, culture web et enjeux technologiques"
+            },
+            {
+              "titre": "Journal du Geek",
+              "lien": "www.journaldugeek.com",
+              "note": "Geek: high - tech, jeux, séries et culture populaire"
+            },
+            {
+              "titre": "Tom's Guide",
+              "lien": "www.tomsguide.fr",
+              "note": "Tests et guides d'achat pour smartphones, ordinateurs et gadgets"
+            },
+            {
+              "titre": "Next",
+              "lien": "www.next.ink",
+              "note": "Média spécialisé sur les technologies, l'innovation et le numérique"
+            },
+            {
+              "titre": "Clubic",
+              "lien": "www.clubic.com",
+              "note": "Informatique, logiciels et téléchargements"
+            },
+            {
+              "titre": "Programmez!",
+              "lien": "www.programmez.com",
+              "note": "Magazine et site pour développeurs: langages, outils et bonnes pratiques"
+            },
+            {
+              "titre": "Développez",
+              "lien": "www.developpez.com",
+              "note": "Ressources, tutoriels et forums pour développeurs francophones"
+            },
+            {
+              "titre": "Le Monde Informatique",
+              "lien": "www.lemondeinformatique.fr",
+              "note": "Informatique pour les professionnels et décideurs du secteur"
+            },
+            {
+              "titre": "Les Échos",
+              "lien": "www.lesechos.fr",
+              "note": "Quotidien économique et financier, analyses et marchés"
+            },
+            {
+              "titre": "L'Usine Nouvelle",
+              "lien": "www.usinenouvelle.com",
+              "note": "Actualité industrielle, entreprises et innovations techniques"
+            },
+            {
+              "titre": "Nature",
+              "lien": "www.nature.com",
+              "note": "Revue scientifique internationale de référence, articles et actualités"
+            },
+            {
+              "titre": "Science",
+              "lien": "www.science.org",
+              "note": "Revue scientifique américaine, recherches et actualité des"
+            },
+            {
+              "titre": "Futura Sciences",
+              "lien": "www.futura-sciences.com",
+              "note": "Vulgarisation scientifique: espace, santé, environnement et technologie"
+            },
+            {
+              "titre": "Pour la Science",
+              "lien": "www.pourlascience.fr",
+              "note": "Magazine de vulgarisation scientifique de haut niveau"
+            },
+            {
+              "titre": "The Conversation",
+              "lien": "theconversation.com/fr",
+              "note": "Articles d'universitaires, édités par des journalistes, en accès libre"
+            },
+            {
+              "titre": "TED",
+              "lien": "www.ted.com",
+              "note": "Conférences inspirantes sur sciences, société et innovation"
+            },
+            {
+              "titre": "Philosophie Magazine",
+              "lien": "www.philomag.com",
+              "note": "Magazine de philosophie appliquée à l'actualité et au quotidien"
+            },
+            {
+              "titre": "Sciences Humaines",
+              "lien": "www.scienceshumaines.com",
+              "note": "Magazine de vulgarisation en sciences humaines et sociales"
+            },
+            {
+              "titre": "Cairn",
+              "lien": "www.cairn.info",
+              "note": "Revues de sciences humaines et sociales, articles et ouvrages"
+            },
+            {
+              "titre": "Hodinkee",
+              "lien": "www.hodinkee.com",
+              "note": "Magazine consacrés aux montres de collection"
+            }
+          ]
+        },
+        {
+          "code": "SGP18-04",
+          "nom": "Radio, télévision et vidéo",
+          "sites": [
+            {
+              "titre": "Canal+",
+              "lien": "www.canalplus.com",
+              "note": "Regarder séries, films et sport en streaming avec abonnement Canal +"
+            },
+            {
+              "titre": "Netflix",
+              "lien": "www.netflix.com",
+              "note": "Regarder films, séries et documentaires en streaming"
+            },
+            {
+              "titre": "BFMTV",
+              "lien": "www.bfmtv.com",
+              "note": "Info en continu, vidéos et direct sur l'actualité française"
+            },
+            {
+              "titre": "TF1+",
+              "lien": "www.tf1.fr",
+              "note": "Replay des programmes TF1, séries, information et divertissement"
+            },
+            {
+              "titre": "France.tv",
+              "lien": "www.france.tv",
+              "note": "Replay et direct des chaînes publiques France Télévisions"
+            },
+            {
+              "titre": "M6+ / 6play",
+              "lien": "www.6play.fr",
+              "note": "Replay des chaînes M6, séries et émissions en streaming"
+            },
+            {
+              "titre": "Radio France",
+              "lien": "www.radiofrance.fr",
+              "note": "Radios publiques en direct, podcasts et"
+            },
+            {
+              "titre": "Radio.fr",
+              "lien": "www.radio.fr",
+              "note": "Écouter des radios françaises en direct, par genre ou région"
+            },
+            {
+              "titre": "YouTube",
+              "lien": "www.youtube.com",
+              "note": "Regarder, tutoriels, chaînes et diffusions en direct"
+            },
+            {
+              "titre": "Paramount+",
+              "lien": "www.canalplus.com/chaines/paramount-plus",
+              "note": "Streaming des séries et films Paramount, via Canal +"
+            },
+            {
+              "titre": "Prime Video",
+              "lien": "www.primevideo.com",
+              "note": "Films et séries en streaming avec un abonnement Amazon"
+            },
+            {
+              "titre": "Disney+",
+              "lien": "www.disneyplus.com/fr-fr",
+              "note": "Films et séries Disney, Pixar, Marvel et Star Wars"
+            },
+            {
+              "titre": "Arte",
+              "lien": "www.arte.tv/fr",
+              "note": "Documentaires, films et magazines culturels franco - allemands"
+            },
+            {
+              "titre": "Programme TV",
+              "lien": "www.programme-tv.net",
+              "note": "Programmes télé de la soirée, par chaîne et par heure"
+            },
+            {
+              "titre": "Allociné",
+              "lien": "www.allocine.fr",
+              "note": "Séances cinéma, critiques et actualité des films et séries"
+            },
+            {
+              "titre": "M6+ / 6play",
+              "lien": "www.m6.fr",
+              "note": "Replay et streaming des chaînes du groupe M6"
+            },
+            {
+              "titre": "Savoie News",
+              "lien": "www.youtube.com/@SavoieNews/videos",
+              "note": "Vidéos d'actualité locale savoyarde sur YouTube"
+            },
+            {
+              "titre": "ODS Radio",
+              "lien": "www.odsradio.com/radio/webradio/1/ods-radio-en-direct",
+              "note": "Radio locale savoyarde en direct, et musique"
+            },
+            {
+              "titre": "France 3 ARA",
+              "lien": "france3-regions.franceinfo.fr/auvergne-rhone-alpes",
+              "note": "Actualité régionale Auvergne - Rhône - Alpes en vidéo et articles"
+            },
+            {
+              "titre": "franceinfo",
+              "lien": "www.franceinfo.fr",
+              "note": "Information en continu du service public, radio, télé et web"
+            },
+            {
+              "titre": "Google Actualités",
+              "lien": "news.google.com",
+              "note": "Agrégateur d'articles de presse, personnalisable par thème"
+            },
+            {
+              "titre": "France 24",
+              "lien": "www.france24.com/fr",
+              "note": "Chaîne d'information internationale française, en plusieurs langues"
+            },
+            {
+              "titre": "Euronews",
+              "lien": "fr.euronews.com",
+              "note": "Information européenne et internationale en continu"
+            },
+            {
+              "titre": "Courrier International",
+              "lien": "www.courrierinternational.com",
+              "note": "Traduction d'articles de presse étrangère sur l'actualité mondiale"
+            },
+            {
+              "titre": "France Culture",
+              "lien": "www.radiofrance.fr/franceculture",
+              "note": "Radio culturelle: débats, documentaires et"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP19",
+      "nom": "Sortie",
+      "groupes": [
+        {
+          "code": "SGP19-01",
+          "nom": "Sorties, activités et loisirs",
+          "sites": [
+            {
+              "titre": "Center Parcs",
+              "lien": "www.centerparcs.fr",
+              "note": "Réserver un séjour nature en cottage avec piscine et activités familiales"
+            },
+            {
+              "titre": "Walibi",
+              "lien": "www.walibi.fr/fr",
+              "note": "Billets, horaires et attractions du parc Walibi Rhône - Alpes"
+            },
+            {
+              "titre": "UCPA Vitam – aquatique",
+              "lien": "www.ucpavitam.fr/fr/aquatique",
+              "note": "Réserver cours et séances à l'espace aquatique UCPA Vitam"
+            },
+            {
+              "titre": "Tripadvisor",
+              "lien": "www.tripadvisor.fr",
+              "note": "Avis de voyageurs sur hôtels, restaurants et activités"
+            },
+            {
+              "titre": "Aéroport Lyon",
+              "lien": "www.lyonaeroports.com",
+              "note": "Vols, parkings et accès des aéroports de Lyon"
+            },
+            {
+              "titre": "Tourisme Annecy",
+              "lien": "www.lac-annecy.com",
+              "note": "Que voir et faire autour du lac d'Annecy"
+            },
+            {
+              "titre": "Tourisme Lyon",
+              "lien": "www.visiterlyon.com",
+              "note": "Visites, événements et séjours à Lyon"
+            },
+            {
+              "titre": "Tourisme Grenoble",
+              "lien": "www.grenoble-tourisme.com",
+              "note": "Idées de séjours et sorties autour de Grenoble"
+            },
+            {
+              "titre": "Savoie Mont Blanc",
+              "lien": "www.savoie-mont-blanc.com",
+              "note": "Site officiel du tourisme en Savoie et Haute - Savoie"
+            },
+            {
+              "titre": "Skiinfo",
+              "lien": "www.skiinfo.fr",
+              "note": "Enneigement et conditions de ski dans les stations"
+            }
+          ]
+        },
+        {
+          "code": "SGP19-02",
+          "nom": "Voyages, vacances et hébergements",
+          "sites": [
             {
               "titre": "Accor",
               "lien": "all.accor.com",
               "note": "Réserver un hôtel Ibis, Novotel ou Mercure, en France comme ailleurs"
+            },
+            {
+              "titre": "Booking",
+              "lien": "www.booking.com",
+              "note": "Réserver hôtels et appartements, avec comparatif prix et avis"
+            },
+            {
+              "titre": "Skyscanner",
+              "lien": "www.skyscanner.fr",
+              "note": "Comparer les vols et trouver les dates les moins chères"
+            },
+            {
+              "titre": "Airbnb",
+              "lien": "www.airbnb.fr",
+              "note": "Louer un logement pour quelques nuits chez des particuliers"
+            },
+            {
+              "titre": "Conseils aux voyageurs",
+              "lien": "www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs",
+              "note": "Consignes de sécurité du ministère par pays avant de partir"
             },
             {
               "titre": "Relais et Châteaux",
@@ -3515,28 +3338,17 @@
               "titre": "Evian Resort",
               "lien": "www.evianresort.com",
               "note": "Hôtels golf du complexe Evian Resort au bord du lac"
-            }
-          ]
-        },
-        {
-          "code": "SGP17-07",
-          "nom": "Voyages et activités",
-          "sites": [
+            },
             {
               "titre": "Google Flights",
               "lien": "www.google.com/travel/flights",
               "note": "Chercher des vols suivre l'évolution des prix"
-            },
-            {
-              "titre": "Walibi",
-              "lien": "www.walibi.fr/fr",
-              "note": "Billets, horaires attractions du parc Walibi Rhône - Alpes"
             }
           ]
         },
         {
-          "code": "SGP17-08",
-          "nom": "Billetterie et spectacles",
+          "code": "SGP19-03",
+          "nom": "Culture, spectacles et billetterie",
           "sites": [
             {
               "titre": "Fnac Spectacles",
@@ -3561,13 +3373,33 @@
           ]
         },
         {
-          "code": "SGP17-09",
-          "nom": "Gastronomie et parfums",
+          "code": "SGP19-04",
+          "nom": "Restaurants et sorties gastronomiques",
           "sites": [
             {
-              "titre": "Vivino",
-              "lien": "www.vivino.com",
-              "note": "Identifier un vin, lire des avis comparer les prix"
+              "titre": "Guide Michelin",
+              "lien": "guide.michelin.com/fr/fr",
+              "note": "Restaurants étoilés et bonnes adresses sélectionnées par Michelin"
+            },
+            {
+              "titre": "Gault et Millau",
+              "lien": "fr.gaultmillau.com",
+              "note": "Guide gastronomique indépendant, critiques et sélections restaurants"
+            },
+            {
+              "titre": "Le Fooding",
+              "lien": "lefooding.com",
+              "note": "Guide décalé des restaurants et la cuisine contemporaine"
+            },
+            {
+              "titre": "La Liste",
+              "lien": "www.laliste.com",
+              "note": "Classement mondial restaurants établi à partir nombreux guides"
+            },
+            {
+              "titre": "TheFork",
+              "lien": "www.thefork.fr",
+              "note": "Réserver une table dans un restaurant, avec avis et promotions"
             }
           ]
         }
