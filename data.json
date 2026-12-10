@@ -3250,6 +3250,351 @@
           ]
         }
       ]
+    },
+    {
+      "code": "SGP21",
+      "nom": "Gratuit",
+      "groupes": [
+        {
+          "code": "SGP21-01",
+          "nom": "Bureautique et documents",
+          "sites": [
+            {
+              "titre": "LibreOffice",
+              "lien": "www.libreoffice.org/fr",
+              "note": "Suite bureautique libre et hors ligne (texte, tableur, présentation). Alternative à : Word, Excel, PowerPoint, Google Docs/Sheets/Slides"
+            },
+            {
+              "titre": "OnlyOffice",
+              "lien": "www.onlyoffice.com/fr/desktop",
+              "note": "Éditeurs de bureau gratuits, très compatibles avec les formats Microsoft. Alternative à : Microsoft 365"
+            },
+            {
+              "titre": "CryptPad",
+              "lien": "cryptpad.fr",
+              "note": "Documents, tableurs et formulaires collaboratifs chiffrés, sans publicité (1 Go gratuit). Alternative à : Google Docs, Sheets, Slides"
+            },
+            {
+              "titre": "Framapad",
+              "lien": "framapad.org",
+              "note": "Écriture collaborative simple à plusieurs, par Framasoft. Alternative à : Google Docs"
+            },
+            {
+              "titre": "Framacalc",
+              "lien": "framacalc.org",
+              "note": "Tableur collaboratif en ligne, par Framasoft. Alternative à : Google Sheets"
+            },
+            {
+              "titre": "Framaforms",
+              "lien": "framaforms.org",
+              "note": "Créer des formulaires en ligne, par Framasoft. Alternative à : Google Forms"
+            },
+            {
+              "titre": "Framadate",
+              "lien": "framadate.org",
+              "note": "Sondages pour fixer une date ou décider en groupe. Alternative à : Calendly, Doodle"
+            },
+            {
+              "titre": "Nextcloud",
+              "lien": "nextcloud.com",
+              "note": "Cloud personnel libre (fichiers, agenda, contacts) à héberger soi-même ou chez un hébergeur. Alternative à : Google Drive, OneDrive"
+            },
+            {
+              "titre": "Stirling PDF",
+              "lien": "www.stirlingpdf.com",
+              "note": "Plus de 60 outils PDF libres, utilisables en local, sans pub. Alternative à : Smallpdf"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-02",
+          "nom": "Organisation et projets",
+          "sites": [
+            {
+              "titre": "Vikunja",
+              "lien": "vikunja.io",
+              "note": "Gestionnaire de tâches libre et auto-hébergeable. Alternative à : Todoist, Microsoft To Do"
+            },
+            {
+              "titre": "Kanboard",
+              "lien": "kanboard.org",
+              "note": "Tableau kanban libre et minimaliste. Alternative à : Trello"
+            },
+            {
+              "titre": "Wekan",
+              "lien": "wekan.fi",
+              "note": "Tableau kanban libre, auto-hébergeable. Alternative à : Trello"
+            },
+            {
+              "titre": "OpenProject",
+              "lien": "www.openproject.org",
+              "note": "Gestion de projet libre (version communautaire gratuite). Alternative à : Jira, Smartsheet, ClickUp, Asana"
+            },
+            {
+              "titre": "Logseq",
+              "lien": "logseq.com",
+              "note": "Prise de notes et base de connaissances libres, en local. Alternative à : Notion, Confluence, OneNote"
+            },
+            {
+              "titre": "AppFlowy",
+              "lien": "appflowy.com",
+              "note": "Espace de notes et projets libre, données locales. Alternative à : Notion"
+            },
+            {
+              "titre": "Kimai",
+              "lien": "www.kimai.org",
+              "note": "Suivi du temps libre et auto-hébergeable. Alternative à : Clockify, Toggl"
+            },
+            {
+              "titre": "n8n",
+              "lien": "n8n.io",
+              "note": "Automatisation de tâches, version communautaire auto-hébergée gratuite. Alternative à : Zapier"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-03",
+          "nom": "Messagerie et visio",
+          "sites": [
+            {
+              "titre": "Signal",
+              "lien": "signal.org/fr",
+              "note": "Messagerie chiffrée, sans publicité, associative. Alternative à : WhatsApp, Messenger, Telegram"
+            },
+            {
+              "titre": "Mattermost",
+              "lien": "mattermost.com",
+              "note": "Messagerie d'équipe libre, auto-hébergeable. Alternative à : Slack, Teams"
+            },
+            {
+              "titre": "Zulip",
+              "lien": "zulip.com",
+              "note": "Discussion d'équipe par fils, libre. Alternative à : Slack, Discord"
+            },
+            {
+              "titre": "Framatalk",
+              "lien": "framatalk.org",
+              "note": "Visioconférence Jitsi hébergée par Framasoft. Alternative à : Zoom, Google Meet, Teams"
+            },
+            {
+              "titre": "Mastodon",
+              "lien": "joinmastodon.org/fr",
+              "note": "Réseau social libre, décentralisé, sans publicité. Alternative à : Facebook, X"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-04",
+          "nom": "Cartes et déplacements",
+          "sites": [
+            {
+              "titre": "OpenStreetMap",
+              "lien": "www.openstreetmap.org",
+              "note": "Carte libre et collaborative avec calcul d'itinéraire. Alternative à : Google Maps, Mappy, ViaMichelin"
+            },
+            {
+              "titre": "Géoportail",
+              "lien": "www.geoportail.gouv.fr",
+              "note": "Cartes IGN officielles, gratuites et sans publicité. Alternative à : Mappy, Google Maps"
+            },
+            {
+              "titre": "Organic Maps",
+              "lien": "organicmaps.app",
+              "note": "Application de cartes hors ligne, sans pub ni pistage. Alternative à : Waze, Google Maps"
+            },
+            {
+              "titre": "SHOM – marées",
+              "lien": "maree.shom.fr",
+              "note": "Prévisions de marées officielles du service hydrographique. Alternative à : Marées – maree.info"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-05",
+          "nom": "IA et traduction",
+          "sites": [
+            {
+              "titre": "LibreTranslate",
+              "lien": "libretranslate.com",
+              "note": "Traduction automatique libre. Alternative à : DeepL, Google Traduction"
+            },
+            {
+              "titre": "Ollama",
+              "lien": "ollama.com",
+              "note": "Modèles de langage en local. Alternative à : ChatGPT, Gemini, Claude"
+            },
+            {
+              "titre": "LM Studio",
+              "lien": "lmstudio.ai",
+              "note": "Interface de bureau pour exécuter des modèles en local. Alternative à : ChatGPT, Gemini"
+            },
+            {
+              "titre": "Jan",
+              "lien": "jan.ai",
+              "note": "Assistant IA libre fonctionnant hors ligne. Alternative à : ChatGPT"
+            },
+            {
+              "titre": "ComfyUI",
+              "lien": "www.comfy.org",
+              "note": "Génération d'images en local avec modèles ouverts. Alternative à : Midjourney, Firefly, Leonardo"
+            },
+            {
+              "titre": "VSCodium",
+              "lien": "vscodium.com",
+              "note": "Éditeur de code libre, sans télémétrie. Alternative à : Cursor, GitHub Copilot"
+            },
+            {
+              "titre": "Codeberg",
+              "lien": "codeberg.org",
+              "note": "Hébergement de code libre et associatif. Alternative à : GitHub"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-06",
+          "nom": "Création graphique et média",
+          "sites": [
+            {
+              "titre": "Kdenlive",
+              "lien": "kdenlive.org/fr",
+              "note": "Montage vidéo libre. Alternative à : Runway, Descript"
+            },
+            {
+              "titre": "Audacity",
+              "lien": "www.audacityteam.org",
+              "note": "Édition audio libre. Alternative à : Descript, ElevenLabs"
+            },
+            {
+              "titre": "OpenShot",
+              "lien": "www.openshot.org/fr",
+              "note": "Montage vidéo libre et simple. Alternative à : Descript"
+            },
+            {
+              "titre": "Scribus",
+              "lien": "www.scribus.net",
+              "note": "Mise en page libre pour flyers et affiches. Alternative à : Canva, Vistaprint"
+            },
+            {
+              "titre": "Openverse",
+              "lien": "openverse.org",
+              "note": "Images et audio libres de droits, sans pub. Alternative à : Freepik"
+            },
+            {
+              "titre": "Wikimedia Commons",
+              "lien": "commons.wikimedia.org",
+              "note": "Médiathèque libre d'images, sons et vidéos. Alternative à : Freepik"
+            },
+            {
+              "titre": "Europass",
+              "lien": "europa.eu/europass/fr",
+              "note": "Créer un CV et une lettre en ligne, service européen gratuit. Alternative à : Canva (CV)"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-07",
+          "nom": "Vidéo, musique et lecture",
+          "sites": [
+            {
+              "titre": "PeerTube",
+              "lien": "joinpeertube.org/fr",
+              "note": "Vidéo décentralisée et libre, sans publicité. Alternative à : YouTube"
+            },
+            {
+              "titre": "NewPipe",
+              "lien": "newpipe.net",
+              "note": "Client YouTube libre et sans pub (Android). Alternative à : YouTube, YouTube Music"
+            },
+            {
+              "titre": "Navidrome",
+              "lien": "www.navidrome.org",
+              "note": "Serveur de musique personnel libre. Alternative à : YouTube Music"
+            },
+            {
+              "titre": "Open Library",
+              "lien": "openlibrary.org",
+              "note": "Catalogue de livres libre, avec prêt numérique. Alternative à : Babelio"
+            },
+            {
+              "titre": "Wikisource",
+              "lien": "fr.wikisource.org",
+              "note": "Textes littéraires du domaine public. Alternative à : Amazon (livres)"
+            },
+            {
+              "titre": "Project Gutenberg",
+              "lien": "www.gutenberg.org",
+              "note": "Livres numériques du domaine public. Alternative à : Amazon (livres)"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-08",
+          "nom": "Savoirs et apprentissage",
+          "sites": [
+            {
+              "titre": "Khan Academy",
+              "lien": "fr.khanacademy.org",
+              "note": "Cours gratuits sans publicité, associatif. Alternative à : Coursera, edX, OpenClassrooms"
+            },
+            {
+              "titre": "Lumni",
+              "lien": "www.lumni.fr",
+              "note": "Contenus éducatifs gratuits du service public. Alternative à : Coursera"
+            },
+            {
+              "titre": "Wikiversité",
+              "lien": "fr.wikiversity.org",
+              "note": "Cours libres collaboratifs. Alternative à : Coursera, edX"
+            },
+            {
+              "titre": "Wikibooks – Livre de cuisine",
+              "lien": "fr.wikibooks.org/wiki/Livre_de_cuisine",
+              "note": "Recettes libres, sans publicité. Alternative à : Marmiton, 750g, Cuisine AZ"
+            },
+            {
+              "titre": "Stellarium Web",
+              "lien": "stellarium-web.org",
+              "note": "Planétarium en ligne avec phases de la lune. Alternative à : Calendrier lunaire"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-09",
+          "nom": "Sécurité et vie privée",
+          "sites": [
+            {
+              "titre": "Bitwarden",
+              "lien": "bitwarden.com",
+              "note": "Gestionnaire de mots de passe libre, offre gratuite complète. Alternative à : Mots de passe dans le navigateur"
+            },
+            {
+              "titre": "KeePassXC",
+              "lien": "keepassxc.org",
+              "note": "Gestionnaire de mots de passe libre et local. Alternative à : Gestionnaires payants"
+            },
+            {
+              "titre": "Proton VPN",
+              "lien": "protonvpn.com",
+              "note": "VPN gratuit sans publicité ni limite de données. Alternative à : VPN à pub"
+            },
+            {
+              "titre": "Brave Search",
+              "lien": "search.brave.com",
+              "note": "Moteur de recherche indépendant, sans pistage. Alternative à : Google Search, Bing"
+            },
+            {
+              "titre": "SearXNG",
+              "lien": "searx.space",
+              "note": "Métamoteur libre, sans pistage, via des instances publiques. Alternative à : Google Search, Bing"
+            },
+            {
+              "titre": "Open Prices",
+              "lien": "prices.openfoodfacts.org",
+              "note": "Prix des produits relevés par la communauté, libre. Alternative à : Idealo, Prixing"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
