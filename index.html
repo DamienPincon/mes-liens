@@ -185,8 +185,8 @@
     0%   { transform: translateX(0); }
     20%  { transform: translateX(-4px); }
     40%  { transform: translateX(4px); }
-    60%  { transform: translateX(-4px); }
-    80%  { transform: translateX(4px); }
+    60%  { transform: translateX(-8px); }
+    80%  { transform: translateX(8px); }
     100% { transform: translateX(0); }
   }
 
@@ -204,10 +204,12 @@
     writing-mode: vertical-rl;
     transform: rotate(180deg);
     padding: 8px 8px;
+    /*
     font-weight: 700;
     font-size: 0.95rem;
+    background: var(--accent-soft);
+    */
     color: var(--accent);
-    /*background: var(--accent-soft);*/
     display: flex;
     align-items: center;
     justify-content: center;
