@@ -342,6 +342,8 @@
 <footer id="footer"></footer>
 
 <script>
+const params = new URLSearchParams(window.location.search);
+const nomjson = params.get('data') || 'data';
 (function () {
   "use strict";
 
@@ -470,7 +472,7 @@
   }
 
   /* ---------- Données et rendu ---------- */
-  const DATA_URL = "https://damienpincon.github.io/mes-liens/data.json";
+  const DATA_URL = "https://damienpincon.github.io/mes-liens/"+nomjson+".json";
   const ColA = document.getElementById("ColA");
   const ColB = document.getElementById("ColB");
   const ZH3 = document.getElementById("ZH3");
