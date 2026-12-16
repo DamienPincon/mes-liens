@@ -1,0 +1,565 @@
+{
+  "sur_groupes": [
+    {
+      "code": "SGP01",
+      "nom": "Ville et institutions",
+      "groupes": [
+        {
+          "code": "SGP01-01",
+          "nom": "Mairie et agglo",
+          "sites": [
+            {
+              "titre": "Ville de Chambéry",
+              "lien": "www.chambery.fr",
+              "note": "Site officiel de la Ville: démarches, agenda, musées et actualités municipales"
+            },
+            {
+              "titre": "Grand Chambéry",
+              "lien": "www.grandchambery.fr",
+              "note": "Site de l'agglomération: déchets, équipements sportifs, transports et services aux habitants"
+            },
+            {
+              "titre": "CMag n°93 – Grand Chambéry",
+              "lien": "www.grandchambery.fr/fileadmin/mediatheque/Grand-chambery/E-publication/2026/CMag93_web.pdf",
+              "note": "Magazine de l'agglomération, édition hiver 2026, avec consultation en ligne des habitants"
+            },
+            {
+              "titre": "Département de la Savoie",
+              "lien": "www.savoie.fr",
+              "note": "Site du Département: actualités, aides et services pour les Savoyards"
+            },
+            {
+              "titre": "Savoie Mag – décembre 2025",
+              "lien": "www.savoie.fr/web/sw_167791/maquette-bat-v2-01-12-25",
+              "note": "Numéro du magazine départemental: l'actualité de la Savoie en images"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-02",
+          "nom": "Justice et territoire",
+          "sites": [
+            {
+              "titre": "Cour d'appel de Chambéry",
+              "lien": "www.cours-appel.justice.fr/chambery",
+              "note": "Juridictions, avocats, notaires, médiateurs et justice de proximité du ressort"
+            },
+            {
+              "titre": "Banatic – fiche commune",
+              "lien": "www.banatic.interieur.gouv.fr/commune/73065-Chamb%C3%A9ry",
+              "note": "Fiche officielle de Chambéry: mairie, code INSEE et intercommunalité"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-03",
+          "nom": "Fiches et données",
+          "sites": [
+            {
+              "titre": "Villes à vivre – Chambéry",
+              "lien": "www.villesavivre.fr/chambery-73065/",
+              "note": "Fiche de la ville: population, maire et coordonnées de la mairie"
+            },
+            {
+              "titre": "Bien dans ma ville – Chambéry",
+              "lien": "www.bien-dans-ma-ville.fr/blog/?ville=chambery",
+              "note": "Blog et statistiques sur Chambéry, avec classements de villes"
+            },
+            {
+              "titre": "Jardins collectifs Grand Chambéry",
+              "lien": "www.data.gouv.fr/en/datasets/jardins-collectifs-de-lagglomeration-de-grand-chambery/",
+              "note": "Carte des jardins collectifs de l'agglomération, publiée par Incroyables Comestibles Chambéry"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-04",
+          "nom": "Patrimoine et histoire",
+          "sites": [
+            {
+              "titre": "Geneawiki – Chambéry",
+              "lien": "fr.geneawiki.com/wiki/73065_-_Chamb%C3%A9ry",
+              "note": "Fiche généalogique: cartes postales anciennes, patrimoine bâti et repères historiques"
+            },
+            {
+              "titre": "Patrimoine Auvergne-Rhône-Alpes",
+              "lien": "patrimoine.auvergnerhonealpes.fr",
+              "note": "Inventaire du patrimoine régional, avec dossiers et photos d'archives sur Chambéry"
+            },
+            {
+              "titre": "BnF data – château des ducs de Savoie",
+              "lien": "data.bnf.fr/15174715/chambery__chateau_des_ducs_de_savoie__savoie__france_/en.pdf",
+              "note": "Documents et images de la BnF sur le château des ducs de Savoie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP02",
+      "nom": "Municipales et presse",
+      "groupes": [
+        {
+          "code": "SGP02-01",
+          "nom": "Résultats",
+          "sites": [
+            {
+              "titre": "Résultats municipales 2026 – Intérieur",
+              "lien": "www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/84/73/73065/index.html",
+              "note": "Résultats officiels du ministère: listes, voix et sièges à Chambéry"
+            },
+            {
+              "titre": "La-Mairie.com – municipales 2026",
+              "lien": "www.la-mairie.com/chambery/elections/municipales-2026",
+              "note": "Résultats et candidats des deux tours des 22 et 29 mars 2026"
+            },
+            {
+              "titre": "Mon-maire.fr – Chambéry",
+              "lien": "www.mon-maire.fr/?p=64441",
+              "note": "Fiche du maire élu en 2026 et composition du conseil municipal"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-02",
+          "nom": "Presse locale",
+          "sites": [
+            {
+              "titre": "Le Dauphiné Libéré",
+              "lien": "www.ledauphine.com",
+              "note": "Quotidien régional: actualité de Chambéry, de la Savoie et des Alpes"
+            },
+            {
+              "titre": "info.fr – Repentin réélu",
+              "lien": "info.fr/chambery-repentin-reelu-justesse-rn-conseil-municipal-2026/",
+              "note": "Article sur la réélection de justesse du maire au second tour de mars 2026"
+            },
+            {
+              "titre": "info.fr – nouvelle équipe municipale",
+              "lien": "info.fr/chambery-nouvelle-equipe-municipale-budget-vert-2026/",
+              "note": "Première séance de la nouvelle équipe et débat sur le budget vert"
+            },
+            {
+              "titre": "RCF Savoie",
+              "lien": "www.rcf.fr/articles/actualite/une-ville-des-enjeux-chambery-lheure-de-la-clarification-a-gauche",
+              "note": "Enquête radio sur les huit listes et l'éparpillement à gauche avant le scrutin"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-03",
+          "nom": "Analyses et débats",
+          "sites": [
+            {
+              "titre": "Ground News – bilan du mandat",
+              "lien": "ground.news/article/assessment-of-mayors-housing-ecology-local-democracy-thierry-repentin-mayor-of-chambery-has-he-kept-his-promises",
+              "note": "Bilan du mandat du maire, repris du Dauphiné Libéré (en anglais)"
+            },
+            {
+              "titre": "France TV Pro – débat des candidats",
+              "lien": "www.francetvpro.fr/contenu-de-presse/76160349",
+              "note": "Débat des candidats à la mairie diffusé sur france.tv et ICI Alpes le 11 mars 2026"
+            },
+            {
+              "titre": "Wikipédia – Thierry Repentin",
+              "lien": "en.wikipedia.org/wiki/Thierry_Repentin",
+              "note": "Biographie du maire de Chambéry et président de Grand Chambéry (en anglais)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP03",
+      "nom": "Tour de France",
+      "groupes": [
+        {
+          "code": "SGP03-01",
+          "nom": "Sites locaux",
+          "sites": [
+            {
+              "titre": "Chambéry Montagnes – Tour 2026",
+              "lien": "www.chamberymontagnes.com/en/landing/tour-de-france-2026/",
+              "note": "Page officielle du Tour de France 2026: départ de Chambéry le 22 juillet"
+            },
+            {
+              "titre": "Explore Chambéry Montagnes – parcours",
+              "lien": "explore.chamberymontagnes.com/en/routes/stage-of-the-2026-tour-de-france",
+              "note": "Parcours cyclo reprenant l'étape du Tour, environ 174 km et 2 200 m de dénivelé"
+            },
+            {
+              "titre": "Le Tour à Chambéry",
+              "lien": "www.letourachambery.fr",
+              "note": "Site dédié à l'accueil du Tour de France à Chambéry"
+            },
+            {
+              "titre": "Unidivers – départ place du Centenaire",
+              "lien": "unidivers.fr/event/tour-de-france-hommes-2026-chambery-savoie-2026-07-22/",
+              "note": "Fiche événement du départ, place du Centenaire, avec fête populaire toute la journée"
+            },
+            {
+              "titre": "Savoie.fr – restrictions de circulation",
+              "lien": "www.savoie.fr/web/sw_179160/tour-de-france-2026-restrictions-de-circulation-du-22-au-25-juillet-2026-pdf-202-ko",
+              "note": "Communiqué du Département sur les restrictions de circulation des étapes 17 et 20"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-02",
+          "nom": "Parcours et direct",
+          "sites": [
+            {
+              "titre": "Orange Sports – profil de l'étape",
+              "lien": "sports.orange.fr/cyclisme/tour-de-france/parcours/article/tour-de-france-2026-le-profil-de-la-17e-etape-exclu-CNT000002qfZWh.html",
+              "note": "Profil de la 17e étape Chambéry–Voiron: 175 km et 2 361 m de dénivelé"
+            },
+            {
+              "titre": "Orange Sports – direct",
+              "lien": "sports.orange.fr/cyclisme/tour-de-france/live/tour-de-france-revivez-la-17e-etape-exclu-CNT000002qCRub.html",
+              "note": "Direct commenté de la 17e étape du Tour de France 2026"
+            },
+            {
+              "titre": "Vélo 101",
+              "lien": "www.velo101.com/courses/tour-de-france/presentation-de-la-17eme-etape-du-tour-de-france-2026/",
+              "note": "Présentation de l'étape: sprinteurs ou baroudeurs, avec horaires de diffusion"
+            },
+            {
+              "titre": "Cyclingnews",
+              "lien": "www.cyclingnews.com/pro-cycling/racing/tour-de-france-2026-stage-17-preview/",
+              "note": "Avant-course de l'étape 17 Chambéry–Voiron, horaires et distance (en anglais)"
+            },
+            {
+              "titre": "Dico du sport",
+              "lien": "dicodusport.fr/blog/?p=675308",
+              "note": "Parcours détaillé et profil de l'étape, avec dénivelé positif"
+            },
+            {
+              "titre": "Coulisses TV",
+              "lien": "www.coulisses-tv.fr/index.php/sport/item/54918-17%C3%A8me-%C3%A9tape-du-tour-de-france-mercredi-22-juillet-2026-chambery-voiron-sur-france-3-france-2",
+              "note": "Programme de diffusion de l'étape sur France 3 et France 2"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-03",
+          "nom": "Presse",
+          "sites": [
+            {
+              "titre": "Sky TG24",
+              "lien": "tg24.sky.it/sport/2026/07/22/tour-de-france-2026-tappa-oggi-classifica",
+              "note": "Présentation de la 17e étape Chambéry–Voiron par la presse italienne"
+            },
+            {
+              "titre": "Sud Radio",
+              "lien": "www.sudradio.fr/sport-rugby/sport/la-dix-septieme-etape-du-tour-dernier-repit-avant-la-haute-montagne",
+              "note": "Dépêche AFP: dernière étape de transition avant trois jours de haute montagne"
+            },
+            {
+              "titre": "Lyon Capitale – Tour 2027",
+              "lien": "www.lyoncapitale.fr/actualite/drome-le-tour-de-france-fera-son-retour-a-valence-en-2027-pour-une-arrivee-d-etape",
+              "note": "Annonce d'une étape 2027 au départ de Chambéry, avec arrivée à Valence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP04",
+      "nom": "Sport local",
+      "groupes": [
+        {
+          "code": "SGP04-01",
+          "nom": "Handball",
+          "sites": [
+            {
+              "titre": "Chambéry Savoie Mont Blanc Handball",
+              "lien": "www.chamberysavoiehandball.com",
+              "note": "Site du club de handball, pensionnaire de la Starligue"
+            },
+            {
+              "titre": "The-Sports.org – CSMBH",
+              "lien": "www.the-sports.org/handball-chambery-savoie-mt-blanc-hb-results-identity-equ73.html",
+              "note": "Résultats, identité et palmarès du Chambéry Savoie Mt-Blanc HB"
+            },
+            {
+              "titre": "Eurosport – Chambéry HB",
+              "lien": "www.eurosport.fr/handball/equipes/chambery-savoie-hb/equipe.shtml",
+              "note": "Fiche équipe, calendrier et scores en direct du club"
+            },
+            {
+              "titre": "ScoreNco – Chambéry SMBH",
+              "lien": "scorenco.com/hand/clubs/chambery-savoie-mont-blanc-handball-2jdo",
+              "note": "Équipes, matchs et classements du club, des jeunes aux seniors"
+            },
+            {
+              "titre": "Global Sports Archive – Chambéry SMBH",
+              "lien": "globalsportsarchive.com/team/handball/chambery-smbh/26602/",
+              "note": "Historique, résultats et calendrier du club (en anglais)"
+            },
+            {
+              "titre": "Sportmag – Erick Mathé prolongé",
+              "lien": "sportmag.fr/handball-erick-mathe-et-chambe-confiance-renouvelee",
+              "note": "Prolongation de l'entraîneur Erick Mathé à Chambéry jusqu'en 2027"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-02",
+          "nom": "Football",
+          "sites": [
+            {
+              "titre": "Livefoot – Chambéry Savoie Football",
+              "lien": "www.livefoot.fr/equipe/chambery-savoie-football/actualite/6/",
+              "note": "Actualité et résultats du club en Régional 1"
+            },
+            {
+              "titre": "OL – partenariat avec Chambéry SF",
+              "lien": "www.olympique-et-lyonnais.com/lol-prolonge-son-partenariat-avec-le-chambery-savoie-football,412160.html",
+              "note": "Article sur la prolongation du partenariat entre l'OL et Chambéry Savoie Football"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-03",
+          "nom": "Athlétisme",
+          "sites": [
+            {
+              "titre": "Entente Athlétique Chambéry",
+              "lien": "www.eachambery.com",
+              "note": "Club d'athlétisme de Chambéry, organisateur du cross des Éléphants"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP05",
+      "nom": "Culture et sorties",
+      "groupes": [
+        {
+          "code": "SGP05-01",
+          "nom": "Tourisme et voisins",
+          "sites": [
+            {
+              "titre": "Chambéry Montagnes",
+              "lien": "www.chamberymontagnes.com",
+              "note": "Office de tourisme: sorties, hébergements, agenda et idées de visite"
+            },
+            {
+              "titre": "Agenda du week-end – 27 au 29 novembre",
+              "lien": "www.chamberymontagnes.com/app/uploads/chambery/2026/11/Agenda-du-weekend-du-27-au-29-novembre-2026.pdf",
+              "note": "Agenda du week-end: Noël à Chambéry, spectacles et animations"
+            },
+            {
+              "titre": "Ville de Challes-les-Eaux",
+              "lien": "www.ville-challesleseaux.fr/accueil",
+              "note": "Site de la commune voisine, citée dans l'agenda des sorties de Chambéry"
+            }
+          ]
+        },
+        {
+          "code": "SGP05-02",
+          "nom": "Guides et photos",
+          "sites": [
+            {
+              "titre": "Routard – photos de Chambéry",
+              "lien": "www.routard.com/fr/photo/p/chambery",
+              "note": "Photos de voyage de Chambéry partagées par la communauté du Routard"
+            },
+            {
+              "titre": "France This Way – Chambéry",
+              "lien": "www.fr.francethisway.com/gallery.php?place=Chambery",
+              "note": "Galerie de photos de Chambéry et de ses environs"
+            },
+            {
+              "titre": "France Voyage – Chambéry",
+              "lien": "www.france-voyage.com/cities-towns/chambery-29413.htm",
+              "note": "Photos, monuments et fiche touristique de la ville"
+            }
+          ]
+        },
+        {
+          "code": "SGP05-03",
+          "nom": "Spectacles",
+          "sites": [
+            {
+              "titre": "Malraux – Scène nationale",
+              "lien": "www.malrauxchambery.fr",
+              "note": "Spectacles, expositions et cinéma CinéMalraux, au Carré Curial"
+            },
+            {
+              "titre": "Le Théâtre 40",
+              "lien": "www.letheatre40.com",
+              "note": "Pièces de théâtre à venir à Chambéry"
+            }
+          ]
+        },
+        {
+          "code": "SGP05-04",
+          "nom": "Musées et lecture",
+          "sites": [
+            {
+              "titre": "Eurêka – culture scientifique",
+              "lien": "www.chambery.fr/35-eureka.htm",
+              "note": "Centre de culture scientifique de Chambéry: expositions et conférences"
+            },
+            {
+              "titre": "Patrimoine et musées de Chambéry",
+              "lien": "www.chambery.fr/97-patrimoine.htm",
+              "note": "Musée des Beaux-Arts, Charmettes, Museum et musée Savoisien, avec Nuit des musées"
+            },
+            {
+              "titre": "Bouquet des bibliothèques",
+              "lien": "www.lebouquetdesbibliotheques.fr/chambery",
+              "note": "Médiathèques de Chambéry: catalogue et animations, dont les Racontines"
+            },
+            {
+              "titre": "Fabula – colloque Beaux-Arts",
+              "lien": "www.fabula.org/actualites/137028/colloque-internationel-arts-litterature-et-politique-dans-les-etats-de.html",
+              "note": "Annonce d'un colloque international au musée des Beaux-Arts de Chambéry"
+            }
+          ]
+        },
+        {
+          "code": "SGP05-05",
+          "nom": "Salons",
+          "sites": [
+            {
+              "titre": "Motor1 – Chambéry Auto Moto Rétro",
+              "lien": "fr.motor1.com/news/817467/chambery-auto-moto-retro-2026-presentation/",
+              "note": "Salon des 5 et 6 décembre 2026 à Savoiexpo, pour sa 25e édition"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP06",
+      "nom": "Études et emploi",
+      "groupes": [
+        {
+          "code": "SGP06-01",
+          "nom": "Université",
+          "sites": [
+            {
+              "titre": "Université Savoie Mont Blanc",
+              "lien": "www.univ-smb.fr",
+              "note": "Formations, recherche et vie étudiante, avec le campus de Jacob-Bellecombette"
+            },
+            {
+              "titre": "Formations USMB",
+              "lien": "formations.univ-smb.fr",
+              "note": "Catalogue des formations et fiches de cours de l'université"
+            },
+            {
+              "titre": "IAE Savoie Mont Blanc",
+              "lien": "formations-iae.univ-smb.fr",
+              "note": "Fiches de cours de l'IAE, à Jacob-Bellecombette"
+            }
+          ]
+        },
+        {
+          "code": "SGP06-02",
+          "nom": "Orientation",
+          "sites": [
+            {
+              "titre": "ONISEP – USMB",
+              "lien": "www.onisep.fr/ressources/structures-enseignement/auvergne-rhone-alpes/savoie/universite-savoie-mont-blanc",
+              "note": "Fiche de l'université: adresse, contacts et 118 formations"
+            },
+            {
+              "titre": "Parcoursup – licence de droit",
+              "lien": "dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=8811",
+              "note": "Fiche Parcoursup de la licence de droit à Jacob-Bellecombette"
+            },
+            {
+              "titre": "HCERES – rapport sur l'USMB",
+              "lien": "www.hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/A2027-EV-0730858L-DEE-ETAB270026126-RD.pdf",
+              "note": "Rapport d'évaluation de l'université, publié le 26 novembre 2026"
+            }
+          ]
+        },
+        {
+          "code": "SGP06-03",
+          "nom": "Emploi",
+          "sites": [
+            {
+              "titre": "Choisir le service public",
+              "lien": "choisirleservicepublic.gouv.fr/offre-emploi/gestionnaire-administratif-fh-reference-2026-2360615/",
+              "note": "Offre de la fonction publique à Chambéry, à l'Université Savoie Mont Blanc"
+            },
+            {
+              "titre": "Welcome to the Jungle – Chambéry",
+              "lien": "www.welcometothejungle.com/fr/pages/emploi-chambery-73000",
+              "note": "Offres d'emploi en CDI à Chambéry (73000)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP07",
+      "nom": "Logement et plans",
+      "groupes": [
+        {
+          "code": "SGP07-01",
+          "nom": "Immobilier particuliers",
+          "sites": [
+            {
+              "titre": "Orpi – Chambéry",
+              "lien": "www.orpi.com/immobilier-chambery/",
+              "note": "Biens à vendre et chiffres clés du marché immobilier à Chambéry"
+            },
+            {
+              "titre": "Orpi – quartier Centre-ville",
+              "lien": "www.orpi.com/immobilier-chambery-centre-ville/",
+              "note": "Commerces, restaurants et vie nocturne du centre-ville"
+            },
+            {
+              "titre": "SeLoger – édito",
+              "lien": "edito.seloger.com/node/13968",
+              "note": "Interview sur le dynamisme du marché du neuf dans le bassin chambérien"
+            },
+            {
+              "titre": "Le Site Immo – Chambéry",
+              "lien": "www.lesiteimmo.com/immobilier/chambery-73000",
+              "note": "Annonces, prix et marché local à Chambéry (73000)"
+            }
+          ]
+        },
+        {
+          "code": "SGP07-02",
+          "nom": "Immobilier professionnel",
+          "sites": [
+            {
+              "titre": "Capifrance – locaux pro",
+              "lien": "www.capifrance.fr/en/realestate/trades/realty/chambery_73",
+              "note": "Annonces de locaux d'entreprise et de fonds de commerce à Chambéry"
+            },
+            {
+              "titre": "Zimo – immobilier professionnel",
+              "lien": "www.zimo.fr/annonces/immobilier-professionnel/chambery-73000",
+              "note": "Annonces de bureaux, bars et restaurants à Chambéry"
+            },
+            {
+              "titre": "Cristal Habitat – Banque des Territoires",
+              "lien": "www.banquedesterritoires.fr/sites/default/files/2026-07/BDT%20REX%20Cristal%20habitat%20VF_juillet2026.pdf",
+              "note": "Note de juillet 2026 sur l'opérateur immobilier du cœur de ville"
+            }
+          ]
+        },
+        {
+          "code": "SGP07-03",
+          "nom": "Plans",
+          "sites": [
+            {
+              "titre": "Mappy – Chambéry 73000",
+              "lien": "fr.mappy.com/plan/73000-chambery",
+              "note": "Plan de Chambéry: hôtels, parkings et rues du 73000"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
