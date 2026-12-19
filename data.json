@@ -56,8 +56,8 @@
           ]
         },
         {
-          "code": "SGP00-02",
-          "nom": "IA",
+          "code": "SGP00-02A",
+          "nom": "IA – Assistants généralistes",
           "sites": [
             {
               "titre": "Gemini",
@@ -108,7 +108,13 @@
               "titre": "Meta AI",
               "lien": "www.meta.ai",
               "note": "De Meta, accessible avec un compte Facebook ou Instagram"
-            },
+            }
+          ]
+        },
+        {
+          "code": "SGP00-02B",
+          "nom": "IA – Recherche, savoirs & docs",
+          "sites": [
             {
               "titre": "Perplexity",
               "lien": "www.perplexity.ai",
@@ -130,6 +136,22 @@
               "note": "Chercher des réponses scientifiques appuyées sur des publications évaluées"
             },
             {
+              "titre": "DeepL",
+              "lien": "www.deepl.com/fr",
+              "note": "Traduire textes et documents avec une qualité réputée supérieure"
+            },
+            {
+              "titre": "Gamma",
+              "lien": "www.gamma.app",
+              "note": "Créer présentations et documents à partir d'un simple plan"
+            }
+          ]
+        },
+        {
+          "code": "SGP00-02C",
+          "nom": "IA – Plateformes, hubs & local",
+          "sites": [
+            {
               "titre": "Hugging Face",
               "lien": "huggingface.co",
               "note": "De modèles, jeux de données et démonstrations"
@@ -148,17 +170,13 @@
               "titre": "Poe",
               "lien": "poe.com",
               "note": "Discuter avec plusieurs chatbots depuis une seule application"
-            },
-            {
-              "titre": "DeepL",
-              "lien": "www.deepl.com/fr",
-              "note": "Traduire textes et documents avec une qualité réputée supérieure"
-            },
-            {
-              "titre": "Gamma",
-              "lien": "www.gamma.app",
-              "note": "Créer présentations et documents à partir d'un simple plan"
-            },
+            }
+          ]
+        },
+        {
+          "code": "SGP00-02D",
+          "nom": "IA – Code & apps",
+          "sites": [
             {
               "titre": "Cursor",
               "lien": "cursor.com",
@@ -193,7 +211,13 @@
               "titre": "Bolt",
               "lien": "bolt.new",
               "note": "Créer et déployer une application web depuis une simple consigne"
-            },
+            }
+          ]
+        },
+        {
+          "code": "SGP00-02E",
+          "nom": "IA – Image, vidéo & audio",
+          "sites": [
             {
               "titre": "Midjourney",
               "lien": "www.midjourney.com",
@@ -511,18 +535,7 @@
         {
           "code": "SGP01-03",
           "nom": "Repères",
-          "sites": [
-            {
-              "titre": "Calendrier lunaire",
-              "lien": "www.calendrier-365.fr/lune/calendrier-lunaire.html",
-              "note": "Suivre les phases de la lune, jour par jour, pour jardiner ou observer"
-            },
-            {
-              "titre": "Almanach Free",
-              "lien": "almanach-free.fr",
-              "note": "Calendrier, saints du jour, lune dictons au quotidien"
-            }
-          ]
+          "sites": []
         }
       ]
     },
@@ -548,16 +561,6 @@
               "titre": "Scrum.org",
               "lien": "www.scrum.org",
               "note": "Ressources, formations et certifications officielles de la méthode Scrum"
-            },
-            {
-              "titre": "SAFe",
-              "lien": "scaledagileframework.com",
-              "note": "Cadre de pour faire collaborer plusieurs équipes agiles à grande échelle"
-            },
-            {
-              "titre": "Harvard Business Review France",
-              "lien": "www.hbrfrance.fr",
-              "note": "Articles de management, stratégie et leadership traduits de Harvard Business Review"
             }
           ]
         },
@@ -579,16 +582,6 @@
               "titre": "Glassdoor",
               "lien": "www.glassdoor.fr",
               "note": "Avis de salariés et niveaux de salaire avant de postuler quelque part"
-            },
-            {
-              "titre": "Welcome to the Jungle",
-              "lien": "www.welcometothejungle.com/fr",
-              "note": "Offres en start - up et entreprises, avec fiches sur leur culture"
-            },
-            {
-              "titre": "LinkedIn",
-              "lien": "www.linkedin.com",
-              "note": "Réseau professionnel: profil, offres d'emploi et contacts de recherche"
             }
           ]
         },
@@ -610,46 +603,6 @@
               "titre": "France Travail – offres locales",
               "lien": "candidat.francetravail.fr/offres/recherche?emission=1&lieux=73179&offresPartenaires=true&rayon=5&tri=2",
               "note": "D'emploi dans un rayon de cinq kilomètres autour de La Motte - Servolex"
-            },
-            {
-              "titre": "La Bonne Boite",
-              "lien": "labonneboite.francetravail.fr",
-              "note": "Repérer les entreprises locales susceptibles de recruter prochainement"
-            },
-            {
-              "titre": "Apec",
-              "lien": "www.apec.fr",
-              "note": "D'emploi pour cadres et conseils de carrière"
-            },
-            {
-              "titre": "Apec – événements",
-              "lien": "www.apec.fr/nos-evenements.html",
-              "note": "Agenda des forums et rencontres emploi cadres de l'Apec"
-            },
-            {
-              "titre": "Indeed",
-              "lien": "fr.indeed.com",
-              "note": "Chercher des d'emploi et déposer son CV en ligne"
-            },
-            {
-              "titre": "HelloWork",
-              "lien": "www.hellowork.com",
-              "note": "D'emploi et conseils carrière pour tous les secteurs"
-            },
-            {
-              "titre": "Cadremploi",
-              "lien": "www.cadremploi.fr",
-              "note": "D'emploi cadres, salaires et conseils pour évoluer"
-            },
-            {
-              "titre": "Mission Locale",
-              "lien": "www.missionlocale.fr",
-              "note": "Accompagnement des jeunes de 16 à 25 ans vers emploi et formation"
-            },
-            {
-              "titre": "Choisir le service public",
-              "lien": "choisirleservicepublic.gouv.fr",
-              "note": "D'emploi de la fonction publique, par concours ou contrat"
             }
           ]
         },
@@ -671,51 +624,6 @@
               "titre": "CH Métropole Savoie – recrutement",
               "lien": "www.ch-metropole-savoie.fr/5032-offres-d-emploi.htm",
               "note": "Offres d'emploi du centre hospitalier de Chambéry et Aix"
-            },
-            {
-              "titre": "Département de la Savoie – recrutement",
-              "lien": "www.savoie.fr/web/sw_171680/Recrutement/Desengagements",
-              "note": "Offres d'emploi et concours du Département de la Savoie"
-            },
-            {
-              "titre": "Ville de Chambéry – offres",
-              "lien": "www.chambery.fr/356-offres-d-emploi.htm",
-              "note": "Offres d'emploi et stages de la ville de Chambéry"
-            },
-            {
-              "titre": "Grand Chambéry – recrutement",
-              "lien": "simplici.grandchambery.fr/recrutement",
-              "note": "Candidatures et offres d'emploi de l'agglomération Grand Chambéry"
-            },
-            {
-              "titre": "Université Savoie Mont Blanc – recrutement",
-              "lien": "univ-smb.nous-recrutons.fr",
-              "note": "Offres d'emploi et concours de l'Université Savoie Mont Blanc"
-            },
-            {
-              "titre": "Crédit Agricole Savoie – recrutement",
-              "lien": "recrutement.ca-des-savoie.fr",
-              "note": "Offres d'emploi et stages de la caisse régionale des Savoie"
-            },
-            {
-              "titre": "Jean Lain – offres d'emploi",
-              "lien": "mobilite.jeanlain.com/carriere/nos-offres-emploi",
-              "note": "Offres d'emploi du groupe de concessions automobiles savoyard"
-            },
-            {
-              "titre": "Armée – s'engager",
-              "lien": "www.sengager.fr",
-              "note": "Métiers, conditions et candidatures pour s'engager dans l'armée"
-            },
-            {
-              "titre": "CCI Savoie",
-              "lien": "www.savoie.cci.fr",
-              "note": "Services et actualités de la chambre de commerce de Savoie"
-            },
-            {
-              "titre": "CCI Savoie – événements",
-              "lien": "www.savoie.cci.fr/evenements",
-              "note": "Agenda des rencontres et formations pour entrepreneurs savoyards"
             }
           ]
         },
@@ -737,26 +645,6 @@
               "titre": "Initiative France",
               "lien": "www.initiative-france.fr",
               "note": "Financer et accompagner la création d'entreprise par des prêts d'honneur"
-            },
-            {
-              "titre": "1 Jeune 1 Mentor",
-              "lien": "www.1jeune1mentor.fr",
-              "note": "Trouver un mentor pour être accompagné dans ses études ou son projet"
-            },
-            {
-              "titre": "BNI",
-              "lien": "www.bni.fr",
-              "note": "Réseau d'échanges de recommandations entre dirigeants et indépendants"
-            },
-            {
-              "titre": "Savoie Technolac",
-              "lien": "www.savoie-technolac.com",
-              "note": "Parc technologique de Savoie Technolac: entreprises, formation et services"
-            },
-            {
-              "titre": "Université Savoie Mont Blanc",
-              "lien": "www.univ-smb.fr",
-              "note": "Site de l'Université Savoie Mont Blanc: formations, laboratoires et actualités"
             }
           ]
         },
@@ -778,26 +666,6 @@
               "titre": "Pix",
               "lien": "www.pix.fr",
               "note": "Évaluer et certifier ses compétences numériques en ligne"
-            },
-            {
-              "titre": "FUN MOOC",
-              "lien": "www.fun-mooc.fr",
-              "note": "Cours en ligne gratuits des universités et grandes écoles françaises"
-            },
-            {
-              "titre": "SecNumAcadémie",
-              "lien": "secnumacademie.gouv.fr",
-              "note": "Gratuite de l'ANSSI aux bonnes pratiques de cybersécurité"
-            },
-            {
-              "titre": "France Compétences",
-              "lien": "www.francecompetences.fr",
-              "note": "Référentiels, certifications et financement de la professionnelle"
-            },
-            {
-              "titre": "OpenClassrooms",
-              "lien": "openclassrooms.edu/fr",
-              "note": "Diplômantes en ligne, avec parcours accompagnés et alternance"
             }
           ]
         }
@@ -822,44 +690,9 @@
               "note": "Fiche officielle sur les aides pour payer factures eau, énergie et téléphone"
             },
             {
-              "titre": "FranceConnect",
-              "lien": "www.franceconnect.gouv.fr",
-              "note": "Se connecter aux services publics avec un seul identifiant"
-            },
-            {
-              "titre": "Impots.gouv.fr",
-              "lien": "www.impots.gouv.fr",
-              "note": "Déclarer ses revenus, payer ses impôts et suivre son dossier fiscal"
-            },
-            {
               "titre": "Ameli",
               "lien": "www.ameli.fr",
               "note": "Compte Assurance maladie: remboursements, attestations et santé"
-            },
-            {
-              "titre": "ANTS",
-              "lien": "ants.gouv.fr",
-              "note": "En ligne pour permis, carte grise et titres d'identité"
-            },
-            {
-              "titre": "France Travail",
-              "lien": "www.francetravail.fr",
-              "note": "S'inscrire, chercher un emploi et gérer ses allocations chômage"
-            },
-            {
-              "titre": "France Travail – espace personnel",
-              "lien": "candidat.francetravail.fr/espacepersonnel",
-              "note": "Suivre ses candidatures, actualiser son profil et ses allocations"
-            },
-            {
-              "titre": "Mon Compte Formation",
-              "lien": "www.moncompteformation.gouv.fr",
-              "note": "Consulter son crédit et financer une éligible"
-            },
-            {
-              "titre": "Encombrants",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F33078",
-              "note": "Comment faire enlever ses encombrants, commune par commune"
             }
           ]
         },
@@ -881,26 +714,6 @@
               "titre": "FSL Savoie – CAF",
               "lien": "www.caf.fr/allocataires/caf-de-la-savoie/offre-de-service/logement/le-fonds-de-solidarite-logement",
               "note": "Fonds de solidarité logement de Savoie: pour loyer et énergie"
-            },
-            {
-              "titre": "Complémentaire santé solidaire",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F10027",
-              "note": "Fiche officielle sur l'aide au paiement d'une complémentaire santé"
-            },
-            {
-              "titre": "Bonus réparation",
-              "lien": "www.service-public.fr/particuliers/actualites/A16085",
-              "note": "Fiche officielle expliquant le bonus et son fonctionnement"
-            },
-            {
-              "titre": "France Rénov'",
-              "lien": "www.france-renov.gouv.fr",
-              "note": "Aides et conseils pour rénover son logement et réduire ses factures"
-            },
-            {
-              "titre": "Chèque Énergie",
-              "lien": "www.chequeenergie.gouv.fr",
-              "note": "Vérifier son éligibilité et utiliser son chèque"
             }
           ]
         },
@@ -922,21 +735,6 @@
               "titre": "100 % Santé",
               "lien": "sante.gouv.fr/systeme-de-sante/100pourcent-sante",
               "note": "Dispositifs optique, dentaire et auditif remboursés intégralement"
-            },
-            {
-              "titre": "Aides financières Ameli",
-              "lien": "www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins/aides-financieres-individuelles",
-              "note": "Aides de l'Assurance maladie en cas de difficultés à payer les"
-            },
-            {
-              "titre": "Devis audioprothèse",
-              "lien": "www.economie.gouv.fr/dgccrf/les-fiches-pratiques/aides-auditives-audioprotheses-informations-claires-et-devis-doivent-vous-etre-fournis",
-              "note": "Obligations d'information et de devis chez l'audioprothésiste"
-            },
-            {
-              "titre": "Urgences santé",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F33954",
-              "note": "Quels numéros appeler selon l'urgence médicale rencontrée"
             }
           ]
         },
@@ -958,41 +756,6 @@
               "titre": "Savoie – problèmes de logement",
               "lien": "www.savoie.fr/web/sw_109920/des-problemes-de-logement-en-savoie-des-solutions-s-offrent-a-vous",
               "note": "Solutions proposées par le Département en cas de difficulté de"
-            },
-            {
-              "titre": "115 – hébergement d'urgence",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F17317",
-              "note": "Numéro d'urgence pour demander un hébergement d'urgence"
-            },
-            {
-              "titre": "Demande de logement social",
-              "lien": "www.demande-logement-social.gouv.fr",
-              "note": "Déposer et suivre une demande de social en ligne"
-            },
-            {
-              "titre": "DALO",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F18005",
-              "note": "Recours pour faire valoir son droit au opposable"
-            },
-            {
-              "titre": "Ville de Chambéry",
-              "lien": "www.chambery.fr",
-              "note": "Services, démarches et actualités de la ville de Chambéry"
-            },
-            {
-              "titre": "Logement – La Motte-Servolex",
-              "lien": "www.mairie-lamotteservolex.fr/vos-demarches/logement-la-motte-servolex",
-              "note": "Informations municipales sur le à La Motte - Servolex"
-            },
-            {
-              "titre": "Grand Chambéry – demande de logement social",
-              "lien": "www.grandchambery.fr/mes-demarches/habitat-et-logement/je-cherche-un-logement-social",
-              "note": "Démarches pour demander un social dans l'agglomération"
-            },
-            {
-              "titre": "Ville de Chambéry – logement social",
-              "lien": "www.chambery.fr/462-logement-social.htm",
-              "note": "Présentation de l'offre de social de la ville"
             }
           ]
         },
@@ -1014,31 +777,6 @@
               "titre": "Comparateur tarifs bancaires",
               "lien": "www.tarifs-bancaires.gouv.fr",
               "note": "Comparer officiellement les tarifs des de son département"
-            },
-            {
-              "titre": "Droit au compte",
-              "lien": "www.banque-france.fr/fr/a-votre-service/particuliers/droit-au-compte",
-              "note": "Demander l'ouverture d'un compte bancaire en cas de refus"
-            },
-            {
-              "titre": "Banque de France – difficultés financières",
-              "lien": "www.banque-france.fr/fr/a-votre-service/particuliers/faire-face-aux-difficultes-financieres",
-              "note": "Solutions et accompagnement en cas de difficultés financières"
-            },
-            {
-              "titre": "Gérer mon budget et mon épargne",
-              "lien": "www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne",
-              "note": "Fiches pratiques pour tenir son et faire fructifier son épargne"
-            },
-            {
-              "titre": "Conseils assurance",
-              "lien": "www.economie.gouv.fr/particuliers/assurance",
-              "note": "Fiches officielles sur les et les droits des assurés"
-            },
-            {
-              "titre": "ACPR",
-              "lien": "www.acpr.banque-france.fr",
-              "note": "Autorité de contrôle des banques et, informations pratiques"
             }
           ]
         },
@@ -1060,16 +798,6 @@
               "titre": "Pharos",
               "lien": "www.internet-signalement.gouv.fr",
               "note": "Signaler aux autorités un contenu illicite trouvé sur internet"
-            },
-            {
-              "titre": "Cybermalveillance",
-              "lien": "www.cybermalveillance.gouv.fr",
-              "note": "Signaler une cyberattaque et obtenir de l'aide pour s'en protéger"
-            },
-            {
-              "titre": "CNIL",
-              "lien": "www.cnil.fr",
-              "note": "Comprendre ses droits numériques et exercer un recours RGPD"
             }
           ]
         },
@@ -1091,26 +819,6 @@
               "titre": "3. Garanties",
               "lien": "www.visale.fr",
               "note": "Obtenir gratuitement une caution pour louer un"
-            },
-            {
-              "titre": "8. Dépôt de garantie",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F1802",
-              "note": "Règles sur le dépôt de garantie et sa restitution au locataire"
-            },
-            {
-              "titre": "1. Préavis et congé",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F1168",
-              "note": "Règles de préavis et de congé pour quitter un loué"
-            },
-            {
-              "titre": "7. Sortie du logement",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F31269",
-              "note": "Démarches et état des lieux lors de la sortie d'un"
-            },
-            {
-              "titre": "5. Changement d'adresse",
-              "lien": "www.service-public.fr/particuliers/vosdroits/F33997",
-              "note": "Déclarer son changement d'adresse auprès des principaux organismes"
             }
           ]
         }
@@ -1138,21 +846,6 @@
               "titre": "France Bénévolat Savoie",
               "lien": "www.jeveuxaider.gouv.fr/organisations/12979-france-benevolat-savoie",
               "note": "Antenne savoyarde de France: missions et accompagnement"
-            },
-            {
-              "titre": "Banque Alimentaire Savoie",
-              "lien": "www.jeveuxaider.gouv.fr/organisations/5621-banque-alimentaire-de-savoie",
-              "note": "Devenir bénévole à la Banque alimentaire de Savoie"
-            },
-            {
-              "titre": "Secours Catholique Savoie",
-              "lien": "www.jeveuxaider.gouv.fr/organisations/31343-secours-catholique-delegation-de-savoie",
-              "note": "Missions bénévoles du Secours catholique en Savoie"
-            },
-            {
-              "titre": "Cultures du Cœur Savoie",
-              "lien": "www.jeveuxaider.gouv.fr/organisations/10045-cultures-du-coeur-savoie",
-              "note": "Pour faciliter l'accès à la culture des personnes fragiles"
             }
           ]
         },
@@ -1174,21 +867,6 @@
               "titre": "Habitat et Humanisme",
               "lien": "www.habitat-humanisme.org",
               "note": "Loger et accompagner les personnes en difficulté, bénévolat possible"
-            },
-            {
-              "titre": "SOS Amitié",
-              "lien": "www.sos-amitie.com",
-              "note": "Écoute anonyme et gratuite des personnes en détresse, vingt - quatre heures sur vingt - quatre"
-            },
-            {
-              "titre": "Amnesty International",
-              "lien": "www.amnesty.fr",
-              "note": "Défendre les droits humains: pétitions, campagnes et actualités"
-            },
-            {
-              "titre": "LDH",
-              "lien": "www.ldh-france.org",
-              "note": "Ligue des droits de l'homme: actions, publications et permanences juridiques"
             }
           ]
         },
@@ -1210,21 +888,6 @@
               "titre": "NQT",
               "lien": "www.nqt.fr",
               "note": "Réseau d'accompagnement des jeunes diplômés issus de quartiers populaires"
-            },
-            {
-              "titre": "Les Petits Débrouillards",
-              "lien": "www.lespetitsdebrouillards.org",
-              "note": "Éveiller les enfants aux sciences par l'expérimentation et le jeu"
-            },
-            {
-              "titre": "Repair Café",
-              "lien": "www.repaircafe.org/fr",
-              "note": "Réparer ses objets avec des bénévoles plutôt que de les jeter"
-            },
-            {
-              "titre": "Fresque du Climat",
-              "lien": "fresqueduclimat.org",
-              "note": "Atelier participatif pour comprendre les mécanismes du changement climatique"
             }
           ]
         },
@@ -1246,21 +909,6 @@
               "titre": "Framasoft",
               "lien": "framasoft.org/fr",
               "note": "Outils numériques libres et militants, alternatifs aux grandes plateformes"
-            },
-            {
-              "titre": "Wikimedia France",
-              "lien": "www.wikimedia.fr",
-              "note": "Soutenir Wikipédia et les projets libres de la Wikimedia Foundation"
-            },
-            {
-              "titre": "Ulule",
-              "lien": "fr.ulule.com",
-              "note": "Financer un projet créatif ou associatif par financement participatif"
-            },
-            {
-              "titre": "Don en Confiance",
-              "lien": "www.don-en-confiance.org",
-              "note": "Vérifier qu'une association de respecte une charte de transparence"
             }
           ]
         }
@@ -1288,26 +936,6 @@
               "titre": "QualiRépar",
               "lien": "www.label-qualirepar.fr",
               "note": "Identifier les réparateurs labellisés et le montant du bonus"
-            },
-            {
-              "titre": "Ecosystem",
-              "lien": "www.ecosystem.eco",
-              "note": "Trouver où faire réparer ou recycler appareils et objets du quotidien"
-            },
-            {
-              "titre": "Déchèteries fixes – Grand Chambéry",
-              "lien": "www.grandchambery.fr/mon-quotidien/dechets/trier-et-jeter-ses-dechets/dechetteries-fixes",
-              "note": "Horaires et adresses des déchèteries fixes de Grand Chambéry"
-            },
-            {
-              "titre": "Déchèteries mobiles – Grand Chambéry",
-              "lien": "www.grandchambery.fr/mon-quotidien/dechets/trier-et-jeter-ses-dechets/dechetteries-mobiles",
-              "note": "Calendrier des déchèteries mobiles passant dans les communes de l'agglomération"
-            },
-            {
-              "titre": "Zone de réemploi – Bissy",
-              "lien": "www.grandchambery.fr/toutes-les-actualites/lancement-et-inauguration-dune-zone-de-reemploi-a-la-dechetterie-de-bissy",
-              "note": "Déposer ou récupérer des objets encore utilisables à la déchèterie"
             }
           ]
         },
@@ -1377,21 +1005,6 @@
               "titre": "Crédit Agricole Savoie",
               "lien": "www.ca-des-savoie.fr",
               "note": "Site de la régionale: comptes, crédits et agences savoyardes"
-            },
-            {
-              "titre": "PayPal",
-              "lien": "www.paypal.com/fr",
-              "note": "Payer en ligne et envoyer ou recevoir de l'argent"
-            },
-            {
-              "titre": "Points Conseil Budget",
-              "lien": "www.mesquestionsdargent.fr/points-conseil-budget",
-              "note": "Se faire aider gratuitement pour un en difficulté"
-            },
-            {
-              "titre": "BNP Paribas",
-              "lien": "mabanque.bnpparibas",
-              "note": "Consulter ses comptes et virements BNP Paribas en ligne"
             }
           ]
         },
@@ -1413,16 +1026,6 @@
               "titre": "EDF",
               "lien": "www.edf.fr",
               "note": "Gérer son contrat et son compte EDF, suivre sa consommation"
-            },
-            {
-              "titre": "Enedis",
-              "lien": "www.enedis.fr",
-              "note": "Gérer le raccordement et signaler une panne d'électricité"
-            },
-            {
-              "titre": "Engie",
-              "lien": "particuliers.engie.fr",
-              "note": "Souscrire ou gérer un contrat gaz et électricité particulier"
             }
           ]
         },
@@ -1444,11 +1047,6 @@
               "titre": "Assurland",
               "lien": "www.assurland.com",
               "note": "Comparer les offres d'assurance avant de changer de contrat"
-            },
-            {
-              "titre": "MeilleurTaux",
-              "lien": "www.meilleurtaux.com",
-              "note": "Comparer les crédits immobiliers et simuler sa capacité d'emprunt"
             }
           ]
         },
@@ -1470,11 +1068,6 @@
               "titre": "Rappel Conso",
               "lien": "rappel.conso.gouv.fr",
               "note": "Consulter les rappels de produits dangereux et les procédures"
-            },
-            {
-              "titre": "Que Choisir",
-              "lien": "www.quechoisir.org",
-              "note": "Tests comparatifs et défense des consommateurs"
             }
           ]
         },
@@ -1496,16 +1089,6 @@
               "titre": "Mondial Relay",
               "lien": "www.mondialrelay.fr",
               "note": "Trouver un point relais et suivre ses"
-            },
-            {
-              "titre": "Chronopost",
-              "lien": "www.chronopost.fr",
-              "note": "Expédier un express et suivre sa livraison"
-            },
-            {
-              "titre": "17TRACK",
-              "lien": "www.17track.net/fr",
-              "note": "Suivre en un seul endroit des de tous transporteurs"
             }
           ]
         },
@@ -1527,26 +1110,6 @@
               "titre": "SFR",
               "lien": "www.sfr.fr",
               "note": "Contrats mobile, fibre et espace client SFR"
-            },
-            {
-              "titre": "Bouygues Telecom",
-              "lien": "www.bouyguestelecom.fr",
-              "note": "Offres et espace client mobile, fibre et box Bouygues"
-            },
-            {
-              "titre": "Downdetector",
-              "lien": "downdetector.fr",
-              "note": "Vérifier si une panne internet touche actuellement d'autres utilisateurs"
-            },
-            {
-              "titre": "Sosh",
-              "lien": "www.sosh.fr",
-              "note": "Offres et gestion de ligne mobile et fibre chez Sosh"
-            },
-            {
-              "titre": "NRJ Mobile – espace client",
-              "lien": "espace-client.nrjmobile.fr",
-              "note": "Suivre sa consommation et gérer sa ligne mobile NRJ Mobile"
             }
           ]
         },
@@ -1563,11 +1126,6 @@
               "titre": "750g",
               "lien": "www.750g.com",
               "note": "Recettes de, menus et idées repas pour tous les jours"
-            },
-            {
-              "titre": "Cuisine AZ",
-              "lien": "www.cuisineaz.com",
-              "note": "Recettes de illustrées, par ingrédient ou par thème"
             }
           ]
         },
@@ -1589,16 +1147,6 @@
               "titre": "Investir – Les Échos",
               "lien": "investir.lesechos.fr",
               "note": "Conseils et actualité boursière pour les investisseurs particuliers"
-            },
-            {
-              "titre": "Valeurs foncières",
-              "lien": "app.dvf.etalab.gouv.fr",
-              "note": "Consulter les prix réels des transactions immobilières d'une commune"
-            },
-            {
-              "titre": "Meilleurs Agents",
-              "lien": "www.meilleursagents.com",
-              "note": "Estimer un bien immobilier et suivre les prix du marché"
             }
           ]
         }
@@ -1626,11 +1174,6 @@
               "titre": "ADIL 73",
               "lien": "www.anil.org/adil-73",
               "note": "Conseil gratuit et neutre sur le en Savoie"
-            },
-            {
-              "titre": "ANIL",
-              "lien": "www.anil.org",
-              "note": "Information juridique nationale sur la location et l'accession"
             }
           ]
         },
@@ -1652,21 +1195,6 @@
               "titre": "PAP",
               "lien": "www.pap.fr",
               "note": "Annonces immobilières de particuliers à particuliers"
-            },
-            {
-              "titre": "Jinka",
-              "lien": "www.jinka.fr",
-              "note": "Agrégateur d'annonces immobilières avec alertes personnalisées"
-            },
-            {
-              "titre": "LocService",
-              "lien": "www.locservice.fr",
-              "note": "Mettre en relation locataires et bailleurs, avec dossier vérifié"
-            },
-            {
-              "titre": "Lokaviz",
-              "lien": "www.lokaviz.fr",
-              "note": "Étudiants recensés par les Crous"
             }
           ]
         },
@@ -1688,21 +1216,6 @@
               "titre": "Annexx – garde-meubles",
               "lien": "www.annexx.com",
               "note": "Garde - meubles et stockage pour particuliers et entreprises"
-            },
-            {
-              "titre": "HOMEBOX Chambéry – box",
-              "lien": "www.homebox.fr/liste-des-gardes-meubles/garde-meuble-chambery.html",
-              "note": "Box de stockage disponibles à Chambéry, tailles et tarifs"
-            },
-            {
-              "titre": "VHDS – déménageur Chambéry",
-              "lien": "www.vhds.fr/demenageur-chambery",
-              "note": "Entreprise de implantée à Chambéry"
-            },
-            {
-              "titre": "DEMETRANS – transport/déménagement",
-              "lien": "demetrans.com",
-              "note": "Et transport, entreprise locale dont le site est en panne"
             }
           ]
         }
@@ -1730,21 +1243,6 @@
               "titre": "TCL Lyon",
               "lien": "www.tcl.fr",
               "note": "Réseau de en commun de Lyon et sa métropole"
-            },
-            {
-              "titre": "M réso Grenoble",
-              "lien": "www.mobilites-m.fr",
-              "note": "Tramway, bus et vélos du réseau grenoblois M réso"
-            },
-            {
-              "titre": "Sibra Annecy",
-              "lien": "www.sibra.fr",
-              "note": "Bus du réseau annécien: lignes, horaires et titres"
-            },
-            {
-              "titre": "Synchro Grand Chambéry",
-              "lien": "synchro.grandchambery.fr",
-              "note": "Consulter horaires et itinéraires des bus du réseau Grand Chambéry"
             }
           ]
         },
@@ -1758,11 +1256,6 @@
               "note": "Itinéraires en temps réel avec trafic et signalements d'usagers"
             },
             {
-              "titre": "Mappy",
-              "lien": "fr.mappy.com",
-              "note": "Calculer itinéraires et trouver adresses, avec cartes et plans"
-            },
-            {
               "titre": "Prix Carburants",
               "lien": "www.prix-carburants.gouv.fr",
               "note": "Comparer les prix des carburants dans les stations proches"
@@ -1771,16 +1264,6 @@
               "titre": "ViaMichelin",
               "lien": "www.viamichelin.fr",
               "note": "Calculer un itinéraire avec temps, péages et coût carburant"
-            },
-            {
-              "titre": "Bison Futé",
-              "lien": "www.bison-fute.gouv.fr",
-              "note": "Prévisions de trafic et conseils pour éviter les bouchons"
-            },
-            {
-              "titre": "Google Maps",
-              "lien": "www.google.com/maps",
-              "note": "Cartes, itinéraires et trafic en temps réel"
             }
           ]
         }
@@ -1800,16 +1283,6 @@
               "note": "Trouver un professionnel de et des informations officielles"
             },
             {
-              "titre": "Doctolib",
-              "lien": "www.doctolib.fr",
-              "note": "Prendre rendez - vous chez un médecin ou un spécialiste près de chez soi"
-            },
-            {
-              "titre": "Mon Espace Santé",
-              "lien": "www.monespacesante.fr",
-              "note": "Consulter son dossier médical partagé et ses documents de"
-            },
-            {
               "titre": "Annuaire Santé",
               "lien": "annuairesante.ameli.fr",
               "note": "Annuaire officiel des professionnels et établissements de"
@@ -1818,54 +1291,13 @@
               "titre": "Pharmacie de garde",
               "lien": "www.3237.fr",
               "note": "Trouver la pharmacie de garde la plus proche, jour et nuit"
-            },
-            {
-              "titre": "Base des médicaments",
-              "lien": "base-donnees-publique.medicaments.gouv.fr",
-              "note": "Consulter notices, compositions et remboursements des médicaments"
-            },
-            {
-              "titre": "Vaccination Info Service",
-              "lien": "vaccination-info-service.fr",
-              "note": "Informations officielles sur les vaccins et le calendrier vaccinal"
-            },
-            {
-              "titre": "Qualiscope",
-              "lien": "www.has-sante.fr/jcms/c_1725555/fr/qualiscope",
-              "note": "Consulter les résultats de certification des établissements de"
-            },
-            {
-              "titre": "Ordre des pharmaciens",
-              "lien": "www.ordre.pharmacien.fr",
-              "note": "Annuaire et informations de l'Ordre national des pharmaciens"
-            },
-            {
-              "titre": "CHMS – urgences Chambéry et Aix",
-              "lien": "www.ch-metropole-savoie.fr/9373-adresses-d-urgence.htm",
-              "note": "Adresses et accès des urgences de Chambéry et Aix - les - Bains"
-            },
-            {
-              "titre": "Urgences – contacts détaillés",
-              "lien": "www.ch-metropole-savoie.fr/10465-urgences.htm",
-              "note": "Contacts détaillés des services d'urgence du centre hospitalier"
             }
           ]
         },
         {
           "code": "SGP11-03",
           "nom": "Rendez-vous",
-          "sites": [
-            {
-              "titre": "Ubiclic – cabinet local",
-              "lien": "www.ubiclic.com/autre/la-motte-servolex/baillet-geoffroy-stephanie",
-              "note": "Prendre - avec un professionnel local de La Motte - Servolex"
-            },
-            {
-              "titre": "Biogroup – prise de rendez-vous",
-              "lien": "monespace.biogroup.fr/rdv",
-              "note": "Prendre - en ligne pour analyses et examens Biogroup"
-            }
-          ]
+          "sites": []
         }
       ]
     },
@@ -1946,13 +1378,7 @@
         {
           "code": "SGP14-02",
           "nom": "Réseaux",
-          "sites": [
-            {
-              "titre": "Facebook",
-              "lien": "www.facebook.com",
-              "note": "Garder le contact avec proches et groupes locaux"
-            }
-          ]
+          "sites": []
         }
       ]
     },
@@ -1994,21 +1420,6 @@
               "titre": "MIT OpenCourseWare",
               "lien": "ocw.mit.edu",
               "note": "Et supports du MIT, librement accessibles en ligne"
-            },
-            {
-              "titre": "Archive.org",
-              "lien": "archive.org",
-              "note": "Archives du web, livres et médias numérisés librement accessibles"
-            },
-            {
-              "titre": "Babelio",
-              "lien": "www.babelio.com",
-              "note": "Réseau social du livre: critiques, notes et suggestions de lecture"
-            },
-            {
-              "titre": "Comment Ça Marche",
-              "lien": "www.commentcamarche.net",
-              "note": "Tutoriels informatiques et dépannage pour débutants et avancés"
             }
           ]
         }
@@ -2036,26 +1447,6 @@
               "titre": "Discord",
               "lien": "discord.com/app",
               "note": "Discuter en salon texte, vocal ou vidéo, par communauté"
-            },
-            {
-              "titre": "Telegram",
-              "lien": "web.telegram.org",
-              "note": "Chiffrée et canaux d'information, depuis le web"
-            },
-            {
-              "titre": "Proton Mail",
-              "lien": "proton.me/mail",
-              "note": "Chiffrée suisse, gratuite et respectueuse de la vie privée"
-            },
-            {
-              "titre": "Tuta",
-              "lien": "app.tuta.com",
-              "note": "Et calendrier chiffrés, sans publicité ni pistage"
-            },
-            {
-              "titre": "Element",
-              "lien": "app.element.io",
-              "note": "Décentralisée Matrix, alternative chiffrée à Slack"
             }
           ]
         }
@@ -2070,19 +1461,9 @@
           "nom": "Courses alimentaires",
           "sites": [
             {
-              "titre": "Super U",
-              "lien": "www.coursesu.com",
-              "note": "En ligne et drive des magasins Super U"
-            },
-            {
               "titre": "Super U La Motte-Servolex",
               "lien": "www.coursesu.com/drive-superu-lamotteservolex",
               "note": "Drive du Super U de La Motte - Servolex: et retrait"
-            },
-            {
-              "titre": "Carrefour",
-              "lien": "www.carrefour.fr",
-              "note": "En ligne, drives et promotions Carrefour"
             },
             {
               "titre": "E.Leclerc Drive",
@@ -2090,19 +1471,9 @@
               "note": "En ligne et retrait en drive chez ELeclerc"
             },
             {
-              "titre": "Lidl",
-              "lien": "www.lidl.fr",
-              "note": "Promotions et produits du quotidien de l'enseigne Lidl"
-            },
-            {
               "titre": "Too Good To Go",
               "lien": "www.toogoodtogo.com/fr",
               "note": "Réserver des paniers d'invendus à prix réduit près de chez soi"
-            },
-            {
-              "titre": "Phenix",
-              "lien": "www.wearephenix.com",
-              "note": "Sauver des produits proches de la date limite, contre le gaspillage"
             }
           ]
         },
@@ -2111,29 +1482,9 @@
           "nom": "Boutiques et achats",
           "sites": [
             {
-              "titre": "Cdiscount",
-              "lien": "www.cdiscount.com",
-              "note": "Acheter high - tech, maison électroménager à prix discount"
-            },
-            {
-              "titre": "Amazon",
-              "lien": "www.amazon.fr",
-              "note": "Commander livres, matériel produits du quotidien, livrés à domicile"
-            },
-            {
-              "titre": "Darty",
-              "lien": "www.darty.com",
-              "note": "Acheter électroménager électronique, avec livraison service après - vente"
-            },
-            {
               "titre": "AliExpress",
               "lien": "fr.aliexpress.com",
               "note": "Produits variés à bas prix, livrés directement depuis la Chine"
-            },
-            {
-              "titre": "Boulanger",
-              "lien": "www.boulanger.com",
-              "note": "Électroménager, informatique audio, avec installation réparation à domicile"
             },
             {
               "titre": "B&M",
@@ -2141,89 +1492,9 @@
               "note": "Magasin discount: maison, déco, cuisine petits articles"
             },
             {
-              "titre": "Shein",
-              "lien": "fr.shein.com",
-              "note": "Vêtements accessoires à bas prix, livraison depuis l'étranger"
-            },
-            {
-              "titre": "LDLC",
-              "lien": "www.ldlc.com",
-              "note": "Acheter composants informatiques matériel pour monter un PC"
-            },
-            {
-              "titre": "Materiel.net",
-              "lien": "www.materiel.net",
-              "note": "Acheter du matériel informatique des périphériques en ligne"
-            },
-            {
-              "titre": "Action",
-              "lien": "www.action.com/fr-fr",
-              "note": "Produits ménagers, déco petits articles à petit prix, près de Chambéry"
-            },
-            {
               "titre": "Sephora",
               "lien": "www.sephora.fr",
               "note": "Parfums, cosmétiques soins, en ligne en magasin"
-            },
-            {
-              "titre": "Nocibé",
-              "lien": "www.nocibe.fr",
-              "note": "Parfumerie soins de beauté en ligne en magasin"
-            },
-            {
-              "titre": "Origines Parfums",
-              "lien": "www.my-origines.com/fr",
-              "note": "Parfums de marque à prix réduit, parfumerie en ligne"
-            },
-            {
-              "titre": "Notino",
-              "lien": "www.notino.fr",
-              "note": "Parfums cosmétiques à prix discount, livrés à domicile"
-            },
-            {
-              "titre": "Farfetch",
-              "lien": "www.farfetch.com/fr",
-              "note": "En ligne de mode de luxe multimarque"
-            },
-            {
-              "titre": "Galeries Lafayette",
-              "lien": "www.galerieslafayette.com",
-              "note": "Grand magasin: mode, beauté maison, en ligne à Paris"
-            },
-            {
-              "titre": "Printemps",
-              "lien": "www.printemps.com",
-              "note": "Grand magasin parisien: mode, beauté décoration"
-            },
-            {
-              "titre": "Chrono24",
-              "lien": "www.chrono24.fr",
-              "note": "Marché mondial de montres de luxe, neuves d'occasion"
-            },
-            {
-              "titre": "La Grande Épicerie",
-              "lien": "www.lagrandeepicerie.com",
-              "note": "Épicerie fine parisienne: produits rares, thés douceurs"
-            },
-            {
-              "titre": "Decathlon",
-              "lien": "www.decathlon.fr",
-              "note": "Équipement sportif outdoor, avec conseils retrait en magasin"
-            },
-            {
-              "titre": "Steam",
-              "lien": "store.steampowered.com",
-              "note": "Acheter lancer des jeux vidéo sur PC, Mac Linux"
-            },
-            {
-              "titre": "Vistaprint",
-              "lien": "www.vistaprint.com",
-              "note": "Imprimer cartes de visite, flyers objets personnalisés pour un événement"
-            },
-            {
-              "titre": "Temu",
-              "lien": "www.temu.com",
-              "note": "Petits articles et accessoires à prix cassés, livraison plus lente"
             }
           ]
         },
@@ -2245,41 +1516,6 @@
               "titre": "Leboncoin",
               "lien": "www.leboncoin.fr",
               "note": "Acheter vendre entre particuliers, avec annonces locales"
-            },
-            {
-              "titre": "Vinted",
-              "lien": "www.vinted.fr",
-              "note": "Vendre acheter vêtements de entre particuliers"
-            },
-            {
-              "titre": "Back Market",
-              "lien": "www.backmarket.fr",
-              "note": "Acheter smartphones appareils reconditionnés moins cher"
-            },
-            {
-              "titre": "Label Emmaüs",
-              "lien": "www.label-emmaus.co",
-              "note": "Boutique en ligne d'objets de issus d'Emmaüs"
-            },
-            {
-              "titre": "Ding Fring",
-              "lien": "www.envie.org",
-              "note": "Chaîne de magasins de vêtements d'occasion à petits prix"
-            },
-            {
-              "titre": "eBay",
-              "lien": "www.ebay.fr",
-              "note": "Enchères ventes en ligne entre particuliers professionnels"
-            },
-            {
-              "titre": "LaCentrale",
-              "lien": "www.lacentrale.fr",
-              "note": "Annonces de voitures d'occasion, neuves utilitaires"
-            },
-            {
-              "titre": "Vestiaire Collective",
-              "lien": "www.vestiairecollective.com",
-              "note": "Acheter revendre des pièces de mode de"
             }
           ]
         },
@@ -2293,11 +1529,6 @@
               "note": "Matériaux, outillage jardin, avec retrait en magasin"
             },
             {
-              "titre": "Castorama",
-              "lien": "www.castorama.fr",
-              "note": "Outillage matériaux pour travaux jardin"
-            },
-            {
               "titre": "ManoMano",
               "lien": "www.manomano.fr",
               "note": "Acheter matériel de, jardin ameublement en ligne"
@@ -2308,11 +1539,6 @@
           "code": "SGP17-05",
           "nom": "Transports et véhicules",
           "sites": [
-            {
-              "titre": "SNCF Connect",
-              "lien": "www.sncf-connect.com",
-              "note": "Réserver billets de train comparer horaires pour ses trajets"
-            },
             {
               "titre": "TER Auvergne-Rhône-Alpes",
               "lien": "www.ter.sncf.com/auvergne-rhone-alpes",
@@ -2327,31 +1553,6 @@
               "titre": "Trainline",
               "lien": "www.thetrainline.com/fr",
               "note": "Comparer réserver des billets de train en Europe"
-            },
-            {
-              "titre": "E.Leclerc – location utilitaire",
-              "lien": "www.location.leclerc",
-              "note": "Réserver un utilitaire à la journée chez ELeclerc"
-            },
-            {
-              "titre": "ADA Location",
-              "lien": "www.ada.fr",
-              "note": "Louer une voiture ou un utilitaire pour quelques jours"
-            },
-            {
-              "titre": "France Cars",
-              "lien": "www.francecars.fr",
-              "note": "Location de utilitaires de tourisme"
-            },
-            {
-              "titre": "Seigle Location – utilitaires",
-              "lien": "www.seigle-location.com/nos-vehicules-utilitaires",
-              "note": "Utilitaires disponibles à la location, avec tarifs agences"
-            },
-            {
-              "titre": "Seigle Location – agence Chambéry",
-              "lien": "www.seigle-location.com/agence-chambery",
-              "note": "Agence Seigle Location de Chambéry, horaires contact"
             }
           ]
         },
@@ -2359,11 +1560,6 @@
           "code": "SGP17-06",
           "nom": "Logement et hébergement",
           "sites": [
-            {
-              "titre": "SeLoger",
-              "lien": "www.seloger.com",
-              "note": "Rechercher un à vendre ou à louer près de chez soi"
-            },
             {
               "titre": "Leboncoin – locations",
               "lien": "www.leboncoin.fr/locations",
@@ -2416,16 +1612,6 @@
               "titre": "Techniques de l'Ingénieur",
               "lien": "www.techniques-ingenieur.fr",
               "note": "Encyclopédie technique de référence pour les ingénieurs"
-            },
-            {
-              "titre": "Fragrantica",
-              "lien": "www.fragrantica.fr",
-              "note": "Encyclopédie des: notes, familles et avis"
-            },
-            {
-              "titre": "Gallica",
-              "lien": "gallica.bnf.fr",
-              "note": "Bibliothèque numérique de la BnF, livres et archives"
             }
           ]
         },
@@ -2447,7 +1633,1340 @@
               "titre": "Le Parisien",
               "lien": "www.leparisien.fr",
               "note": "Actualité francilienne et nationale, faits divers et enquêtes"
+            }
+          ]
+        },
+        {
+          "code": "SGP18-03",
+          "nom": "Actualité spécialisée et scientifique",
+          "sites": [
+            {
+              "titre": "Jeuxvideo.com",
+              "lien": "www.jeuxvideo.com",
+              "note": "Actualité des jeux vidéo, tests et forums communautaires"
             },
+            {
+              "titre": "Science & Vie",
+              "lien": "www.science-et-vie.com",
+              "note": "Magazine de vulgarisation scientifique: découvertes, technologie et santé"
+            },
+            {
+              "titre": "Sciences et Avenir",
+              "lien": "www.sciencesetavenir.fr",
+              "note": "Actualité scientifique et médicale, vulgarisée et illustrée"
+            }
+          ]
+        },
+        {
+          "code": "SGP18-04",
+          "nom": "Radio, télévision et vidéo",
+          "sites": [
+            {
+              "titre": "Canal+",
+              "lien": "www.canalplus.com",
+              "note": "Regarder séries, films et sport en streaming avec abonnement Canal +"
+            },
+            {
+              "titre": "Netflix",
+              "lien": "www.netflix.com",
+              "note": "Regarder films, séries et documentaires en streaming"
+            },
+            {
+              "titre": "BFMTV",
+              "lien": "www.bfmtv.com",
+              "note": "Info en continu, vidéos et direct sur l'actualité française"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP19",
+      "nom": "Sortie",
+      "groupes": [
+        {
+          "code": "SGP19-01",
+          "nom": "Sorties, activités et loisirs",
+          "sites": [
+            {
+              "titre": "Center Parcs",
+              "lien": "www.centerparcs.fr",
+              "note": "Réserver un séjour nature en cottage avec piscine et activités familiales"
+            },
+            {
+              "titre": "Walibi",
+              "lien": "www.walibi.fr/fr",
+              "note": "Billets, horaires et attractions du parc Walibi Rhône - Alpes"
+            },
+            {
+              "titre": "UCPA Vitam – aquatique",
+              "lien": "www.ucpavitam.fr/fr/aquatique",
+              "note": "Réserver cours et séances à l'espace aquatique UCPA Vitam"
+            }
+          ]
+        },
+        {
+          "code": "SGP19-02",
+          "nom": "Voyages, vacances et hébergements",
+          "sites": [
+            {
+              "titre": "Accor",
+              "lien": "all.accor.com",
+              "note": "Réserver un hôtel Ibis, Novotel ou Mercure, en France comme ailleurs"
+            },
+            {
+              "titre": "Booking",
+              "lien": "www.booking.com",
+              "note": "Réserver hôtels et appartements, avec comparatif prix et avis"
+            },
+            {
+              "titre": "Skyscanner",
+              "lien": "www.skyscanner.fr",
+              "note": "Comparer les vols et trouver les dates les moins chères"
+            }
+          ]
+        },
+        {
+          "code": "SGP19-03",
+          "nom": "Culture, spectacles et billetterie",
+          "sites": [
+            {
+              "titre": "Fnac Spectacles",
+              "lien": "www.fnacspectacles.com",
+              "note": "Pour concerts, festivals"
+            },
+            {
+              "titre": "Ticketmaster",
+              "lien": "www.ticketmaster.fr",
+              "note": "Acheter des billets pour concerts grands événements"
+            },
+            {
+              "titre": "Billet Réduc",
+              "lien": "www.billetreduc.com",
+              "note": "Places de à prix réduit, notamment à Paris"
+            }
+          ]
+        },
+        {
+          "code": "SGP19-04",
+          "nom": "Restaurants et sorties gastronomiques",
+          "sites": [
+            {
+              "titre": "Guide Michelin",
+              "lien": "guide.michelin.com/fr/fr",
+              "note": "Restaurants étoilés et bonnes adresses sélectionnées par Michelin"
+            },
+            {
+              "titre": "Gault et Millau",
+              "lien": "fr.gaultmillau.com",
+              "note": "Guide gastronomique indépendant, critiques et sélections restaurants"
+            },
+            {
+              "titre": "Le Fooding",
+              "lien": "lefooding.com",
+              "note": "Guide décalé des restaurants et la cuisine contemporaine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP20",
+      "nom": "Bureautique",
+      "groupes": [
+        {
+          "code": "BGR20-01",
+          "nom": "Suites bureautiques et documents",
+          "sites": [
+            {
+              "titre": "Microsoft 365",
+              "lien": "m365.cloud.microsoft",
+              "note": "Accéder à la suite en ligne et à ses applications"
+            },
+            {
+              "titre": "Word",
+              "lien": "word.cloud.microsoft",
+              "note": "Rédiger et mettre en forme des documents en ligne"
+            },
+            {
+              "titre": "Excel",
+              "lien": "excel.cloud.microsoft",
+              "note": "Créer tableaux et calculs dans un classeur en ligne"
+            }
+          ]
+        },
+        {
+          "code": "BGR20-02",
+          "nom": "Organisation et gestion de projets",
+          "sites": [
+            {
+              "titre": "Calendly",
+              "lien": "calendly.com",
+              "note": "Partager un lien de prise de rendez - vous sans échanges de courriels"
+            },
+            {
+              "titre": "Trello",
+              "lien": "trello.com",
+              "note": "Organiser tâches projets en tableaux de cartes déplaçables"
+            },
+            {
+              "titre": "Notion",
+              "lien": "www.notion.com",
+              "note": "Base de notes documents structurés, mêlant texte, tableaux tâches"
+            }
+          ]
+        },
+        {
+          "code": "BGR20-03",
+          "nom": "Communication et collaboration",
+          "sites": [
+            {
+              "titre": "Slack",
+              "lien": "slack.com",
+              "note": "D'équipe organisée par canaux de discussion"
+            },
+            {
+              "titre": "Jitsi",
+              "lien": "meet.jit.si",
+              "note": "Visioconférence gratuite et sans compte, dans le navigateur"
+            },
+            {
+              "titre": "Zoom",
+              "lien": "zoom.us",
+              "note": "Réunions et visioconférences professionnelles, avec partage d'écran"
+            }
+          ]
+        },
+        {
+          "code": "BGR20-04",
+          "nom": "Création graphique et multimédia",
+          "sites": [
+            {
+              "titre": "Photopea",
+              "lien": "www.photopea.com",
+              "note": "Retoucher des images dans le navigateur, compatible fichiers Photoshop"
+            },
+            {
+              "titre": "GIMP",
+              "lien": "www.gimp.org",
+              "note": "Éditeur d'images libre, alternative gratuite à Photoshop"
+            },
+            {
+              "titre": "Krita",
+              "lien": "krita.org",
+              "note": "Logiciel libre de peinture numérique et d'illustration"
+            }
+          ]
+        },
+        {
+          "code": "BGR20-05",
+          "nom": "Documents, PDF et automatisation",
+          "sites": [
+            {
+              "titre": "Smallpdf",
+              "lien": "smallpdf.com/fr",
+              "note": "Boîte à en ligne: conversion, signature et édition"
+            },
+            {
+              "titre": "Zapier",
+              "lien": "zapier.com",
+              "note": "Automatiser des tâches en reliant entre elles différentes applications"
+            }
+          ]
+        },
+        {
+          "code": "BGR20-06",
+          "nom": "Recherche et documentation",
+          "sites": [
+            {
+              "titre": "Google Scholar",
+              "lien": "scholar.google.com",
+              "note": "Moteur de recherche des publications académiques et des citations"
+            },
+            {
+              "titre": "Overleaf",
+              "lien": "www.overleaf.com",
+              "note": "Rédiger des articles scientifiques en LaTeX, en collaboration"
+            },
+            {
+              "titre": "Zotero",
+              "lien": "www.zotero.org",
+              "note": "Gérer ses références bibliographiques et générer des citations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP21",
+      "nom": "Gratuit",
+      "groupes": [
+        {
+          "code": "SGP21-01",
+          "nom": "Bureautique et documents",
+          "sites": [
+            {
+              "titre": "LibreOffice",
+              "lien": "www.libreoffice.org/fr",
+              "note": "Suite bureautique libre et hors ligne (texte, tableur, présentation). Alternative à : Word, Excel, PowerPoint, Google Docs/Sheets/Slides"
+            },
+            {
+              "titre": "OnlyOffice",
+              "lien": "www.onlyoffice.com/fr/desktop",
+              "note": "Éditeurs de bureau gratuits, très compatibles avec les formats Microsoft. Alternative à : Microsoft 365"
+            },
+            {
+              "titre": "CryptPad",
+              "lien": "cryptpad.fr",
+              "note": "Documents, tableurs et formulaires collaboratifs chiffrés, sans publicité (1 Go gratuit). Alternative à : Google Docs, Sheets, Slides"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-02",
+          "nom": "Organisation et projets",
+          "sites": [
+            {
+              "titre": "Vikunja",
+              "lien": "vikunja.io",
+              "note": "Gestionnaire de tâches libre et auto-hébergeable. Alternative à : Todoist, Microsoft To Do"
+            },
+            {
+              "titre": "Kanboard",
+              "lien": "kanboard.org",
+              "note": "Tableau kanban libre et minimaliste. Alternative à : Trello"
+            },
+            {
+              "titre": "Wekan",
+              "lien": "wekan.fi",
+              "note": "Tableau kanban libre, auto-hébergeable. Alternative à : Trello"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-03",
+          "nom": "Messagerie et visio",
+          "sites": [
+            {
+              "titre": "Signal",
+              "lien": "signal.org/fr",
+              "note": "Messagerie chiffrée, sans publicité, associative. Alternative à : WhatsApp, Messenger, Telegram"
+            },
+            {
+              "titre": "Mattermost",
+              "lien": "mattermost.com",
+              "note": "Messagerie d'équipe libre, auto-hébergeable. Alternative à : Slack, Teams"
+            },
+            {
+              "titre": "Zulip",
+              "lien": "zulip.com",
+              "note": "Discussion d'équipe par fils, libre. Alternative à : Slack, Discord"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-04",
+          "nom": "Cartes et déplacements",
+          "sites": [
+            {
+              "titre": "OpenStreetMap",
+              "lien": "www.openstreetmap.org",
+              "note": "Carte libre et collaborative avec calcul d'itinéraire. Alternative à : Google Maps, Mappy, ViaMichelin"
+            },
+            {
+              "titre": "Géoportail",
+              "lien": "www.geoportail.gouv.fr",
+              "note": "Cartes IGN officielles, gratuites et sans publicité. Alternative à : Mappy, Google Maps"
+            },
+            {
+              "titre": "Organic Maps",
+              "lien": "organicmaps.app",
+              "note": "Application de cartes hors ligne, sans pub ni pistage. Alternative à : Waze, Google Maps"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-05",
+          "nom": "IA et traduction",
+          "sites": [
+            {
+              "titre": "LibreTranslate",
+              "lien": "libretranslate.com",
+              "note": "Traduction automatique libre. Alternative à : DeepL, Google Traduction"
+            },
+            {
+              "titre": "LM Studio",
+              "lien": "lmstudio.ai",
+              "note": "Interface de bureau pour exécuter des modèles en local. Alternative à : ChatGPT, Gemini"
+            },
+            {
+              "titre": "Jan",
+              "lien": "jan.ai",
+              "note": "Assistant IA libre fonctionnant hors ligne. Alternative à : ChatGPT"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-06",
+          "nom": "Création graphique et média",
+          "sites": [
+            {
+              "titre": "Kdenlive",
+              "lien": "kdenlive.org/fr",
+              "note": "Montage vidéo libre. Alternative à : Runway, Descript"
+            },
+            {
+              "titre": "Audacity",
+              "lien": "www.audacityteam.org",
+              "note": "Édition audio libre. Alternative à : Descript, ElevenLabs"
+            },
+            {
+              "titre": "OpenShot",
+              "lien": "www.openshot.org/fr",
+              "note": "Montage vidéo libre et simple. Alternative à : Descript"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-07",
+          "nom": "Vidéo, musique et lecture",
+          "sites": [
+            {
+              "titre": "PeerTube",
+              "lien": "joinpeertube.org/fr",
+              "note": "Vidéo décentralisée et libre, sans publicité. Alternative à : YouTube"
+            },
+            {
+              "titre": "NewPipe",
+              "lien": "newpipe.net",
+              "note": "Client YouTube libre et sans pub (Android). Alternative à : YouTube, YouTube Music"
+            },
+            {
+              "titre": "Navidrome",
+              "lien": "www.navidrome.org",
+              "note": "Serveur de musique personnel libre. Alternative à : YouTube Music"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-08",
+          "nom": "Savoirs et apprentissage",
+          "sites": [
+            {
+              "titre": "Khan Academy",
+              "lien": "fr.khanacademy.org",
+              "note": "Cours gratuits sans publicité, associatif. Alternative à : Coursera, edX, OpenClassrooms"
+            },
+            {
+              "titre": "Lumni",
+              "lien": "www.lumni.fr",
+              "note": "Contenus éducatifs gratuits du service public. Alternative à : Coursera"
+            },
+            {
+              "titre": "Wikiversité",
+              "lien": "fr.wikiversity.org",
+              "note": "Cours libres collaboratifs. Alternative à : Coursera, edX"
+            }
+          ]
+        },
+        {
+          "code": "SGP21-09",
+          "nom": "Sécurité et vie privée",
+          "sites": [
+            {
+              "titre": "Bitwarden",
+              "lien": "bitwarden.com",
+              "note": "Gestionnaire de mots de passe libre, offre gratuite complète. Alternative à : Mots de passe dans le navigateur"
+            },
+            {
+              "titre": "KeePassXC",
+              "lien": "keepassxc.org",
+              "note": "Gestionnaire de mots de passe libre et local. Alternative à : Gestionnaires payants"
+            },
+            {
+              "titre": "Proton VPN",
+              "lien": "protonvpn.com",
+              "note": "VPN gratuit sans publicité ni limite de données. Alternative à : VPN à pub"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP99",
+      "nom": "Z-Verifier",
+      "groupes": [
+        {
+          "code": "VER-SGP02-SGP02-01",
+          "nom": "Travail / Gestion",
+          "sites": [
+            {
+              "titre": "SAFe",
+              "lien": "scaledagileframework.com",
+              "note": "Cadre de pour faire collaborer plusieurs équipes agiles à grande échelle"
+            },
+            {
+              "titre": "Harvard Business Review France",
+              "lien": "www.hbrfrance.fr",
+              "note": "Articles de management, stratégie et leadership traduits de Harvard Business Review"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP02-SGP02-03",
+          "nom": "Travail / Offres",
+          "sites": [
+            {
+              "titre": "La Bonne Boite",
+              "lien": "labonneboite.francetravail.fr",
+              "note": "Repérer les entreprises locales susceptibles de recruter prochainement"
+            },
+            {
+              "titre": "Apec",
+              "lien": "www.apec.fr",
+              "note": "D'emploi pour cadres et conseils de carrière"
+            },
+            {
+              "titre": "Apec – événements",
+              "lien": "www.apec.fr/nos-evenements.html",
+              "note": "Agenda des forums et rencontres emploi cadres de l'Apec"
+            },
+            {
+              "titre": "Cadremploi",
+              "lien": "www.cadremploi.fr",
+              "note": "D'emploi cadres, salaires et conseils pour évoluer"
+            },
+            {
+              "titre": "Mission Locale",
+              "lien": "www.missionlocale.fr",
+              "note": "Accompagnement des jeunes de 16 à 25 ans vers emploi et formation"
+            },
+            {
+              "titre": "Choisir le service public",
+              "lien": "choisirleservicepublic.gouv.fr",
+              "note": "D'emploi de la fonction publique, par concours ou contrat"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP02-SGP02-04",
+          "nom": "Travail / Employeurs",
+          "sites": [
+            {
+              "titre": "Département de la Savoie – recrutement",
+              "lien": "www.savoie.fr/web/sw_171680/Recrutement/Desengagements",
+              "note": "Offres d'emploi et concours du Département de la Savoie"
+            },
+            {
+              "titre": "Ville de Chambéry – offres",
+              "lien": "www.chambery.fr/356-offres-d-emploi.htm",
+              "note": "Offres d'emploi et stages de la ville de Chambéry"
+            },
+            {
+              "titre": "Grand Chambéry – recrutement",
+              "lien": "simplici.grandchambery.fr/recrutement",
+              "note": "Candidatures et offres d'emploi de l'agglomération Grand Chambéry"
+            },
+            {
+              "titre": "Université Savoie Mont Blanc – recrutement",
+              "lien": "univ-smb.nous-recrutons.fr",
+              "note": "Offres d'emploi et concours de l'Université Savoie Mont Blanc"
+            },
+            {
+              "titre": "Crédit Agricole Savoie – recrutement",
+              "lien": "recrutement.ca-des-savoie.fr",
+              "note": "Offres d'emploi et stages de la caisse régionale des Savoie"
+            },
+            {
+              "titre": "Jean Lain – offres d'emploi",
+              "lien": "mobilite.jeanlain.com/carriere/nos-offres-emploi",
+              "note": "Offres d'emploi du groupe de concessions automobiles savoyard"
+            },
+            {
+              "titre": "Armée – s'engager",
+              "lien": "www.sengager.fr",
+              "note": "Métiers, conditions et candidatures pour s'engager dans l'armée"
+            },
+            {
+              "titre": "CCI Savoie",
+              "lien": "www.savoie.cci.fr",
+              "note": "Services et actualités de la chambre de commerce de Savoie"
+            },
+            {
+              "titre": "CCI Savoie – événements",
+              "lien": "www.savoie.cci.fr/evenements",
+              "note": "Agenda des rencontres et formations pour entrepreneurs savoyards"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP02-SGP02-05",
+          "nom": "Travail / Réseaux",
+          "sites": [
+            {
+              "titre": "1 Jeune 1 Mentor",
+              "lien": "www.1jeune1mentor.fr",
+              "note": "Trouver un mentor pour être accompagné dans ses études ou son projet"
+            },
+            {
+              "titre": "BNI",
+              "lien": "www.bni.fr",
+              "note": "Réseau d'échanges de recommandations entre dirigeants et indépendants"
+            },
+            {
+              "titre": "Savoie Technolac",
+              "lien": "www.savoie-technolac.com",
+              "note": "Parc technologique de Savoie Technolac: entreprises, formation et services"
+            },
+            {
+              "titre": "Université Savoie Mont Blanc",
+              "lien": "www.univ-smb.fr",
+              "note": "Site de l'Université Savoie Mont Blanc: formations, laboratoires et actualités"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP02-SGP02-06",
+          "nom": "Travail / Formation",
+          "sites": [
+            {
+              "titre": "FUN MOOC",
+              "lien": "www.fun-mooc.fr",
+              "note": "Cours en ligne gratuits des universités et grandes écoles françaises"
+            },
+            {
+              "titre": "SecNumAcadémie",
+              "lien": "secnumacademie.gouv.fr",
+              "note": "Gratuite de l'ANSSI aux bonnes pratiques de cybersécurité"
+            },
+            {
+              "titre": "France Compétences",
+              "lien": "www.francecompetences.fr",
+              "note": "Référentiels, certifications et financement de la professionnelle"
+            },
+            {
+              "titre": "OpenClassrooms",
+              "lien": "openclassrooms.edu/fr",
+              "note": "Diplômantes en ligne, avec parcours accompagnés et alternance"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP06-SGP06-01",
+          "nom": "Administration / Démarches",
+          "sites": [
+            {
+              "titre": "ANTS",
+              "lien": "ants.gouv.fr",
+              "note": "En ligne pour permis, carte grise et titres d'identité"
+            },
+            {
+              "titre": "France Travail – espace personnel",
+              "lien": "candidat.francetravail.fr/espacepersonnel",
+              "note": "Suivre ses candidatures, actualiser son profil et ses allocations"
+            },
+            {
+              "titre": "Mon Compte Formation",
+              "lien": "www.moncompteformation.gouv.fr",
+              "note": "Consulter son crédit et financer une éligible"
+            },
+            {
+              "titre": "Encombrants",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F33078",
+              "note": "Comment faire enlever ses encombrants, commune par commune"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP06-SGP06-02",
+          "nom": "Administration / Aides",
+          "sites": [
+            {
+              "titre": "Complémentaire santé solidaire",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F10027",
+              "note": "Fiche officielle sur l'aide au paiement d'une complémentaire santé"
+            },
+            {
+              "titre": "Bonus réparation",
+              "lien": "www.service-public.fr/particuliers/actualites/A16085",
+              "note": "Fiche officielle expliquant le bonus et son fonctionnement"
+            },
+            {
+              "titre": "France Rénov'",
+              "lien": "www.france-renov.gouv.fr",
+              "note": "Aides et conseils pour rénover son logement et réduire ses factures"
+            },
+            {
+              "titre": "Chèque Énergie",
+              "lien": "www.chequeenergie.gouv.fr",
+              "note": "Vérifier son éligibilité et utiliser son chèque"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP06-SGP06-03",
+          "nom": "Administration / Santé",
+          "sites": [
+            {
+              "titre": "Aides financières Ameli",
+              "lien": "www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins/aides-financieres-individuelles",
+              "note": "Aides de l'Assurance maladie en cas de difficultés à payer les"
+            },
+            {
+              "titre": "Devis audioprothèse",
+              "lien": "www.economie.gouv.fr/dgccrf/les-fiches-pratiques/aides-auditives-audioprotheses-informations-claires-et-devis-doivent-vous-etre-fournis",
+              "note": "Obligations d'information et de devis chez l'audioprothésiste"
+            },
+            {
+              "titre": "Urgences santé",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F33954",
+              "note": "Quels numéros appeler selon l'urgence médicale rencontrée"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP06-SGP06-04",
+          "nom": "Administration / Logement",
+          "sites": [
+            {
+              "titre": "115 – hébergement d'urgence",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F17317",
+              "note": "Numéro d'urgence pour demander un hébergement d'urgence"
+            },
+            {
+              "titre": "Demande de logement social",
+              "lien": "www.demande-logement-social.gouv.fr",
+              "note": "Déposer et suivre une demande de social en ligne"
+            },
+            {
+              "titre": "DALO",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F18005",
+              "note": "Recours pour faire valoir son droit au opposable"
+            },
+            {
+              "titre": "Ville de Chambéry",
+              "lien": "www.chambery.fr",
+              "note": "Services, démarches et actualités de la ville de Chambéry"
+            },
+            {
+              "titre": "Logement – La Motte-Servolex",
+              "lien": "www.mairie-lamotteservolex.fr/vos-demarches/logement-la-motte-servolex",
+              "note": "Informations municipales sur le à La Motte - Servolex"
+            },
+            {
+              "titre": "Grand Chambéry – demande de logement social",
+              "lien": "www.grandchambery.fr/mes-demarches/habitat-et-logement/je-cherche-un-logement-social",
+              "note": "Démarches pour demander un social dans l'agglomération"
+            },
+            {
+              "titre": "Ville de Chambéry – logement social",
+              "lien": "www.chambery.fr/462-logement-social.htm",
+              "note": "Présentation de l'offre de social de la ville"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP06-SGP06-05",
+          "nom": "Administration / Argent et consommation",
+          "sites": [
+            {
+              "titre": "Droit au compte",
+              "lien": "www.banque-france.fr/fr/a-votre-service/particuliers/droit-au-compte",
+              "note": "Demander l'ouverture d'un compte bancaire en cas de refus"
+            },
+            {
+              "titre": "Banque de France – difficultés financières",
+              "lien": "www.banque-france.fr/fr/a-votre-service/particuliers/faire-face-aux-difficultes-financieres",
+              "note": "Solutions et accompagnement en cas de difficultés financières"
+            },
+            {
+              "titre": "Gérer mon budget et mon épargne",
+              "lien": "www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne",
+              "note": "Fiches pratiques pour tenir son et faire fructifier son épargne"
+            },
+            {
+              "titre": "Conseils assurance",
+              "lien": "www.economie.gouv.fr/particuliers/assurance",
+              "note": "Fiches officielles sur les et les droits des assurés"
+            },
+            {
+              "titre": "ACPR",
+              "lien": "www.acpr.banque-france.fr",
+              "note": "Autorité de contrôle des banques et, informations pratiques"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP06-SGP06-06",
+          "nom": "Administration / Signalements et protection",
+          "sites": [
+            {
+              "titre": "Cybermalveillance",
+              "lien": "www.cybermalveillance.gouv.fr",
+              "note": "Signaler une cyberattaque et obtenir de l'aide pour s'en protéger"
+            },
+            {
+              "titre": "CNIL",
+              "lien": "www.cnil.fr",
+              "note": "Comprendre ses droits numériques et exercer un recours RGPD"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP06-SGP06-07",
+          "nom": "Administration / Checklist logement",
+          "sites": [
+            {
+              "titre": "8. Dépôt de garantie",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F1802",
+              "note": "Règles sur le dépôt de garantie et sa restitution au locataire"
+            },
+            {
+              "titre": "1. Préavis et congé",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F1168",
+              "note": "Règles de préavis et de congé pour quitter un loué"
+            },
+            {
+              "titre": "7. Sortie du logement",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F31269",
+              "note": "Démarches et état des lieux lors de la sortie d'un"
+            },
+            {
+              "titre": "5. Changement d'adresse",
+              "lien": "www.service-public.fr/particuliers/vosdroits/F33997",
+              "note": "Déclarer son changement d'adresse auprès des principaux organismes"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP07-SGP07-01",
+          "nom": "Solidarité / Bénévolat",
+          "sites": [
+            {
+              "titre": "Banque Alimentaire Savoie",
+              "lien": "www.jeveuxaider.gouv.fr/organisations/5621-banque-alimentaire-de-savoie",
+              "note": "Devenir bénévole à la Banque alimentaire de Savoie"
+            },
+            {
+              "titre": "Secours Catholique Savoie",
+              "lien": "www.jeveuxaider.gouv.fr/organisations/31343-secours-catholique-delegation-de-savoie",
+              "note": "Missions bénévoles du Secours catholique en Savoie"
+            },
+            {
+              "titre": "Cultures du Cœur Savoie",
+              "lien": "www.jeveuxaider.gouv.fr/organisations/10045-cultures-du-coeur-savoie",
+              "note": "Pour faciliter l'accès à la culture des personnes fragiles"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP07-SGP07-02",
+          "nom": "Solidarité / Associations",
+          "sites": [
+            {
+              "titre": "SOS Amitié",
+              "lien": "www.sos-amitie.com",
+              "note": "Écoute anonyme et gratuite des personnes en détresse, vingt - quatre heures sur vingt - quatre"
+            },
+            {
+              "titre": "Amnesty International",
+              "lien": "www.amnesty.fr",
+              "note": "Défendre les droits humains: pétitions, campagnes et actualités"
+            },
+            {
+              "titre": "LDH",
+              "lien": "www.ldh-france.org",
+              "note": "Ligue des droits de l'homme: actions, publications et permanences juridiques"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP07-SGP07-03",
+          "nom": "Solidarité / Entraide",
+          "sites": [
+            {
+              "titre": "Les Petits Débrouillards",
+              "lien": "www.lespetitsdebrouillards.org",
+              "note": "Éveiller les enfants aux sciences par l'expérimentation et le jeu"
+            },
+            {
+              "titre": "Repair Café",
+              "lien": "www.repaircafe.org/fr",
+              "note": "Réparer ses objets avec des bénévoles plutôt que de les jeter"
+            },
+            {
+              "titre": "Fresque du Climat",
+              "lien": "fresqueduclimat.org",
+              "note": "Atelier participatif pour comprendre les mécanismes du changement climatique"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP07-SGP07-04",
+          "nom": "Solidarité / Dons",
+          "sites": [
+            {
+              "titre": "Wikimedia France",
+              "lien": "www.wikimedia.fr",
+              "note": "Soutenir Wikipédia et les projets libres de la Wikimedia Foundation"
+            },
+            {
+              "titre": "Ulule",
+              "lien": "fr.ulule.com",
+              "note": "Financer un projet créatif ou associatif par financement participatif"
+            },
+            {
+              "titre": "Don en Confiance",
+              "lien": "www.don-en-confiance.org",
+              "note": "Vérifier qu'une association de respecte une charte de transparence"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP08-SGP08-01",
+          "nom": "Budget / Réparation",
+          "sites": [
+            {
+              "titre": "Ecosystem",
+              "lien": "www.ecosystem.eco",
+              "note": "Trouver où faire réparer ou recycler appareils et objets du quotidien"
+            },
+            {
+              "titre": "Déchèteries fixes – Grand Chambéry",
+              "lien": "www.grandchambery.fr/mon-quotidien/dechets/trier-et-jeter-ses-dechets/dechetteries-fixes",
+              "note": "Horaires et adresses des déchèteries fixes de Grand Chambéry"
+            },
+            {
+              "titre": "Déchèteries mobiles – Grand Chambéry",
+              "lien": "www.grandchambery.fr/mon-quotidien/dechets/trier-et-jeter-ses-dechets/dechetteries-mobiles",
+              "note": "Calendrier des déchèteries mobiles passant dans les communes de l'agglomération"
+            },
+            {
+              "titre": "Zone de réemploi – Bissy",
+              "lien": "www.grandchambery.fr/toutes-les-actualites/lancement-et-inauguration-dune-zone-de-reemploi-a-la-dechetterie-de-bissy",
+              "note": "Déposer ou récupérer des objets encore utilisables à la déchèterie"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP08-SGP08-05",
+          "nom": "Budget / Banque",
+          "sites": [
+            {
+              "titre": "PayPal",
+              "lien": "www.paypal.com/fr",
+              "note": "Payer en ligne et envoyer ou recevoir de l'argent"
+            },
+            {
+              "titre": "Points Conseil Budget",
+              "lien": "www.mesquestionsdargent.fr/points-conseil-budget",
+              "note": "Se faire aider gratuitement pour un en difficulté"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP08-SGP08-06",
+          "nom": "Budget / Énergie",
+          "sites": [
+            {
+              "titre": "Enedis",
+              "lien": "www.enedis.fr",
+              "note": "Gérer le raccordement et signaler une panne d'électricité"
+            },
+            {
+              "titre": "Engie",
+              "lien": "particuliers.engie.fr",
+              "note": "Souscrire ou gérer un contrat gaz et électricité particulier"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP08-SGP08-07",
+          "nom": "Budget / Assurances",
+          "sites": [
+            {
+              "titre": "MeilleurTaux",
+              "lien": "www.meilleurtaux.com",
+              "note": "Comparer les crédits immobiliers et simuler sa capacité d'emprunt"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP08-SGP08-08",
+          "nom": "Budget / Arnaques",
+          "sites": [
+            {
+              "titre": "Que Choisir",
+              "lien": "www.quechoisir.org",
+              "note": "Tests comparatifs et défense des consommateurs"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP08-SGP08-09",
+          "nom": "Budget / Colis",
+          "sites": [
+            {
+              "titre": "Chronopost",
+              "lien": "www.chronopost.fr",
+              "note": "Expédier un express et suivre sa livraison"
+            },
+            {
+              "titre": "17TRACK",
+              "lien": "www.17track.net/fr",
+              "note": "Suivre en un seul endroit des de tous transporteurs"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP08-SGP08-10",
+          "nom": "Budget / Télécom",
+          "sites": [
+            {
+              "titre": "Bouygues Telecom",
+              "lien": "www.bouyguestelecom.fr",
+              "note": "Offres et espace client mobile, fibre et box Bouygues"
+            },
+            {
+              "titre": "Downdetector",
+              "lien": "downdetector.fr",
+              "note": "Vérifier si une panne internet touche actuellement d'autres utilisateurs"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP08-SGP08-13",
+          "nom": "Budget / Patrimoine",
+          "sites": [
+            {
+              "titre": "Valeurs foncières",
+              "lien": "app.dvf.etalab.gouv.fr",
+              "note": "Consulter les prix réels des transactions immobilières d'une commune"
+            },
+            {
+              "titre": "Meilleurs Agents",
+              "lien": "www.meilleursagents.com",
+              "note": "Estimer un bien immobilier et suivre les prix du marché"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP09-SGP09-02",
+          "nom": "Logement / Aides",
+          "sites": [
+            {
+              "titre": "ANIL",
+              "lien": "www.anil.org",
+              "note": "Information juridique nationale sur la location et l'accession"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP09-SGP09-03",
+          "nom": "Logement / Location",
+          "sites": [
+            {
+              "titre": "Jinka",
+              "lien": "www.jinka.fr",
+              "note": "Agrégateur d'annonces immobilières avec alertes personnalisées"
+            },
+            {
+              "titre": "LocService",
+              "lien": "www.locservice.fr",
+              "note": "Mettre en relation locataires et bailleurs, avec dossier vérifié"
+            },
+            {
+              "titre": "Lokaviz",
+              "lien": "www.lokaviz.fr",
+              "note": "Étudiants recensés par les Crous"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP09-SGP09-06",
+          "nom": "Logement / Déménagement",
+          "sites": [
+            {
+              "titre": "HOMEBOX Chambéry – box",
+              "lien": "www.homebox.fr/liste-des-gardes-meubles/garde-meuble-chambery.html",
+              "note": "Box de stockage disponibles à Chambéry, tailles et tarifs"
+            },
+            {
+              "titre": "VHDS – déménageur Chambéry",
+              "lien": "www.vhds.fr/demenageur-chambery",
+              "note": "Entreprise de implantée à Chambéry"
+            },
+            {
+              "titre": "DEMETRANS – transport/déménagement",
+              "lien": "demetrans.com",
+              "note": "Et transport, entreprise locale dont le site est en panne"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP10-SGP10-01",
+          "nom": "Mobilité / Transports",
+          "sites": [
+            {
+              "titre": "M réso Grenoble",
+              "lien": "www.mobilites-m.fr",
+              "note": "Tramway, bus et vélos du réseau grenoblois M réso"
+            },
+            {
+              "titre": "Sibra Annecy",
+              "lien": "www.sibra.fr",
+              "note": "Bus du réseau annécien: lignes, horaires et titres"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP10-SGP10-03",
+          "nom": "Mobilité / Route",
+          "sites": [
+            {
+              "titre": "Bison Futé",
+              "lien": "www.bison-fute.gouv.fr",
+              "note": "Prévisions de trafic et conseils pour éviter les bouchons"
+            },
+            {
+              "titre": "Google Maps",
+              "lien": "www.google.com/maps",
+              "note": "Cartes, itinéraires et trafic en temps réel"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP11-SGP11-01",
+          "nom": "Santé / Soins",
+          "sites": [
+            {
+              "titre": "Base des médicaments",
+              "lien": "base-donnees-publique.medicaments.gouv.fr",
+              "note": "Consulter notices, compositions et remboursements des médicaments"
+            },
+            {
+              "titre": "Vaccination Info Service",
+              "lien": "vaccination-info-service.fr",
+              "note": "Informations officielles sur les vaccins et le calendrier vaccinal"
+            },
+            {
+              "titre": "Qualiscope",
+              "lien": "www.has-sante.fr/jcms/c_1725555/fr/qualiscope",
+              "note": "Consulter les résultats de certification des établissements de"
+            },
+            {
+              "titre": "Ordre des pharmaciens",
+              "lien": "www.ordre.pharmacien.fr",
+              "note": "Annuaire et informations de l'Ordre national des pharmaciens"
+            },
+            {
+              "titre": "CHMS – urgences Chambéry et Aix",
+              "lien": "www.ch-metropole-savoie.fr/9373-adresses-d-urgence.htm",
+              "note": "Adresses et accès des urgences de Chambéry et Aix - les - Bains"
+            },
+            {
+              "titre": "Urgences – contacts détaillés",
+              "lien": "www.ch-metropole-savoie.fr/10465-urgences.htm",
+              "note": "Contacts détaillés des services d'urgence du centre hospitalier"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP15-SGP15-02",
+          "nom": "Savoirs / Cours",
+          "sites": [
+            {
+              "titre": "Archive.org",
+              "lien": "archive.org",
+              "note": "Archives du web, livres et médias numérisés librement accessibles"
+            },
+            {
+              "titre": "Babelio",
+              "lien": "www.babelio.com",
+              "note": "Réseau social du livre: critiques, notes et suggestions de lecture"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP16-SGP16-01",
+          "nom": "Outils / Messagerie",
+          "sites": [
+            {
+              "titre": "Telegram",
+              "lien": "web.telegram.org",
+              "note": "Chiffrée et canaux d'information, depuis le web"
+            },
+            {
+              "titre": "Proton Mail",
+              "lien": "proton.me/mail",
+              "note": "Chiffrée suisse, gratuite et respectueuse de la vie privée"
+            },
+            {
+              "titre": "Tuta",
+              "lien": "app.tuta.com",
+              "note": "Et calendrier chiffrés, sans publicité ni pistage"
+            },
+            {
+              "titre": "Element",
+              "lien": "app.element.io",
+              "note": "Décentralisée Matrix, alternative chiffrée à Slack"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP17-SGP17-01",
+          "nom": "Achats / Courses alimentaires",
+          "sites": [
+            {
+              "titre": "Phenix",
+              "lien": "www.wearephenix.com",
+              "note": "Sauver des produits proches de la date limite, contre le gaspillage"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP17-SGP17-02",
+          "nom": "Achats / Boutiques et achats",
+          "sites": [
+            {
+              "titre": "Nocibé",
+              "lien": "www.nocibe.fr",
+              "note": "Parfumerie soins de beauté en ligne en magasin"
+            },
+            {
+              "titre": "Origines Parfums",
+              "lien": "www.my-origines.com/fr",
+              "note": "Parfums de marque à prix réduit, parfumerie en ligne"
+            },
+            {
+              "titre": "Notino",
+              "lien": "www.notino.fr",
+              "note": "Parfums cosmétiques à prix discount, livrés à domicile"
+            },
+            {
+              "titre": "Farfetch",
+              "lien": "www.farfetch.com/fr",
+              "note": "En ligne de mode de luxe multimarque"
+            },
+            {
+              "titre": "Galeries Lafayette",
+              "lien": "www.galerieslafayette.com",
+              "note": "Grand magasin: mode, beauté maison, en ligne à Paris"
+            },
+            {
+              "titre": "Printemps",
+              "lien": "www.printemps.com",
+              "note": "Grand magasin parisien: mode, beauté décoration"
+            },
+            {
+              "titre": "Chrono24",
+              "lien": "www.chrono24.fr",
+              "note": "Marché mondial de montres de luxe, neuves d'occasion"
+            },
+            {
+              "titre": "La Grande Épicerie",
+              "lien": "www.lagrandeepicerie.com",
+              "note": "Épicerie fine parisienne: produits rares, thés douceurs"
+            },
+            {
+              "titre": "Temu",
+              "lien": "www.temu.com",
+              "note": "Petits articles et accessoires à prix cassés, livraison plus lente"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP17-SGP17-03",
+          "nom": "Achats / Occasion et seconde main",
+          "sites": [
+            {
+              "titre": "Vinted",
+              "lien": "www.vinted.fr",
+              "note": "Vendre acheter vêtements de entre particuliers"
+            },
+            {
+              "titre": "Back Market",
+              "lien": "www.backmarket.fr",
+              "note": "Acheter smartphones appareils reconditionnés moins cher"
+            },
+            {
+              "titre": "Label Emmaüs",
+              "lien": "www.label-emmaus.co",
+              "note": "Boutique en ligne d'objets de issus d'Emmaüs"
+            },
+            {
+              "titre": "Ding Fring",
+              "lien": "www.envie.org",
+              "note": "Chaîne de magasins de vêtements d'occasion à petits prix"
+            },
+            {
+              "titre": "eBay",
+              "lien": "www.ebay.fr",
+              "note": "Enchères ventes en ligne entre particuliers professionnels"
+            },
+            {
+              "titre": "LaCentrale",
+              "lien": "www.lacentrale.fr",
+              "note": "Annonces de voitures d'occasion, neuves utilitaires"
+            },
+            {
+              "titre": "Vestiaire Collective",
+              "lien": "www.vestiairecollective.com",
+              "note": "Acheter revendre des pièces de mode de"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP17-SGP17-05",
+          "nom": "Achats / Transports et véhicules",
+          "sites": [
+            {
+              "titre": "E.Leclerc – location utilitaire",
+              "lien": "www.location.leclerc",
+              "note": "Réserver un utilitaire à la journée chez ELeclerc"
+            },
+            {
+              "titre": "ADA Location",
+              "lien": "www.ada.fr",
+              "note": "Louer une voiture ou un utilitaire pour quelques jours"
+            },
+            {
+              "titre": "France Cars",
+              "lien": "www.francecars.fr",
+              "note": "Location de utilitaires de tourisme"
+            },
+            {
+              "titre": "Seigle Location – utilitaires",
+              "lien": "www.seigle-location.com/nos-vehicules-utilitaires",
+              "note": "Utilitaires disponibles à la location, avec tarifs agences"
+            },
+            {
+              "titre": "Seigle Location – agence Chambéry",
+              "lien": "www.seigle-location.com/agence-chambery",
+              "note": "Agence Seigle Location de Chambéry, horaires contact"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP18-SGP18-01",
+          "nom": "Info / Encyclopédies et ouvrages de référence",
+          "sites": [
+            {
+              "titre": "Fragrantica",
+              "lien": "www.fragrantica.fr",
+              "note": "Encyclopédie des: notes, familles et avis"
+            },
+            {
+              "titre": "Gallica",
+              "lien": "gallica.bnf.fr",
+              "note": "Bibliothèque numérique de la BnF, livres et archives"
+            }
+          ]
+        },
+        {
+          "code": "VER-SGP18-SGP18-02",
+          "nom": "Info / Presse et magazines généralistes",
+          "sites": [
             {
               "titre": "Sud Ouest",
               "lien": "www.sudouest.fr",
@@ -2511,24 +3030,9 @@
           ]
         },
         {
-          "code": "SGP18-03",
-          "nom": "Actualité spécialisée et scientifique",
+          "code": "VER-SGP18-SGP18-03",
+          "nom": "Info / Actualité spécialisée et scientifique",
           "sites": [
-            {
-              "titre": "Jeuxvideo.com",
-              "lien": "www.jeuxvideo.com",
-              "note": "Actualité des jeux vidéo, tests et forums communautaires"
-            },
-            {
-              "titre": "Science & Vie",
-              "lien": "www.science-et-vie.com",
-              "note": "Magazine de vulgarisation scientifique: découvertes, technologie et santé"
-            },
-            {
-              "titre": "Sciences et Avenir",
-              "lien": "www.sciencesetavenir.fr",
-              "note": "Actualité scientifique et médicale, vulgarisée et illustrée"
-            },
             {
               "titre": "01net",
               "lien": "www.01net.com",
@@ -2647,24 +3151,9 @@
           ]
         },
         {
-          "code": "SGP18-04",
-          "nom": "Radio, télévision et vidéo",
+          "code": "VER-SGP18-SGP18-04",
+          "nom": "Info / Radio, télévision et vidéo",
           "sites": [
-            {
-              "titre": "Canal+",
-              "lien": "www.canalplus.com",
-              "note": "Regarder séries, films et sport en streaming avec abonnement Canal +"
-            },
-            {
-              "titre": "Netflix",
-              "lien": "www.netflix.com",
-              "note": "Regarder films, séries et documentaires en streaming"
-            },
-            {
-              "titre": "BFMTV",
-              "lien": "www.bfmtv.com",
-              "note": "Info en continu, vidéos et direct sur l'actualité française"
-            },
             {
               "titre": "TF1+",
               "lien": "www.tf1.fr",
@@ -2776,32 +3265,11 @@
               "note": "Radio culturelle: débats, documentaires et"
             }
           ]
-        }
-      ]
-    },
-    {
-      "code": "SGP19",
-      "nom": "Sortie",
-      "groupes": [
+        },
         {
-          "code": "SGP19-01",
-          "nom": "Sorties, activités et loisirs",
+          "code": "VER-SGP19-SGP19-01",
+          "nom": "Sortie / Sorties, activités et loisirs",
           "sites": [
-            {
-              "titre": "Center Parcs",
-              "lien": "www.centerparcs.fr",
-              "note": "Réserver un séjour nature en cottage avec piscine et activités familiales"
-            },
-            {
-              "titre": "Walibi",
-              "lien": "www.walibi.fr/fr",
-              "note": "Billets, horaires et attractions du parc Walibi Rhône - Alpes"
-            },
-            {
-              "titre": "UCPA Vitam – aquatique",
-              "lien": "www.ucpavitam.fr/fr/aquatique",
-              "note": "Réserver cours et séances à l'espace aquatique UCPA Vitam"
-            },
             {
               "titre": "Tripadvisor",
               "lien": "www.tripadvisor.fr",
@@ -2840,24 +3308,9 @@
           ]
         },
         {
-          "code": "SGP19-02",
-          "nom": "Voyages, vacances et hébergements",
+          "code": "VER-SGP19-SGP19-02",
+          "nom": "Sortie / Voyages, vacances et hébergements",
           "sites": [
-            {
-              "titre": "Accor",
-              "lien": "all.accor.com",
-              "note": "Réserver un hôtel Ibis, Novotel ou Mercure, en France comme ailleurs"
-            },
-            {
-              "titre": "Booking",
-              "lien": "www.booking.com",
-              "note": "Réserver hôtels et appartements, avec comparatif prix et avis"
-            },
-            {
-              "titre": "Skyscanner",
-              "lien": "www.skyscanner.fr",
-              "note": "Comparer les vols et trouver les dates les moins chères"
-            },
             {
               "titre": "Airbnb",
               "lien": "www.airbnb.fr",
@@ -2906,45 +3359,9 @@
           ]
         },
         {
-          "code": "SGP19-03",
-          "nom": "Culture, spectacles et billetterie",
+          "code": "VER-SGP19-SGP19-04",
+          "nom": "Sortie / Restaurants et sorties gastronomiques",
           "sites": [
-            {
-              "titre": "Fnac Spectacles",
-              "lien": "www.fnacspectacles.com",
-              "note": "Pour concerts, festivals"
-            },
-            {
-              "titre": "Ticketmaster",
-              "lien": "www.ticketmaster.fr",
-              "note": "Acheter des billets pour concerts grands événements"
-            },
-            {
-              "titre": "Billet Réduc",
-              "lien": "www.billetreduc.com",
-              "note": "Places de à prix réduit, notamment à Paris"
-            }
-          ]
-        },
-        {
-          "code": "SGP19-04",
-          "nom": "Restaurants et sorties gastronomiques",
-          "sites": [
-            {
-              "titre": "Guide Michelin",
-              "lien": "guide.michelin.com/fr/fr",
-              "note": "Restaurants étoilés et bonnes adresses sélectionnées par Michelin"
-            },
-            {
-              "titre": "Gault et Millau",
-              "lien": "fr.gaultmillau.com",
-              "note": "Guide gastronomique indépendant, critiques et sélections restaurants"
-            },
-            {
-              "titre": "Le Fooding",
-              "lien": "lefooding.com",
-              "note": "Guide décalé des restaurants et la cuisine contemporaine"
-            },
             {
               "titre": "La Liste",
               "lien": "www.laliste.com",
@@ -2956,32 +3373,11 @@
               "note": "Réserver une table dans un restaurant, avec avis et promotions"
             }
           ]
-        }
-      ]
-    },
-    {
-      "code": "SGP20",
-      "nom": "Bureautique",
-      "groupes": [
+        },
         {
-          "code": "BGR20-01",
-          "nom": "Suites bureautiques et documents",
+          "code": "VER-SGP20-BGR20-01",
+          "nom": "Bureautique / Suites bureautiques et documents",
           "sites": [
-            {
-              "titre": "Microsoft 365",
-              "lien": "m365.cloud.microsoft",
-              "note": "Accéder à la suite en ligne et à ses applications"
-            },
-            {
-              "titre": "Word",
-              "lien": "word.cloud.microsoft",
-              "note": "Rédiger et mettre en forme des documents en ligne"
-            },
-            {
-              "titre": "Excel",
-              "lien": "excel.cloud.microsoft",
-              "note": "Créer tableaux et calculs dans un classeur en ligne"
-            },
             {
               "titre": "PowerPoint",
               "lien": "powerpoint.cloud.microsoft",
@@ -3006,11 +3402,6 @@
               "titre": "Teams",
               "lien": "teams.microsoft.com",
               "note": "Échanger messages, appels et visioconférences au sein d'une équipe"
-            },
-            {
-              "titre": "Google Docs",
-              "lien": "docs.google.com",
-              "note": "Rédiger et stocker documents en ligne, accessibles depuis tout appareil"
             },
             {
               "titre": "Google Sheets",
@@ -3045,29 +3436,9 @@
           ]
         },
         {
-          "code": "BGR20-02",
-          "nom": "Organisation et gestion de projets",
+          "code": "VER-SGP20-BGR20-02",
+          "nom": "Bureautique / Organisation et gestion de projets",
           "sites": [
-            {
-              "titre": "Google Agenda",
-              "lien": "calendar.google.com/calendar/u/0/r",
-              "note": "Voir gérer son Google, partagé entre ordinateur téléphone"
-            },
-            {
-              "titre": "Calendly",
-              "lien": "calendly.com",
-              "note": "Partager un lien de prise de rendez - vous sans échanges de courriels"
-            },
-            {
-              "titre": "Trello",
-              "lien": "trello.com",
-              "note": "Organiser tâches projets en tableaux de cartes déplaçables"
-            },
-            {
-              "titre": "Notion",
-              "lien": "www.notion.com",
-              "note": "Base de notes documents structurés, mêlant texte, tableaux tâches"
-            },
             {
               "titre": "Todoist",
               "lien": "todoist.com",
@@ -3136,45 +3507,9 @@
           ]
         },
         {
-          "code": "BGR20-03",
-          "nom": "Communication et collaboration",
+          "code": "VER-SGP20-BGR20-04",
+          "nom": "Bureautique / Création graphique et multimédia",
           "sites": [
-            {
-              "titre": "Slack",
-              "lien": "slack.com",
-              "note": "D'équipe organisée par canaux de discussion"
-            },
-            {
-              "titre": "Jitsi",
-              "lien": "meet.jit.si",
-              "note": "Visioconférence gratuite et sans compte, dans le navigateur"
-            },
-            {
-              "titre": "Zoom",
-              "lien": "zoom.us",
-              "note": "Réunions et visioconférences professionnelles, avec partage d'écran"
-            }
-          ]
-        },
-        {
-          "code": "BGR20-04",
-          "nom": "Création graphique et multimédia",
-          "sites": [
-            {
-              "titre": "Photopea",
-              "lien": "www.photopea.com",
-              "note": "Retoucher des images dans le navigateur, compatible fichiers Photoshop"
-            },
-            {
-              "titre": "GIMP",
-              "lien": "www.gimp.org",
-              "note": "Éditeur d'images libre, alternative gratuite à Photoshop"
-            },
-            {
-              "titre": "Krita",
-              "lien": "krita.org",
-              "note": "Logiciel libre de peinture numérique et d'illustration"
-            },
             {
               "titre": "Inkscape",
               "lien": "inkscape.org",
@@ -3213,67 +3548,9 @@
           ]
         },
         {
-          "code": "BGR20-05",
-          "nom": "Documents, PDF et automatisation",
+          "code": "VER-SGP21-SGP21-01",
+          "nom": "Gratuit / Bureautique et documents",
           "sites": [
-            {
-              "titre": "Smallpdf",
-              "lien": "smallpdf.com/fr",
-              "note": "Boîte à en ligne: conversion, signature et édition"
-            },
-            {
-              "titre": "Zapier",
-              "lien": "zapier.com",
-              "note": "Automatiser des tâches en reliant entre elles différentes applications"
-            }
-          ]
-        },
-        {
-          "code": "BGR20-06",
-          "nom": "Recherche et documentation",
-          "sites": [
-            {
-              "titre": "Google Scholar",
-              "lien": "scholar.google.com",
-              "note": "Moteur de recherche des publications académiques et des citations"
-            },
-            {
-              "titre": "Overleaf",
-              "lien": "www.overleaf.com",
-              "note": "Rédiger des articles scientifiques en LaTeX, en collaboration"
-            },
-            {
-              "titre": "Zotero",
-              "lien": "www.zotero.org",
-              "note": "Gérer ses références bibliographiques et générer des citations"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "code": "SGP21",
-      "nom": "Gratuit",
-      "groupes": [
-        {
-          "code": "SGP21-01",
-          "nom": "Bureautique et documents",
-          "sites": [
-            {
-              "titre": "LibreOffice",
-              "lien": "www.libreoffice.org/fr",
-              "note": "Suite bureautique libre et hors ligne (texte, tableur, présentation). Alternative à : Word, Excel, PowerPoint, Google Docs/Sheets/Slides"
-            },
-            {
-              "titre": "OnlyOffice",
-              "lien": "www.onlyoffice.com/fr/desktop",
-              "note": "Éditeurs de bureau gratuits, très compatibles avec les formats Microsoft. Alternative à : Microsoft 365"
-            },
-            {
-              "titre": "CryptPad",
-              "lien": "cryptpad.fr",
-              "note": "Documents, tableurs et formulaires collaboratifs chiffrés, sans publicité (1 Go gratuit). Alternative à : Google Docs, Sheets, Slides"
-            },
             {
               "titre": "Framapad",
               "lien": "framapad.org",
@@ -3307,24 +3584,9 @@
           ]
         },
         {
-          "code": "SGP21-02",
-          "nom": "Organisation et projets",
+          "code": "VER-SGP21-SGP21-02",
+          "nom": "Gratuit / Organisation et projets",
           "sites": [
-            {
-              "titre": "Vikunja",
-              "lien": "vikunja.io",
-              "note": "Gestionnaire de tâches libre et auto-hébergeable. Alternative à : Todoist, Microsoft To Do"
-            },
-            {
-              "titre": "Kanboard",
-              "lien": "kanboard.org",
-              "note": "Tableau kanban libre et minimaliste. Alternative à : Trello"
-            },
-            {
-              "titre": "Wekan",
-              "lien": "wekan.fi",
-              "note": "Tableau kanban libre, auto-hébergeable. Alternative à : Trello"
-            },
             {
               "titre": "OpenProject",
               "lien": "www.openproject.org",
@@ -3353,24 +3615,9 @@
           ]
         },
         {
-          "code": "SGP21-03",
-          "nom": "Messagerie et visio",
+          "code": "VER-SGP21-SGP21-03",
+          "nom": "Gratuit / Messagerie et visio",
           "sites": [
-            {
-              "titre": "Signal",
-              "lien": "signal.org/fr",
-              "note": "Messagerie chiffrée, sans publicité, associative. Alternative à : WhatsApp, Messenger, Telegram"
-            },
-            {
-              "titre": "Mattermost",
-              "lien": "mattermost.com",
-              "note": "Messagerie d'équipe libre, auto-hébergeable. Alternative à : Slack, Teams"
-            },
-            {
-              "titre": "Zulip",
-              "lien": "zulip.com",
-              "note": "Discussion d'équipe par fils, libre. Alternative à : Slack, Discord"
-            },
             {
               "titre": "Framatalk",
               "lien": "framatalk.org",
@@ -3384,24 +3631,9 @@
           ]
         },
         {
-          "code": "SGP21-04",
-          "nom": "Cartes et déplacements",
+          "code": "VER-SGP21-SGP21-04",
+          "nom": "Gratuit / Cartes et déplacements",
           "sites": [
-            {
-              "titre": "OpenStreetMap",
-              "lien": "www.openstreetmap.org",
-              "note": "Carte libre et collaborative avec calcul d'itinéraire. Alternative à : Google Maps, Mappy, ViaMichelin"
-            },
-            {
-              "titre": "Géoportail",
-              "lien": "www.geoportail.gouv.fr",
-              "note": "Cartes IGN officielles, gratuites et sans publicité. Alternative à : Mappy, Google Maps"
-            },
-            {
-              "titre": "Organic Maps",
-              "lien": "organicmaps.app",
-              "note": "Application de cartes hors ligne, sans pub ni pistage. Alternative à : Waze, Google Maps"
-            },
             {
               "titre": "SHOM – marées",
               "lien": "maree.shom.fr",
@@ -3410,29 +3642,9 @@
           ]
         },
         {
-          "code": "SGP21-05",
-          "nom": "IA et traduction",
+          "code": "VER-SGP21-SGP21-05",
+          "nom": "Gratuit / IA et traduction",
           "sites": [
-            {
-              "titre": "LibreTranslate",
-              "lien": "libretranslate.com",
-              "note": "Traduction automatique libre. Alternative à : DeepL, Google Traduction"
-            },
-            {
-              "titre": "Ollama",
-              "lien": "ollama.com",
-              "note": "Modèles de langage en local. Alternative à : ChatGPT, Gemini, Claude"
-            },
-            {
-              "titre": "LM Studio",
-              "lien": "lmstudio.ai",
-              "note": "Interface de bureau pour exécuter des modèles en local. Alternative à : ChatGPT, Gemini"
-            },
-            {
-              "titre": "Jan",
-              "lien": "jan.ai",
-              "note": "Assistant IA libre fonctionnant hors ligne. Alternative à : ChatGPT"
-            },
             {
               "titre": "ComfyUI",
               "lien": "www.comfy.org",
@@ -3451,24 +3663,9 @@
           ]
         },
         {
-          "code": "SGP21-06",
-          "nom": "Création graphique et média",
+          "code": "VER-SGP21-SGP21-06",
+          "nom": "Gratuit / Création graphique et média",
           "sites": [
-            {
-              "titre": "Kdenlive",
-              "lien": "kdenlive.org/fr",
-              "note": "Montage vidéo libre. Alternative à : Runway, Descript"
-            },
-            {
-              "titre": "Audacity",
-              "lien": "www.audacityteam.org",
-              "note": "Édition audio libre. Alternative à : Descript, ElevenLabs"
-            },
-            {
-              "titre": "OpenShot",
-              "lien": "www.openshot.org/fr",
-              "note": "Montage vidéo libre et simple. Alternative à : Descript"
-            },
             {
               "titre": "Scribus",
               "lien": "www.scribus.net",
@@ -3492,24 +3689,9 @@
           ]
         },
         {
-          "code": "SGP21-07",
-          "nom": "Vidéo, musique et lecture",
+          "code": "VER-SGP21-SGP21-07",
+          "nom": "Gratuit / Vidéo, musique et lecture",
           "sites": [
-            {
-              "titre": "PeerTube",
-              "lien": "joinpeertube.org/fr",
-              "note": "Vidéo décentralisée et libre, sans publicité. Alternative à : YouTube"
-            },
-            {
-              "titre": "NewPipe",
-              "lien": "newpipe.net",
-              "note": "Client YouTube libre et sans pub (Android). Alternative à : YouTube, YouTube Music"
-            },
-            {
-              "titre": "Navidrome",
-              "lien": "www.navidrome.org",
-              "note": "Serveur de musique personnel libre. Alternative à : YouTube Music"
-            },
             {
               "titre": "Open Library",
               "lien": "openlibrary.org",
@@ -3528,24 +3710,9 @@
           ]
         },
         {
-          "code": "SGP21-08",
-          "nom": "Savoirs et apprentissage",
+          "code": "VER-SGP21-SGP21-08",
+          "nom": "Gratuit / Savoirs et apprentissage",
           "sites": [
-            {
-              "titre": "Khan Academy",
-              "lien": "fr.khanacademy.org",
-              "note": "Cours gratuits sans publicité, associatif. Alternative à : Coursera, edX, OpenClassrooms"
-            },
-            {
-              "titre": "Lumni",
-              "lien": "www.lumni.fr",
-              "note": "Contenus éducatifs gratuits du service public. Alternative à : Coursera"
-            },
-            {
-              "titre": "Wikiversité",
-              "lien": "fr.wikiversity.org",
-              "note": "Cours libres collaboratifs. Alternative à : Coursera, edX"
-            },
             {
               "titre": "Wikibooks – Livre de cuisine",
               "lien": "fr.wikibooks.org/wiki/Livre_de_cuisine",
@@ -3559,24 +3726,9 @@
           ]
         },
         {
-          "code": "SGP21-09",
-          "nom": "Sécurité et vie privée",
+          "code": "VER-SGP21-SGP21-09",
+          "nom": "Gratuit / Sécurité et vie privée",
           "sites": [
-            {
-              "titre": "Bitwarden",
-              "lien": "bitwarden.com",
-              "note": "Gestionnaire de mots de passe libre, offre gratuite complète. Alternative à : Mots de passe dans le navigateur"
-            },
-            {
-              "titre": "KeePassXC",
-              "lien": "keepassxc.org",
-              "note": "Gestionnaire de mots de passe libre et local. Alternative à : Gestionnaires payants"
-            },
-            {
-              "titre": "Proton VPN",
-              "lien": "protonvpn.com",
-              "note": "VPN gratuit sans publicité ni limite de données. Alternative à : VPN à pub"
-            },
             {
               "titre": "Brave Search",
               "lien": "search.brave.com",
