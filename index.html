@@ -94,17 +94,6 @@
   }
   #ZH2 button:hover { opacity: 0.88; transform: translateY(-1px); }
 
-  #ZH3, #ZH4 {
-    font-size: 1rem;
-    font-weight: 600;
-    color: var(--accent);
-    min-height: 34px;
-    padding: 4px;
-  }
-  #ZH4 { color: var(--text); font-weight: 500; font-size: 0.75rem; }
-  #ZH4 a { color: var(--accent); text-decoration: none; }
-  #ZH4 a:hover { text-decoration: underline; }
-
   /* ===== Zone principale ===== */
   #ZP {
     display: flex;
@@ -270,6 +259,36 @@
     word-break: break-word;
   }
 
+  /* ===== Info-bulle des boutons de sites ===== */
+  #tooltip {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 20;
+    max-width: min(320px, calc(100vw - 8px));
+    padding: 8px 10px;
+    background: var(--text);
+    color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    font-size: 0.75rem;
+    line-height: 1.35;
+    text-align: left;
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.15s;
+  }
+  #tooltip.show { opacity: 1; visibility: visible; }
+  #tooltip .tt-title { font-weight: 700; }
+  #tooltip .tt-desc { margin-top: 4px; }
+  #tooltip .tt-url {
+    margin-top: 4px;
+    font-size: 0.7rem;
+    opacity: 0.7;
+    word-break: break-all;
+  }
+
   /* ===== Footer ===== */
   footer {
     position: fixed;
@@ -326,18 +345,11 @@
   </form>
 </div>
 
-<!-- Informations du site au haut de la page -->
-<div class="zh" id="ZH3"></div>
-
 <!-- Zone principale --> 
 <div id="ZP">
   <div id="ColA" aria-live="polite"></div>
   <div id="ColB"></div>
 </div>
-
-
-<!-- Informations du site au bas de la page -->
-<div class="zh" id="ZH4"></div>
 
 <footer id="footer"></footer>
 
@@ -475,11 +487,50 @@ const nomjson = params.get('data') || 'data';
   const DATA_URL = "https://damienpincon.github.io/mes-liens/"+nomjson+".json";
   const ColA = document.getElementById("ColA");
   const ColB = document.getElementById("ColB");
-  const ZH3 = document.getElementById("ZH3");
-  const ZH4 = document.getElementById("ZH4");
-  const ZH3_DEFAULT = "";
-  const ZH4_DEFAULT = "";
   let surGroups = [];
+
+  /* ---------- Info-bulle autour du bouton survolé ---------- */
+  const tip = document.createElement("div");
+  tip.id = "tooltip";
+  tip.setAttribute("role", "tooltip");
+  document.body.appendChild(tip);
+
+  function showTip(el, site) {
+    tip.textContent = "";
+
+    const t = document.createElement("div");
+    t.className = "tt-title";
+    t.textContent = site.titre || "";
+    tip.appendChild(t);
+
+    const desc = (site.note || "").trim();
+    if (desc) {
+      const d = document.createElement("div");
+      d.className = "tt-desc";
+      d.textContent = desc;
+      tip.appendChild(d);
+    }
+
+    const u = document.createElement("div");
+    u.className = "tt-url";
+    u.textContent = site.lien;
+    tip.appendChild(u);
+
+    // Mesure puis positionnement : au-dessus du bouton, sinon en dessous
+    const gap = 8, margin = 4;
+    const r = el.getBoundingClientRect();
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    let top = r.top - h - gap;
+    if (top < margin) top = r.bottom + gap;
+    let left = r.left + r.width / 2 - w / 2;
+    left = Math.max(margin, Math.min(left, window.innerWidth - w - margin));
+    tip.style.top = top + "px";
+    tip.style.left = left + "px";
+    tip.classList.add("show");
+  }
+
+  function hideTip() { tip.classList.remove("show"); }
+  window.addEventListener("scroll", hideTip, { passive: true });
   let activeCode = null;
 
   function sortByName(arr, key) {
@@ -590,17 +641,11 @@ const nomjson = params.get('data') || 'data';
         a.appendChild(img);
         a.appendChild(span);
 
-        // Survol du bouton lien → description du site en ZH3
-        const siteDesc = (s.note || "").trim();
-        a.addEventListener("mouseenter", () => {
-          ZH3.textContent = siteDesc ? siteDesc : ZH3_DEFAULT;
-          ZH4.innerHTML = '<a href="https://' + s.lien + '" target="_blank" rel="noopener noreferrer">' +
-            s.titre + " — " + s.lien + "</a>";
-        });
-        a.addEventListener("mouseleave", () => {
-          ZH3.textContent = ZH3_DEFAULT;
-          ZH4.textContent = ZH4_DEFAULT;
-        });
+        // Survol (ou focus clavier) du bouton lien → info-bulle autour du bouton
+        a.addEventListener("mouseenter", () => showTip(a, s));
+        a.addEventListener("mouseleave", hideTip);
+        a.addEventListener("focus", () => showTip(a, s));
+        a.addEventListener("blur", hideTip);
 
         sitesWrap.appendChild(a);
       });
