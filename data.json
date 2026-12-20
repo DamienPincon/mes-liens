@@ -5,6 +5,92 @@
       "nom": "- Top -",
       "groupes": [
         {
+          "code": "SGP00-00",
+          "nom": "- Top -",
+          "sites": [
+            {
+              "titre": "Perplexity",
+              "lien": "www.perplexity.ai",
+              "note": "Moteur de conversationnel qui cite ses sources"
+            },
+            {
+              "titre": "Amazon",
+              "lien": "www.amazon.fr",
+              "note": "Commander livres, matériel et produits du quotidien, livrés à domicile"
+            },
+            {
+              "titre": "Action",
+              "lien": "www.action.com/fr-fr",
+              "note": "Produits ménagers, déco et petits articles à petit prix, près de Chambéry"
+            },
+            {
+              "titre": "Darty",
+              "lien": "www.darty.com",
+              "note": "Acheter électroménager et électronique, avec livraison et service après - vente"
+            },
+            {
+              "titre": "Boulanger",
+              "lien": "www.boulanger.com",
+              "note": "Électroménager, informatique et audio, avec installation et réparation à domicile"
+            },
+            {
+              "titre": "Vistaprint",
+              "lien": "www.vistaprint.com",
+              "note": "Imprimer cartes de visite, flyers et objets personnalisés pour un événement"
+            },
+            {
+              "titre": "Google Search",
+              "lien": "www.google.com",
+              "note": "Moteur de recherche principal pour trouver une page, un service ou une réponse rapide"
+            },
+            {
+              "titre": "Canva",
+              "lien": "www.canva.com/fr_fr/login",
+              "note": "Créer et modifier visuels, affiches et présentations en ligne depuis son compte"
+            },
+            {
+              "titre": "Google Agenda",
+              "lien": "calendar.google.com/calendar/u/0/r",
+              "note": "Voir et gérer son agenda Google, partagé entre ordinateur et téléphone"
+            },
+            {
+              "titre": "Facebook",
+              "lien": "www.facebook.com",
+              "note": "Garder le contact avec proches et groupes locaux"
+            },
+            {
+              "titre": "Linkedin",
+              "lien": "www.linkedin.com/feed/",
+              "note": "Garder le contact avec proches et groupes locaux"
+            },
+            {
+              "titre": "Google Docs",
+              "lien": "docs.google.com",
+              "note": "Rédiger et stocker documents en ligne, accessibles depuis tout appareil"
+            },
+            {
+              "titre": "Bing",
+              "lien": "www.bing.com",
+              "note": "Moteur de recherche alternatif, utile pour comparer les résultats de Google"
+            },
+            {
+              "titre": "PagesJaunes",
+              "lien": "www.pagesjaunes.fr",
+              "note": "Trouver un professionnel, un commerce ou un numéro près de chez soi"
+            },
+            {
+              "titre": "GitHub",
+              "lien": "github.com",
+              "note": "Héberger et versionner du code, suivre des projets open source"
+            },
+            {
+              "titre": "Comment Ça Marche",
+              "lien": "www.commentcamarche.net",
+              "note": "Tutoriels informatiques et dépannage pour débutants et avancés"
+            }
+          ]
+        },        
+        {
           "code": "SGP00-01",
           "nom": "Web",
           "sites": [
@@ -115,11 +201,6 @@
           "code": "SGP00-02B",
           "nom": "IA – Recherche, savoirs & docs",
           "sites": [
-            {
-              "titre": "Perplexity",
-              "lien": "www.perplexity.ai",
-              "note": "Moteur de conversationnel qui cite ses sources"
-            },
             {
               "titre": "NotebookLM",
               "lien": "notebooklm.google.com",
@@ -284,31 +365,6 @@
           "code": "SGP00-03",
           "nom": "Achats",
           "sites": [
-            {
-              "titre": "Amazon",
-              "lien": "www.amazon.fr",
-              "note": "Commander livres, matériel et produits du quotidien, livrés à domicile"
-            },
-            {
-              "titre": "Action",
-              "lien": "www.action.com/fr-fr",
-              "note": "Produits ménagers, déco et petits articles à petit prix, près de Chambéry"
-            },
-            {
-              "titre": "Darty",
-              "lien": "www.darty.com",
-              "note": "Acheter électroménager et électronique, avec livraison et service après - vente"
-            },
-            {
-              "titre": "Boulanger",
-              "lien": "www.boulanger.com",
-              "note": "Électroménager, informatique et audio, avec installation et réparation à domicile"
-            },
-            {
-              "titre": "Vistaprint",
-              "lien": "www.vistaprint.com",
-              "note": "Imprimer cartes de visite, flyers et objets personnalisés pour un événement"
-            },
             {
               "titre": "Cdiscount",
               "lien": "www.cdiscount.com",
