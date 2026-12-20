@@ -1,0 +1,3223 @@
+{
+  "titre": "PortableApps.com - Portable App Directory",
+  "source": "https://portableapps.com/apps",
+  "date": "2026-12-20",
+  "categories": [
+    {
+      "nom": "Accessibility",
+      "url": "https://portableapps.com/apps/accessibility",
+      "apps": [
+        {
+          "nom": "Balabolka",
+          "description": "read text aloud or save to audio file",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/accessibility"
+        },
+        {
+          "nom": "Dicom",
+          "description": "word completion utility",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/accessibility"
+        },
+        {
+          "nom": "DSpeech",
+          "description": "read text aloud or save to audio file",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/accessibility"
+        },
+        {
+          "nom": "NVDA",
+          "description": "Fast, efficient screen reader",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/accessibility"
+        },
+        {
+          "nom": "On-Screen Keyboard",
+          "description": "Easily access an on-screen keyboard",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/accessibility"
+        },
+        {
+          "nom": "OneLoupe",
+          "description": "lightweight screen magnifier",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/accessibility"
+        },
+        {
+          "nom": "Virtual Magnifying Glass",
+          "description": "A full-featured screen magnifier",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/accessibility"
+        }
+      ]
+    },
+    {
+      "nom": "Development",
+      "url": "https://portableapps.com/apps/development",
+      "apps": [
+        {
+          "nom": "AkelPad",
+          "description": "lightweight plaintext editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "Cppcheck",
+          "description": "C/C++ analysis tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "CudaText",
+          "description": "Customizable text editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "Database Browser",
+          "description": "Database management utility",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "DB Browser for SQLite",
+          "description": "Simple SQLite database management tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "Frhed",
+          "description": "free hex editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "Geany",
+          "description": "Text editor and basic IDE",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "gVim",
+          "description": "advanced, feature-rich text editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "HM NIS Edit",
+          "description": "NSIS development environment",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "IniTranslator",
+          "description": "INI translation tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "Notepad++",
+          "description": "A full-featured text editor with syntax highlighting",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "Notepad2",
+          "description": "Simple, lightweight text editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "Notepad2-mod",
+          "description": "Lightweight text editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "NSIS",
+          "description": "Windows installer and launcher creation",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "Nvu & KompoZer",
+          "description": "The easy-to-use Nvu web editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "PortableApps.com Installer",
+          "description": "the easy way to package portable apps",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "PortableApps.com Launcher",
+          "description": "make apps portable without writing code",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "Sqliteman",
+          "description": "SQLite databases made easy",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "SWI-Prolog",
+          "description": "Prolog programming environment",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "Q-Eye",
+          "description": "lightweight QlikView data file viewer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/development"
+        },
+        {
+          "nom": "XAMPP",
+          "description": "Apache, mySQL, PHP, phpMyAdmin, etc in one package",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/development"
+        }
+      ]
+    },
+    {
+      "nom": "Education",
+      "url": "https://portableapps.com/apps/education",
+      "apps": [
+        {
+          "nom": "Artha",
+          "description": "offline thesaurus",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/education"
+        },
+        {
+          "nom": "BPBible",
+          "description": "bible study tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/education"
+        },
+        {
+          "nom": "Brain Workshop",
+          "description": "dual n-back brain trainer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/education"
+        },
+        {
+          "nom": "Celestia",
+          "description": "portable space simulator",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/education"
+        },
+        {
+          "nom": "FreeMat",
+          "description": "scientific prototyping and technical computing",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/education"
+        },
+        {
+          "nom": "GoldenDict",
+          "description": "dictionary and encyclopedia lookups",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/education"
+        },
+        {
+          "nom": "Gramps",
+          "description": "genealogical research software",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/education"
+        },
+        {
+          "nom": "Marble",
+          "description": "virtual globe and atlas",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/education"
+        },
+        {
+          "nom": "Mnemosyne",
+          "description": "flashcard memorization tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/education"
+        },
+        {
+          "nom": "Solfege",
+          "description": "ear training program",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/education"
+        },
+        {
+          "nom": "Stellarium",
+          "description": "portable planetarium",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/education"
+        },
+        {
+          "nom": "Tipp10",
+          "description": "touch typing tutor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/education"
+        },
+        {
+          "nom": "TypeFaster",
+          "description": "touch typing tutor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/education"
+        }
+      ]
+    },
+    {
+      "nom": "Games",
+      "url": "https://portableapps.com/apps/games",
+      "apps": [
+        {
+          "nom": "2048",
+          "description": "number tile puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "4st Attack",
+          "description": "4-in-a-row puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "ADR",
+          "description": "launcher for A Dark Room minimalist text adventure",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Armagetron Advanced",
+          "description": "3d lightcycle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "AssaultCube",
+          "description": "fast-paced, online, first-person shooter",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Atomic Tanks",
+          "description": "overly-powerful tanks blow each other up",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Battle for Wesnoth",
+          "description": "turn-based fantasy strategy game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Beret",
+          "description": "2D puzzle-platformer game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Big Solitaires 3D",
+          "description": "collection of 40 solitaire games",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Brutal Chess",
+          "description": "3d chess",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "BYOND",
+          "description": "online multiplayer game creator",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Canabalt",
+          "description": "outrun the demolition of your city with just one button",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Chromium B.S.U.",
+          "description": "fast-paced, vertical scrolling space shooter",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Cube",
+          "description": "old-school first person shooter",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Dave Gnukem",
+          "description": "side-scrolling platform shooter",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Domino-Chain",
+          "description": "falling domino puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "DOSBox",
+          "description": "classic DOS games to go",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Freeciv",
+          "description": "empire-building strategy game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Get Sudoku",
+          "description": "interactive sudoku solver",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Golly",
+          "description": "Game of Life simulator",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Hedgewars",
+          "description": "turn-based strategy, artillery and comedy game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Hex-a-Hop",
+          "description": "hexagonal puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "IceBreaker",
+          "description": "wall-building-style arcade game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "I Have No Tomatoes",
+          "description": "run and explode maze game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Jooleem",
+          "description": "simple and addictive puzzle game with great music and visuals",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Kobo Deluxe",
+          "description": "3rd person scrolling 2D space shooter",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "LBreakout2",
+          "description": "breakout-style arcade game similar to Arkanoid",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "LMarbles",
+          "description": "pattern-matching puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Lucas Chess",
+          "description": "chess trainer and player",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "MahJongg Solitaire 3D",
+          "description": "tile-based solitaire puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Mana Plus",
+          "description": "a free, 2D, retro-style MMORPG",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "ManiaDrive",
+          "description": "acrobatic arcade race game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Mines-Perfect",
+          "description": "a classic hunt-for-mines game with advanced features",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Monster 2",
+          "description": "retro-style role-playing game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "NetHack",
+          "description": "single player dungeon exploration",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "netPanzer",
+          "description": "multiplayer tactical warfare",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Neverball",
+          "description": "3d rolling ball obstacle course",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "OpenTTD",
+          "description": "urban planning simulation",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Pathological",
+          "description": "color-matching puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Pingus",
+          "description": "puzzle platforming game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "PokerTH",
+          "description": "classic Texas Hold Em style poker at its best",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Project Invincible",
+          "description": "3D chess with configurable AI",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Puzzle Collection",
+          "description": "dozens of single player puzzles",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Quick Blackjack",
+          "description": "play blackjack against the computer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Quick Bridge",
+          "description": "play bridge against the computer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Quick Cribbage",
+          "description": "play cribbage against the computer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Quick Poker",
+          "description": "play poker against the computer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Quick Solitaire",
+          "description": "seven classic solitaire games",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Rocks'n'Diamonds",
+          "description": "fast-paced gem collection game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Sauerbraten (Cube 2)",
+          "description": "first person shooter",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Scorched 3D",
+          "description": "turn-based over-powered artillery in 3D",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Simple Sudoku",
+          "description": "sudoku game, creator, and solver",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Stella",
+          "description": "Atari 2600 emulator",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Sudoku",
+          "description": "the wildly popular and addictive puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "SuperTux",
+          "description": "jump n' run sidescroller game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "SuperTuxKart",
+          "description": "multiplayer cart racing",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "T^3",
+          "description": "3 dimensional tetris",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "The Legend of Edgar",
+          "description": "2D platform adventure game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "The Powder Toy",
+          "description": "physics sandbox game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Tick5",
+          "description": "5-in-a-row puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Tile World",
+          "description": "engaging and fast-paced tile-based puzzles",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Twin Distress",
+          "description": "color matching puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "USB Sudoku",
+          "description": "the wildly popular and addictive puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Warzone 2100",
+          "description": "single or online multiplayer real-time strategy game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "WarMUX",
+          "description": "turn-based war of Unix mascots",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "WAtomic",
+          "description": "molecular puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "WinBoard Chess",
+          "description": "advanced chess engine",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Wizznic",
+          "description": "brick-matching puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "X-Moto",
+          "description": "2D motocross platform game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Xonotic",
+          "description": "fast-paced first person shooter",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Xye",
+          "description": "collect-the-gems puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        },
+        {
+          "nom": "Zaz",
+          "description": "color-matching puzzle game",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/games"
+        }
+      ]
+    },
+    {
+      "nom": "Graphics & Pictures",
+      "url": "https://portableapps.com/apps/graphics",
+      "apps": [
+        {
+          "nom": "AndreaMosaic",
+          "description": "mosaic image creator",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "AniFX",
+          "description": "full-featured cursor editor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Blender",
+          "description": "3D modelling, animation, rendering, post-production, playback",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "BlenderCompat",
+          "description": "Blender with Windows 7 Support",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Caesium",
+          "description": "image converter and optimizer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Cornice",
+          "description": "image viewer with slideshow",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "darktable",
+          "description": "virtual lighttable and darkroom",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Dia",
+          "description": "full-featured diagramming tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "DiffImg",
+          "description": "image comparison tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Draw.io",
+          "description": "diagramming tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "ExifToolGUI",
+          "description": "Image metadata reader and modifier",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "FastStone Capture",
+          "description": "screen capture and editor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "FastStone Image Viewer",
+          "description": "view, organize and convert images",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Fotografix",
+          "description": "lightweight image editor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "FotoSketcher",
+          "description": "make art from digital images",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "FreeCAD",
+          "description": "3D computer-aided design (CAD) tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Fyre",
+          "description": "2D computational artwork",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "GIMP",
+          "description": "Photo and Image Editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Greenfish Icon Editor Pro",
+          "description": "icon, cursor, and library editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Hot Spot Studio",
+          "description": "mix light to create art",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "IcoFX",
+          "description": "full-featured icon editor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "IDPhotoStudio",
+          "description": "ID photo duplicator and printer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Inkscape",
+          "description": "vector graphics editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "IrfanView",
+          "description": "lightweight graphic viewer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "JPEGView",
+          "description": "image viewer and processor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "K-3D",
+          "description": "3D modeling and animation",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "KiCad",
+          "description": "Electronics Design Automation Suite (EAD)",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Krita",
+          "description": "Sketching and painting",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "LazPaint",
+          "description": "Photo and Image Editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "LibreCAD",
+          "description": "2D computer-aided design (CAD) tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "MyPaint",
+          "description": "Digital painting and illustration",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "NAPS2",
+          "description": "Scan to PDF with OCR",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Paint.NET",
+          "description": "image and photo editor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Pencil2D",
+          "description": "2D hand-drawn animation tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Pencil Project",
+          "description": "prototyping and diagramming tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "PhotoDemon",
+          "description": "photo editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "PhotoFilmStrip",
+          "description": "photo slide show creator",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "PhotoFiltre",
+          "description": "image editing and effects",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "PicPick",
+          "description": "screen capture, editor, color picker, and more",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Pinta",
+          "description": "drawing and image editing",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Pixelorama",
+          "description": "pixel art editor and animation tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "PngOptimizer",
+          "description": "image converter and optimizer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "RawTherapee",
+          "description": "advanced raw image processor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "ScreenToGif",
+          "description": "Screen/webcam recorder and editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "ShareX",
+          "description": "Screen capture, file sharing and productivity tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "Smart Deblur",
+          "description": "sharpen out of focus and blurry images",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "XnConvert",
+          "description": "photo batch converter",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "XnView",
+          "description": "view, organize and convert photos",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        },
+        {
+          "nom": "XnView MP",
+          "description": "view, organize and convert photos",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/graphics"
+        }
+      ]
+    },
+    {
+      "nom": "Internet",
+      "url": "https://portableapps.com/apps/internet",
+      "apps": [
+        {
+          "nom": "aMSN",
+          "description": "chat and video chat on MSN/Windows Live",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Chromium",
+          "description": "web browser",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "DamnVid",
+          "description": "video downloader and encoder",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Ekiga",
+          "description": "softphone, video conferencing and chat",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Falkon",
+          "description": "web browser",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "fdmPortable",
+          "description": "download manager and optimizer via Free Download Manager",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Feed Notifier",
+          "description": "RSS/ATOM popup feed notifications",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "FeedRoller",
+          "description": "RSS/ATOM desktop ticker",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Ferdium",
+          "description": "online service consolidator",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "FileZilla",
+          "description": "the full-featured FTP client",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Free Download Manager Classic",
+          "description": "download manager and optimizer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Google Chrome",
+          "description": "fast, simple, themeable browser",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Gopherus",
+          "description": "Console gopher client",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "gPodder",
+          "description": "podcast receiver and manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "HexChat",
+          "description": "customizable IRC chat client",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Instantbird",
+          "description": "customizable instant messaging on AOL, Facebook, Google, MSN and more",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Iron",
+          "description": "advanced web browser",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Isotoxin",
+          "description": "multiprotocol secure chat",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Juice",
+          "description": "podcast receiver and manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "K-Meleon",
+          "description": "lightweight, customizable browser",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "KiTTY",
+          "description": "telnet and SSH with added features",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "KVIrc",
+          "description": "full-featured IRC chat client",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Lagrange",
+          "description": "Geminispace browser",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "LibreWolf",
+          "description": "web browser",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Links",
+          "description": "text-based browser",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "LAN Messenger",
+          "description": "peer-to-peer LAN chat and file transfer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Lynx",
+          "description": "text-based browser",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Maxthon",
+          "description": "fast, powerful browser",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "MicroSIP",
+          "description": "lightweight SIP softphone",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Miranda IM",
+          "description": "chat with AOL, MSN and Yahoo users in a customizable interface",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Miranda NG",
+          "description": "multi-protocol instant messaging",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Mozilla Firefox, Portable Edition",
+          "description": "the award-winning web browser that's safe and secure",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Mozilla Firefox Developer Edition, Portable",
+          "description": "browser with built in development tools",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Mozilla Thunderbird, Portable Edition",
+          "description": "the handy email client",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Mumble",
+          "description": "voice chat",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "MyPAL",
+          "description": "browser for Windows XP",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Nvu & KompoZer",
+          "description": "the easy-to-use webpage editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Opera, Portable Edition",
+          "description": "lightweight, customizable browser",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Opera GX, Portable Edition",
+          "description": "customizable gaming browser",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Opera Mail",
+          "description": "lightweight email client",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Otter Browser",
+          "description": "customizable web browsing",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "PChat",
+          "description": "full-featured IRC chat client",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Pidgin",
+          "description": "chat with AOL, MSN and Yahoo users in an easy-to-use interface",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "PopMan",
+          "description": "lightweight email notifier",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Private Browsing by PortableApps.com",
+          "description": "enhanced private browsing",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "PuTTY",
+          "description": "lightweight telnet and SSH client",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "qBittorrent",
+          "description": "lightweight bittorrent client",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "qBittorrent Enhanced",
+          "description": "lightweight bittorrent client",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "qTox",
+          "description": "secure instant messaging",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "QuiteRSS",
+          "description": "Standalone RSS feed reader",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "QupZilla",
+          "description": "lightweight web browser",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "QuteCom",
+          "description": "softphone, text, audio and video chat",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "r3dfox",
+          "description": "web browser for Windows Vista and 7",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "RetroShare",
+          "description": "secure communication suite",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "RSS Guard",
+          "description": "RSS/ATOM feed reader",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "SeaMonkey, Portable Edition",
+          "description": "complete internet suite (browser, email, chat, newsgroups)",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "sPortable",
+          "description": "assists with using Skype portably",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Supermium",
+          "description": "web browsing with legacy compatibility",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Sylpheed",
+          "description": "lightweight email client",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Telegram Desktop",
+          "description": "secure instant messaging",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Transmission",
+          "description": "fast, easy, free bittorrent client",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "TweetDeck",
+          "description": "twitter client",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "uGet",
+          "description": "lightweight download manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "µTorrent",
+          "description": "lightweight bittorrent client",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "WackGet",
+          "description": "simple download manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Whalebird",
+          "description": "Mastodon, Pleroma, and Misskey social media client",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "WinSCP",
+          "description": "SFTP, FTP and SCP client",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "WinWGet",
+          "description": "take and manage your downloads on the go",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "wxDownload Fast",
+          "description": "multi-threaded download manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "zmPortable",
+          "description": "use Zoom virtual meetings, video chat, and more portably",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/internet"
+        },
+        {
+          "nom": "Zulip Desktop",
+          "description": "organized chat for distributed teams",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/internet"
+        }
+      ]
+    },
+    {
+      "nom": "Music & Video",
+      "url": "https://portableapps.com/apps/music-video",
+      "apps": [
+        {
+          "nom": "Aegisub",
+          "description": "Subtitle creator and modifier",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "AIMP",
+          "description": "Music player, library, converter and more",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "Audacious",
+          "description": "music player and library",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "Audacity",
+          "description": "A simple audio editor and recorder",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "AutoDrum",
+          "description": "automatic drum accompanist",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "Avidemux",
+          "description": "simple video editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "BriskPlayer",
+          "description": "Lightweight, fast, easy-to-use audio player",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "CDex",
+          "description": "cd audio extraction and conversion",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "cdrtfe",
+          "description": "CD, DVD, VCD burner",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "DVDStyler",
+          "description": "DVD menu authoring tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "fb2kPortable",
+          "description": "foobar2000 music player",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "fre:ac",
+          "description": "extract, convert, and encode audio",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "gMKVExtractGUI",
+          "description": "extract tracks, chapters and CUE sheets from mkv files",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "HandBrake",
+          "description": "video converter",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "ImgBurn",
+          "description": "CD, DVD, Blu-ray burner",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "InfraRecorder",
+          "description": "full-featured CD and DVD burner",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "LameXP",
+          "description": "audio converter",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "LMMS (Linux MultiMedia Studio)",
+          "description": "music creation and production",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "Lossless Cut",
+          "description": "lossless video and audio cutter",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "MKVToolNix",
+          "description": "Matroska (MKV) file tools",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "Media Player Classic - Black Edition (MPC-BE)",
+          "description": "Lightweight media player",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "Media Player Classic - Home Cinema (MPC-HC)",
+          "description": "Lightweight media player",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "MediaInfo",
+          "description": "media information utility",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "MilkyTracker",
+          "description": "music tracker and player",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "Mixxx",
+          "description": "virtual DJ mixer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "Mp3splt-gtk",
+          "description": "mp3, FLAC, and ogg splitter",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "MuseScore",
+          "description": "music composition and notation",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "Nemp",
+          "description": "Music player, library, and more",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "OBS Studio",
+          "description": "live streaming and recording software",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "Opal",
+          "description": "relaxing sound generator",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "OpenMPT",
+          "description": "music tracker and player",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "OpenShot",
+          "description": "full-featured video editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "MusicBrainz Picard",
+          "description": "audio file tagger",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "Paul Stretch",
+          "description": "extreme audio stretching",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "PotPlayer",
+          "description": "hardware enhanced media player",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "Qmmp",
+          "description": "Lightweight audio player",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "Shotcut",
+          "description": "full-featured video editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "SMPlayer",
+          "description": "Full-featured movie player with support for most video formats",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "StreamWriter",
+          "description": "Record internet radio broadcasts",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "TAudioConverter",
+          "description": "audio converter and cd extractor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "TEncoder Video Converter",
+          "description": "convert, rip, and download video",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "VirtualDub",
+          "description": "video processing and capture utility",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "VLC Media Player",
+          "description": "An easy to use media player that plays many formats",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "WaveShop",
+          "description": "bit-perfect audio editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "winLAME",
+          "description": "multi-format audio converter",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "wxMP3gain",
+          "description": "MP3 audio normalizer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/music-video"
+        },
+        {
+          "nom": "XMPlay",
+          "description": "Full featured audio player and library",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/music-video"
+        }
+      ]
+    },
+    {
+      "nom": "Office",
+      "url": "https://portableapps.com/apps/office",
+      "apps": [
+        {
+          "nom": "A Note",
+          "description": "lightweight sticky notes",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "AbiWord",
+          "description": "a lightweight word processor compatible with Microsoft Word files",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Apache OpenOffice",
+          "description": "word processor, spreadsheet, presentations with Microsoft compatibility",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "BabelPad",
+          "description": "Unicode word processor and text editor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Bitcoin Core",
+          "description": "the original cryptocurrency",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "calibre",
+          "description": "ebook manager and viewer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Cherrytree",
+          "description": "hierarchical note-taker and organizer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "CintaNotes",
+          "description": "lightweight note-taker",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "CuteMarkEd",
+          "description": "simple markdown editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Dia",
+          "description": "full-featured diagramming tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Dogecoin Core",
+          "description": "cryptocurrency preferred by shibes",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Evince",
+          "description": "document viewer (pdf, ps, djvu, tiff, dvi)",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Finance Explorer",
+          "description": "personal financial management",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "FocusWriter",
+          "description": "distraction-free word processor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Foxit Reader",
+          "description": "small and fast PDF reader",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "GnuCash",
+          "description": "accounting, expenses and financial management",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Gnumeric",
+          "description": "full-featured spreadsheet",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "HomeBank",
+          "description": "personal accounting",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Jarte",
+          "description": "lightweight, tabbed word processor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Joplin",
+          "description": "note-taking and todo",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Kanri",
+          "description": "Kanban board",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "KchmViewer",
+          "description": "full-featured CHM viewer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "KeepNote",
+          "description": "note taking and organization",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "LibreOffice",
+          "description": "word processor, spreadsheet, presentations with excellent compatibility",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Litecoin Core",
+          "description": "cryptocurrency",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Monero",
+          "description": "private, decentralized cryptocurrency",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Money Manager Ex",
+          "description": "easy-to-use personal finance software",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Mozilla Sunbird, Portable Edition",
+          "description": "Calendar and task management with a familiar interface",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Mozilla Thunderbird, Portable Edition (Address Book)",
+          "description": "Email client's full featured address book",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Notes",
+          "description": "flexible and private note-taking",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "PDF Arranger",
+          "description": "Merge, split, and re-arrange PDF files",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "PDFTK Builder",
+          "description": "split, collate, watermark and password protect PDF documents",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "PDF-XChange Editor",
+          "description": "PDF editor and viewer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "PDF-XChange Viewer",
+          "description": "PDF viewer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "PNotes",
+          "description": "sticky notes to go",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "PNotes.NET",
+          "description": "sticky notes manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Qalculate",
+          "description": "multi-purpose calculator",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "QOwnNotes",
+          "description": "markdown note-taker",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "RedNotebook",
+          "description": "modern journal and diary",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Scribus",
+          "description": "desktop publishing",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Sigil",
+          "description": "WYSIWYG ebook editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "SpeedCrunch",
+          "description": "an intuitive algebraic calculator",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "StackNotes",
+          "description": "notes and to-do lists organized by pages",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Stickies",
+          "description": "lightweight sticky notes",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Sumatra PDF",
+          "description": "PDF, Comic Book, and E-book Reader",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Task Coach",
+          "description": "to do list and task manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "The Guide",
+          "description": "two-pane outliner",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "WinDjView",
+          "description": "a lightweight DjVu viewer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Zettlr",
+          "description": "modern markdown editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Zim",
+          "description": "desktop wiki",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "ZoomIt",
+          "description": "live screen zooming and annotation",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/office"
+        },
+        {
+          "nom": "Zotero",
+          "description": "digital research organize",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/office"
+        }
+      ]
+    },
+    {
+      "nom": "Security",
+      "url": "https://portableapps.com/apps/security",
+      "apps": [
+        {
+          "nom": "ClamWin",
+          "description": "Antivirus on the go",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "Emsisoft Emergency Kit",
+          "description": "virus and malware scanner and remover",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "Eraser Classic",
+          "description": "securely delete files and data",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "Eraser .Net",
+          "description": "securely delete files and data",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "EraserDrop",
+          "description": "easily secure-erase files and data",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "GPG Plugin",
+          "description": "GnuPG encrypt and sign utility",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "HijackThis",
+          "description": "Browser hijack scanner",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "Kaspersky TDSSKiller",
+          "description": "Rootkit remover",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "KeePass Classic Password Safe",
+          "description": "Secure, easy-to-use password manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "KeePass Professional Password Safe",
+          "description": "Secure, easy-to-use password manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "KeePassXC",
+          "description": "Full-featured password manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "mssPortable",
+          "description": "Microsoft Safety Scanner launcher",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "Password Gorilla",
+          "description": "Secure password manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "Password Safe",
+          "description": "Secure password manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "PeerBlock",
+          "description": "firewall based on IP blacklists and whitelist",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "PWGen",
+          "description": "Secure password generator",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "Blank And Secure",
+          "description": "secure data eraser",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "Spybot - Search & Destroy",
+          "description": "Spyware detection and removal",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "Trelix Stinger",
+          "description": "Common antivirus and 'fake alert' remover",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/security"
+        },
+        {
+          "nom": "VeraCrypt",
+          "description": "free disk encryption",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/security"
+        }
+      ]
+    },
+    {
+      "nom": "Utilities",
+      "url": "https://portableapps.com/apps/utilities",
+      "apps": [
+        {
+          "nom": "2X Client",
+          "description": "remote server and RDP access client",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "7-Zip",
+          "description": "File archiver and compressor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "7+ Taskbar Tweaker",
+          "description": "Windows taskbar tweaker",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Angry IP Scanner",
+          "description": "network scanner",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Ant Renamer",
+          "description": "Advanced file renaming utility",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "AquaSnap",
+          "description": "Screen productivity enhancement",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Attribute Changer",
+          "description": "Modify file/folder attributes",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Autoruns",
+          "description": "configure autorunning apps and more",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "BabelMap",
+          "description": "Unicode character browser",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "balenaEtcher",
+          "description": "flash OS images to SD cards & USB drives",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "BleachBit",
+          "description": "cache, temp file and history cleaner",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "BOINC",
+          "description": "help science research using your computer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "CamStudio Classic",
+          "description": "screen recorder",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "CamStudio wcap",
+          "description": "screen recorder",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Capture2Text",
+          "description": "screen OCR utility",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "ccPortable",
+          "description": "assists with running CCleaner portably",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Checksum Control",
+          "description": "create and verify MD5/SFV checksums",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Clicky Gone",
+          "description": "easily hide running windows",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Colour Contrast Analyser",
+          "description": "analyze color contrast & readability",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Command Prompt",
+          "description": "Simple link to a customizable command prompt",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Console",
+          "description": "console window enhancement",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "ControlPad",
+          "description": "Run commands and apps with your numeric keypad",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Converber",
+          "description": "convert units of measurement",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "ConvertAll",
+          "description": "convert units of measurement",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Cook Timer",
+          "description": "simple countdown timer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "CopyQ",
+          "description": "clipboard manager with advanced features",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Coreinfo",
+          "description": "processor details utility",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "CPU-Z",
+          "description": "system profiler",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "CpuFrequenz",
+          "description": "CPU load and frequency utility",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "CrystalDiskInfo",
+          "description": "disk health monitoring tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "CrystalDiskMark",
+          "description": "disk benchmark utility",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "CrystalMark Retro",
+          "description": "comprehensive benchmarking",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "CubicExplorer",
+          "description": "advanced file manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Daphne",
+          "description": "process explorer, killer and debugger",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "DebugView",
+          "description": "system debug output monitor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "DesktopSnowOK",
+          "description": "snow falling on your desktop",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Detect It Easy",
+          "description": "file type analyzer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "dfgPortable",
+          "description": "defragment disks with Defraggler",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Diffpdf",
+          "description": "compare PDFs textually and visually",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Disk Cleaner",
+          "description": "cache, temp file and history cleaner",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "DiskMon",
+          "description": "disk activity monitor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Ditto",
+          "description": "clipboard manager and extender",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "DM2",
+          "description": "window control enhancer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Don't Panic!",
+          "description": "one-click application hider",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Don't Sleep",
+          "description": "PC sleep prevention utility",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "dotNETInspector",
+          "description": "show which .NET frameworks are installed",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "DTaskManager",
+          "description": "advanced task manager",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "DUMo",
+          "description": "update local drivers",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "DSynchronize",
+          "description": "directory synchronization",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Duplicate Files Finder",
+          "description": "find and remove duplicate files",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "DynDNS Simply Client",
+          "description": "update DynDNS hostname IP",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Everything",
+          "description": "local file and folder search",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Explorer++",
+          "description": "multi-tab file manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "fcpyPortable",
+          "description": "fast file copier and remover via FastCopy",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "FileAlyzer",
+          "description": "detailed file analysis",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "FileOptimizer",
+          "description": "File compressor and optimizer",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "FileVoyager",
+          "description": "full-featured file manager",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Folding@home",
+          "description": "distributed computing project",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "FontForge",
+          "description": "Outline font editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "FontViewOK",
+          "description": "font visualization and comparison",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "FreeCommander",
+          "description": "easy-to-use windows file manager",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "FreeFileSync",
+          "description": "file and folder synchronization",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "FUPX",
+          "description": "advanced executable compression",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "GeekUninstaller",
+          "description": "local software uninstaller",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Ghostscript",
+          "description": "Postscript and PDF interpreter",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "GPU-Z",
+          "description": "graphics system profiler",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "grepWin",
+          "description": "regular expression search and replace",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Gridy",
+          "description": "snap your open windows to a grid",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "HDHacker",
+          "description": "MBR and boot sector manager",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "HWiNFO",
+          "description": "software/hardware info",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "HWMonitor",
+          "description": "hardware monitor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "InnoUnpacker",
+          "description": "InnoSetup inspector and extractor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "IObit Uninstaller",
+          "description": "uninstaller and cleaner",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "IObit Unlocker",
+          "description": "unlock undeleteable and unmovable files",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "jdkPortable",
+          "description": "Java Development Kit (JDK) made portable",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "JkDefrag",
+          "description": "Disk defragmentation and optimization",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "jPortable",
+          "description": "Java runtime environment (JRE)",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "jPortable Browser Switch",
+          "description": "Enable or disable jPortable's Java browser plugin",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "jPortable Launcher",
+          "description": "Run Java JARs portably",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "KCleaner",
+          "description": "local PC cleaner",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Lightscreen",
+          "description": "easy to use screenshot tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Listary",
+          "description": "find-as-you-type search for Windows Explorer and more",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "OpenJDK",
+          "description": "Java development kit",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Kudu",
+          "description": "PC maintenance suite",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "MBox Viewer",
+          "description": "mbox file viewer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "PCI-Z",
+          "description": "pci devices profiler",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "PeaZip",
+          "description": "Easy to use file archiver and compressor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "PortableApps.com AppCompactor",
+          "description": "shrink apps without affecting functionality",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "PortableApps.com Backup",
+          "description": "integrated backup utility bundled with the platform",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "PortableApps.com Menu",
+          "description": "integrated start menu bundled with the platform",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "PortExpert",
+          "description": "port monitor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "PrivaZer",
+          "description": "PC cleaner and privacy tool",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Process Explorer",
+          "description": "task manager and process analyzer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Process Hacker",
+          "description": "advanced task manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "ProcessKO",
+          "description": "process killer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Process Monitor",
+          "description": "real-time file, registry and process monitor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Q-Dir",
+          "description": "quad pane file manager",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "QuickMemoryTestOK",
+          "description": "Memory testing tool",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "QwikMark",
+          "description": "quick system benchmark",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "RAMMap",
+          "description": "physical memory usage analyzer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Rapid CRC Unicode",
+          "description": "CRC/MD5/SHA hashing",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "RBTray",
+          "description": "minimize apps to the system tray",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "rcvPortable",
+          "description": "file recovery with Recuva",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "RegAlyzer",
+          "description": "registry editor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Regshot",
+          "description": "registry and file comparison",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "ReNamer",
+          "description": "powerful file renaming tool",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Resource Hacker",
+          "description": "binary resource editor",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Revo Uninstaller",
+          "description": "easy to use uninstaller",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "RisohEditor",
+          "description": "binary resource editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Rufus",
+          "description": "format and create bootable USB drives",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Run-Command",
+          "description": "run dialog",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Shortcuts Search And Replace",
+          "description": "Search and adjust shortcut paths",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "SIW (System Information for Windows)",
+          "description": "software/hardware info",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Smart Defrag",
+          "description": "disk defragmentation and optimization",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "SnapTimer",
+          "description": "countdown timer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "specPortable",
+          "description": "system information tool with Speccy",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "SpeedyFox",
+          "description": "speed up Firefox, Thunderbird and more",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "SSD-Z",
+          "description": "SSD information tool",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Startup Sentinel",
+          "description": "local startup manager",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "StressMyPC",
+          "description": "PC stress test",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "SUMo",
+          "description": "update local apps",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Synkron",
+          "description": "file and directory synchronization",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "System Explorer",
+          "description": "task manager and process analyzer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "System Informer",
+          "description": "task, system, and process manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "TCPView",
+          "description": "TCP connection analysis",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "TeamViewer",
+          "description": "remote PC support and screen-sharing",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Texter",
+          "description": "text substitution utility",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Textify",
+          "description": "text capture and translation utility",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "TidyTabs",
+          "description": "tabbed window manager",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "TinyTask",
+          "description": "simple macro record/playback",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Toucan",
+          "description": "backup, sync and encrypt for advanced users",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "TraceRouteOK",
+          "description": "Trace network routes",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "TreeSize Free",
+          "description": "disk usage analyzer and cleanup tool",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "TyperTask",
+          "description": "text substitution utility",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "UNetbootin",
+          "description": "create bootable Linux USB drives",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Unicodia",
+          "description": "Unicode character browser",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "UltraDefrag",
+          "description": "Disk defragmentation and optimization",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "UUID-GUID Generator",
+          "description": "generate unique identifiers",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Ventoy",
+          "description": "bootable USB creator",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Virtual Volumes View",
+          "description": "drive and disk cataloger",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "VirtuaWin",
+          "description": "virtual desktop manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "VMMap",
+          "description": "process memory analyzer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "WhatChanged",
+          "description": "registry and file change tracker",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "WhoDat",
+          "description": "WHOIS lookup client",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "WhyNotWin11",
+          "description": "Windows 11 upgrade readiness utility",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "WinCDEmu",
+          "description": "cd/dvd/bd emulator and ISO mounter",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "WinContig",
+          "description": "defragment files and folders",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "WinDirStat",
+          "description": "disk usage analyzer and cleanup tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Windows Error Lookup Tool",
+          "description": "find windows error code details",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "WinFile",
+          "description": "classic Windows file manager",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "winMd5Sum",
+          "description": "check md5 sums to verify files on the go",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "WinMTR",
+          "description": "network diagnostic tool",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "WinMerge",
+          "description": "file comparison and merging",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "WinMerge 2011",
+          "description": "file comparison and merging",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "WinObj",
+          "description": "NT Object Manager Viewer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "WinPenguins",
+          "description": "penguins running around your desktop",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Wise Data Recovery",
+          "description": "data and file recovery",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Wise Disk Cleaner",
+          "description": "disk cleaner and defragmenter",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Wise Duplicate Finder",
+          "description": "duplicate file finder",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Wise Force Deleter",
+          "description": "Delete locked folders and files",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Wise JetSearch",
+          "description": "locale file search tool",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Wise Program Uninstaller",
+          "description": "local software uninstaller",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Wise Registry Cleaner",
+          "description": "registry cleaner and optimizer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "WizFile",
+          "description": "fast file and folder search",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "WizTree",
+          "description": "disk space analyzer",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Workrave",
+          "description": "repetitive stress injury prevention",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Xenon File Manager",
+          "description": "portable file browser",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "XN Resource Editor",
+          "description": "lightweight binary resource editor",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "xpy",
+          "description": "system settings tweaker",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "YUMI Legacy",
+          "description": "multiboot USB creator",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "YUMI-exFAT",
+          "description": "multiboot USB creator",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "YUMI-UEFI",
+          "description": "multiboot USB creator",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "Zint Barcode Studio",
+          "description": "barcode generator",
+          "freeware": false,
+          "url": "https://portableapps.com/apps/utilities"
+        },
+        {
+          "nom": "ZSoft Uninstaller",
+          "description": "uninstaller and cleaner",
+          "freeware": true,
+          "url": "https://portableapps.com/apps/utilities"
+        }
+      ]
+    }
+  ]
+}
