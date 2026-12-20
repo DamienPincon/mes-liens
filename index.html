@@ -688,5 +688,10 @@ const nomjson = params.get('data') || 'data';
     created.getFullYear() + " à " + pad2(created.getHours()) + ":" + pad2(created.getMinutes());
 })();
 </script>
+<p>URL des données : <span id="data-url"></span></p>
+<script>
+  document.getElementById("data-url").textContent = DATA_URL;
+</script>
+  
 </body>
 </html>
