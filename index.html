@@ -658,35 +658,24 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
   document.getElementById("moon-img").src =
     "data:image/svg+xml;charset=utf-8," + encodeURIComponent(moonSvg);
 
-  const saintsDaily = [
-    "Sainte Geneviève","Saint Basile","Sainte Odile","Saint Hilaire","Saint Siméon",
-    "Sainte Mélanie","Saint Raymond","Sainte Gudule","Saint Adrien","Saint Guillaume",
-    "Saint Paulin","Sainte Tatiana","Saint Hilaire","Sainte Nina","Saint Rémi",
-    "Saint Marcel","Saint Antoine","Sainte Prisca","Saint Marius","Saint Sébastien",
-    "Sainte Agnès","Saint Vincent","Saint Barnard","Saint François de Sales","Saint Ananie",
-    "Sainte Paule","Saint Timothée","Saint Thomas","Saint Gildas","Sainte Martine",
-    "Saint Jean Bosco","Sainte Ella","Saint Blaise","Sainte Véronique","Sainte Agathe",
-    "Saint Gaston","Sainte Eugénie","Saint Arnaud","Saint Cyrille","Saint Auguste",
-    "Sainte Isabelle","Saint Barnabé","Saint Guénolé","Saint Lucien","Sainte Apolline",
-    "Sainte Aline","Saint Félix","Saint Romain","Saint Saturnin","Sainte Jacinthe",
-    "Saint Césaire","Sainte Berthe","Saint Léon","Saint Pascal","Saint Didier",
-    "Sainte Armelle","Saint Venance","Sainte Joëlle","Saint Guy","Sainte Nadège",
-    "Saint Aaron","Saint Abdon","Sainte Blandine","Saint Claude","Saint Pierre",
-    "Saint Marius","Saint Emmanuel","Sainte Flavie","Saint Firmin","Saint Gervais",
-    "Sainte Adèle","Saint Aubin","Saint Thibaud","Sainte Élodie","Saint Judicaël",
-    "Sainte Marthe","Saint Achille","Saint Julien","Saint Ignace","Sainte Lydie",
-    "Saint Côme","Saint Damien","Saint Laurent","Saint Amour","Saint Cloud",
-    "Saint Gilles","Saint Alain","Saint Apollinaire","Saint Maurice","Saint Gérard",
-    "Saint François","Saint Denys","Saint Serge","Saint Paterne","Sainte Soline",
-    "Saint Florentin","Saint Simon","Saint Narcisse","Saint Luc","Saint Jude",
-    "Saint Quentin","Saint Hubert","Saint Charles","Saint Léonard","Saint Martin",
-    "Sainte Élisabeth","Saint Albert","Saint Edmond","Sainte Cécile","Sainte Flora",
-    "Saint Jacques","Saint Saturnin","Saint André","Saint Éloi","Sainte Barbe",
-    "Saint Nicolas","Sainte Luce","Saint Pierre","Saint Jean","Sainte Adèle",
-    "Sainte Émilie","Saint Sylvestre"
+  // Un tableau par mois, un nom par jour (s: = Saint, S: = Sainte)
+  const calendrier = [
+    "Jour de l'An|s:Basile|S:Geneviève|s:Odilon|s:Édouard|s:Mélaine|s:Raymond|s:Lucien|S:Alix|s:Guillaume|s:Paulin|S:Tatiana|S:Yvette|S:Nina|s:Rémi|s:Marcel|S:Roseline|S:Prisca|s:Marius|s:Sébastien|S:Agnès|s:Vincent|s:Barnard|s:François de Sales|Conversion de saint Paul|S:Paule|S:Angèle|s:Thomas d'Aquin|s:Gildas|S:Martine|S:Marcelle",
+    "S:Ella|Présentation du Seigneur|s:Blaise|S:Véronique|S:Agathe|s:Gaston|S:Eugénie|S:Jacqueline|S:Apolline|s:Arnaud|Notre-Dame de Lourdes|s:Félix|S:Béatrice|s:Valentin|s:Claude|S:Julienne|s:Alexis|S:Bernadette|s:Gabin|S:Aimée|s:Pierre Damien|S:Isabelle|s:Lazare|s:Modeste|s:Roméo|s:Nestor|S:Honorine|s:Romain|s:Auguste",
+    "s:Aubin|s:Charles le Bon|s:Guénolé|s:Casimir|S:Olive|S:Colette|S:Félicité|s:Jean de Dieu|S:Françoise|s:Vivien|S:Rosine|S:Justine|s:Rodrigue|S:Mathilde|S:Louise|S:Bénédicte|s:Patrice|s:Cyrille|s:Joseph|s:Herbert|S:Clémence|S:Léa|s:Victorien|S:Catherine de Suède|Annonciation|S:Larissa|s:Habib|s:Gontran|S:Gwladys|s:Amédée|s:Benjamin",
+    "s:Hugues|S:Sandrine|s:Richard|s:Isidore|S:Irène|s:Marcellin|s:Jean-Baptiste de la Salle|S:Julie|s:Gautier|s:Fulbert|s:Stanislas|s:Jules|S:Ida|s:Maxime|s:Paterne|s:Benoît-Joseph|s:Anicet|s:Parfait|S:Emma|S:Odette|s:Anselme|s:Alexandre|s:Georges|s:Fidèle|s:Marc|S:Alida|S:Zita|S:Valérie|S:Catherine de Sienne|s:Robert",
+    "Fête du Travail|s:Boris|s:Philippe et saint Jacques|s:Sylvain|S:Judith|S:Prudence|S:Gisèle|Victoire 1945|S:Pacôme|S:Solange|S:Estelle|s:Achille|S:Rolande|s:Matthias|S:Denise|s:Honoré|s:Pascal|s:Éric|s:Yves|s:Bernardin|s:Constantin|s:Émile|s:Didier|s:Donatien|S:Sophie|s:Bérenger|s:Augustin de Cantorbéry|s:Germain|s:Aymar|s:Ferdinand|Visitation",
+    "s:Justin|S:Blandine|s:Kévin|S:Clotilde|s:Igor|s:Norbert|s:Gilbert|s:Médard|S:Diane|s:Landry|s:Barnabé|s:Guy|s:Antoine de Padoue|s:Élisée|S:Germaine|s:Jean-François Régis|s:Hervé|s:Léonce|s:Romuald|s:Silvère|s:Rodolphe|s:Alban|S:Audrey|s:Jean-Baptiste|s:Prosper|s:Anthelme|s:Fernand|s:Irénée|s:Pierre et saint Paul|s:Martial",
+    "s:Thierry|s:Martinien|s:Thomas|s:Florent|s:Antoine-Marie|S:Mariette|s:Raoul|s:Thibaut|S:Amandine|s:Ulric|s:Benoît|s:Olivier|s:Henri et saint Joël|Fête nationale|s:Donald|Notre-Dame du Mont-Carmel|S:Charlotte|s:Frédéric|s:Arsène|S:Marina|s:Victor|S:Marie-Madeleine|S:Brigitte|S:Christine|s:Jacques|S:Anne et saint Joachim|S:Nathalie|s:Samson|S:Marthe|S:Juliette|s:Ignace de Loyola",
+    "s:Alphonse|s:Julien Eymard|S:Lydie|s:Jean-Marie Vianney|s:Abel|Transfiguration|s:Gaétan|s:Dominique|s:Amour|s:Laurent|S:Claire|S:Clarisse|s:Hippolyte|s:Évrard|Assomption|s:Armel|s:Hyacinthe|S:Hélène|s:Jean-Eudes|s:Bernard|s:Christophe|s:Fabrice|S:Rose de Lima|s:Barthélemy|s:Louis|S:Natacha|S:Monique|s:Augustin|S:Sabine|s:Fiacre|s:Aristide",
+    "s:Gilles|S:Ingrid|s:Grégoire|S:Rosalie|S:Raïssa|s:Bertrand|S:Reine|Nativité de Notre-Dame|s:Alain|S:Inès|s:Adelphe|s:Apollinaire|s:Aimé|Croix Glorieuse|s:Roland|S:Édith|s:Renaud|S:Nadège|S:Émilie|s:Davy|s:Matthieu|s:Maurice|s:Constant|S:Thècle|s:Hermann|s:Côme et saint Damien|s:Vincent de Paul|s:Venceslas|s:Michel, saint Gabriel et saint Raphaël|s:Jérôme",
+    "S:Thérèse de l'Enfant-Jésus|s:Léger|s:Gérard|s:François d'Assise|S:Fleur|s:Bruno|s:Serge|S:Pélagie|s:Denis|s:Ghislain|s:Firmin|s:Wilfried|s:Géraud|s:Juste|S:Thérèse d'Avila|S:Edwige|s:Baudouin|s:Luc|s:René|S:Adeline|S:Céline|S:Élodie|s:Jean de Capistran|s:Florentin|s:Crépin|s:Dimitri|S:Émeline|s:Simon et saint Jude|s:Narcisse|S:Bienvenue|s:Quentin",
+    "Toussaint|Défunts|s:Hubert|s:Charles Borromée|S:Sylvie|S:Bertille|S:Carine|s:Geoffroy|s:Théodore|s:Léon|Armistice 1918|s:Christian|s:Brice|s:Sidoine|s:Albert|S:Marguerite|S:Élisabeth|S:Aude|s:Tanguy|s:Edmond|Présentation de Marie|S:Cécile|s:Clément|S:Flora|S:Catherine|S:Delphine|s:Séverin|s:Jacques de la Marche|s:Saturnin|s:André",
+    "S:Florence|S:Viviane|s:François-Xavier|S:Barbara|s:Gérald|s:Nicolas|s:Ambroise|Immaculée Conception|s:Pierre Fourier|s:Romaric|s:Daniel|S:Jeanne de Chantal|S:Lucie|S:Odile|S:Ninon|S:Alice|s:Gaël|s:Gatien|s:Urbain|s:Théophile|s:Pierre Canisius|S:Françoise-Xavière|s:Armand|S:Adèle|Noël|s:Étienne|s:Jean|Saints Innocents|s:David|s:Roger|s:Sylvestre"
   ];
-  const saintName = saintsDaily[(now.getMonth()*31 + now.getDate()) % saintsDaily.length] || "Saint du jour";
-  document.getElementById("saint-day").textContent = "Saint " + saintName.replace(/^(Saint|Sainte)\s+/i,"");
+  const saintBrut = calendrier[now.getMonth()].split("|")[now.getDate() - 1];
+  document.getElementById("saint-day").textContent =
+    saintBrut.replace(/^s:/, "Saint ").replace(/^S:/, "Sainte ");
 
   /* ---------- Épinglés (localStorage) ---------- */
   function loadPins() {
@@ -1324,10 +1313,11 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
     });
 
   /* ---------- Footer ---------- */
-  const created = new Date();
+  // Date de dernière modification du fichier, fournie par le serveur
+  const maj = new Date(document.lastModified);
   document.getElementById("footer").textContent =
-    "Créé le " + pad2(created.getDate()) + "/" + pad2(created.getMonth()+1) + "/" +
-    created.getFullYear() + " à " + pad2(created.getHours()) + ":" + pad2(created.getMinutes());
+    "Mis à jour le " + pad2(maj.getDate()) + "/" + pad2(maj.getMonth()+1) + "/" +
+    maj.getFullYear() + " à " + pad2(maj.getHours()) + ":" + pad2(maj.getMinutes());
 })();
 </script>
 <p>URL des données : <span id="data-url"></span></p>
