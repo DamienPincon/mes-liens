@@ -9,18 +9,18 @@
           "nom": "Lecture & voix",
           "sites": [
             {
-              "titre": "Balabolka Portable",
-              "lien": "portableapps.com/apps/accessibility",
+              "titre": "Balabolka",
+              "lien": "https://portableapps.com/apps/accessibility/balabolka-portable",
               "note": "Lit un texte à voix haute ou l'enregistre en fichier audio (gratuiciel)"
             },
             {
-              "titre": "DSpeech Portable",
-              "lien": "portableapps.com/apps/accessibility",
+              "titre": "DSpeech",
+              "lien": "https://portableapps.com/apps/accessibility/dspeech-portable",
               "note": "Lit un texte à voix haute ou l'enregistre en fichier audio (gratuiciel)"
             },
             {
-              "titre": "NVDA Portable",
-              "lien": "portableapps.com/apps/accessibility",
+              "titre": "NVDA",
+              "lien": "https://portableapps.com/apps/accessibility/nvda-portable",
               "note": "Lecteur d'écran rapide et efficace"
             }
           ]
@@ -30,23 +30,23 @@
           "nom": "Saisie & affichage",
           "sites": [
             {
-              "titre": "Dicom Portable",
-              "lien": "portableapps.com/apps/accessibility",
+              "titre": "Dicom",
+              "lien": "https://portableapps.com/apps/accessibility/dicom-portable",
               "note": "Utilitaire de complétion de mots"
             },
             {
-              "titre": "On-Screen Keyboard Portable",
-              "lien": "portableapps.com/apps/accessibility",
+              "titre": "On-Screen Keyboard",
+              "lien": "https://portableapps.com/apps/accessibility/on-screen_keyboard_portable",
               "note": "Clavier visuel à l'écran"
             },
             {
-              "titre": "OneLoupe Portable",
-              "lien": "portableapps.com/apps/accessibility",
+              "titre": "OneLoupe",
+              "lien": "https://portableapps.com/apps/accessibility/oneloupe-portable",
               "note": "Loupe d'écran légère (gratuiciel)"
             },
             {
-              "titre": "Virtual Magnifying Glass Portable",
-              "lien": "portableapps.com/apps/accessibility",
+              "titre": "Virtual Magnifying Glass",
+              "lien": "https://portableapps.com/apps/accessibility/virtual_magnifying_glass_portable",
               "note": "Loupe d'écran complète"
             }
           ]
@@ -62,49 +62,49 @@
           "nom": "Éditeurs de texte & IDE",
           "sites": [
             {
-              "titre": "AkelPad Portable",
-              "lien": "portableapps.com/apps/development",
+              "titre": "AkelPad",
+              "lien": "https://portableapps.com/apps/development/akelpad_portable",
               "note": "Éditeur de texte brut léger"
             },
             {
-              "titre": "CudaText Portable",
-              "lien": "portableapps.com/apps/development",
+              "titre": "CudaText",
+              "lien": "https://portableapps.com/apps/development/cudatext-portable",
               "note": "Éditeur de texte personnalisable"
             },
             {
-              "titre": "Geany Portable",
-              "lien": "portableapps.com/apps/development",
-              "note": "Éditeur de texte et petit IDE"
-            },
-            {
-              "titre": "gVim Portable",
-              "lien": "portableapps.com/apps/development",
-              "note": "Éditeur de texte avancé et riche en fonctions"
-            },
-            {
-              "titre": "Notepad++ Portable",
-              "lien": "portableapps.com/apps/development",
-              "note": "Éditeur complet avec coloration syntaxique"
-            },
-            {
-              "titre": "Notepad2 Portable",
-              "lien": "portableapps.com/apps/development",
-              "note": "Éditeur de texte simple et léger"
-            },
-            {
-              "titre": "Notepad2-mod Portable",
-              "lien": "portableapps.com/apps/development",
-              "note": "Éditeur de texte léger"
-            },
-            {
-              "titre": "Frhed Portable",
-              "lien": "portableapps.com/apps/development",
+              "titre": "Frhed",
+              "lien": "https://portableapps.com/apps/development/frhed_portable",
               "note": "Éditeur hexadécimal gratuit"
             },
             {
-              "titre": "Nvu & KompoZer Portable",
-              "lien": "portableapps.com/apps/development",
-              "note": "Éditeur web simple d'usage"
+              "titre": "Geany",
+              "lien": "https://portableapps.com/apps/development/geany_portable",
+              "note": "Éditeur de texte et petit IDE"
+            },
+            {
+              "titre": "gVim",
+              "lien": "https://portableapps.com/apps/development/gvim_portable",
+              "note": "Éditeur de texte avancé et riche en fonctions"
+            },
+            {
+              "titre": "Notepad++",
+              "lien": "https://portableapps.com/apps/development/notepadpp_portable",
+              "note": "Éditeur complet avec coloration syntaxique"
+            },
+            {
+              "titre": "Notepad2",
+              "lien": "https://portableapps.com/apps/development/notepad2_portable",
+              "note": "Éditeur de texte simple et léger"
+            },
+            {
+              "titre": "Notepad2-mod",
+              "lien": "https://portableapps.com/apps/development/notepad2-mod_portable",
+              "note": "Éditeur de texte léger"
+            },
+            {
+              "titre": "Nvu & KompoZer",
+              "lien": "https://portableapps.com/apps/development/nvu_portable",
+              "note": "The easy-to-use Nvu web editor"
             }
           ]
         },
@@ -113,23 +113,23 @@
           "nom": "Bases de données",
           "sites": [
             {
-              "titre": "Database Browser Portable",
-              "lien": "portableapps.com/apps/development",
+              "titre": "Database Browser",
+              "lien": "https://portableapps.com/apps/development/database_browser_portable",
               "note": "Gestion de bases de données (gratuiciel)"
             },
             {
-              "titre": "DB Browser for SQLite Portable",
-              "lien": "portableapps.com/apps/development",
+              "titre": "DB Browser for SQLite",
+              "lien": "https://portableapps.com/apps/development/sqlite_database_browser_portable",
               "note": "Gestion simple de bases SQLite"
             },
             {
-              "titre": "Sqliteman Portable",
-              "lien": "portableapps.com/apps/development",
+              "titre": "Sqliteman",
+              "lien": "https://portableapps.com/apps/development/sqliteman-portable",
               "note": "Gérer facilement des bases SQLite"
             },
             {
-              "titre": "Q-Eye Portable",
-              "lien": "portableapps.com/apps/development",
+              "titre": "Q-Eye",
+              "lien": "https://portableapps.com/apps/development/qeye-portable",
               "note": "Visionneuse légère de fichiers QlikView (gratuiciel)"
             }
           ]
@@ -139,44 +139,44 @@
           "nom": "Analyse, langages & packaging",
           "sites": [
             {
-              "titre": "Cppcheck Portable",
-              "lien": "portableapps.com/apps/development",
+              "titre": "Cppcheck",
+              "lien": "https://portableapps.com/apps/development/cppcheck-portable",
               "note": "Outil d'analyse de code C/C++"
             },
             {
-              "titre": "SWI-Prolog Portable",
-              "lien": "portableapps.com/apps/development",
-              "note": "Environnement de programmation Prolog"
-            },
-            {
-              "titre": "XAMPP Portable",
-              "lien": "portableapps.com/apps/development",
-              "note": "Apache, MySQL, PHP et phpMyAdmin en un seul paquet"
-            },
-            {
-              "titre": "HM NIS Edit Portable",
-              "lien": "portableapps.com/apps/development",
+              "titre": "HM NIS Edit",
+              "lien": "https://portableapps.com/apps/development/hm_nis_edit_portable",
               "note": "Environnement de développement NSIS"
             },
             {
-              "titre": "IniTranslator Portable",
-              "lien": "portableapps.com/apps/development",
+              "titre": "IniTranslator",
+              "lien": "https://portableapps.com/apps/development/initranslator-portable",
               "note": "Outil de traduction de fichiers INI"
             },
             {
-              "titre": "NSIS Portable",
-              "lien": "portableapps.com/apps/development",
+              "titre": "NSIS",
+              "lien": "https://portableapps.com/apps/development/nsis_portable",
               "note": "Création d'installateurs et de lanceurs Windows"
             },
             {
               "titre": "PortableApps.com Installer",
-              "lien": "portableapps.com/apps/development",
-              "note": "Le moyen simple de créer un installateur d'app portable"
+              "lien": "https://portableapps.com/apps/development/portableapps.com_installer",
+              "note": "Le moyen simple de créer un installateur d'app"
             },
             {
               "titre": "PortableApps.com Launcher",
-              "lien": "portableapps.com/apps/development",
-              "note": "Rendre une app portable sans écrire de code"
+              "lien": "https://portableapps.com/apps/development/portableapps.com_launcher",
+              "note": "Rendre une app sans écrire de code"
+            },
+            {
+              "titre": "SWI-Prolog",
+              "lien": "https://portableapps.com/apps/development/swi-prolog_portable",
+              "note": "Environnement de programmation Prolog"
+            },
+            {
+              "titre": "XAMPP",
+              "lien": "https://portableapps.com/apps/development/xampp",
+              "note": "Apache, mySQL, PHP, phpMyAdmin, etc in one package"
             }
           ]
         }
@@ -191,34 +191,34 @@
           "nom": "Langues & mémoire",
           "sites": [
             {
-              "titre": "Artha Portable",
-              "lien": "portableapps.com/apps/education",
+              "titre": "Artha",
+              "lien": "https://portableapps.com/apps/education/artha-portable",
               "note": "Dictionnaire de synonymes hors ligne"
             },
             {
-              "titre": "GoldenDict Portable",
-              "lien": "portableapps.com/apps/education",
-              "note": "Recherche dans dictionnaires et encyclopédies"
-            },
-            {
-              "titre": "Mnemosyne Portable",
-              "lien": "portableapps.com/apps/education",
-              "note": "Cartes mémoire pour apprendre par cœur"
-            },
-            {
-              "titre": "Brain Workshop Portable",
-              "lien": "portableapps.com/apps/education",
-              "note": "Entraînement cérébral de type dual n-back"
-            },
-            {
-              "titre": "BPBible Portable",
-              "lien": "portableapps.com/apps/education",
+              "titre": "BPBible",
+              "lien": "https://portableapps.com/apps/education/bpbible_portable",
               "note": "Outil d'étude de la Bible"
             },
             {
-              "titre": "Gramps Portable",
-              "lien": "portableapps.com/apps/education",
+              "titre": "Brain Workshop",
+              "lien": "https://portableapps.com/apps/education/brain-workshop-portable",
+              "note": "Entraînement cérébral de type dual n-back"
+            },
+            {
+              "titre": "GoldenDict",
+              "lien": "https://portableapps.com/apps/education/goldendict_portable",
+              "note": "Recherche dans dictionnaires et encyclopédies"
+            },
+            {
+              "titre": "Gramps",
+              "lien": "https://portableapps.com/apps/education/gramps_portable",
               "note": "Logiciel de généalogie"
+            },
+            {
+              "titre": "Mnemosyne",
+              "lien": "https://portableapps.com/apps/education/mnemosyne_portable",
+              "note": "Cartes mémoire pour apprendre par cœur"
             }
           ]
         },
@@ -227,24 +227,24 @@
           "nom": "Sciences & monde",
           "sites": [
             {
-              "titre": "Celestia Portable",
-              "lien": "portableapps.com/apps/education",
+              "titre": "Celestia",
+              "lien": "https://portableapps.com/apps/education/celestia_portable",
               "note": "Simulateur d'espace"
             },
             {
-              "titre": "Stellarium Portable",
-              "lien": "portableapps.com/apps/education",
-              "note": "Planétarium"
+              "titre": "FreeMat",
+              "lien": "https://portableapps.com/apps/education/freemat_portable",
+              "note": "Calcul scientifique et prototypage technique"
             },
             {
-              "titre": "Marble Portable",
-              "lien": "portableapps.com/apps/education",
+              "titre": "Marble",
+              "lien": "https://portableapps.com/apps/education/marble_portable",
               "note": "Globe virtuel et atlas"
             },
             {
-              "titre": "FreeMat Portable",
-              "lien": "portableapps.com/apps/education",
-              "note": "Calcul scientifique et prototypage technique"
+              "titre": "Stellarium",
+              "lien": "https://portableapps.com/apps/education/stellarium_portable",
+              "note": "Planétarium"
             }
           ]
         },
@@ -253,18 +253,18 @@
           "nom": "Musique & clavier",
           "sites": [
             {
-              "titre": "Solfege Portable",
-              "lien": "portableapps.com/apps/education",
+              "titre": "Solfege",
+              "lien": "https://portableapps.com/apps/education/solfege-portable",
               "note": "Entraînement de l'oreille musicale"
             },
             {
-              "titre": "Tipp10 Portable",
-              "lien": "portableapps.com/apps/education",
+              "titre": "Tipp10",
+              "lien": "https://portableapps.com/apps/education/tipp10_portable",
               "note": "Apprentissage de la dactylographie"
             },
             {
-              "titre": "TypeFaster Portable",
-              "lien": "portableapps.com/apps/education",
+              "titre": "TypeFaster",
+              "lien": "https://portableapps.com/apps/education/typefaster_portable",
               "note": "Apprentissage de la dactylographie"
             }
           ]
@@ -280,119 +280,119 @@
           "nom": "Puzzle & réflexion",
           "sites": [
             {
-              "titre": "2048 Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "2048",
+              "lien": "https://portableapps.com/apps/games/2048-portable",
               "note": "Jeu de puzzle avec tuiles numérotées"
             },
             {
-              "titre": "4st Attack Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "4st Attack",
+              "lien": "https://portableapps.com/apps/games/4st-attack-portable",
               "note": "Puzzle du type puissance 4"
             },
             {
-              "titre": "Tick5 Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Puzzle d'alignement de 5 pions"
-            },
-            {
-              "titre": "Beret Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Beret",
+              "lien": "https://portableapps.com/apps/games/beret-portable",
               "note": "Jeu de plateforme-puzzle 2D"
             },
             {
-              "titre": "Domino-Chain Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Domino-Chain",
+              "lien": "https://portableapps.com/apps/games/domino-chain-portable",
               "note": "Puzzle de dominos qui tombent"
             },
             {
-              "titre": "Get Sudoku Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Get Sudoku",
+              "lien": "https://portableapps.com/apps/games/get_sudoku_portable",
               "note": "Résolveur de sudoku interactif"
             },
             {
-              "titre": "Simple Sudoku Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Jeu, créateur et résolveur de sudoku (gratuiciel)"
+              "titre": "Golly",
+              "lien": "https://portableapps.com/apps/games/golly-portable",
+              "note": "Simulateur du jeu de la vie"
             },
             {
-              "titre": "Sudoku Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Le célèbre puzzle addictif"
-            },
-            {
-              "titre": "USB Sudoku Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Le célèbre puzzle addictif"
-            },
-            {
-              "titre": "Hex-a-Hop Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Hex-a-Hop",
+              "lien": "https://portableapps.com/apps/games/hex-a-hop_portable",
               "note": "Puzzle hexagonal"
             },
             {
-              "titre": "Jooleem Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Jooleem",
+              "lien": "https://portableapps.com/apps/games/jooleem_portable",
               "note": "Puzzle simple et addictif, musique et visuels soignés"
             },
             {
-              "titre": "LMarbles Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "LMarbles",
+              "lien": "https://portableapps.com/apps/games/lmarbles_portable",
               "note": "Puzzle d'association de motifs"
             },
             {
-              "titre": "Pathological Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Pathological",
+              "lien": "https://portableapps.com/apps/games/pathological_portable",
               "note": "Puzzle d'association de couleurs"
             },
             {
-              "titre": "Pingus Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Pingus",
+              "lien": "https://portableapps.com/apps/games/pingus-portable",
               "note": "Puzzle-plateforme"
             },
             {
-              "titre": "Puzzle Collection Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Puzzle Collection",
+              "lien": "https://portableapps.com/apps/games/puzzle_collection_portable",
               "note": "Des dizaines de puzzles solo"
             },
             {
-              "titre": "Tile World Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Puzzles rapides sur tuiles"
+              "titre": "Simple Sudoku",
+              "lien": "https://portableapps.com/apps/games/simple-sudoku-portable",
+              "note": "Jeu, créateur et résolveur de sudoku (gratuiciel)"
             },
             {
-              "titre": "Twin Distress Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Puzzle d'association de couleurs"
+              "titre": "Sudoku",
+              "lien": "https://portableapps.com/apps/games/sudoku_portable",
+              "note": "Le célèbre puzzle addictif"
             },
             {
-              "titre": "WAtomic Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Puzzle de molécules"
-            },
-            {
-              "titre": "Wizznic Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Puzzle de briques à associer"
-            },
-            {
-              "titre": "Xye Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Puzzle de collecte de gemmes"
-            },
-            {
-              "titre": "Zaz Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Puzzle d'association de couleurs"
-            },
-            {
-              "titre": "T^3 Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "T^3",
+              "lien": "https://portableapps.com/apps/games/t-3_portable",
               "note": "Tetris en 3D"
             },
             {
-              "titre": "Golly Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Simulateur du jeu de la vie"
+              "titre": "Tick5",
+              "lien": "https://portableapps.com/apps/games/tick5_portable",
+              "note": "Puzzle d'alignement de 5 pions"
+            },
+            {
+              "titre": "Tile World",
+              "lien": "https://portableapps.com/apps/games/tile_world_portable",
+              "note": "Puzzles rapides sur tuiles"
+            },
+            {
+              "titre": "Twin Distress",
+              "lien": "https://portableapps.com/apps/games/twin_distress_portable",
+              "note": "Puzzle d'association de couleurs"
+            },
+            {
+              "titre": "USB Sudoku",
+              "lien": "https://portableapps.com/apps/games/usb-sudoku-portable",
+              "note": "Le célèbre puzzle addictif"
+            },
+            {
+              "titre": "WAtomic",
+              "lien": "https://portableapps.com/apps/games/watomic_portable",
+              "note": "Puzzle de molécules"
+            },
+            {
+              "titre": "Wizznic",
+              "lien": "https://portableapps.com/apps/games/wizznic-portable",
+              "note": "Puzzle de briques à associer"
+            },
+            {
+              "titre": "Xye",
+              "lien": "https://portableapps.com/apps/games/xye-portable",
+              "note": "Puzzle de collecte de gemmes"
+            },
+            {
+              "titre": "Zaz",
+              "lien": "https://portableapps.com/apps/games/zaz_portable",
+              "note": "Puzzle d'association de couleurs"
             }
           ]
         },
@@ -401,49 +401,49 @@
           "nom": "Cartes & société",
           "sites": [
             {
-              "titre": "PokerTH Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Poker Texas Hold'em classique"
-            },
-            {
-              "titre": "Quick Blackjack Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Blackjack contre l'ordinateur (gratuiciel)"
-            },
-            {
-              "titre": "Quick Bridge Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Bridge contre l'ordinateur (gratuiciel)"
-            },
-            {
-              "titre": "Quick Cribbage Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Cribbage contre l'ordinateur (gratuiciel)"
-            },
-            {
-              "titre": "Quick Poker Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Poker contre l'ordinateur (gratuiciel)"
-            },
-            {
-              "titre": "Quick Solitaire Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Sept solitaires classiques (gratuiciel)"
-            },
-            {
-              "titre": "Big Solitaires 3D Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Big Solitaires 3D",
+              "lien": "https://portableapps.com/apps/games/big_solitaires_portable",
               "note": "Collection de 40 solitaires"
             },
             {
-              "titre": "MahJongg Solitaire 3D Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "MahJongg Solitaire 3D",
+              "lien": "https://portableapps.com/apps/games/mahjongg-solitaire-3d-portable",
               "note": "Solitaire de tuiles type mah-jong"
             },
             {
-              "titre": "Mines-Perfect Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Mines-Perfect",
+              "lien": "https://portableapps.com/apps/games/mines-perfect_portable",
               "note": "Démineur classique avec options avancées"
+            },
+            {
+              "titre": "PokerTH",
+              "lien": "https://portableapps.com/apps/games/pokerth_portable",
+              "note": "Poker Texas Hold'em classique"
+            },
+            {
+              "titre": "Quick Blackjack",
+              "lien": "https://portableapps.com/apps/games/quick-blackjack-portable",
+              "note": "Blackjack contre l'ordinateur (gratuiciel)"
+            },
+            {
+              "titre": "Quick Bridge",
+              "lien": "https://portableapps.com/apps/games/quick_bridge_portable",
+              "note": "Bridge contre l'ordinateur (gratuiciel)"
+            },
+            {
+              "titre": "Quick Cribbage",
+              "lien": "https://portableapps.com/apps/games/quick_cribbage_portable",
+              "note": "Cribbage contre l'ordinateur (gratuiciel)"
+            },
+            {
+              "titre": "Quick Poker",
+              "lien": "https://portableapps.com/apps/games/quick_poker_portable",
+              "note": "Poker contre l'ordinateur (gratuiciel)"
+            },
+            {
+              "titre": "Quick Solitaire",
+              "lien": "https://portableapps.com/apps/games/quick_solitaire_portable",
+              "note": "Sept solitaires classiques (gratuiciel)"
             }
           ]
         },
@@ -452,23 +452,23 @@
           "nom": "Échecs",
           "sites": [
             {
-              "titre": "Brutal Chess Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Brutal Chess",
+              "lien": "https://portableapps.com/apps/games/brutal_chess_portable",
               "note": "Échecs en 3D"
             },
             {
-              "titre": "Lucas Chess Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Lucas Chess",
+              "lien": "https://portableapps.com/apps/games/lucas-chess-portable",
               "note": "Entraîneur et adversaire d'échecs"
             },
             {
-              "titre": "Project Invincible Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Project Invincible",
+              "lien": "https://portableapps.com/apps/games/project-invincible-portable",
               "note": "Échecs 3D avec IA configurable"
             },
             {
-              "titre": "WinBoard Chess Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "WinBoard Chess",
+              "lien": "https://portableapps.com/apps/games/winboard_portable",
               "note": "Moteur d'échecs avancé"
             }
           ]
@@ -478,49 +478,49 @@
           "nom": "Tir & action",
           "sites": [
             {
-              "titre": "AssaultCube Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Tir à la première personne rapide, en ligne"
-            },
-            {
-              "titre": "Cube Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Tir à la première personne à l'ancienne"
-            },
-            {
-              "titre": "Sauerbraten (Cube 2) Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Tir à la première personne"
-            },
-            {
-              "titre": "Xonotic Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Tir à la première personne rapide"
-            },
-            {
-              "titre": "Chromium B.S.U. Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Shoot'em up spatial à défilement vertical"
-            },
-            {
-              "titre": "Kobo Deluxe Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Shoot'em up spatial 2D"
-            },
-            {
-              "titre": "Dave Gnukem Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Jeu de tir et plateforme à défilement"
-            },
-            {
-              "titre": "Armagetron Advanced Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Armagetron Advanced",
+              "lien": "https://portableapps.com/apps/games/armagetron_advanced_portable",
               "note": "Jeu de motos lumineuses en 3D"
             },
             {
-              "titre": "Atomic Tanks Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "AssaultCube",
+              "lien": "https://portableapps.com/apps/games/assaultcube_portable",
+              "note": "Tir à la première personne rapide, en ligne"
+            },
+            {
+              "titre": "Atomic Tanks",
+              "lien": "https://portableapps.com/apps/games/atomic_tanks_portable",
               "note": "Combat de chars surpuissants"
+            },
+            {
+              "titre": "Chromium B.S.U.",
+              "lien": "https://portableapps.com/apps/games/chromium_bsu_portable",
+              "note": "Shoot'em up spatial à défilement vertical"
+            },
+            {
+              "titre": "Cube",
+              "lien": "https://portableapps.com/apps/games/cube_portable",
+              "note": "Tir à la première personne à l'ancienne"
+            },
+            {
+              "titre": "Dave Gnukem",
+              "lien": "https://portableapps.com/apps/games/dave-gnukem-portable",
+              "note": "Jeu de tir et plateforme à défilement"
+            },
+            {
+              "titre": "Kobo Deluxe",
+              "lien": "https://portableapps.com/apps/games/kobo_deluxe_portable",
+              "note": "Shoot'em up spatial 2D"
+            },
+            {
+              "titre": "Sauerbraten (Cube 2)",
+              "lien": "https://portableapps.com/apps/games/sauerbraten_portable",
+              "note": "Tir à la première personne"
+            },
+            {
+              "titre": "Xonotic",
+              "lien": "https://portableapps.com/apps/games/xonotic-portable",
+              "note": "Tir à la première personne rapide"
             }
           ]
         },
@@ -529,43 +529,43 @@
           "nom": "Stratégie & simulation",
           "sites": [
             {
-              "titre": "Battle for Wesnoth Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Battle for Wesnoth",
+              "lien": "https://portableapps.com/apps/games/wesnoth_portable",
               "note": "Stratégie fantasy au tour par tour"
             },
             {
-              "titre": "Freeciv Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Freeciv",
+              "lien": "https://portableapps.com/apps/games/freeciv_portable",
               "note": "Stratégie de construction d'empire"
             },
             {
-              "titre": "Hedgewars Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Hedgewars",
+              "lien": "https://portableapps.com/apps/games/hedgewars_portable",
               "note": "Stratégie au tour par tour, artillerie et humour"
             },
             {
-              "titre": "netPanzer Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "netPanzer",
+              "lien": "https://portableapps.com/apps/games/netpanzer_portable",
               "note": "Guerre tactique multijoueur"
             },
             {
-              "titre": "OpenTTD Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "OpenTTD",
+              "lien": "https://portableapps.com/apps/games/openttd_portable",
               "note": "Simulation de transport et d'urbanisme"
             },
             {
-              "titre": "Scorched 3D Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Scorched 3D",
+              "lien": "https://portableapps.com/apps/games/scorched_3d_portable",
               "note": "Artillerie 3D au tour par tour"
             },
             {
-              "titre": "Warzone 2100 Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Warzone 2100",
+              "lien": "https://portableapps.com/apps/games/warzone_2100_portable",
               "note": "Stratégie en temps réel, solo ou en ligne"
             },
             {
-              "titre": "WarMUX Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "WarMUX",
+              "lien": "https://portableapps.com/apps/games/warmux_portable",
               "note": "Guerre au tour par tour des mascottes Unix"
             }
           ]
@@ -575,64 +575,64 @@
           "nom": "Arcade, course & plateforme",
           "sites": [
             {
-              "titre": "Canabalt Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Canabalt",
+              "lien": "https://portableapps.com/apps/games/canabalt_portable",
               "note": "Fuyez la destruction de la ville avec un seul bouton (gratuiciel)"
             },
             {
-              "titre": "I Have No Tomatoes Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Labyrinthe de course et d'explosions"
-            },
-            {
-              "titre": "IceBreaker Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "IceBreaker",
+              "lien": "https://portableapps.com/apps/games/icebreaker_portable",
               "note": "Jeu d'arcade de construction de murs"
             },
             {
-              "titre": "LBreakout2 Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "I Have No Tomatoes",
+              "lien": "https://portableapps.com/apps/games/i-have-no-tomatoes-portable",
+              "note": "Labyrinthe de course et d'explosions"
+            },
+            {
+              "titre": "LBreakout2",
+              "lien": "https://portableapps.com/apps/games/lbreakout2_portable",
               "note": "Casse-briques façon Arkanoid"
             },
             {
-              "titre": "Neverball Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Parcours d'obstacles avec une balle en 3D"
-            },
-            {
-              "titre": "Rocks'n'Diamonds Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Collecte de gemmes rapide"
-            },
-            {
-              "titre": "SuperTux Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Jeu de plateforme à défilement"
-            },
-            {
-              "titre": "SuperTuxKart Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Course de karts multijoueur"
-            },
-            {
-              "titre": "The Legend of Edgar Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Aventure de plateforme 2D"
-            },
-            {
-              "titre": "X-Moto Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Moto-cross 2D de plateforme"
-            },
-            {
-              "titre": "ManiaDrive Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "ManiaDrive",
+              "lien": "https://portableapps.com/apps/games/maniadrive-portable",
               "note": "Course acrobatique d'arcade"
             },
             {
-              "titre": "The Powder Toy Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Neverball",
+              "lien": "https://portableapps.com/apps/games/neverball_portable",
+              "note": "Parcours d'obstacles avec une balle en 3D"
+            },
+            {
+              "titre": "Rocks'n'Diamonds",
+              "lien": "https://portableapps.com/apps/games/rocksndiamonds_portable",
+              "note": "Collecte de gemmes rapide"
+            },
+            {
+              "titre": "SuperTux",
+              "lien": "https://portableapps.com/apps/games/supertux-portable",
+              "note": "Jeu de plateforme à défilement"
+            },
+            {
+              "titre": "SuperTuxKart",
+              "lien": "https://portableapps.com/apps/games/supertuxkart_portable",
+              "note": "Course de karts multijoueur"
+            },
+            {
+              "titre": "The Legend of Edgar",
+              "lien": "https://portableapps.com/apps/games/the-legend-of-edgar-portable",
+              "note": "Aventure de plateforme 2D"
+            },
+            {
+              "titre": "The Powder Toy",
+              "lien": "https://portableapps.com/apps/games/powder-toy-portable",
               "note": "Bac à sable de physique"
+            },
+            {
+              "titre": "X-Moto",
+              "lien": "https://portableapps.com/apps/games/x-moto_portable",
+              "note": "Moto-cross 2D de plateforme"
             }
           ]
         },
@@ -641,38 +641,38 @@
           "nom": "RPG, aventure & émulation",
           "sites": [
             {
-              "titre": "ADR Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "ADR",
+              "lien": "https://portableapps.com/apps/games/a-dark-room-portable",
               "note": "Lanceur de A Dark Room, aventure textuelle minimaliste"
             },
             {
-              "titre": "Mana Plus Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "MMORPG 2D rétro gratuit"
-            },
-            {
-              "titre": "Monster 2 Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Jeu de rôle rétro"
-            },
-            {
-              "titre": "NetHack Portable",
-              "lien": "portableapps.com/apps/games",
-              "note": "Exploration de donjons en solo"
-            },
-            {
-              "titre": "BYOND Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "BYOND",
+              "lien": "https://portableapps.com/apps/games/byond-portable",
               "note": "Créateur de jeux multijoueurs en ligne (gratuiciel)"
             },
             {
-              "titre": "DOSBox Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "DOSBox",
+              "lien": "https://portableapps.com/apps/games/dosbox_portable",
               "note": "Jeux DOS classiques à emporter"
             },
             {
-              "titre": "Stella Portable",
-              "lien": "portableapps.com/apps/games",
+              "titre": "Mana Plus",
+              "lien": "https://portableapps.com/apps/games/the_mana_world_portable",
+              "note": "MMORPG 2D rétro gratuit"
+            },
+            {
+              "titre": "Monster 2",
+              "lien": "https://portableapps.com/apps/games/monster_2_portable",
+              "note": "Jeu de rôle rétro"
+            },
+            {
+              "titre": "NetHack",
+              "lien": "https://portableapps.com/apps/games/nethack_portable",
+              "note": "Exploration de donjons en solo"
+            },
+            {
+              "titre": "Stella",
+              "lien": "https://portableapps.com/apps/games/stella-portable",
               "note": "Émulateur Atari 2600"
             }
           ]
@@ -688,89 +688,94 @@
           "nom": "Retouche & dessin",
           "sites": [
             {
-              "titre": "GIMP Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Éditeur de photos et d'images"
+              "titre": "AndreaMosaic",
+              "lien": "https://portableapps.com/apps/graphics_pictures/andreamosaic-portable",
+              "note": "Créateur de mosaïques d'images (gratuiciel)"
             },
             {
-              "titre": "Krita Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Croquis et peinture"
-            },
-            {
-              "titre": "MyPaint Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Peinture et illustration numériques"
-            },
-            {
-              "titre": "Paint.NET Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Éditeur d'images et de photos (gratuiciel)"
-            },
-            {
-              "titre": "Pinta Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Dessin et retouche d'images"
-            },
-            {
-              "titre": "LazPaint Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Éditeur de photos et d'images"
-            },
-            {
-              "titre": "PhotoDemon Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Éditeur de photos"
-            },
-            {
-              "titre": "PhotoFiltre Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Retouche d'images et effets (gratuiciel)"
-            },
-            {
-              "titre": "Fotografix Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Éditeur d'images léger (gratuiciel)"
-            },
-            {
-              "titre": "Pixelorama Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Éditeur de pixel art et d'animation"
-            },
-            {
-              "titre": "Greenfish Icon Editor Pro Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Éditeur d'icônes, curseurs et bibliothèques"
-            },
-            {
-              "titre": "IcoFX Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Éditeur d'icônes complet (gratuiciel)"
-            },
-            {
-              "titre": "AniFX Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "AniFX",
+              "lien": "https://portableapps.com/apps/graphics_pictures/anifx_portable",
               "note": "Éditeur de curseurs complet (gratuiciel)"
             },
             {
-              "titre": "FotoSketcher Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "Dia",
+              "lien": "https://portableapps.com/apps/office/dia_portable",
+              "note": "Outil de diagrammes complet"
+            },
+            {
+              "titre": "Fotografix",
+              "lien": "https://portableapps.com/apps/graphics_pictures/fotografix_portable",
+              "note": "Éditeur d'images léger (gratuiciel)"
+            },
+            {
+              "titre": "FotoSketcher",
+              "lien": "https://portableapps.com/apps/graphics_pictures/fotosketcher-portable",
               "note": "Transforme des photos en œuvres d'art (gratuiciel)"
             },
             {
-              "titre": "Hot Spot Studio Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Mélange de lumière pour créer de l'art (gratuiciel)"
-            },
-            {
-              "titre": "Fyre Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "Fyre",
+              "lien": "https://portableapps.com/apps/graphics_pictures/fyre_portable",
               "note": "Art computationnel 2D"
             },
             {
-              "titre": "AndreaMosaic Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Créateur de mosaïques d'images (gratuiciel)"
+              "titre": "GIMP",
+              "lien": "https://portableapps.com/apps/graphics_pictures/gimp_portable",
+              "note": "Éditeur de photos et d'images"
+            },
+            {
+              "titre": "Greenfish Icon Editor Pro",
+              "lien": "https://portableapps.com/apps/graphics_pictures/greenfish-icon-editor-pro-portable",
+              "note": "Éditeur d'icônes, curseurs et bibliothèques"
+            },
+            {
+              "titre": "Hot Spot Studio",
+              "lien": "https://portableapps.com/apps/graphics_pictures/hot_spot_studio_portable",
+              "note": "Mélange de lumière pour créer de l'art (gratuiciel)"
+            },
+            {
+              "titre": "IcoFX",
+              "lien": "https://portableapps.com/apps/graphics_pictures/icofx_portable",
+              "note": "Éditeur d'icônes complet (gratuiciel)"
+            },
+            {
+              "titre": "Krita",
+              "lien": "https://portableapps.com/apps/graphics_pictures/krita-portable",
+              "note": "Croquis et peinture"
+            },
+            {
+              "titre": "LazPaint",
+              "lien": "https://portableapps.com/apps/graphics_pictures/lazpaint-portable",
+              "note": "Éditeur de photos et d'images"
+            },
+            {
+              "titre": "MyPaint",
+              "lien": "https://portableapps.com/apps/graphics_pictures/mypaint-portable",
+              "note": "Peinture et illustration numériques"
+            },
+            {
+              "titre": "Paint.NET",
+              "lien": "https://portableapps.com/apps/graphics_pictures/paintdotnet-portable",
+              "note": "Éditeur d'images et de photos (gratuiciel)"
+            },
+            {
+              "titre": "PhotoDemon",
+              "lien": "https://portableapps.com/apps/graphics_pictures/photodemon-portable",
+              "note": "Éditeur de photos"
+            },
+            {
+              "titre": "PhotoFiltre",
+              "lien": "https://portableapps.com/apps/graphics_pictures/photofiltre_portable",
+              "note": "Retouche d'images et effets (gratuiciel)"
+            },
+            {
+              "titre": "Pinta",
+              "lien": "https://portableapps.com/apps/graphics_pictures/pinta-portable",
+              "note": "Dessin et retouche d'images"
+            },
+            {
+              "titre": "Pixelorama",
+              "lien": "https://portableapps.com/apps/graphics_pictures/pixelorama-portable",
+              "note": "Éditeur de pixel art et d'animation"
             }
           ]
         },
@@ -779,74 +784,74 @@
           "nom": "Visionneuses & conversion",
           "sites": [
             {
-              "titre": "IrfanView Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Visionneuse d'images légère (gratuiciel)"
+              "titre": "Caesium",
+              "lien": "https://portableapps.com/apps/graphics_pictures/caesium-portable",
+              "note": "Convertisseur et optimiseur d'images"
             },
             {
-              "titre": "FastStone Image Viewer Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Afficher, organiser et convertir des images (gratuiciel)"
-            },
-            {
-              "titre": "XnView Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Afficher, organiser et convertir des photos (gratuiciel)"
-            },
-            {
-              "titre": "XnView MP Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Afficher, organiser et convertir des photos (gratuiciel)"
-            },
-            {
-              "titre": "XnConvert Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Conversion de photos par lots (gratuiciel)"
-            },
-            {
-              "titre": "JPEGView Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Visionneuse et traitement d'images"
-            },
-            {
-              "titre": "Cornice Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "Cornice",
+              "lien": "https://portableapps.com/apps/graphics_pictures/cornice_portable",
               "note": "Visionneuse d'images avec diaporama"
             },
             {
-              "titre": "Caesium Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Convertisseur et optimiseur d'images"
-            },
-            {
-              "titre": "PngOptimizer Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Convertisseur et optimiseur d'images"
-            },
-            {
-              "titre": "DiffImg Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "DiffImg",
+              "lien": "https://portableapps.com/apps/graphics_pictures/diffimg-portable",
               "note": "Comparaison d'images"
             },
             {
-              "titre": "ExifToolGUI Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "ExifToolGUI",
+              "lien": "https://portableapps.com/apps/graphics_pictures/exiftoolgui-portable",
               "note": "Lecture et modification des métadonnées d'images"
             },
             {
-              "titre": "IDPhotoStudio Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "FastStone Image Viewer",
+              "lien": "https://portableapps.com/apps/graphics_pictures/faststone-image-viewer-portable",
+              "note": "Afficher, organiser et convertir des images (gratuiciel)"
+            },
+            {
+              "titre": "IDPhotoStudio",
+              "lien": "https://portableapps.com/apps/graphics_pictures/idphotostudio-portable",
               "note": "Duplication et impression de photos d'identité (gratuiciel)"
             },
             {
-              "titre": "PhotoFilmStrip Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "IrfanView",
+              "lien": "https://portableapps.com/apps/graphics_pictures/irfanview_portable",
+              "note": "Visionneuse d'images légère (gratuiciel)"
+            },
+            {
+              "titre": "JPEGView",
+              "lien": "https://portableapps.com/apps/graphics_pictures/jpegview_portable",
+              "note": "Visionneuse et traitement d'images"
+            },
+            {
+              "titre": "PhotoFilmStrip",
+              "lien": "https://portableapps.com/apps/graphics_pictures/photofilmstrip-portable",
               "note": "Création de diaporamas photo"
             },
             {
-              "titre": "Smart Deblur Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "PngOptimizer",
+              "lien": "https://portableapps.com/apps/graphics_pictures/pngoptimizer-portable",
+              "note": "Convertisseur et optimiseur d'images"
+            },
+            {
+              "titre": "Smart Deblur",
+              "lien": "https://portableapps.com/apps/graphics_pictures/smart-deblur-portable",
               "note": "Rend nettes les images floues"
+            },
+            {
+              "titre": "XnConvert",
+              "lien": "https://portableapps.com/apps/graphics_pictures/xnconvert-portable",
+              "note": "Conversion de photos par lots (gratuiciel)"
+            },
+            {
+              "titre": "XnView",
+              "lien": "https://portableapps.com/apps/graphics_pictures/xnview_portable",
+              "note": "Afficher, organiser et convertir des photos (gratuiciel)"
+            },
+            {
+              "titre": "XnView MP",
+              "lien": "https://portableapps.com/apps/graphics_pictures/xnview-mp-portable",
+              "note": "Afficher, organiser et convertir des photos (gratuiciel)"
             }
           ]
         },
@@ -855,39 +860,39 @@
           "nom": "Photo avancée & capture",
           "sites": [
             {
-              "titre": "darktable Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "darktable",
+              "lien": "https://portableapps.com/apps/graphics_pictures/darktable-portable",
               "note": "Table lumineuse et chambre noire virtuelles"
             },
             {
-              "titre": "RawTherapee Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Traitement avancé d'images RAW"
-            },
-            {
-              "titre": "FastStone Capture Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "FastStone Capture",
+              "lien": "https://portableapps.com/apps/graphics_pictures/fscportable",
               "note": "Capture d'écran et édition (gratuiciel)"
             },
             {
-              "titre": "PicPick Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "NAPS2",
+              "lien": "https://portableapps.com/apps/graphics_pictures/naps2-portable",
+              "note": "Numérisation en PDF avec OCR"
+            },
+            {
+              "titre": "PicPick",
+              "lien": "https://portableapps.com/apps/graphics_pictures/picpick-portable",
               "note": "Capture d'écran, éditeur, pipette à couleurs et plus (gratuiciel)"
             },
             {
-              "titre": "ShareX Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Capture d'écran, partage de fichiers et productivité"
+              "titre": "RawTherapee",
+              "lien": "https://portableapps.com/apps/graphics_pictures/rawtherapee-portable",
+              "note": "Traitement avancé d'images RAW"
             },
             {
-              "titre": "ScreenToGif Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "ScreenToGif",
+              "lien": "https://portableapps.com/apps/graphics_pictures/screentogif-portable",
               "note": "Enregistreur et éditeur d'écran/webcam"
             },
             {
-              "titre": "NAPS2 Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Numérisation en PDF avec OCR"
+              "titre": "ShareX",
+              "lien": "https://portableapps.com/apps/graphics_pictures/sharex-portable",
+              "note": "Capture d'écran, partage de fichiers et productivité"
             }
           ]
         },
@@ -896,59 +901,54 @@
           "nom": "3D, CAO & schémas",
           "sites": [
             {
-              "titre": "Blender Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "Blender",
+              "lien": "https://portableapps.com/apps/graphics_pictures/blender_portable",
               "note": "Modélisation, animation et rendu 3D"
             },
             {
-              "titre": "BlenderCompat Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "BlenderCompat",
+              "lien": "https://portableapps.com/apps/graphics_pictures/blendercompat-portable",
               "note": "Blender compatible Windows 7"
             },
             {
-              "titre": "K-3D Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Modélisation et animation 3D"
-            },
-            {
-              "titre": "FreeCAD Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Conception assistée par ordinateur 3D"
-            },
-            {
-              "titre": "LibreCAD Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Conception assistée par ordinateur 2D"
-            },
-            {
-              "titre": "KiCad Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Suite de conception électronique (EDA)"
-            },
-            {
-              "titre": "Dia Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Outil de diagrammes complet"
-            },
-            {
-              "titre": "Draw.io Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "Draw.io",
+              "lien": "https://portableapps.com/apps/graphics_pictures/drawio-portable",
               "note": "Outil de diagrammes"
             },
             {
-              "titre": "Pencil Project Portable",
-              "lien": "portableapps.com/apps/graphics",
-              "note": "Prototypage et diagrammes"
+              "titre": "FreeCAD",
+              "lien": "https://portableapps.com/apps/graphics_pictures/freecad-portable",
+              "note": "Conception assistée par ordinateur 3D"
             },
             {
-              "titre": "Inkscape Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "Inkscape",
+              "lien": "https://portableapps.com/apps/graphics_pictures/inkscape_portable",
               "note": "Éditeur de graphismes vectoriels"
             },
             {
-              "titre": "Pencil2D Portable",
-              "lien": "portableapps.com/apps/graphics",
+              "titre": "K-3D",
+              "lien": "https://portableapps.com/apps/graphics_pictures/k-3d_portable",
+              "note": "Modélisation et animation 3D"
+            },
+            {
+              "titre": "KiCad",
+              "lien": "https://portableapps.com/apps/graphics_pictures/kicad-portable",
+              "note": "Suite de conception électronique (EDA)"
+            },
+            {
+              "titre": "LibreCAD",
+              "lien": "https://portableapps.com/apps/graphics_pictures/librecad-portable",
+              "note": "Conception assistée par ordinateur 2D"
+            },
+            {
+              "titre": "Pencil2D",
+              "lien": "https://portableapps.com/apps/graphics_pictures/pencil2d-portable",
               "note": "Animation 2D dessinée à la main"
+            },
+            {
+              "titre": "Pencil Project",
+              "lien": "https://portableapps.com/apps/graphics_pictures/pencil-project-portable",
+              "note": "Prototypage et diagrammes"
             }
           ]
         }
@@ -963,114 +963,114 @@
           "nom": "Navigateurs",
           "sites": [
             {
-              "titre": "Mozilla Firefox, Portable Edition",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Le navigateur web primé, sûr et sécurisé"
+              "titre": "Chromium",
+              "lien": "https://portableapps.com/apps/internet/chromium-portable",
+              "note": "Navigateur web"
             },
             {
-              "titre": "Mozilla Firefox Developer Edition, Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigateur avec outils de développement intégrés"
+              "titre": "Falkon",
+              "lien": "https://portableapps.com/apps/internet/falkon-portable",
+              "note": "Navigateur web"
             },
             {
-              "titre": "Google Chrome Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Google Chrome",
+              "lien": "https://portableapps.com/apps/internet/google_chrome_portable",
               "note": "Navigateur rapide, simple et personnalisable (gratuiciel)"
             },
             {
-              "titre": "Chromium Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigateur web"
-            },
-            {
-              "titre": "LibreWolf Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigateur web"
-            },
-            {
-              "titre": "Falkon Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigateur web"
-            },
-            {
-              "titre": "Iron Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigateur web avancé"
-            },
-            {
-              "titre": "K-Meleon Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigateur léger et personnalisable"
-            },
-            {
-              "titre": "Maxthon Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigateur rapide et puissant (gratuiciel)"
-            },
-            {
-              "titre": "Opera, Portable Edition",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigateur léger et personnalisable (gratuiciel)"
-            },
-            {
-              "titre": "Opera GX, Portable Edition",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigateur personnalisable pour joueurs (gratuiciel)"
-            },
-            {
-              "titre": "Otter Browser Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigation web personnalisable"
-            },
-            {
-              "titre": "QupZilla Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigateur web léger"
-            },
-            {
-              "titre": "r3dfox Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigateur pour Windows Vista et 7"
-            },
-            {
-              "titre": "Supermium Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigation avec compatibilité héritée"
-            },
-            {
-              "titre": "MyPAL Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigateur pour Windows XP"
-            },
-            {
-              "titre": "SeaMonkey, Portable Edition",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Suite internet complète (navigateur, courriel, chat, newsgroups)"
-            },
-            {
-              "titre": "Private Browsing by PortableApps.com",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigation privée renforcée"
-            },
-            {
-              "titre": "Lagrange Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Navigateur Geminispace"
-            },
-            {
-              "titre": "Gopherus Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Gopherus",
+              "lien": "https://portableapps.com/apps/internet/gopherus-portable",
               "note": "Client gopher en console"
             },
             {
-              "titre": "Links Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Iron",
+              "lien": "https://portableapps.com/apps/internet/iron_portable",
+              "note": "Navigateur web avancé"
+            },
+            {
+              "titre": "K-Meleon",
+              "lien": "https://portableapps.com/apps/internet/k-meleon-portable",
+              "note": "Navigateur léger et personnalisable"
+            },
+            {
+              "titre": "Lagrange",
+              "lien": "https://portableapps.com/apps/internet/lagrange-portable",
+              "note": "Navigateur Geminispace"
+            },
+            {
+              "titre": "LibreWolf",
+              "lien": "https://portableapps.com/apps/internet/librewolf-portable",
+              "note": "Navigateur web"
+            },
+            {
+              "titre": "Links",
+              "lien": "https://portableapps.com/apps/internet/links-portable",
               "note": "Navigateur en mode texte"
             },
             {
-              "titre": "Lynx Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Lynx",
+              "lien": "https://portableapps.com/apps/internet/lynx-portable",
               "note": "Navigateur en mode texte"
+            },
+            {
+              "titre": "Maxthon",
+              "lien": "https://portableapps.com/apps/internet/maxthon_portable",
+              "note": "Navigateur rapide et puissant (gratuiciel)"
+            },
+            {
+              "titre": "Mozilla Firefox, Edition",
+              "lien": "https://portableapps.com/apps/internet/firefox_portable",
+              "note": "Le navigateur web primé, sûr et sécurisé"
+            },
+            {
+              "titre": "Mozilla Firefox Developer Edition,",
+              "lien": "https://portableapps.com/apps/internet/firefox-developer-portable",
+              "note": "Navigateur avec outils de développement intégrés"
+            },
+            {
+              "titre": "MyPAL",
+              "lien": "https://portableapps.com/apps/internet/mypal-portable",
+              "note": "Navigateur pour Windows XP"
+            },
+            {
+              "titre": "Opera, Edition",
+              "lien": "https://portableapps.com/apps/internet/opera_portable",
+              "note": "Navigateur léger et personnalisable (gratuiciel)"
+            },
+            {
+              "titre": "Opera GX, Edition",
+              "lien": "https://portableapps.com/apps/internet/opera-gx-portable",
+              "note": "Navigateur personnalisable pour joueurs (gratuiciel)"
+            },
+            {
+              "titre": "Otter Browser",
+              "lien": "https://portableapps.com/apps\n/internet/otter-browser-portable",
+              "note": "Navigation web personnalisable"
+            },
+            {
+              "titre": "Private Browsing byApps.com",
+              "lien": "https://portableapps.com/apps/internet/private_browsing",
+              "note": "Navigation privée renforcée"
+            },
+            {
+              "titre": "QupZilla",
+              "lien": "https://portableapps.com/apps/internet/qupzilla-portable",
+              "note": "Navigateur web léger"
+            },
+            {
+              "titre": "r3dfox",
+              "lien": "https://portableapps.com/apps/internet/r3dfox-portable",
+              "note": "Navigateur pour Windows Vista et 7"
+            },
+            {
+              "titre": "SeaMonkey, Edition",
+              "lien": "https://portableapps.com/apps/internet/seamonkey_portable",
+              "note": "Suite internet complète (navigateur, courriel, chat, newsgroups)"
+            },
+            {
+              "titre": "Supermium",
+              "lien": "https://portableapps.com/apps/internet/supermium-portable",
+              "note": "Navigation avec compatibilité héritée"
             }
           ]
         },
@@ -1079,54 +1079,54 @@
           "nom": "Courriel & flux RSS",
           "sites": [
             {
-              "titre": "Mozilla Thunderbird, Portable Edition",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Client de messagerie pratique"
-            },
-            {
-              "titre": "Opera Mail Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Client de messagerie léger (gratuiciel)"
-            },
-            {
-              "titre": "Sylpheed Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Client de messagerie léger"
-            },
-            {
-              "titre": "PopMan Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Notificateur de courriel léger"
-            },
-            {
-              "titre": "Feed Notifier Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Feed Notifier",
+              "lien": "https://portableapps.com/apps/internet/feed_notifier_portable",
               "note": "Notifications contextuelles de flux RSS/ATOM"
             },
             {
-              "titre": "FeedRoller Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "FeedRoller",
+              "lien": "https://portableapps.com/apps/internet/feedroller-portable",
               "note": "Bandeau défilant de flux RSS/ATOM (gratuiciel)"
             },
             {
-              "titre": "QuiteRSS Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "gPodder",
+              "lien": "https://portableapps.com/apps/internet/gpodder_portable",
+              "note": "Récepteur et gestionnaire de podcasts"
+            },
+            {
+              "titre": "Juice",
+              "lien": "https://portableapps.com/apps/internet/juice_portable",
+              "note": "Récepteur et gestionnaire de podcasts"
+            },
+            {
+              "titre": "Mozilla Thunderbird, Edition",
+              "lien": "https://portableapps.com/apps/internet/thunderbird_portable",
+              "note": "Client de messagerie pratique"
+            },
+            {
+              "titre": "Opera Mail",
+              "lien": "https://portableapps.com/apps/internet/opera-mail-portable",
+              "note": "Client de messagerie léger (gratuiciel)"
+            },
+            {
+              "titre": "PopMan",
+              "lien": "https://portableapps.com/apps/internet/popman_portable",
+              "note": "Notificateur de courriel léger"
+            },
+            {
+              "titre": "QuiteRSS",
+              "lien": "https://portableapps.com/apps/internet/quiterss-portable",
               "note": "Lecteur de flux RSS autonome"
             },
             {
-              "titre": "RSS Guard Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "RSS Guard",
+              "lien": "https://portableapps.com/apps/internet/rss-guard-portable",
               "note": "Lecteur de flux RSS/ATOM"
             },
             {
-              "titre": "gPodder Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Récepteur et gestionnaire de podcasts"
-            },
-            {
-              "titre": "Juice Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Récepteur et gestionnaire de podcasts"
+              "titre": "Sylpheed",
+              "lien": "https://portableapps.com/apps/internet/sylpheed-portable",
+              "note": "Client de messagerie léger"
             }
           ]
         },
@@ -1135,118 +1135,123 @@
           "nom": "Messagerie & communication",
           "sites": [
             {
-              "titre": "aMSN Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "aMSN",
+              "lien": "https://portableapps.com/apps/internet/amsn_portable",
               "note": "Chat et visio sur MSN/Windows Live"
             },
             {
-              "titre": "Ekiga Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Ekiga",
+              "lien": "https://portableapps.com/apps/internet/ekiga-portable",
               "note": "Téléphonie logicielle, visioconférence et chat"
             },
             {
-              "titre": "Ferdium Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Ferdium",
+              "lien": "https://portableapps.com/apps/internet/ferdium-portable",
               "note": "Regroupe plusieurs services en ligne"
             },
             {
-              "titre": "HexChat Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "HexChat",
+              "lien": "https://portableapps.com/apps/internet/hexchat-portable",
               "note": "Client IRC personnalisable"
             },
             {
-              "titre": "KVIrc Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Client IRC complet"
-            },
-            {
-              "titre": "PChat Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Client IRC complet"
-            },
-            {
-              "titre": "Instantbird Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Instantbird",
+              "lien": "https://portableapps.com/apps/internet/instantbird_portable",
               "note": "Messagerie instantanée personnalisable"
             },
             {
-              "titre": "Isotoxin Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Isotoxin",
+              "lien": "https://portableapps.com/apps/internet/isotoxin-portable",
               "note": "Chat sécurisé multiprotocole"
             },
             {
-              "titre": "LAN Messenger Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "KVIrc",
+              "lien": "https://portableapps.com/apps/internet/kvirc_portable",
+              "note": "Client IRC complet"
+            },
+            {
+              "titre": "LAN Messenger",
+              "lien": "https://portableapps.com/apps/internet/lan-messenger-portable",
               "note": "Chat et transfert de fichiers en réseau local"
             },
             {
-              "titre": "MicroSIP Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "MicroSIP",
+              "lien": "https://portableapps.com/apps/internet/microsip-portable",
               "note": "Téléphone logiciel SIP léger"
             },
             {
-              "titre": "Miranda IM Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Miranda IM",
+              "lien": "https://portableapps.com/apps/internet/miranda_portable",
               "note": "Chat multi-comptes dans une interface personnalisable"
             },
             {
-              "titre": "Miranda NG Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Miranda NG",
+              "lien": "https://portableapps.com/apps/internet/miranda-ng-portable",
               "note": "Messagerie instantanée multiprotocole"
             },
             {
-              "titre": "Mumble Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Mumble",
+              "lien": "https://portableapps.com/apps/internet/mumble-portable",
               "note": "Chat vocal"
             },
             {
-              "titre": "Pidgin Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Nvu & KompoZer",
+              "lien": "https://portableapps.com/apps/development/nvu_portable",
+              "note": "the easy-to-use webpage editor"
+            },
+            {
+              "titre": "PChat",
+              "lien": "https://portableapps.com/apps/internet/pchat_portable",
+              "note": "Client IRC complet"
+            },
+            {
+              "titre": "Pidgin",
+              "lien": "https://portableapps.com/apps/internet/pidgin_portable",
               "note": "Chat multi-comptes simple d'usage"
             },
             {
-              "titre": "qTox Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "qTox",
+              "lien": "https://portableapps.com/apps/internet/qtox-portable",
               "note": "Messagerie instantanée sécurisée"
             },
             {
-              "titre": "QuteCom Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "QuteCom",
+              "lien": "https://portableapps.com/apps/internet/qutecom_portable",
               "note": "Téléphonie logicielle, texte, audio et vidéo"
             },
             {
-              "titre": "RetroShare Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "RetroShare",
+              "lien": "https://portableapps.com/apps/internet/retroshare-portable",
               "note": "Suite de communication sécurisée"
             },
             {
               "titre": "sPortable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Aide à utiliser Skype en portable (gratuiciel)"
+              "lien": "https://portableapps.com/apps/internet/sportable",
+              "note": "Aide à utiliser Skype en (gratuiciel)"
             },
             {
-              "titre": "Telegram Desktop Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Telegram Desktop",
+              "lien": "https://portableapps.com/apps/internet/telegram-desktop-portable",
               "note": "Messagerie instantanée sécurisée"
             },
             {
-              "titre": "TweetDeck Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "TweetDeck",
+              "lien": "https://portableapps.com/apps/internet/tweetdeck-portable",
               "note": "Client Twitter (gratuiciel)"
             },
             {
-              "titre": "Whalebird Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Whalebird",
+              "lien": "https://portableapps.com/apps/internet/whalebird-portable",
               "note": "Client Mastodon, Pleroma et Misskey"
             },
             {
               "titre": "zmPortable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Utiliser Zoom en portable (gratuiciel)"
+              "lien": "https://portableapps.com/apps/internet/zmportable",
+              "note": "Utiliser Zoom en (gratuiciel)"
             },
             {
-              "titre": "Zulip Desktop Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "Zulip Desktop",
+              "lien": "https://portableapps.com/apps/internet/zulip-desktop-portable",
               "note": "Chat organisé pour équipes distribuées"
             }
           ]
@@ -1256,84 +1261,79 @@
           "nom": "Téléchargement & transfert",
           "sites": [
             {
-              "titre": "DamnVid Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "DamnVid",
+              "lien": "https://portableapps.com/apps/internet/damnvid_portable",
               "note": "Téléchargeur et encodeur vidéo"
             },
             {
               "titre": "fdmPortable",
-              "lien": "portableapps.com/apps/internet",
+              "lien": "https://portableapps.com/apps/internet/fdmportable",
               "note": "Gestionnaire de téléchargement Free Download Manager (gratuiciel)"
             },
             {
-              "titre": "Free Download Manager Classic Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Gestionnaire de téléchargement et optimiseur"
-            },
-            {
-              "titre": "uGet Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Gestionnaire de téléchargement léger"
-            },
-            {
-              "titre": "WackGet Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Gestionnaire de téléchargement simple"
-            },
-            {
-              "titre": "WinWGet Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Gérer ses téléchargements en déplacement"
-            },
-            {
-              "titre": "wxDownload Fast Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Gestionnaire de téléchargement multi-thread"
-            },
-            {
-              "titre": "qBittorrent Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Client BitTorrent léger"
-            },
-            {
-              "titre": "qBittorrent Enhanced Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Client BitTorrent léger"
-            },
-            {
-              "titre": "Transmission Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Client BitTorrent rapide et simple"
-            },
-            {
-              "titre": "µTorrent Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Client BitTorrent léger (gratuiciel)"
-            },
-            {
-              "titre": "FileZilla Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "FileZilla",
+              "lien": "https://portableapps.com/apps/internet/filezilla_portable",
               "note": "Client FTP complet"
             },
             {
-              "titre": "WinSCP Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Client SFTP, FTP et SCP"
+              "titre": "Free Download Manager Classic",
+              "lien": "https://portableapps.com/apps/internet/free-download-manager-portable",
+              "note": "Gestionnaire de téléchargement et optimiseur"
             },
             {
-              "titre": "PuTTY Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Client Telnet et SSH léger"
-            },
-            {
-              "titre": "KiTTY Portable",
-              "lien": "portableapps.com/apps/internet",
+              "titre": "KiTTY",
+              "lien": "https://portableapps.com/apps/internet/kitty-portable",
               "note": "Telnet et SSH avec fonctions en plus"
             },
             {
-              "titre": "Nvu & KompoZer Portable",
-              "lien": "portableapps.com/apps/internet",
-              "note": "Éditeur de pages web simple d'usage"
+              "titre": "PuTTY",
+              "lien": "https://portableapps.com/apps/internet/putty_portable",
+              "note": "Client Telnet et SSH léger"
+            },
+            {
+              "titre": "qBittorrent",
+              "lien": "https://portableapps.com/apps/internet/qbittorrent_portable",
+              "note": "Client BitTorrent léger"
+            },
+            {
+              "titre": "qBittorrent Enhanced",
+              "lien": "https://portableapps.com/apps/internet/qbittorrent-enhanced-portable",
+              "note": "Client BitTorrent léger"
+            },
+            {
+              "titre": "Transmission",
+              "lien": "https://portableapps.com/apps/internet/transmission-portable",
+              "note": "Client BitTorrent rapide et simple"
+            },
+            {
+              "titre": "uGet",
+              "lien": "https://portableapps.com/apps/internet/uget-portable",
+              "note": "Gestionnaire de téléchargement léger"
+            },
+            {
+              "titre": "µTorrent",
+              "lien": "https://portableapps.com/apps/internet/utorrent_portable",
+              "note": "Client BitTorrent léger (gratuiciel)"
+            },
+            {
+              "titre": "WackGet",
+              "lien": "https://portableapps.com/apps/internet/wackget-portable",
+              "note": "Gestionnaire de téléchargement simple"
+            },
+            {
+              "titre": "WinSCP",
+              "lien": "https://portableapps.com/apps/internet/winscp_portable",
+              "note": "Client SFTP, FTP et SCP"
+            },
+            {
+              "titre": "WinWGet",
+              "lien": "https://portableapps.com/apps/internet/winwget_portable",
+              "note": "Gérer ses téléchargements en déplacement"
+            },
+            {
+              "titre": "wxDownload Fast",
+              "lien": "https://portableapps.com/apps/internet/wxdownload_fast_portable",
+              "note": "Gestionnaire de téléchargement multi-thread"
             }
           ]
         }
@@ -1348,44 +1348,44 @@
           "nom": "Lecteurs audio",
           "sites": [
             {
-              "titre": "AIMP Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "AIMP",
+              "lien": "https://portableapps.com/apps/music_video/aimp-portable",
               "note": "Lecteur de musique, bibliothèque, convertisseur et plus (gratuiciel)"
             },
             {
-              "titre": "Audacious Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "Audacious",
+              "lien": "https://portableapps.com/apps/music_video/audacious-portable",
               "note": "Lecteur et bibliothèque de musique"
             },
             {
-              "titre": "BriskPlayer Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "BriskPlayer",
+              "lien": "https://portableapps.com/apps/music_video/briskplayer-portable",
               "note": "Lecteur audio léger, rapide et simple"
             },
             {
               "titre": "fb2kPortable",
-              "lien": "portableapps.com/apps/music",
+              "lien": "https://portableapps.com/apps/music_video/fb2kportable",
               "note": "Lecteur de musique foobar2000 (gratuiciel)"
             },
             {
-              "titre": "Nemp Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "Nemp",
+              "lien": "https://portableapps.com/apps/music_video/nemp-portable",
               "note": "Lecteur de musique, bibliothèque et plus (gratuiciel)"
             },
             {
-              "titre": "Qmmp Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "Qmmp",
+              "lien": "https://portableapps.com/apps/music_video/qmmp-portable",
               "note": "Lecteur audio léger"
             },
             {
-              "titre": "XMPlay Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Lecteur audio complet avec bibliothèque (gratuiciel)"
+              "titre": "StreamWriter",
+              "lien": "https://portableapps.com/apps/music_video/streamwriter-portable",
+              "note": "Enregistre les radios internet"
             },
             {
-              "titre": "StreamWriter Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Enregistre les radios internet"
+              "titre": "XMPlay",
+              "lien": "https://portableapps.com/apps/music_video/xmplay_portable",
+              "note": "Lecteur audio complet avec bibliothèque (gratuiciel)"
             }
           ]
         },
@@ -1394,29 +1394,29 @@
           "nom": "Lecteurs vidéo",
           "sites": [
             {
-              "titre": "VLC Media Player Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Lecteur multimédia lisant de nombreux formats"
-            },
-            {
               "titre": "Media Player Classic - Black Edition (MPC-BE)",
-              "lien": "portableapps.com/apps/music",
+              "lien": "https://portableapps.com/apps/music_video/mpc-be-portable",
+              "note": "Lightweight media player"
+            },
+            {
+              "titre": "Media Player Classic - Home Cinema (MPC-HC)",
+              "lien": "https://portableapps.com/apps/music_video/mpc-hc-portable",
               "note": "Lecteur multimédia léger"
             },
             {
-              "titre": "Media Player Classic - Home Cinema (MPC-HC) Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Lecteur multimédia léger"
-            },
-            {
-              "titre": "PotPlayer Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "PotPlayer",
+              "lien": "https://portableapps.com/apps/music_video/potplayer-portable",
               "note": "Lecteur multimédia à accélération matérielle (gratuiciel)"
             },
             {
-              "titre": "SMPlayer Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "SMPlayer",
+              "lien": "https://portableapps.com/apps/music_video/smplayer_portable",
               "note": "Lecteur vidéo complet, compatible avec la plupart des formats"
+            },
+            {
+              "titre": "VLC Media Player",
+              "lien": "https://portableapps.com/apps/music_video/vlc_portable",
+              "note": "Lecteur multimédia lisant de nombreux formats"
             }
           ]
         },
@@ -1425,54 +1425,54 @@
           "nom": "Édition audio & musique",
           "sites": [
             {
-              "titre": "Audacity Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "Audacity",
+              "lien": "https://portableapps.com/apps/music_video/audacity_portable",
               "note": "Éditeur et enregistreur audio simple"
             },
             {
-              "titre": "WaveShop Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Éditeur audio bit-perfect"
-            },
-            {
-              "titre": "Paul Stretch Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Étirement audio extrême"
-            },
-            {
-              "titre": "LMMS (Linux MultiMedia Studio) Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Création et production musicales"
-            },
-            {
-              "titre": "MuseScore Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Composition et notation musicales"
-            },
-            {
-              "titre": "MilkyTracker Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Tracker et lecteur de musique"
-            },
-            {
-              "titre": "OpenMPT Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Tracker et lecteur de musique"
-            },
-            {
-              "titre": "Mixxx Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Table de mixage DJ virtuelle"
-            },
-            {
-              "titre": "AutoDrum Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "AutoDrum",
+              "lien": "https://portableapps.com/apps/music_video/autodrum-portable",
               "note": "Accompagnateur batterie automatique"
             },
             {
-              "titre": "Opal Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "LMMS (Linux MultiMedia Studio)",
+              "lien": "https://portableapps.com/apps/music_video/lmms-portable",
+              "note": "Création et production musicales"
+            },
+            {
+              "titre": "MilkyTracker",
+              "lien": "https://portableapps.com/apps/music_video/milkytracker-portable",
+              "note": "Tracker et lecteur de musique"
+            },
+            {
+              "titre": "Mixxx",
+              "lien": "https://portableapps.com/apps/music_video/mixxx-portable",
+              "note": "Table de mixage DJ virtuelle"
+            },
+            {
+              "titre": "MuseScore",
+              "lien": "https://portableapps.com/apps/music_video/musescore_portable",
+              "note": "Composition et notation musicales"
+            },
+            {
+              "titre": "Opal",
+              "lien": "https://portableapps.com/apps/music_video/opal-portable",
               "note": "Générateur de sons relaxants"
+            },
+            {
+              "titre": "OpenMPT",
+              "lien": "https://portableapps.com/apps/music_video/openmpt-portable",
+              "note": "Tracker et lecteur de musique"
+            },
+            {
+              "titre": "Paul Stretch",
+              "lien": "https://portableapps.com/apps/music_video/paul_stretch_portable",
+              "note": "Étirement audio extrême"
+            },
+            {
+              "titre": "WaveShop",
+              "lien": "https://portableapps.com/apps/music_video/waveshop-portable",
+              "note": "Éditeur audio bit-perfect"
             }
           ]
         },
@@ -1481,39 +1481,39 @@
           "nom": "Édition vidéo & sous-titres",
           "sites": [
             {
-              "titre": "OpenShot Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Éditeur vidéo complet"
-            },
-            {
-              "titre": "Shotcut Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Éditeur vidéo complet"
-            },
-            {
-              "titre": "Avidemux Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Éditeur vidéo simple"
-            },
-            {
-              "titre": "VirtualDub Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Traitement et capture vidéo"
-            },
-            {
-              "titre": "Lossless Cut Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Découpe vidéo et audio sans perte"
-            },
-            {
-              "titre": "Aegisub Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "Aegisub",
+              "lien": "https://portableapps.com/apps/music_video/aegisub-portable",
               "note": "Création et modification de sous-titres"
             },
             {
-              "titre": "OBS Studio Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "Avidemux",
+              "lien": "https://portableapps.com/apps/music_video/avidemux-portable",
+              "note": "Éditeur vidéo simple"
+            },
+            {
+              "titre": "Lossless Cut",
+              "lien": "https://portableapps.com/apps/music_video/lossless-cut-portable",
+              "note": "Découpe vidéo et audio sans perte"
+            },
+            {
+              "titre": "OBS Studio",
+              "lien": "https://portableapps.com/apps/music_video/obs-studio-portable",
               "note": "Diffusion en direct et enregistrement"
+            },
+            {
+              "titre": "OpenShot",
+              "lien": "https://portableapps.com/apps/music_video/openshot-portable",
+              "note": "Éditeur vidéo complet"
+            },
+            {
+              "titre": "Shotcut",
+              "lien": "https://portableapps.com/apps/music_video/shotcut-portable",
+              "note": "Éditeur vidéo complet"
+            },
+            {
+              "titre": "VirtualDub",
+              "lien": "https://portableapps.com/apps/music_video/virtualdub_portable",
+              "note": "Traitement et capture vidéo"
             }
           ]
         },
@@ -1522,69 +1522,69 @@
           "nom": "Conversion & extraction",
           "sites": [
             {
-              "titre": "HandBrake Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Convertisseur vidéo"
-            },
-            {
-              "titre": "TEncoder Video Converter Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Convertir, extraire et télécharger des vidéos"
-            },
-            {
-              "titre": "fre:ac Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Extraire, convertir et encoder de l'audio"
-            },
-            {
-              "titre": "LameXP Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Convertisseur audio"
-            },
-            {
-              "titre": "winLAME Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Convertisseur audio multiformat"
-            },
-            {
-              "titre": "TAudioConverter Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Convertisseur audio et extracteur de CD"
-            },
-            {
-              "titre": "CDex Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "CDex",
+              "lien": "https://portableapps.com/apps/music_video/cdex_portable",
               "note": "Extraction et conversion de CD audio"
             },
             {
-              "titre": "Mp3splt-gtk Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Découpe de fichiers mp3, FLAC et ogg"
+              "titre": "fre:ac",
+              "lien": "https://portableapps.com/apps/music_video/freac_portable",
+              "note": "Extraire, convertir et encoder de l'audio"
             },
             {
-              "titre": "wxMP3gain Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Normalisation du volume MP3"
+              "titre": "gMKVExtractGUI",
+              "lien": "https://portableapps.com/apps/music_video/gmkvextractgui-portable",
+              "note": "Extraire pistes, chapitres et CUE de fichiers mkv"
             },
             {
-              "titre": "MusicBrainz Picard Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Étiquetage de fichiers audio"
+              "titre": "HandBrake",
+              "lien": "https://portableapps.com/apps/music_video/handbrake-portable",
+              "note": "Convertisseur vidéo"
             },
             {
-              "titre": "MediaInfo Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Informations sur les fichiers multimédias"
+              "titre": "LameXP",
+              "lien": "https://portableapps.com/apps/music_video/lamexp-portable",
+              "note": "Convertisseur audio"
             },
             {
-              "titre": "MKVToolNix Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "MKVToolNix",
+              "lien": "https://portableapps.com/apps/music_video/mkvtoolnix-portable",
               "note": "Outils pour fichiers Matroska (MKV)"
             },
             {
-              "titre": "gMKVExtractGUI Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Extraire pistes, chapitres et CUE de fichiers mkv"
+              "titre": "MediaInfo",
+              "lien": "https://portableapps.com/apps/music_video/mediainfo-portable",
+              "note": "Informations sur les fichiers multimédias"
+            },
+            {
+              "titre": "Mp3splt-gtk",
+              "lien": "https://portableapps.com/apps/music_video/mp3splt-portable",
+              "note": "Découpe de fichiers mp3, FLAC et ogg"
+            },
+            {
+              "titre": "MusicBrainz Picard",
+              "lien": "https://portableapps.com/apps/music_video/picard-portable",
+              "note": "Étiquetage de fichiers audio"
+            },
+            {
+              "titre": "TAudioConverter",
+              "lien": "https://portableapps.com/apps/music_video/taudioconverter-portable",
+              "note": "Convertisseur audio et extracteur de CD"
+            },
+            {
+              "titre": "TEncoder Video Converter",
+              "lien": "https://portableapps.com/apps/music_video/tencoder-portable",
+              "note": "Convertir, extraire et télécharger des vidéos"
+            },
+            {
+              "titre": "winLAME",
+              "lien": "https://portableapps.com/apps/music_video/winlame-portable",
+              "note": "Convertisseur audio multiformat"
+            },
+            {
+              "titre": "wxMP3gain",
+              "lien": "https://portableapps.com/apps/music_video/wxmp3gain-portable",
+              "note": "Normalisation du volume MP3"
             }
           ]
         },
@@ -1593,24 +1593,24 @@
           "nom": "Gravure & DVD",
           "sites": [
             {
-              "titre": "cdrtfe Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "cdrtfe",
+              "lien": "https://portableapps.com/apps/music_video/cdrtfe_portable",
               "note": "Graveur de CD, DVD, VCD"
             },
             {
-              "titre": "ImgBurn Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "DVDStyler",
+              "lien": "https://portableapps.com/apps/music_video/dvdstyler_portable",
+              "note": "Création de menus DVD"
+            },
+            {
+              "titre": "ImgBurn",
+              "lien": "https://portableapps.com/apps/music_video/imgburn-portable",
               "note": "Graveur de CD, DVD, Blu-ray (gratuiciel)"
             },
             {
-              "titre": "InfraRecorder Portable",
-              "lien": "portableapps.com/apps/music",
+              "titre": "InfraRecorder",
+              "lien": "https://portableapps.com/apps/utilities/infrarecorder_portable",
               "note": "Graveur de CD et DVD complet"
-            },
-            {
-              "titre": "DVDStyler Portable",
-              "lien": "portableapps.com/apps/music",
-              "note": "Création de menus DVD"
             }
           ]
         }
@@ -1625,43 +1625,43 @@
           "nom": "Suites & traitement de texte",
           "sites": [
             {
-              "titre": "LibreOffice Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Traitement de texte, tableur, présentations, excellente compatibilité"
-            },
-            {
-              "titre": "Apache OpenOffice Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Traitement de texte, tableur, présentations compatibles Microsoft"
-            },
-            {
-              "titre": "AbiWord Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "AbiWord",
+              "lien": "https://portableapps.com/apps/office/abiword_portable",
               "note": "Traitement de texte léger compatible Word"
             },
             {
-              "titre": "Jarte Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Traitement de texte léger à onglets (gratuiciel)"
+              "titre": "Apache OpenOffice",
+              "lien": "https://portableapps.com/apps/office/openoffice_portable",
+              "note": "Traitement de texte, tableur, présentations compatibles Microsoft"
             },
             {
-              "titre": "BabelPad Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "BabelPad",
+              "lien": "https://portableapps.com/apps/office/babelpad-portable",
               "note": "Traitement de texte et éditeur Unicode (gratuiciel)"
             },
             {
-              "titre": "FocusWriter Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "FocusWriter",
+              "lien": "https://portableapps.com/apps/office/focuswriter_portable",
               "note": "Traitement de texte sans distraction"
             },
             {
-              "titre": "Gnumeric Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "Gnumeric",
+              "lien": "https://portableapps.com/apps/office/gnumeric_portable",
               "note": "Tableur complet"
             },
             {
-              "titre": "Scribus Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "Jarte",
+              "lien": "https://portableapps.com/apps/office/jarte-portable",
+              "note": "Traitement de texte léger à onglets (gratuiciel)"
+            },
+            {
+              "titre": "LibreOffice",
+              "lien": "https://portableapps.com/apps/office/libreoffice_portable",
+              "note": "Traitement de texte, tableur, présentations, excellente compatibilité"
+            },
+            {
+              "titre": "Scribus",
+              "lien": "https://portableapps.com/apps/office/scribus_portable",
               "note": "Publication assistée par ordinateur"
             }
           ]
@@ -1671,109 +1671,109 @@
           "nom": "Notes & organisation",
           "sites": [
             {
-              "titre": "A Note Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "A Note",
+              "lien": "https://portableapps.com/apps/office/a-note-portable",
               "note": "Pense-bêtes légers"
             },
             {
-              "titre": "Cherrytree Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "Cherrytree",
+              "lien": "https://portableapps.com/apps/office/cherrytree-portable",
               "note": "Prise de notes hiérarchique"
             },
             {
-              "titre": "CintaNotes Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "CintaNotes",
+              "lien": "https://portableapps.com/apps/office/cintanotes-portable",
               "note": "Prise de notes légère (gratuiciel)"
             },
             {
-              "titre": "Joplin Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Notes et tâches"
-            },
-            {
-              "titre": "KeepNote Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Prise de notes et organisation"
-            },
-            {
-              "titre": "Notes Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Prise de notes flexible et privée"
-            },
-            {
-              "titre": "PNotes Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Pense-bêtes à emporter"
-            },
-            {
-              "titre": "PNotes.NET Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Gestionnaire de pense-bêtes"
-            },
-            {
-              "titre": "QOwnNotes Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Notes en markdown"
-            },
-            {
-              "titre": "RedNotebook Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Journal intime moderne"
-            },
-            {
-              "titre": "StackNotes Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Notes et listes de tâches par pages"
-            },
-            {
-              "titre": "Stickies Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Pense-bêtes légers (gratuiciel)"
-            },
-            {
-              "titre": "The Guide Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Outil de plan à deux volets"
-            },
-            {
-              "titre": "Zim Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Wiki de bureau"
-            },
-            {
-              "titre": "Kanri Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Tableau Kanban"
-            },
-            {
-              "titre": "Task Coach Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Gestionnaire de tâches"
-            },
-            {
-              "titre": "Mozilla Sunbird, Portable Edition",
-              "lien": "portableapps.com/apps/office",
-              "note": "Agenda et tâches"
-            },
-            {
-              "titre": "Mozilla Thunderbird, Portable Edition (Address Book)",
-              "lien": "portableapps.com/apps/office",
-              "note": "Carnet d'adresses complet de Thunderbird"
-            },
-            {
-              "titre": "Zotero Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Gestion de recherches et de références"
-            },
-            {
-              "titre": "CuteMarkEd Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "CuteMarkEd",
+              "lien": "https://portableapps.com/apps/office/cutemarked-portable",
               "note": "Éditeur markdown simple"
             },
             {
-              "titre": "Zettlr Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "Joplin",
+              "lien": "https://portableapps.com/apps/office/joplin-portable",
+              "note": "Notes et tâches"
+            },
+            {
+              "titre": "Kanri",
+              "lien": "https://portableapps.com/apps/office/kanri-portable",
+              "note": "Tableau Kanban"
+            },
+            {
+              "titre": "KeepNotePortable",
+              "lien": "https://portableapps.com/apps/office/keepnote-portable",
+              "note": "note taking and organization"
+            },
+            {
+              "titre": "Mozilla Sunbird, Edition",
+              "lien": "https://portableapps.com/apps/office/sunbird_portable",
+              "note": "Agenda et tâches"
+            },
+            {
+              "titre": "Mozilla Thunderbird, Edition (Address Book)",
+              "lien": "https://portableapps.com/apps/internet/thunderbird_portable",
+              "note": "Carnet d'adresses complet de Thunderbird"
+            },
+            {
+              "titre": "Notes",
+              "lien": "https://portableapps.com/apps/office/notes-portable",
+              "note": "Prise de notes flexible et privée"
+            },
+            {
+              "titre": "PNotes",
+              "lien": "https://portableapps.com/apps/office/pnotes_portable",
+              "note": "Pense-bêtes à emporter"
+            },
+            {
+              "titre": "PNotes.NET",
+              "lien": "https://portableapps.com/apps/office/pnotes-dot-net-portable",
+              "note": "Gestionnaire de pense-bêtes"
+            },
+            {
+              "titre": "QOwnNotes",
+              "lien": "https://portableapps.com/apps/office/qownnotes-portable",
+              "note": "Notes en markdown"
+            },
+            {
+              "titre": "RedNotebook",
+              "lien": "https://portableapps.com/apps/office/rednotebook_portable",
+              "note": "Journal intime moderne"
+            },
+            {
+              "titre": "StackNotes",
+              "lien": "https://portableapps.com/apps/office/stacknotes-portable",
+              "note": "Notes et listes de tâches par pages"
+            },
+            {
+              "titre": "Stickies",
+              "lien": "https://portableapps.com/apps/office/stickies_portable",
+              "note": "Pense-bêtes légers (gratuiciel)"
+            },
+            {
+              "titre": "Task Coach",
+              "lien": "https://portableapps.com/apps/office/task_coach_portable",
+              "note": "Gestionnaire de tâches"
+            },
+            {
+              "titre": "The Guide",
+              "lien": "https://portableapps.com/apps/office/the_guide_portable",
+              "note": "Outil de plan à deux volets"
+            },
+            {
+              "titre": "Zettlr",
+              "lien": "https://portableapps.com/apps/office/zettlr-portable",
               "note": "Éditeur markdown moderne"
+            },
+            {
+              "titre": "Zim",
+              "lien": "https://portableapps.com/apps/office/zim-portable",
+              "note": "Wiki de bureau"
+            },
+            {
+              "titre": "Zotero",
+              "lien": "https://portableapps.com/apps/office/zotero-portable",
+              "note": "Gestion de recherches et de références"
             }
           ]
         },
@@ -1782,68 +1782,68 @@
           "nom": "PDF, livres & documents",
           "sites": [
             {
-              "titre": "Sumatra PDF Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Lecteur de PDF, BD et livres numériques"
-            },
-            {
-              "titre": "Foxit Reader Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Lecteur PDF petit et rapide (gratuiciel)"
-            },
-            {
-              "titre": "PDF-XChange Editor Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Éditeur et lecteur PDF (gratuiciel)"
-            },
-            {
-              "titre": "PDF-XChange Viewer Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Lecteur PDF (gratuiciel)"
-            },
-            {
-              "titre": "PDF Arranger Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Fusionner, scinder et réorganiser des PDF"
-            },
-            {
-              "titre": "PDFTK Builder Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Scinder, assembler, filigraner et protéger des PDF"
-            },
-            {
-              "titre": "Evince Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Lecteur de documents (pdf, ps, djvu, tiff, dvi)"
-            },
-            {
-              "titre": "WinDjView Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Lecteur DjVu léger"
-            },
-            {
-              "titre": "KchmViewer Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Lecteur CHM complet"
-            },
-            {
-              "titre": "calibre Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "calibre",
+              "lien": "https://portableapps.com/apps/office/calibre-portable",
               "note": "Gestionnaire et lecteur de livres numériques"
             },
             {
-              "titre": "Sigil Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Éditeur WYSIWYG de livres numériques"
-            },
-            {
-              "titre": "Dia Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "Dia",
+              "lien": "https://portableapps.com/apps/office/dia_portable",
               "note": "Outil de diagrammes complet"
             },
             {
-              "titre": "ZoomIt Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "Evince",
+              "lien": "https://portableapps.com/apps/office/evince_portable",
+              "note": "Lecteur de documents (pdf, ps, djvu, tiff, dvi)"
+            },
+            {
+              "titre": "Foxit Reader",
+              "lien": "https://portableapps.com/apps/office/foxit_reader_portable",
+              "note": "Lecteur PDF petit et rapide (gratuiciel)"
+            },
+            {
+              "titre": "KchmViewer",
+              "lien": "https://portableapps.com/apps/office/kchmviewer-portable",
+              "note": "Lecteur CHM complet"
+            },
+            {
+              "titre": "PDF Arranger",
+              "lien": "https://portableapps.com/apps/office/pdf-arranger-portable",
+              "note": "Fusionner, scinder et réorganiser des PDF"
+            },
+            {
+              "titre": "PDFTK Builder",
+              "lien": "https://portableapps.com/apps/office/pdftk_builder_portable",
+              "note": "Scinder, assembler, filigraner et protéger des PDF"
+            },
+            {
+              "titre": "PDF-XChange Editor",
+              "lien": "https://portableapps.com/apps/office/pdf-xchange-editor-portable",
+              "note": "Éditeur et lecteur PDF (gratuiciel)"
+            },
+            {
+              "titre": "PDF-XChange Viewer",
+              "lien": "https://portableapps.com/apps/office/pdf-xchange-portable",
+              "note": "Lecteur PDF (gratuiciel)"
+            },
+            {
+              "titre": "Sigil",
+              "lien": "https://portableapps.com/apps/office/sigil-portable",
+              "note": "Éditeur WYSIWYG de livres numériques"
+            },
+            {
+              "titre": "Sumatra PDF",
+              "lien": "https://portableapps.com/apps/office/sumatra_pdf_portable",
+              "note": "Lecteur de PDF, BD et livres numériques"
+            },
+            {
+              "titre": "WinDjView",
+              "lien": "https://portableapps.com/apps/office/windjview_portable",
+              "note": "Lecteur DjVu léger"
+            },
+            {
+              "titre": "ZoomIt",
+              "lien": "https://portableapps.com/apps/office/zoomit-portable",
               "note": "Zoom et annotation d'écran en direct (gratuiciel)"
             }
           ]
@@ -1853,13 +1853,13 @@
           "nom": "Calcul",
           "sites": [
             {
-              "titre": "Qalculate Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "Qalculate",
+              "lien": "https://portableapps.com/apps/office/qalculate-portable",
               "note": "Calculatrice polyvalente"
             },
             {
-              "titre": "SpeedCrunch Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "SpeedCrunch",
+              "lien": "https://portableapps.com/apps/office/speedcrunch_portable",
               "note": "Calculatrice algébrique intuitive"
             }
           ]
@@ -1869,44 +1869,44 @@
           "nom": "Finances & cryptomonnaies",
           "sites": [
             {
-              "titre": "Finance Explorer Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Gestion de finances personnelles (gratuiciel)"
-            },
-            {
-              "titre": "GnuCash Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Comptabilité, dépenses et gestion financière"
-            },
-            {
-              "titre": "HomeBank Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Comptabilité personnelle"
-            },
-            {
-              "titre": "Money Manager Ex Portable",
-              "lien": "portableapps.com/apps/office",
-              "note": "Logiciel de finances personnelles facile"
-            },
-            {
-              "titre": "Bitcoin Core Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "Bitcoin Core",
+              "lien": "https://portableapps.com/apps/office/bitcoin-portable",
               "note": "La cryptomonnaie d'origine"
             },
             {
-              "titre": "Dogecoin Core Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "Dogecoin Core",
+              "lien": "https://portableapps.com/apps/office/dogecoin-portable",
               "note": "Cryptomonnaie des shibas"
             },
             {
-              "titre": "Litecoin Core Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "Finance Explorer",
+              "lien": "https://portableapps.com/apps/office/finance_explorer_portable",
+              "note": "Gestion de finances personnelles (gratuiciel)"
+            },
+            {
+              "titre": "GnuCash",
+              "lien": "https://portableapps.com/apps/office/gnucash_portable",
+              "note": "Comptabilité, dépenses et gestion financière"
+            },
+            {
+              "titre": "HomeBank",
+              "lien": "https://portableapps.com/apps/office/homebank-portable",
+              "note": "Comptabilité personnelle"
+            },
+            {
+              "titre": "Litecoin Core",
+              "lien": "https://portableapps.com/apps/office/litecoin-portable",
               "note": "Cryptomonnaie"
             },
             {
-              "titre": "Monero Portable",
-              "lien": "portableapps.com/apps/office",
+              "titre": "Monero",
+              "lien": "https://portableapps.com/apps/office/monero-portable",
               "note": "Cryptomonnaie privée et décentralisée"
+            },
+            {
+              "titre": "Money Manager Ex",
+              "lien": "https://portableapps.com/apps/office/money_manager_ex_portable",
+              "note": "Logiciel de finances personnelles facile"
             }
           ]
         }
@@ -1921,44 +1921,44 @@
           "nom": "Antivirus & nettoyage de malwares",
           "sites": [
             {
-              "titre": "ClamWin Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "ClamWin",
+              "lien": "https://portableapps.com/apps/utilities/clamwin_portable",
               "note": "Antivirus à emporter"
             },
             {
-              "titre": "Emsisoft Emergency Kit Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "Emsisoft Emergency Kit",
+              "lien": "https://portableapps.com/apps/security/emsisoft-emergency-kit-portable",
               "note": "Détection et suppression de virus et malwares (gratuiciel)"
             },
             {
-              "titre": "HijackThis Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "HijackThis",
+              "lien": "https://portableapps.com/apps/security/hijackthis-portable",
               "note": "Détecteur de détournement de navigateur"
             },
             {
-              "titre": "Kaspersky TDSSKiller Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "Kaspersky TDSSKiller",
+              "lien": "https://portableapps.com/apps/security/kaspersky-tdsskiller-portable",
               "note": "Suppression de rootkits (gratuiciel)"
             },
             {
               "titre": "mssPortable",
-              "lien": "portableapps.com/apps/security",
+              "lien": "https://portableapps.com/apps/security/mssportable",
               "note": "Lanceur de Microsoft Safety Scanner (gratuiciel)"
             },
             {
-              "titre": "Spybot - Search & Destroy Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "PeerBlock",
+              "lien": "https://portableapps.com/apps/security/peerblock-portable",
+              "note": "firewall based on IP blacklists and whitelist"
+            },
+            {
+              "titre": "Spybot - Search & Destroy",
+              "lien": "https://portableapps.com/apps/security/spybot_portable",
               "note": "Détection et suppression de logiciels espions (gratuiciel)"
             },
             {
-              "titre": "Trelix Stinger Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "Trelix Stinger",
+              "lien": "https://portableapps.com/apps/security/trellix-stinger-portable",
               "note": "Suppression d'antivirus factices et de malwares courants (gratuiciel)"
-            },
-            {
-              "titre": "PeerBlock Portable",
-              "lien": "portableapps.com/apps/security",
-              "note": "Pare-feu basé sur listes d'adresses IP"
             }
           ]
         },
@@ -1967,33 +1967,33 @@
           "nom": "Mots de passe",
           "sites": [
             {
-              "titre": "KeePass Classic Password Safe Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "KeePass Classic Password Safe",
+              "lien": "https://portableapps.com/apps/utilities/keepass_portable",
               "note": "Gestionnaire de mots de passe sûr et simple"
             },
             {
-              "titre": "KeePass Professional Password Safe Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "KeePass Professional Password Safe",
+              "lien": "https://portableapps.com/apps/utilities/keepass-pro-portable",
               "note": "Gestionnaire de mots de passe sûr et simple"
             },
             {
-              "titre": "KeePassXC Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "KeePassXC",
+              "lien": "https://portableapps.com/apps/utilities/keepassxc-portable",
               "note": "Gestionnaire de mots de passe complet"
             },
             {
-              "titre": "Password Gorilla Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "Password Gorilla",
+              "lien": "https://portableapps.com/apps/security/password-gorilla-portable",
               "note": "Gestionnaire de mots de passe sécurisé"
             },
             {
-              "titre": "Password Safe Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "Password Safe",
+              "lien": "https://portableapps.com/apps/security/password-safe-portable",
               "note": "Gestionnaire de mots de passe sécurisé"
             },
             {
-              "titre": "PWGen Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "PWGen",
+              "lien": "https://portableapps.com/apps/security/pwgen-portable",
               "note": "Générateur de mots de passe sécurisé"
             }
           ]
@@ -2003,34 +2003,34 @@
           "nom": "Chiffrement & effacement",
           "sites": [
             {
-              "titre": "VeraCrypt Portable",
-              "lien": "portableapps.com/apps/security",
-              "note": "Chiffrement de disque gratuit"
-            },
-            {
-              "titre": "GPG Plugin Portable",
-              "lien": "portableapps.com/apps/security",
-              "note": "Chiffrement et signature GnuPG"
-            },
-            {
-              "titre": "Eraser Classic Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "Eraser Classic",
+              "lien": "https://portableapps.com/apps/utilities/eraser_portable",
               "note": "Suppression sécurisée de fichiers et données"
             },
             {
-              "titre": "Eraser .Net Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "Eraser .Net",
+              "lien": "https://portableapps.com/apps/security/eraser-dot-net-portable",
               "note": "Suppression sécurisée de fichiers et données"
             },
             {
-              "titre": "EraserDrop Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "EraserDrop",
+              "lien": "https://portableapps.com/apps/utilities/eraserdrop_portable",
               "note": "Effacement sécurisé par glisser-déposer"
             },
             {
-              "titre": "Blank And Secure Portable",
-              "lien": "portableapps.com/apps/security",
+              "titre": "GPG Plugin",
+              "lien": "https://portableapps.com/apps/security/gpg-plugin-portable",
+              "note": "Chiffrement et signature GnuPG"
+            },
+            {
+              "titre": "Blank And Secure",
+              "lien": "https://portableapps.com/apps/security/blank-and-secure-portable",
               "note": "Effaceur de données sécurisé (gratuiciel)"
+            },
+            {
+              "titre": "VeraCrypt",
+              "lien": "https://portableapps.com/apps/security/veracrypt-portable",
+              "note": "Chiffrement de disque gratuit"
             }
           ]
         }
@@ -2045,104 +2045,104 @@
           "nom": "Fichiers & explorateurs",
           "sites": [
             {
-              "titre": "Explorer++ Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de fichiers à onglets"
-            },
-            {
-              "titre": "FreeCommander Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de fichiers Windows simple (gratuiciel)"
-            },
-            {
-              "titre": "FileVoyager Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de fichiers complet (gratuiciel)"
-            },
-            {
-              "titre": "Q-Dir Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de fichiers à quatre volets (gratuiciel)"
-            },
-            {
-              "titre": "CubicExplorer Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de fichiers avancé"
-            },
-            {
-              "titre": "WinFile Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de fichiers Windows classique"
-            },
-            {
-              "titre": "Xenon File Manager Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Navigateur de fichiers portable"
-            },
-            {
-              "titre": "Everything Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Recherche locale de fichiers et dossiers (gratuiciel)"
-            },
-            {
-              "titre": "WizFile Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Recherche rapide de fichiers et dossiers (gratuiciel)"
-            },
-            {
-              "titre": "Wise JetSearch Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Outil de recherche de fichiers local (gratuiciel)"
-            },
-            {
-              "titre": "Listary Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Recherche à la frappe dans l'Explorateur et plus (gratuiciel)"
-            },
-            {
-              "titre": "grepWin Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Recherche et remplacement par expressions régulières"
-            },
-            {
-              "titre": "Ant Renamer Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Ant Renamer",
+              "lien": "https://portableapps.com/apps/utilities/ant_renamer_portable",
               "note": "Renommage de fichiers avancé"
             },
             {
-              "titre": "ReNamer Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Renommage de fichiers puissant (gratuiciel)"
-            },
-            {
-              "titre": "Attribute Changer Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Attribute Changer",
+              "lien": "https://portableapps.com/apps/utilities/attribute-changer-portable",
               "note": "Modifier les attributs de fichiers et dossiers (gratuiciel)"
             },
             {
-              "titre": "Shortcuts Search And Replace Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Rechercher et ajuster les chemins de raccourcis"
+              "titre": "CubicExplorer",
+              "lien": "https://portableapps.com/apps/utilities/cubicexplorer_portable",
+              "note": "Gestionnaire de fichiers avancé"
             },
             {
-              "titre": "Duplicate Files Finder Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Duplicate Files Finder",
+              "lien": "https://portableapps.com/apps/utilities/duplicate-files-finder-portable",
               "note": "Trouver et supprimer les doublons"
             },
             {
-              "titre": "Wise Duplicate Finder Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Everything",
+              "lien": "https://portableapps.com/apps/utilities/everything-portable",
+              "note": "Recherche locale de fichiers et dossiers (gratuiciel)"
+            },
+            {
+              "titre": "Explorer++Portable",
+              "lien": "https://portableapps.com/apps/utilities/explorerplusplus_portable",
+              "note": "multi-tab file manager"
+            },
+            {
+              "titre": "FileVoyager",
+              "lien": "https://portableapps.com/apps/utilities/filevoyager-portable",
+              "note": "Gestionnaire de fichiers complet (gratuiciel)"
+            },
+            {
+              "titre": "FreeCommander",
+              "lien": "https://portableapps.com/apps/utilities/freecommander_portable",
+              "note": "Gestionnaire de fichiers Windows simple (gratuiciel)"
+            },
+            {
+              "titre": "grepWin",
+              "lien": "https://portableapps.com/apps/utilities/grepwin-portable",
+              "note": "Recherche et remplacement par expressions régulières"
+            },
+            {
+              "titre": "IObit Unlocker",
+              "lien": "https://portableapps.com/apps/utilities/iobit-unlocker-portable",
+              "note": "Débloquer des fichiers impossibles à supprimer ou déplacer (gratuiciel)"
+            },
+            {
+              "titre": "Listary",
+              "lien": "https://portableapps.com/apps/utilities/listary_portable",
+              "note": "Recherche à la frappe dans l'Explorateur et plus (gratuiciel)"
+            },
+            {
+              "titre": "Q-Dir",
+              "lien": "https://portableapps.com/apps/utilities/q-dir-portable",
+              "note": "Gestionnaire de fichiers à quatre volets (gratuiciel)"
+            },
+            {
+              "titre": "ReNamer",
+              "lien": "https://portableapps.com/apps/utilities/renamer-portable",
+              "note": "Renommage de fichiers puissant (gratuiciel)"
+            },
+            {
+              "titre": "Shortcuts Search And Replace",
+              "lien": "https://portableapps.com/apps/utilities/shortcuts-search-and-replace-portable",
+              "note": "Rechercher et ajuster les chemins de raccourcis"
+            },
+            {
+              "titre": "WinFile",
+              "lien": "https://portableapps.com/apps/utilities/winfile-portable",
+              "note": "Gestionnaire de fichiers Windows classique"
+            },
+            {
+              "titre": "Wise Duplicate Finder",
+              "lien": "https://portableapps.com/apps/utilities/wise-duplicate-finder-portable",
               "note": "Recherche de doublons (gratuiciel)"
             },
             {
-              "titre": "Wise Force Deleter Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Wise Force Deleter",
+              "lien": "https://portableapps.com/apps/utilities/wise-force-deleter-portable",
               "note": "Supprimer des fichiers et dossiers verrouillés (gratuiciel)"
             },
             {
-              "titre": "IObit Unlocker Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Débloquer des fichiers impossibles à supprimer ou déplacer (gratuiciel)"
+              "titre": "Wise JetSearch",
+              "lien": "https://portableapps.com/apps/utilities/wise-jetsearch-portable",
+              "note": "Outil de recherche de fichiers local (gratuiciel)"
+            },
+            {
+              "titre": "WizFile",
+              "lien": "https://portableapps.com/apps/utilities/wizfile-portable",
+              "note": "Recherche rapide de fichiers et dossiers (gratuiciel)"
+            },
+            {
+              "titre": "Xenon File Manager",
+              "lien": "https://portableapps.com/apps/utilities/xenon_portable",
+              "note": "Navigateur de fichiers"
             }
           ]
         },
@@ -2151,29 +2151,29 @@
           "nom": "Archives & compression",
           "sites": [
             {
-              "titre": "7-Zip Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "7-Zip",
+              "lien": "https://portableapps.com/apps/utilities/7-zip_portable",
               "note": "Archiveur et compresseur de fichiers"
             },
             {
-              "titre": "PeaZip Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Archiveur et compresseur facile"
-            },
-            {
-              "titre": "FileOptimizer Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "FileOptimizer",
+              "lien": "https://portableapps.com/apps/utilities/fileoptimizer-portable",
               "note": "Compresseur et optimiseur de fichiers"
             },
             {
-              "titre": "FUPX Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "FUPX",
+              "lien": "https://portableapps.com/apps/utilities/free_upx_portable",
               "note": "Compression avancée d'exécutables (gratuiciel)"
             },
             {
-              "titre": "InnoUnpacker Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "InnoUnpacker",
+              "lien": "https://portableapps.com/apps/utilities/innounpacker-portable",
               "note": "Inspecteur et extracteur InnoSetup (gratuiciel)"
+            },
+            {
+              "titre": "PeaZip",
+              "lien": "https://portableapps.com/apps/utilities/peazip_portable",
+              "note": "Archiveur et compresseur facile"
             }
           ]
         },
@@ -2182,44 +2182,44 @@
           "nom": "Sauvegarde & synchronisation",
           "sites": [
             {
-              "titre": "FreeFileSync Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Synchronisation de fichiers et dossiers"
-            },
-            {
-              "titre": "Synkron Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Synchronisation de fichiers et répertoires"
-            },
-            {
-              "titre": "DSynchronize Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "DSynchronize",
+              "lien": "https://portableapps.com/apps/utilities/dsynchronize_portable",
               "note": "Synchronisation de répertoires (gratuiciel)"
             },
             {
-              "titre": "Toucan Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Sauvegarde, synchro et chiffrement avancés"
-            },
-            {
               "titre": "fcpyPortable",
-              "lien": "portableapps.com/apps/utilities",
+              "lien": "https://portableapps.com/apps/utilities/fcpyportable",
               "note": "Copieur et suppresseur rapide via FastCopy (gratuiciel)"
             },
             {
+              "titre": "FreeFileSync",
+              "lien": "https://portableapps.com/apps/utilities/freefilesync-portable",
+              "note": "Synchronisation de fichiers et dossiers"
+            },
+            {
+              "titre": "PortableApps.com AppCompactor",
+              "lien": "https://portableapps.com/apps/utilities/portableapps.com_appcompactor",
+              "note": "Réduit la taille des apps sans perte de fonctions"
+            },
+            {
               "titre": "PortableApps.com Backup",
-              "lien": "portableapps.com/apps/utilities",
+              "lien": "https://portableapps.com/suite",
               "note": "Sauvegarde intégrée à la plateforme"
             },
             {
               "titre": "PortableApps.com Menu",
-              "lien": "portableapps.com/apps/utilities",
+              "lien": "https://portableapps.com/suite",
               "note": "Menu Démarrer intégré à la plateforme"
             },
             {
-              "titre": "PortableApps.com AppCompactor",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Réduit la taille des apps sans perte de fonctions"
+              "titre": "Synkron",
+              "lien": "https://portableapps.com/apps/utilities/synkron_portable",
+              "note": "Synchronisation de fichiers et répertoires"
+            },
+            {
+              "titre": "Toucan",
+              "lien": "https://portableapps.com/apps/utilities/toucan",
+              "note": "backup, sync and encrypt for advanced users"
             }
           ]
         },
@@ -2228,84 +2228,84 @@
           "nom": "Nettoyage & désinstallation",
           "sites": [
             {
-              "titre": "BleachBit Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Nettoyeur de cache, fichiers temporaires et historique"
-            },
-            {
-              "titre": "Disk Cleaner Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "BleachBit",
+              "lien": "https://portableapps.com/apps/utilities/bleachbit_portable",
               "note": "Nettoyeur de cache, fichiers temporaires et historique"
             },
             {
               "titre": "ccPortable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Aide à lancer CCleaner en portable (gratuiciel)"
+              "lien": "https://portableapps.com/apps/utilities/ccportable",
+              "note": "Aide à lancer CCleaner en (gratuiciel)"
             },
             {
-              "titre": "KCleaner Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Disk Cleaner",
+              "lien": "https://portableapps.com/apps/utilities/disk_cleaner_portable",
+              "note": "Nettoyeur de cache, fichiers temporaires et historique"
+            },
+            {
+              "titre": "GeekUninstaller",
+              "lien": "https://portableapps.com/apps/utilities/geekuninstaller-portable",
+              "note": "Désinstalleur de logiciels local (gratuiciel)"
+            },
+            {
+              "titre": "IObit Uninstaller",
+              "lien": "https://portableapps.com/apps/utilities/iobit_uninstaller_portable",
+              "note": "Désinstalleur et nettoyeur (gratuiciel)"
+            },
+            {
+              "titre": "KCleaner",
+              "lien": "https://portableapps.com/apps/utilities/kcleaner-portable",
               "note": "Nettoyeur de PC local (gratuiciel)"
             },
             {
-              "titre": "PrivaZer Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Kudu",
+              "lien": "https://portableapps.com/apps/utilities/kudu-portable",
+              "note": "PC maintenance suite"
+            },
+            {
+              "titre": "PrivaZer",
+              "lien": "https://portableapps.com/apps/utilities/privazer-portable",
               "note": "Nettoyeur de PC et outil de confidentialité (gratuiciel)"
             },
             {
-              "titre": "Wise Disk Cleaner Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Nettoyeur et défragmenteur de disque (gratuiciel)"
-            },
-            {
-              "titre": "Wise Registry Cleaner Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Nettoyeur et optimiseur de registre (gratuiciel)"
-            },
-            {
-              "titre": "Kudu Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Suite de maintenance de PC"
-            },
-            {
-              "titre": "GeekUninstaller Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Désinstalleur de logiciels local (gratuiciel)"
-            },
-            {
-              "titre": "IObit Uninstaller Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Désinstalleur et nettoyeur (gratuiciel)"
-            },
-            {
-              "titre": "Revo Uninstaller Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Désinstalleur facile à utiliser (gratuiciel)"
-            },
-            {
-              "titre": "Wise Program Uninstaller Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Désinstalleur de logiciels local (gratuiciel)"
-            },
-            {
-              "titre": "ZSoft Uninstaller Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Désinstalleur et nettoyeur (gratuiciel)"
-            },
-            {
-              "titre": "SpeedyFox Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Accélère Firefox, Thunderbird et plus (gratuiciel)"
-            },
-            {
               "titre": "rcvPortable",
-              "lien": "portableapps.com/apps/utilities",
+              "lien": "https://portableapps.com/apps/utilities/rcvportable",
               "note": "Récupération de fichiers avec Recuva (gratuiciel)"
             },
             {
-              "titre": "Wise Data Recovery Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Revo Uninstaller",
+              "lien": "https://portableapps.com/apps/utilities/revo_uninstaller_portable",
+              "note": "Désinstalleur facile à utiliser (gratuiciel)"
+            },
+            {
+              "titre": "SpeedyFox",
+              "lien": "https://portableapps.com/apps/utilities/speedyfox-portable",
+              "note": "Accélère Firefox, Thunderbird et plus (gratuiciel)"
+            },
+            {
+              "titre": "Wise Data Recovery",
+              "lien": "https://portableapps.com/apps/utilities/wise-data-recovery-portable",
               "note": "Récupération de données et fichiers (gratuiciel)"
+            },
+            {
+              "titre": "Wise Disk Cleaner",
+              "lien": "https://portableapps.com/apps/utilities/wise-disk-cleaner-portable",
+              "note": "Nettoyeur et défragmenteur de disque (gratuiciel)"
+            },
+            {
+              "titre": "Wise Program Uninstaller",
+              "lien": "https://portableapps.com/apps/utilities/wise-program-uninstaller-portable",
+              "note": "Désinstalleur de logiciels local (gratuiciel)"
+            },
+            {
+              "titre": "Wise Registry Cleaner",
+              "lien": "https://portableapps.com/apps/utilities/wise-registry-cleaner-portable",
+              "note": "Nettoyeur et optimiseur de registre (gratuiciel)"
+            },
+            {
+              "titre": "ZSoft Uninstaller",
+              "lien": "https://portableapps.com/apps/utilities/zsoft_uninstaller_portable",
+              "note": "Désinstalleur et nettoyeur (gratuiciel)"
             }
           ]
         },
@@ -2314,69 +2314,69 @@
           "nom": "Disques & défragmentation",
           "sites": [
             {
-              "titre": "CrystalDiskInfo Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "CrystalDiskInfo",
+              "lien": "https://portableapps.com/apps/utilities/crystaldiskinfo_portable",
               "note": "Surveillance de l'état des disques"
             },
             {
-              "titre": "CrystalDiskMark Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "CrystalDiskMark",
+              "lien": "https://portableapps.com/apps/utilities/crystaldiskmark_portable",
               "note": "Benchmark de disque"
             },
             {
-              "titre": "TreeSize Free Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Analyse d'usage disque et nettoyage (gratuiciel)"
-            },
-            {
-              "titre": "WinDirStat Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Analyse d'usage disque et nettoyage"
-            },
-            {
-              "titre": "WizTree Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Analyseur d'espace disque (gratuiciel)"
-            },
-            {
-              "titre": "Virtual Volumes View Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Catalogueur de lecteurs et disques"
-            },
-            {
               "titre": "dfgPortable",
-              "lien": "portableapps.com/apps/utilities",
+              "lien": "https://portableapps.com/apps/utilities/dfgportable",
               "note": "Défragmentation avec Defraggler (gratuiciel)"
             },
             {
-              "titre": "JkDefrag Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Défragmentation et optimisation de disque"
-            },
-            {
-              "titre": "Smart Defrag Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Défragmentation et optimisation de disque (gratuiciel)"
-            },
-            {
-              "titre": "UltraDefrag Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Défragmentation et optimisation de disque"
-            },
-            {
-              "titre": "WinContig Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Défragmentation de fichiers et dossiers (gratuiciel)"
-            },
-            {
-              "titre": "HDHacker Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "HDHacker",
+              "lien": "https://portableapps.com/apps/utilities/hdhacker_portable",
               "note": "Gestion du MBR et du secteur de démarrage (gratuiciel)"
             },
             {
-              "titre": "WinCDEmu Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "JkDefrag",
+              "lien": "https://portableapps.com/apps/utilities/jkdefrag_portable",
+              "note": "Défragmentation et optimisation de disque"
+            },
+            {
+              "titre": "Smart Defrag",
+              "lien": "https://portableapps.com/apps/utilities/smart_defrag_portable",
+              "note": "Défragmentation et optimisation de disque (gratuiciel)"
+            },
+            {
+              "titre": "TreeSize Free",
+              "lien": "https://portableapps.com/apps/utilities/treesize-free-portable",
+              "note": "Analyse d'usage disque et nettoyage (gratuiciel)"
+            },
+            {
+              "titre": "UltraDefrag",
+              "lien": "https://portableapps.com/apps/utilities/ultradefrag-portable",
+              "note": "Défragmentation et optimisation de disque"
+            },
+            {
+              "titre": "Virtual Volumes View",
+              "lien": "https://portableapps.com/apps/utilities/virtual_volumes_view_portable",
+              "note": "Catalogueur de lecteurs et disques"
+            },
+            {
+              "titre": "WinCDEmu",
+              "lien": "https://portableapps.com/apps/utilities/wincdemu-portable",
               "note": "Émulateur de CD/DVD/BD et montage d'ISO"
+            },
+            {
+              "titre": "WinContig",
+              "lien": "https://portableapps.com/apps/utilities/wincontig-portable",
+              "note": "Défragmentation de fichiers et dossiers (gratuiciel)"
+            },
+            {
+              "titre": "WinDirStat",
+              "lien": "https://portableapps.com/apps/utilities/windirstat_portable",
+              "note": "Analyse d'usage disque et nettoyage"
+            },
+            {
+              "titre": "WizTree",
+              "lien": "https://portableapps.com/apps/utilities/wiztree-portable",
+              "note": "Analyseur d'espace disque (gratuiciel)"
             }
           ]
         },
@@ -2385,38 +2385,38 @@
           "nom": "Clés USB bootables",
           "sites": [
             {
-              "titre": "balenaEtcher Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "balenaEtcher",
+              "lien": "https://portableapps.com/apps/utilities/balenaetcher-portable",
               "note": "Écrit des images OS sur cartes SD et clés USB"
             },
             {
-              "titre": "Rufus Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Rufus",
+              "lien": "https://portableapps.com/apps/utilities/rufus-portable",
               "note": "Formater et créer des clés USB bootables"
             },
             {
-              "titre": "Ventoy Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Créateur de clés USB bootables"
-            },
-            {
-              "titre": "UNetbootin Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "UNetbootin",
+              "lien": "https://portableapps.com/apps/utilities/unetbootin-portable",
               "note": "Créer des clés USB Linux bootables"
             },
             {
-              "titre": "YUMI Legacy Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Ventoy",
+              "lien": "https://portableapps.com/apps/utilities/ventoy-portable",
+              "note": "Créateur de clés USB bootables"
+            },
+            {
+              "titre": "YUMI Legacy",
+              "lien": "https://portableapps.com/apps/utilities/yumi-portable",
               "note": "Créateur de clés USB multiboot"
             },
             {
-              "titre": "YUMI-exFAT Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "YUMI-exFAT",
+              "lien": "https://portableapps.com/apps/utilities/yumi-exfat-portable",
               "note": "Créateur de clés USB multiboot"
             },
             {
-              "titre": "YUMI-UEFI Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "YUMI-UEFI",
+              "lien": "https://portableapps.com/apps/utilities/yumi-uefi-portable",
               "note": "Créateur de clés USB multiboot"
             }
           ]
@@ -2426,109 +2426,109 @@
           "nom": "Informations système & benchmark",
           "sites": [
             {
-              "titre": "CPU-Z Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "BOINC",
+              "lien": "https://portableapps.com/apps/utilities/boinc-portable",
+              "note": "Aider la recherche scientifique avec son ordinateur"
+            },
+            {
+              "titre": "Coreinfo",
+              "lien": "https://portableapps.com/apps/utilities/coreinfo-portable",
+              "note": "Détails du processeur (gratuiciel)"
+            },
+            {
+              "titre": "CPU-Z",
+              "lien": "https://portableapps.com/apps/utilities/cpu-z-portable",
               "note": "Profil du système (gratuiciel)"
             },
             {
-              "titre": "GPU-Z Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "CpuFrequenz",
+              "lien": "https://portableapps.com/apps/utilities/cpufrequenz-portable",
+              "note": "Charge et fréquence du processeur (gratuiciel)"
+            },
+            {
+              "titre": "CrystalMark Retro",
+              "lien": "https://portableapps.com/apps/utilities/crystalmark-retro-portable",
+              "note": "Benchmark complet"
+            },
+            {
+              "titre": "dotNETInspector",
+              "lien": "https://portableapps.com/apps/utilities/dotnetinspector-portable",
+              "note": "Affiche les versions de .NET installées"
+            },
+            {
+              "titre": "DUMo",
+              "lien": "https://portableapps.com/apps/utilities/dumo-portable",
+              "note": "Mise à jour des pilotes (gratuiciel)"
+            },
+            {
+              "titre": "Folding@home",
+              "lien": "https://portableapps.com/apps/utilities/folding-at-home-portable",
+              "note": "Projet de calcul distribué (gratuiciel)"
+            },
+            {
+              "titre": "GPU-Z",
+              "lien": "https://portableapps.com/apps/utilities/gpu-z-portable",
               "note": "Profil du système graphique (gratuiciel)"
             },
             {
-              "titre": "HWiNFO Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "HWiNFO",
+              "lien": "https://portableapps.com/apps/utilities/hwinfo-portable",
               "note": "Informations logicielles et matérielles (gratuiciel)"
             },
             {
-              "titre": "HWMonitor Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "HWMonitor",
+              "lien": "https://portableapps.com/apps/utilities/hwmonitor-portable",
               "note": "Moniteur matériel (gratuiciel)"
             },
             {
-              "titre": "SIW (System Information for Windows) Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "PCI-Z",
+              "lien": "https://portableapps.com/apps/utilities/pci-z-portable",
+              "note": "Profil des périphériques PCI (gratuiciel)"
+            },
+            {
+              "titre": "QuickMemoryTestOK",
+              "lien": "https://portableapps.com/apps/utilities/quickmemorytestok-portable",
+              "note": "Test de mémoire (gratuiciel)"
+            },
+            {
+              "titre": "QwikMark",
+              "lien": "https://portableapps.com/apps/utilities/qwikmark-portable",
+              "note": "Benchmark système rapide (gratuiciel)"
+            },
+            {
+              "titre": "RAMMap",
+              "lien": "https://portableapps.com/apps/utilities/rammap-portable",
+              "note": "Analyse de l'utilisation de la mémoire physique (gratuiciel)"
+            },
+            {
+              "titre": "SIW (System Information for Windows)",
+              "lien": "https://portableapps.com/apps/utilities/siw_portable",
               "note": "Informations logicielles et matérielles (gratuiciel)"
             },
             {
               "titre": "specPortable",
-              "lien": "portableapps.com/apps/utilities",
+              "lien": "https://portableapps.com/apps/utilities/specportable",
               "note": "Informations système avec Speccy (gratuiciel)"
             },
             {
-              "titre": "PCI-Z Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Profil des périphériques PCI (gratuiciel)"
-            },
-            {
-              "titre": "SSD-Z Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "SSD-Z",
+              "lien": "https://portableapps.com/apps/utilities/ssd-z-portable",
               "note": "Informations sur les SSD (gratuiciel)"
             },
             {
-              "titre": "Coreinfo Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Détails du processeur (gratuiciel)"
-            },
-            {
-              "titre": "CpuFrequenz Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Charge et fréquence du processeur (gratuiciel)"
-            },
-            {
-              "titre": "CrystalMark Retro Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Benchmark complet"
-            },
-            {
-              "titre": "QwikMark Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Benchmark système rapide (gratuiciel)"
-            },
-            {
-              "titre": "StressMyPC Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "StressMyPC",
+              "lien": "https://portableapps.com/apps/utilities/stressmypc-portable",
               "note": "Test de charge du PC (gratuiciel)"
             },
             {
-              "titre": "QuickMemoryTestOK Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Test de mémoire (gratuiciel)"
-            },
-            {
-              "titre": "RAMMap Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Analyse de l'utilisation de la mémoire physique (gratuiciel)"
-            },
-            {
-              "titre": "dotNETInspector Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Affiche les versions de .NET installées"
-            },
-            {
-              "titre": "WhyNotWin11 Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Vérifie la compatibilité avec Windows 11"
-            },
-            {
-              "titre": "DUMo Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Mise à jour des pilotes (gratuiciel)"
-            },
-            {
-              "titre": "SUMo Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "SUMo",
+              "lien": "https://portableapps.com/apps/utilities/sumo-portable",
               "note": "Mise à jour des applications (gratuiciel)"
             },
             {
-              "titre": "BOINC Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Aider la recherche scientifique avec son ordinateur"
-            },
-            {
-              "titre": "Folding@home Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Projet de calcul distribué (gratuiciel)"
+              "titre": "WhyNotWin11",
+              "lien": "https://portableapps.com/apps/utilities/whynotwin11-portable",
+              "note": "Vérifie la compatibilité avec Windows 11"
             }
           ]
         },
@@ -2537,123 +2537,123 @@
           "nom": "Processus, registre & diagnostic",
           "sites": [
             {
-              "titre": "Process Explorer Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de tâches et analyseur de processus (gratuiciel)"
-            },
-            {
-              "titre": "Process Hacker Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de tâches avancé"
-            },
-            {
-              "titre": "System Informer Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de tâches, système et processus"
-            },
-            {
-              "titre": "System Explorer Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de tâches et analyseur de processus (gratuiciel)"
-            },
-            {
-              "titre": "DTaskManager Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de tâches avancé (gratuiciel)"
-            },
-            {
-              "titre": "Daphne Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Explorateur, tueur et débogueur de processus"
-            },
-            {
-              "titre": "ProcessKO Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Tueur de processus (gratuiciel)"
-            },
-            {
-              "titre": "Process Monitor Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Surveillance en temps réel des fichiers, registre et processus (gratuiciel)"
-            },
-            {
-              "titre": "Autoruns Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Autoruns",
+              "lien": "https://portableapps.com/apps/utilities/autoruns-portable",
               "note": "Configurer les applications au démarrage et plus (gratuiciel)"
             },
             {
-              "titre": "Startup Sentinel Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de démarrage local (gratuiciel)"
+              "titre": "Daphne",
+              "lien": "https://portableapps.com/apps/utilities/daphne_portable",
+              "note": "Explorateur, tueur et débogueur de processus"
             },
             {
-              "titre": "DebugView Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "DebugView",
+              "lien": "https://portableapps.com/apps/utilities/debugview-portable",
               "note": "Moniteur de sortie de débogage système (gratuiciel)"
             },
             {
-              "titre": "DiskMon Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Moniteur d'activité disque (gratuiciel)"
-            },
-            {
-              "titre": "VMMap Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Analyseur de mémoire de processus (gratuiciel)"
-            },
-            {
-              "titre": "WinObj Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Visionneuse du gestionnaire d'objets NT (gratuiciel)"
-            },
-            {
-              "titre": "FileAlyzer Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Analyse détaillée de fichiers (gratuiciel)"
-            },
-            {
-              "titre": "Detect It Easy Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Detect It Easy",
+              "lien": "https://portableapps.com/apps/utilities/detect-it-easy-portable",
               "note": "Analyseur de type de fichier"
             },
             {
-              "titre": "RegAlyzer Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "DiskMon",
+              "lien": "https://portableapps.com/apps/utilities/diskmon-portable",
+              "note": "Moniteur d'activité disque (gratuiciel)"
+            },
+            {
+              "titre": "DTaskManager",
+              "lien": "https://portableapps.com/apps/utilities/dtaskmanager_portable",
+              "note": "Gestionnaire de tâches avancé (gratuiciel)"
+            },
+            {
+              "titre": "FileAlyzer",
+              "lien": "https://portableapps.com/apps/utilities/filealyzer-portable",
+              "note": "Analyse détaillée de fichiers (gratuiciel)"
+            },
+            {
+              "titre": "Process Explorer",
+              "lien": "https://portableapps.com/apps/utilities/process-explorer-portable",
+              "note": "Gestionnaire de tâches et analyseur de processus (gratuiciel)"
+            },
+            {
+              "titre": "Process Hacker",
+              "lien": "https://portableapps.com/apps/utilities/process-hacker-portable",
+              "note": "Gestionnaire de tâches avancé"
+            },
+            {
+              "titre": "ProcessKO",
+              "lien": "https://portableapps.com/apps/utilities/processko-portable",
+              "note": "Tueur de processus (gratuiciel)"
+            },
+            {
+              "titre": "Process Monitor",
+              "lien": "https://portableapps.com/apps/utilities/process-monitor-portable",
+              "note": "Surveillance en temps réel des fichiers, registre et processus (gratuiciel)"
+            },
+            {
+              "titre": "RegAlyzer",
+              "lien": "https://portableapps.com/apps/utilities/regalyzer-portable",
               "note": "Éditeur de registre (gratuiciel)"
             },
             {
-              "titre": "Regshot Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Regshot",
+              "lien": "https://portableapps.com/apps/utilities/regshot_portable",
               "note": "Comparaison de registre et de fichiers"
             },
             {
-              "titre": "WhatChanged Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Suivi des changements de registre et fichiers (gratuiciel)"
-            },
-            {
-              "titre": "Resource Hacker Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Resource Hacker",
+              "lien": "https://portableapps.com/apps/utilities/resource-hacker-portable",
               "note": "Éditeur de ressources binaires (gratuiciel)"
             },
             {
-              "titre": "RisohEditor Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "RisohEditor",
+              "lien": "https://portableapps.com/apps/utilities/risoheditor-portable",
               "note": "Éditeur de ressources binaires"
             },
             {
-              "titre": "XN Resource Editor Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Éditeur de ressources binaires léger"
+              "titre": "Startup Sentinel",
+              "lien": "https://portableapps.com/apps/utilities/startup-sentinel-portable",
+              "note": "Gestionnaire de démarrage local (gratuiciel)"
             },
             {
-              "titre": "Windows Error Lookup Tool Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "System Explorer",
+              "lien": "https://portableapps.com/apps/utilities/system_explorer_portable",
+              "note": "Gestionnaire de tâches et analyseur de processus (gratuiciel)"
+            },
+            {
+              "titre": "System Informer",
+              "lien": "https://portableapps.com/apps/utilities/system-informer-portable",
+              "note": "Gestionnaire de tâches, système et processus"
+            },
+            {
+              "titre": "VMMap",
+              "lien": "https://portableapps.com/apps/utilities/vmmap-portable",
+              "note": "Analyseur de mémoire de processus (gratuiciel)"
+            },
+            {
+              "titre": "WhatChanged",
+              "lien": "https://portableapps.com/apps/utilities/whatchanged-portable",
+              "note": "Suivi des changements de registre et fichiers (gratuiciel)"
+            },
+            {
+              "titre": "Windows Error Lookup Tool",
+              "lien": "https://portableapps.com/apps/utilities/windows_error_lookup_tool_portable",
               "note": "Détails des codes d'erreur Windows (gratuiciel)"
             },
             {
-              "titre": "xpy Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "WinObj",
+              "lien": "https://portableapps.com/apps/utilities/winobj-portable",
+              "note": "Visionneuse du gestionnaire d'objets NT (gratuiciel)"
+            },
+            {
+              "titre": "XN Resource Editor",
+              "lien": "https://portableapps.com/apps/utilities/xn_resource_editor_portable",
+              "note": "Éditeur de ressources binaires léger"
+            },
+            {
+              "titre": "xpy",
+              "lien": "https://portableapps.com/apps/utilities/xpy-portable",
               "note": "Outil de réglages système"
             }
           ]
@@ -2663,49 +2663,49 @@
           "nom": "Réseau",
           "sites": [
             {
-              "titre": "Angry IP Scanner Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Scanner réseau"
-            },
-            {
-              "titre": "TCPView Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Analyse des connexions TCP (gratuiciel)"
-            },
-            {
-              "titre": "PortExpert Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Moniteur de ports (gratuiciel)"
-            },
-            {
-              "titre": "TraceRouteOK Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Tracer les routes réseau (gratuiciel)"
-            },
-            {
-              "titre": "WinMTR Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Outil de diagnostic réseau"
-            },
-            {
-              "titre": "WhoDat Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Client de recherche WHOIS"
-            },
-            {
-              "titre": "DynDNS Simply Client Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Mise à jour de l'IP d'un nom DynDNS"
-            },
-            {
-              "titre": "2X Client Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "2X Client",
+              "lien": "https://portableapps.com/apps/utilities/2x_client_portable",
               "note": "Accès serveur distant et RDP (gratuiciel)"
             },
             {
-              "titre": "TeamViewer Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Angry IP Scanner",
+              "lien": "https://portableapps.com/apps/utilities/angry-ip-scanner-portable",
+              "note": "Scanner réseau"
+            },
+            {
+              "titre": "DynDNS Simply Client",
+              "lien": "https://portableapps.com/apps/utilities/dyndns-simply-client-portable",
+              "note": "Mise à jour de l'IP d'un nom DynDNS"
+            },
+            {
+              "titre": "PortExpert",
+              "lien": "https://portableapps.com/apps/utilities/portexpert-portable",
+              "note": "Moniteur de ports (gratuiciel)"
+            },
+            {
+              "titre": "TCPView",
+              "lien": "https://portableapps.com/apps/utilities/tcpview-portable",
+              "note": "Analyse des connexions TCP (gratuiciel)"
+            },
+            {
+              "titre": "TeamViewer",
+              "lien": "https://portableapps.com/apps/utilities/teamviewer_portable",
               "note": "Assistance à distance et partage d'écran (gratuiciel)"
+            },
+            {
+              "titre": "TraceRouteOK",
+              "lien": "https://portableapps.com/apps/utilities/tracerouteok-portable",
+              "note": "Tracer les routes réseau (gratuiciel)"
+            },
+            {
+              "titre": "WhoDat",
+              "lien": "https://portableapps.com/apps/utilities/whodat-portable",
+              "note": "Client de recherche WHOIS"
+            },
+            {
+              "titre": "WinMTR",
+              "lien": "https://portableapps.com/apps/utilities/winmtr_portable",
+              "note": "Outil de diagnostic réseau"
             }
           ]
         },
@@ -2714,84 +2714,84 @@
           "nom": "Fenêtres & bureau",
           "sites": [
             {
-              "titre": "7+ Taskbar Tweaker Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "7+ Taskbar Tweaker",
+              "lien": "https://portableapps.com/apps/utilitues/7plus-taskbar-tweaker-portable",
               "note": "Personnalisation de la barre des tâches Windows"
             },
             {
-              "titre": "AquaSnap Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "AquaSnap",
+              "lien": "https://portableapps.com/apps/utilities/aquasnap_portable",
               "note": "Amélioration de la productivité de l'écran (gratuiciel)"
             },
             {
-              "titre": "Clicky Gone Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Clicky Gone",
+              "lien": "https://portableapps.com/apps/utilities/clicky-gone-portable",
               "note": "Masquer facilement des fenêtres"
             },
             {
-              "titre": "Don't Panic! Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Masquer les applications d'un clic"
-            },
-            {
-              "titre": "DM2 Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Amélioration du contrôle des fenêtres"
-            },
-            {
-              "titre": "Gridy Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Aligner les fenêtres sur une grille"
-            },
-            {
-              "titre": "RBTray Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Réduire les apps dans la zone de notification"
-            },
-            {
-              "titre": "TidyTabs Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de fenêtres à onglets (gratuiciel)"
-            },
-            {
-              "titre": "VirtuaWin Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de bureaux virtuels"
-            },
-            {
-              "titre": "Console Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Amélioration de la fenêtre console"
-            },
-            {
-              "titre": "Command Prompt Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Command Prompt",
+              "lien": "https://portableapps.com/apps/utilities/command_prompt_portable",
               "note": "Lien simple vers une invite de commandes personnalisable"
             },
             {
-              "titre": "Run-Command Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Boîte de dialogue Exécuter (gratuiciel)"
+              "titre": "Console",
+              "lien": "https://portableapps.com/apps/utilities/console_portable",
+              "note": "Amélioration de la fenêtre console"
             },
             {
-              "titre": "DesktopSnowOK Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "DesktopSnowOK",
+              "lien": "https://portableapps.com/apps/utilities/desktopsnowok-portable",
               "note": "Neige qui tombe sur le bureau"
             },
             {
-              "titre": "WinPenguins Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "DM2",
+              "lien": "https://portableapps.com/apps/utilities/dm2_portable",
+              "note": "Amélioration du contrôle des fenêtres"
+            },
+            {
+              "titre": "Don't Panic!",
+              "lien": "https://portableapps.com/apps/utilities/dont_panic_portable",
+              "note": "Masquer les applications d'un clic"
+            },
+            {
+              "titre": "Don't Sleep",
+              "lien": "https://portableapps.com/apps/utilities/dont-sleep-portable",
+              "note": "Empêche la mise en veille du PC"
+            },
+            {
+              "titre": "Gridy",
+              "lien": "https://portableapps.com/apps/utilities/gridy-portable",
+              "note": "Aligner les fenêtres sur une grille"
+            },
+            {
+              "titre": "RBTray",
+              "lien": "https://portableapps.com/apps/utilities/rbtray-portable",
+              "note": "Réduire les apps dans la zone de notification"
+            },
+            {
+              "titre": "Run-Command",
+              "lien": "https://portableapps.com/apps/utilities/run-command-portable",
+              "note": "Boîte de dialogue Exécuter (gratuiciel)"
+            },
+            {
+              "titre": "TidyTabs",
+              "lien": "https://portableapps.com/apps/utilities/tidytabs-portable",
+              "note": "Gestionnaire de fenêtres à onglets (gratuiciel)"
+            },
+            {
+              "titre": "VirtuaWin",
+              "lien": "https://portableapps.com/apps/utilities/virtuawin_portable",
+              "note": "Gestionnaire de bureaux virtuels"
+            },
+            {
+              "titre": "WinPenguins",
+              "lien": "https://portableapps.com/apps/utilities/winpenguins_portable",
               "note": "Pingouins qui courent sur le bureau"
             },
             {
-              "titre": "Workrave Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Workrave",
+              "lien": "https://portableapps.com/apps/utilities/workrave_portable",
               "note": "Prévention des troubles musculosquelettiques"
-            },
-            {
-              "titre": "Don't Sleep Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Empêche la mise en veille du PC"
             }
           ]
         },
@@ -2800,79 +2800,79 @@
           "nom": "Productivité & macros",
           "sites": [
             {
-              "titre": "CopyQ Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire de presse-papiers avancé"
-            },
-            {
-              "titre": "Ditto Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Gestionnaire et extension du presse-papiers"
-            },
-            {
-              "titre": "ControlPad Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Lancer commandes et apps avec le pavé numérique (gratuiciel)"
-            },
-            {
-              "titre": "TinyTask Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Enregistrement et lecture de macros simples"
-            },
-            {
-              "titre": "Texter Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Substitution de texte"
-            },
-            {
-              "titre": "TyperTask Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Substitution de texte (gratuiciel)"
-            },
-            {
-              "titre": "Cook Timer Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Minuteur simple"
-            },
-            {
-              "titre": "SnapTimer Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Compte à rebours (gratuiciel)"
-            },
-            {
-              "titre": "Converber Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Conversion d'unités de mesure (gratuiciel)"
-            },
-            {
-              "titre": "ConvertAll Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Conversion d'unités de mesure"
-            },
-            {
-              "titre": "UUID-GUID Generator Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Génère des identifiants uniques"
-            },
-            {
-              "titre": "Zint Barcode Studio Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Générateur de codes-barres"
-            },
-            {
-              "titre": "Checksum Control Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Checksum Control",
+              "lien": "https://portableapps.com/apps/utilities/checksum_control_portable",
               "note": "Créer et vérifier des sommes MD5/SFV"
             },
             {
-              "titre": "Rapid CRC Unicode Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "ControlPad",
+              "lien": "https://portableapps.com/apps/utilities/controlpad-portable",
+              "note": "Lancer commandes et apps avec le pavé numérique (gratuiciel)"
+            },
+            {
+              "titre": "Converber",
+              "lien": "https://portableapps.com/apps/utilities/converber_portable",
+              "note": "Conversion d'unités de mesure (gratuiciel)"
+            },
+            {
+              "titre": "ConvertAll",
+              "lien": "https://portableapps.com/apps/utilities/convertall_portable",
+              "note": "Conversion d'unités de mesure"
+            },
+            {
+              "titre": "Cook Timer",
+              "lien": "https://portableapps.com/apps/utilities/cook_timer_portable",
+              "note": "Minuteur simple"
+            },
+            {
+              "titre": "CopyQ",
+              "lien": "https://portableapps.com/apps/utilities/copyq-portable",
+              "note": "Gestionnaire de presse-papiers avancé"
+            },
+            {
+              "titre": "Ditto",
+              "lien": "https://portableapps.com/apps/utilities/ditto_portable",
+              "note": "Gestionnaire et extension du presse-papiers"
+            },
+            {
+              "titre": "Rapid CRC Unicode",
+              "lien": "https://portableapps.com/apps/utilities/rapid-crc-unicode-portable",
               "note": "Calcul de hachage CRC/MD5/SHA"
             },
             {
-              "titre": "winMd5Sum Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "SnapTimer",
+              "lien": "https://portableapps.com/apps/utilities/snaptimer-portable",
+              "note": "Compte à rebours (gratuiciel)"
+            },
+            {
+              "titre": "Texter",
+              "lien": "https://portableapps.com/apps/utilities/texter_portable",
+              "note": "Substitution de texte"
+            },
+            {
+              "titre": "TinyTask",
+              "lien": "https://portableapps.com/apps/utilities/tinytask_portable",
+              "note": "Enregistrement et lecture de macros simples"
+            },
+            {
+              "titre": "TyperTask",
+              "lien": "https://portableapps.com/apps/utilities/typertask-portable",
+              "note": "Substitution de texte (gratuiciel)"
+            },
+            {
+              "titre": "UUID-GUID Generator",
+              "lien": "https://portableapps.com/apps/utilities/uuid-guid_generator_portable",
+              "note": "Génère des identifiants uniques"
+            },
+            {
+              "titre": "winMd5Sum",
+              "lien": "https://portableapps.com/apps/utilities/winmd5sum_portable",
               "note": "Vérifier des sommes md5 en déplacement"
+            },
+            {
+              "titre": "Zint Barcode Studio",
+              "lien": "https://portableapps.com/apps/utilities/zint_barcode_studio_portable",
+              "note": "Générateur de codes-barres"
             }
           ]
         },
@@ -2881,79 +2881,79 @@
           "nom": "Texte, capture & polices",
           "sites": [
             {
-              "titre": "Capture2Text Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Utilitaire d'OCR d'écran"
-            },
-            {
-              "titre": "Textify Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Capture et traduction de texte"
-            },
-            {
-              "titre": "CamStudio Classic Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Enregistreur d'écran"
-            },
-            {
-              "titre": "CamStudio wcap Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Enregistreur d'écran"
-            },
-            {
-              "titre": "Lightscreen Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Outil de capture d'écran simple"
-            },
-            {
-              "titre": "Colour Contrast Analyser Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Analyse du contraste et de la lisibilité des couleurs"
-            },
-            {
-              "titre": "BabelMap Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "BabelMap",
+              "lien": "https://portableapps.com/apps/utilities/babelmap-portable",
               "note": "Navigateur de caractères Unicode (gratuiciel)"
             },
             {
-              "titre": "Unicodia Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Navigateur de caractères Unicode"
+              "titre": "CamStudio Classic",
+              "lien": "https://portableapps.com/apps/utilities/camstudio_portable",
+              "note": "Enregistreur d'écran"
             },
             {
-              "titre": "FontForge Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Éditeur de polices vectorielles"
+              "titre": "CamStudio wcap",
+              "lien": "https://portableapps.com/apps/utilities/camstudio-wcap-portable",
+              "note": "Enregistreur d'écran"
             },
             {
-              "titre": "FontViewOK Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Visualisation et comparaison de polices (gratuiciel)"
+              "titre": "Capture2Text",
+              "lien": "https://portableapps.com/apps/utilities/capture2text-portable",
+              "note": "Utilitaire d'OCR d'écran"
             },
             {
-              "titre": "Diffpdf Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Colour Contrast Analyser",
+              "lien": "https://portableapps.com/apps/utilities/colour-contrast-analyser-portable",
+              "note": "Analyse du contraste et de la lisibilité des couleurs"
+            },
+            {
+              "titre": "Diffpdf",
+              "lien": "https://portableapps.com/apps/utilities/diffpdf_portable",
               "note": "Compare des PDF par texte et visuellement"
             },
             {
-              "titre": "MBox Viewer Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "FontForge",
+              "lien": "https://portableapps.com/apps/utilities/fontforge-portable",
+              "note": "Éditeur de polices vectorielles"
+            },
+            {
+              "titre": "FontViewOK",
+              "lien": "https://portableapps.com/apps/utilities/fontviewok-portable",
+              "note": "Visualisation et comparaison de polices (gratuiciel)"
+            },
+            {
+              "titre": "Ghostscript",
+              "lien": "https://portableapps.com/apps/utilities/ghostscript_portable",
+              "note": "Interpréteur Postscript et PDF"
+            },
+            {
+              "titre": "Lightscreen",
+              "lien": "https://portableapps.com/apps/utilities/lightscreen_portable",
+              "note": "Outil de capture d'écran simple"
+            },
+            {
+              "titre": "MBox Viewer",
+              "lien": "https://portableapps.com/apps/utilities/mbox-viewer-portable",
               "note": "Visionneuse de fichiers mbox (gratuiciel)"
             },
             {
-              "titre": "WinMerge Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "Textify",
+              "lien": "https://portableapps.com/apps/utilities/textify-portable",
+              "note": "Capture et traduction de texte"
+            },
+            {
+              "titre": "Unicodia",
+              "lien": "https://portableapps.com/apps/utilities/unicodia-portable",
+              "note": "Navigateur de caractères Unicode"
+            },
+            {
+              "titre": "WinMerge",
+              "lien": "https://portableapps.com/apps/utilities/winmerge_portable",
               "note": "Comparaison et fusion de fichiers"
             },
             {
-              "titre": "WinMerge 2011 Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "WinMerge 2011",
+              "lien": "https://portableapps.com/apps/utilities/winmerge-2011-portable",
               "note": "Comparaison et fusion de fichiers"
-            },
-            {
-              "titre": "Ghostscript Portable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Interpréteur Postscript et PDF"
             }
           ]
         },
@@ -2963,27 +2963,27 @@
           "sites": [
             {
               "titre": "jdkPortable",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Kit de développement Java (JDK) portable (gratuiciel)"
+              "lien": "https://portableapps.com/apps/utilities/jdkportable",
+              "note": "Kit de développement Java (JDK) (gratuiciel)"
             },
             {
               "titre": "jPortable",
-              "lien": "portableapps.com/apps/utilities",
+              "lien": "https://portableapps.com/apps/utilities/java_portable",
               "note": "Environnement d'exécution Java (JRE) (gratuiciel)"
             },
             {
               "titre": "jPortable Browser Switch",
-              "lien": "portableapps.com/apps/utilities",
+              "lien": "https://portableapps.com/apps/utilities/jportable-browser-switch",
               "note": "Activer ou désactiver le plugin Java du navigateur"
             },
             {
               "titre": "jPortable Launcher",
-              "lien": "portableapps.com/apps/utilities",
-              "note": "Exécuter des JAR Java en portable"
+              "lien": "https://portableapps.com/apps/utilities/java_portable_launcher",
+              "note": "Exécuter des JAR Java en"
             },
             {
-              "titre": "OpenJDK Portable",
-              "lien": "portableapps.com/apps/utilities",
+              "titre": "OpenJDK",
+              "lien": "https://portableapps.com/apps/utilities/OpenJDK",
               "note": "Kit de développement Java"
             }
           ]
