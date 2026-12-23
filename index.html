@@ -49,7 +49,7 @@
     font-size: 0.75rem;
     font-weight: 500;
   }
-  #ZH1 .zh1-item { white-space: nowrap; }
+  #ZH1 .zh1-item { white-space: nowrap; flex-basis: 100%; }  
   #ZH1 #moon-img {
     width: 32px;
     height: 32px;
@@ -1379,9 +1379,11 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
     maj.getFullYear() + " à " + pad2(maj.getHours()) + ":" + pad2(maj.getMinutes());
 })();
 </script>
+ <!-- 
 <p>URL des données : <span id="data-url"></span></p>
 <script>
   document.getElementById("data-url").textContent = DATA_URL;
 </script>
+  -->
 </body>
 </html>
