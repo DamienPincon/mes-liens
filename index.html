@@ -80,8 +80,13 @@
     width: 100%;
     max-width: 820px;
   }
-  #ZH2 input[type="search"] {
-    flex: 1 1 220px;
+  #ZH2 textarea {
+    flex: 1 1 100%;
+    width: 100%;
+    resize: vertical;
+    font-family: inherit;
+    line-height: 1.4;
+    color: var(--text);
     padding: 6px 12px;
     border: 1px solid var(--border);
     border-radius: var(--radius);
@@ -89,7 +94,7 @@
     background: #fff;
     outline: none;
   }
-  #ZH2 input[type="search"]:focus {
+  #ZH2 textarea:focus {
     border-color: var(--accent);
     box-shadow: 0 0 0 3px var(--accent-soft);
   }
@@ -211,15 +216,16 @@
     align-self: flex-start; /*flex-end; */ 
     writing-mode: horizontal-tb;
     transform: none;
-    padding: 4px 4px;
+    padding: 6px;
     font-size: 0.75rem;
-    color: var(--accent);
+    color: #fff;
+    border-radius: 0 8px 0 0;
     display: flex;
     align-items: center;
     justify-content: center;
     letter-spacing: 0px;
     min-width: 0;
-    background: transparent !important;
+    background: color-mix(in srgb, var(--accent) 45%, black) !important;
     border: none !important;
     box-shadow: none !important;
   }
@@ -523,8 +529,17 @@
 <!-- ZH2 -->
 <div class="zh" id="ZH2">
   <form id="search-form" role="search">
-    <input type="search" id="search-input" placeholder="Rechercher sur Google ou filtrer (/)…" aria-label="Recherche Google ou filtrage" autocomplete="off">
-    <button type="submit">Google</button>
+    <textarea id="search-input" rows="3" placeholder="Rechercher ou filtrer (/)… Entrée : Google, Maj+Entrée : à la ligne" aria-label="Recherche ou filtrage" autocomplete="off"></textarea>
+    <button type="submit" data-engine="perplexity">Perplexity</button>
+    <button type="submit" data-engine="chatgpt">ChatGPT</button>
+    <button type="submit" data-engine="claude">Claude</button>
+    <button type="submit" data-engine="gemini">Gemini</button>
+    <button type="submit" data-engine="meta">Meta AI</button>
+    <button type="submit" data-engine="mistral">Mistral</button><br>
+    <button type="submit" data-engine="google">Google</button>
+    <button type="submit" data-engine="amazon">Amazon.fr</button>
+    <button type="submit" data-engine="temu">Temu</button>
+    <button type="submit" data-engine="aliexpress">AliExpress</button>
     <button type="button" id="filter-col-btn" aria-pressed="false" title="Filtrer les panneaux affichés avec le texte saisi">Filtrer</button>
     <button type="button" id="az-btn" aria-pressed="false" title="Annuaire alphabétique de tous les sites">AZ</button>
   </form>
@@ -716,11 +731,46 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
   let diagMode = debugMode;
   let allSitesCache = null;
 
+  const ENGINES = {
+    google:     "https://www.google.com/search?q=",
+    amazon:     "https://www.amazon.fr/s?k=",
+    temu:       "https://www.temu.com/search_result.html?search_key=",
+    aliexpress: "https://fr.aliexpress.com/wholesale?SearchText=",
+    perplexity: "https://www.perplexity.ai/search?q=",
+    chatgpt:    "https://chatgpt.com/?q=",
+    claude:     "https://claude.ai/new?q=",
+    mistral:    "https://chat.mistral.ai/chat?q="
+  };
+  // Pas de pré-remplissage fiable par l'adresse : on copie le texte, puis on ouvre le site
+  const PASTE_ENGINES = {
+    gemini: "https://gemini.google.com/app",
+    meta:   "https://www.meta.ai/"
+  };
+
+  function copyText(text) {
+    if (navigator.clipboard) return navigator.clipboard.writeText(text);
+    searchInput.select();
+    return document.execCommand("copy") ? Promise.resolve() : Promise.reject();
+  }
+
   document.getElementById("search-form").addEventListener("submit", function (e) {
     e.preventDefault();
     const q = searchInput.value.trim();
-    if (!q) return;
-    window.open("https://www.google.com/search?q=" + encodeURIComponent(q), "_blank", "noopener");
+    if (!q) { searchInput.focus(); return; }
+    const engine = (e.submitter && e.submitter.dataset.engine) || "google";
+    if (PASTE_ENGINES[engine]) {
+      copyText(q).catch(() => prompt("Copiez votre texte :", q));
+      window.open(PASTE_ENGINES[engine], "_blank", "noopener");
+    } else {
+      window.open(ENGINES[engine] + encodeURIComponent(q), "_blank", "noopener");
+    }
+  });
+
+  searchInput.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey && !e.isComposing) {
+      e.preventDefault();
+      e.target.form.requestSubmit();
+    }
   });
 
   filterColBtn.addEventListener("click", () => {
