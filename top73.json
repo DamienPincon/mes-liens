@@ -1,562 +1,196 @@
 {
   "sur_groupes": [
     {
-      "code": "SGP01",
-      "nom": "Ville et institutions",
+      "code": "SGP00",
+      "nom": "- Top -",
       "groupes": [
         {
+          "code": "SGP00-00",
+          "nom": "- Top -",
+          "sites": [
+            { "titre": "Perplexity", "lien": "www.perplexity.ai", "note": "Moteur conversationnel qui cite ses sources" },
+            { "titre": "PeopleCert ITIL", "lien": "www.peoplecert.org", "note": "Éditeur officiel d'ITIL (Version 5), certifications et actualités" },
+            { "titre": "ITIL 5 - Guide indépendant", "lien": "www.itil-v5.com/fr", "note": "Nouveautés, comparatif ITIL 4 vs ITIL 5 et dates de sortie des modules" },
+            { "titre": "ITIL France", "lien": "www.itilfrance.com", "note": "Documents et présentation des innovations d'ITIL 5 en français" },
+            { "titre": "Google Search", "lien": "www.google.com", "note": "Moteur de recherche principal pour trouver une page ou une réponse rapide" },
+            { "titre": "GitHub", "lien": "github.com", "note": "Héberger et versionner du code, scripts et documentation" }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP01",
+      "nom": "Référentiel ITIL 5",
+      "groupes": [
+        {
+          "code": "SGP01-00",
+          "nom": "Officiel",
+          "sites": [
+            { "titre": "PeopleCert", "lien": "www.peoplecert.org", "note": "Annonces officielles et explications d'ITIL (Version 5)" },
+            { "titre": "ITIL 5 - Nouveautés", "lien": "www.itil-v5.com/fr/whats-new", "note": "Changements clés par rapport à ITIL 4" },
+            { "titre": "ITIL 4 vs ITIL 5", "lien": "www.itil-v5.com/fr/itil-4-vs-itil-5", "note": "Comparatif concept par concept : identique, renommé, nouveau" },
+            { "titre": "Dates de sortie", "lien": "www.itil-v5.com/fr/release-dates", "note": "Calendrier de publication des modules et fin d'ITIL 4" },
+            { "titre": "Histoire d'ITIL", "lien": "www.itil-v5.com/fr/evolution", "note": "De ITIL v1 à ITIL 5, 1989 à 2026" }
+          ]
+        },
+        {
           "code": "SGP01-01",
-          "nom": "Mairie et agglo",
+          "nom": "Articles et synthèses",
           "sites": [
-            {
-              "titre": "Ville de Chambéry",
-              "lien": "www.chambery.fr",
-              "note": "Site officiel de la Ville: démarches, agenda, musées et actualités municipales"
-            },
-            {
-              "titre": "Grand Chambéry",
-              "lien": "www.grandchambery.fr",
-              "note": "Site de l'agglomération: déchets, équipements sportifs, transports et services aux habitants"
-            },
-            {
-              "titre": "CMag n°93 – Grand Chambéry",
-              "lien": "www.grandchambery.fr/fileadmin/mediatheque/Grand-chambery/E-publication/2026/CMag93_web.pdf",
-              "note": "Magazine de l'agglomération, édition hiver 2026, avec consultation en ligne des habitants"
-            },
-            {
-              "titre": "Département de la Savoie",
-              "lien": "www.savoie.fr",
-              "note": "Site du Département: actualités, aides et services pour les Savoyards"
-            },
-            {
-              "titre": "Savoie Mag – décembre 2025",
-              "lien": "www.savoie.fr/web/sw_167791/maquette-bat-v2-01-12-25",
-              "note": "Numéro du magazine départemental: l'actualité de la Savoie en images"
-            }
-          ]
-        },
-        {
-          "code": "SGP01-02",
-          "nom": "Justice et territoire",
-          "sites": [
-            {
-              "titre": "Cour d'appel de Chambéry",
-              "lien": "www.cours-appel.justice.fr/chambery",
-              "note": "Juridictions, avocats, notaires, médiateurs et justice de proximité du ressort"
-            },
-            {
-              "titre": "Banatic – fiche commune",
-              "lien": "www.banatic.interieur.gouv.fr/commune/73065-Chamb%C3%A9ry",
-              "note": "Fiche officielle de Chambéry: mairie, code INSEE et intercommunalité"
-            }
-          ]
-        },
-        {
-          "code": "SGP01-03",
-          "nom": "Fiches et données",
-          "sites": [
-            {
-              "titre": "Villes à vivre – Chambéry",
-              "lien": "www.villesavivre.fr/chambery-73065/",
-              "note": "Fiche de la ville: population, maire et coordonnées de la mairie"
-            },
-            {
-              "titre": "Bien dans ma ville – Chambéry",
-              "lien": "www.bien-dans-ma-ville.fr/blog/?ville=chambery",
-              "note": "Blog et statistiques sur Chambéry, avec classements de villes"
-            },
-            {
-              "titre": "Jardins collectifs Grand Chambéry",
-              "lien": "www.data.gouv.fr/en/datasets/jardins-collectifs-de-lagglomeration-de-grand-chambery/",
-              "note": "Carte des jardins collectifs de l'agglomération, publiée par Incroyables Comestibles Chambéry"
-            }
-          ]
-        },
-        {
-          "code": "SGP01-04",
-          "nom": "Patrimoine et histoire",
-          "sites": [
-            {
-              "titre": "Geneawiki – Chambéry",
-              "lien": "fr.geneawiki.com/wiki/73065_-_Chamb%C3%A9ry",
-              "note": "Fiche généalogique: cartes postales anciennes, patrimoine bâti et repères historiques"
-            },
-            {
-              "titre": "Patrimoine Auvergne-Rhône-Alpes",
-              "lien": "patrimoine.auvergnerhonealpes.fr",
-              "note": "Inventaire du patrimoine régional, avec dossiers et photos d'archives sur Chambéry"
-            },
-            {
-              "titre": "BnF data – château des ducs de Savoie",
-              "lien": "data.bnf.fr/15174715/chambery__chateau_des_ducs_de_savoie__savoie__france_/en.pdf",
-              "note": "Documents et images de la BnF sur le château des ducs de Savoie"
-            }
+            { "titre": "ITTA - Nouveautés ITIL 5", "lien": "www.itta.net/blog/itil-5-quelles-sont-les-nouveautes-ditil-version-5/", "note": "Synthèse des nouveautés et calendrier des modules" },
+            { "titre": "IB Cegos - ITIL 5", "lien": "www.ib-formation.fr/home/mag/le-management-des-systemes-dinformation/referentiels-de-lit/itil-5-tout-ce-quil-faut-savoir-sur-la-nouvelle-version", "note": "Tout savoir sur la nouvelle version, en français" },
+            { "titre": "Digicomp - ITIL 5", "lien": "digicomp.ch/blognews/post/itil-version-5-les-nouveautes", "note": "Cycle de vie en 8 activités et flux de valeur" },
+            { "titre": "Edugroupe - ITIL 5", "lien": "edugroupe.com/itil-5-nouveautes-differences-itil-4/", "note": "Différences avec ITIL 4 et impact pour les organisations" },
+            { "titre": "Rhapsodies Conseil", "lien": "www.rhapsodiesconseil.fr/articles/ditil-4-a-itil-5-ce-qui-change-vraiment-pour-le-service-management-en-2026/", "note": "Ce qui change vraiment pour le service management" },
+            { "titre": "Global Knowledge - Annonce", "lien": "www.globalknowledge.com/fr-fr/resources/articles/announcing-itil-version-5-evolution-in-action", "note": "Annonce d'ITIL Version 5 et principales évolutions" }
           ]
         }
       ]
     },
     {
       "code": "SGP02",
-      "nom": "Municipales et presse",
+      "nom": "Cycle de vie (8 activités)",
       "groupes": [
         {
-          "code": "SGP02-01",
-          "nom": "Résultats",
+          "code": "SGP02-00",
+          "nom": "Discover",
           "sites": [
-            {
-              "titre": "Résultats municipales 2026 – Intérieur",
-              "lien": "www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/84/73/73065/index.html",
-              "note": "Résultats officiels du ministère: listes, voix et sièges à Chambéry"
-            },
-            {
-              "titre": "La-Mairie.com – municipales 2026",
-              "lien": "www.la-mairie.com/chambery/elections/municipales-2026",
-              "note": "Résultats et candidats des deux tours des 22 et 29 mars 2026"
-            },
-            {
-              "titre": "Mon-maire.fr – Chambéry",
-              "lien": "www.mon-maire.fr/?p=64441",
-              "note": "Fiche du maire élu en 2026 et composition du conseil municipal"
-            }
+            { "titre": "Miro", "lien": "miro.com", "note": "Ateliers collaboratifs pour explorer besoins et opportunités" },
+            { "titre": "Productboard", "lien": "www.productboard.com", "note": "Recueillir les besoins utilisateurs et prioriser les idées produit" }
+          ]
+        },
+        {
+          "code": "SGP02-01",
+          "nom": "Design",
+          "sites": [
+            { "titre": "Figma", "lien": "www.figma.com", "note": "Concevoir interfaces et parcours d'expérience utilisateur" },
+            { "titre": "Lucidchart", "lien": "www.lucidchart.com", "note": "Diagrammes de processus et d'architecture" },
+            { "titre": "draw.io", "lien": "www.drawio.com", "note": "Schémas gratuits de flux et d'architecture" }
           ]
         },
         {
           "code": "SGP02-02",
-          "nom": "Presse locale",
+          "nom": "Acquire",
           "sites": [
-            {
-              "titre": "Le Dauphiné Libéré",
-              "lien": "www.ledauphine.com",
-              "note": "Quotidien régional: actualité de Chambéry, de la Savoie et des Alpes"
-            },
-            {
-              "titre": "info.fr – Repentin réélu",
-              "lien": "info.fr/chambery-repentin-reelu-justesse-rn-conseil-municipal-2026/",
-              "note": "Article sur la réélection de justesse du maire au second tour de mars 2026"
-            },
-            {
-              "titre": "info.fr – nouvelle équipe municipale",
-              "lien": "info.fr/chambery-nouvelle-equipe-municipale-budget-vert-2026/",
-              "note": "Première séance de la nouvelle équipe et débat sur le budget vert"
-            },
-            {
-              "titre": "RCF Savoie",
-              "lien": "www.rcf.fr/articles/actualite/une-ville-des-enjeux-chambery-lheure-de-la-clarification-a-gauche",
-              "note": "Enquête radio sur les huit listes et l'éparpillement à gauche avant le scrutin"
-            }
+            { "titre": "Boond Manager", "lien": "www.boondmanager.com", "note": "Piloter achats, prestataires et ressources" },
+            { "titre": "Kissflow Procurement", "lien": "kissflow.com/procurement/", "note": "Gérer le processus d'achat et d'approvisionnement" }
           ]
         },
         {
           "code": "SGP02-03",
-          "nom": "Analyses et débats",
+          "nom": "Build",
           "sites": [
-            {
-              "titre": "Ground News – bilan du mandat",
-              "lien": "ground.news/article/assessment-of-mayors-housing-ecology-local-democracy-thierry-repentin-mayor-of-chambery-has-he-kept-his-promises",
-              "note": "Bilan du mandat du maire, repris du Dauphiné Libéré (en anglais)"
-            },
-            {
-              "titre": "France TV Pro – débat des candidats",
-              "lien": "www.francetvpro.fr/contenu-de-presse/76160349",
-              "note": "Débat des candidats à la mairie diffusé sur france.tv et ICI Alpes le 11 mars 2026"
-            },
-            {
-              "titre": "Wikipédia – Thierry Repentin",
-              "lien": "en.wikipedia.org/wiki/Thierry_Repentin",
-              "note": "Biographie du maire de Chambéry et président de Grand Chambéry (en anglais)"
-            }
+            { "titre": "GitHub", "lien": "github.com", "note": "Code, revues et intégration continue" },
+            { "titre": "GitLab", "lien": "gitlab.com", "note": "Plateforme DevOps complète, du code au déploiement" },
+            { "titre": "Jenkins", "lien": "www.jenkins.io", "note": "Automatiser build et tests" }
+          ]
+        },
+        {
+          "code": "SGP02-04",
+          "nom": "Transition",
+          "sites": [
+            { "titre": "Ansible", "lien": "www.ansible.com", "note": "Automatiser déploiements et configurations" },
+            { "titre": "Terraform", "lien": "www.terraform.io", "note": "Infrastructure as code pour mises en production reproductibles" }
+          ]
+        },
+        {
+          "code": "SGP02-05",
+          "nom": "Operate",
+          "sites": [
+            { "titre": "Zabbix", "lien": "www.zabbix.com", "note": "Supervision open source de l'infrastructure" },
+            { "titre": "Grafana", "lien": "grafana.com", "note": "Tableaux de bord et observabilité" },
+            { "titre": "Datadog", "lien": "www.datadoghq.com", "note": "Surveillance cloud, logs et performances applicatives" }
+          ]
+        },
+        {
+          "code": "SGP02-06",
+          "nom": "Deliver",
+          "sites": [
+            { "titre": "Atlassian Statuspage", "lien": "www.atlassian.com/software/statuspage", "note": "Communiquer l'état des services aux utilisateurs" },
+            { "titre": "PagerDuty", "lien": "www.pagerduty.com", "note": "Gérer astreintes et réponse aux incidents" }
+          ]
+        },
+        {
+          "code": "SGP02-07",
+          "nom": "Support",
+          "sites": [
+            { "titre": "Zendesk", "lien": "www.zendesk.fr", "note": "Support client et gestion de tickets" },
+            { "titre": "Freshservice", "lien": "www.freshworks.com/freshservice/", "note": "Service desk ITSM dans le cloud" }
           ]
         }
       ]
     },
     {
       "code": "SGP03",
-      "nom": "Tour de France",
+      "nom": "Outils ITSM",
       "groupes": [
         {
-          "code": "SGP03-01",
-          "nom": "Sites locaux",
+          "code": "SGP03-00",
+          "nom": "Plateformes",
           "sites": [
-            {
-              "titre": "Chambéry Montagnes – Tour 2026",
-              "lien": "www.chamberymontagnes.com/en/landing/tour-de-france-2026/",
-              "note": "Page officielle du Tour de France 2026: départ de Chambéry le 22 juillet"
-            },
-            {
-              "titre": "Explore Chambéry Montagnes – parcours",
-              "lien": "explore.chamberymontagnes.com/en/routes/stage-of-the-2026-tour-de-france",
-              "note": "Parcours cyclo reprenant l'étape du Tour, environ 174 km et 2 200 m de dénivelé"
-            },
-            {
-              "titre": "Le Tour à Chambéry",
-              "lien": "www.letourachambery.fr",
-              "note": "Site dédié à l'accueil du Tour de France à Chambéry"
-            },
-            {
-              "titre": "Unidivers – départ place du Centenaire",
-              "lien": "unidivers.fr/event/tour-de-france-hommes-2026-chambery-savoie-2026-07-22/",
-              "note": "Fiche événement du départ, place du Centenaire, avec fête populaire toute la journée"
-            },
-            {
-              "titre": "Savoie.fr – restrictions de circulation",
-              "lien": "www.savoie.fr/web/sw_179160/tour-de-france-2026-restrictions-de-circulation-du-22-au-25-juillet-2026-pdf-202-ko",
-              "note": "Communiqué du Département sur les restrictions de circulation des étapes 17 et 20"
-            }
-          ]
-        },
-        {
-          "code": "SGP03-02",
-          "nom": "Parcours et direct",
-          "sites": [
-            {
-              "titre": "Orange Sports – profil de l'étape",
-              "lien": "sports.orange.fr/cyclisme/tour-de-france/parcours/article/tour-de-france-2026-le-profil-de-la-17e-etape-exclu-CNT000002qfZWh.html",
-              "note": "Profil de la 17e étape Chambéry–Voiron: 175 km et 2 361 m de dénivelé"
-            },
-            {
-              "titre": "Orange Sports – direct",
-              "lien": "sports.orange.fr/cyclisme/tour-de-france/live/tour-de-france-revivez-la-17e-etape-exclu-CNT000002qCRub.html",
-              "note": "Direct commenté de la 17e étape du Tour de France 2026"
-            },
-            {
-              "titre": "Vélo 101",
-              "lien": "www.velo101.com/courses/tour-de-france/presentation-de-la-17eme-etape-du-tour-de-france-2026/",
-              "note": "Présentation de l'étape: sprinteurs ou baroudeurs, avec horaires de diffusion"
-            },
-            {
-              "titre": "Cyclingnews",
-              "lien": "www.cyclingnews.com/pro-cycling/racing/tour-de-france-2026-stage-17-preview/",
-              "note": "Avant-course de l'étape 17 Chambéry–Voiron, horaires et distance (en anglais)"
-            },
-            {
-              "titre": "Dico du sport",
-              "lien": "dicodusport.fr/blog/?p=675308",
-              "note": "Parcours détaillé et profil de l'étape, avec dénivelé positif"
-            },
-            {
-              "titre": "Coulisses TV",
-              "lien": "www.coulisses-tv.fr/index.php/sport/item/54918-17%C3%A8me-%C3%A9tape-du-tour-de-france-mercredi-22-juillet-2026-chambery-voiron-sur-france-3-france-2",
-              "note": "Programme de diffusion de l'étape sur France 3 et France 2"
-            }
-          ]
-        },
-        {
-          "code": "SGP03-03",
-          "nom": "Presse",
-          "sites": [
-            {
-              "titre": "Sky TG24",
-              "lien": "tg24.sky.it/sport/2026/07/22/tour-de-france-2026-tappa-oggi-classifica",
-              "note": "Présentation de la 17e étape Chambéry–Voiron par la presse italienne"
-            },
-            {
-              "titre": "Sud Radio",
-              "lien": "www.sudradio.fr/sport-rugby/sport/la-dix-septieme-etape-du-tour-dernier-repit-avant-la-haute-montagne",
-              "note": "Dépêche AFP: dernière étape de transition avant trois jours de haute montagne"
-            },
-            {
-              "titre": "Lyon Capitale – Tour 2027",
-              "lien": "www.lyoncapitale.fr/actualite/drome-le-tour-de-france-fera-son-retour-a-valence-en-2027-pour-une-arrivee-d-etape",
-              "note": "Annonce d'une étape 2027 au départ de Chambéry, avec arrivée à Valence"
-            }
+            { "titre": "ServiceNow", "lien": "www.servicenow.com", "note": "Plateforme ITSM et workflows d'entreprise" },
+            { "titre": "Jira Service Management", "lien": "www.atlassian.com/software/jira/service-management", "note": "Service desk, incidents, changements et problèmes" },
+            { "titre": "GLPI", "lien": "glpi-project.org", "note": "Solution française open source de gestion de parc et de helpdesk" },
+            { "titre": "Freshservice", "lien": "www.freshworks.com/freshservice/", "note": "ITSM simple à déployer pour PME" },
+            { "titre": "iTop", "lien": "www.combodo.com/itop-193", "note": "CMDB et ITSM open source français" }
           ]
         }
       ]
     },
     {
       "code": "SGP04",
-      "nom": "Sport local",
+      "nom": "IA et gouvernance",
       "groupes": [
         {
-          "code": "SGP04-01",
-          "nom": "Handball",
+          "code": "SGP04-00",
+          "nom": "IA et cadre réglementaire",
           "sites": [
-            {
-              "titre": "Chambéry Savoie Mont Blanc Handball",
-              "lien": "www.chamberysavoiehandball.com",
-              "note": "Site du club de handball, pensionnaire de la Starligue"
-            },
-            {
-              "titre": "The-Sports.org – CSMBH",
-              "lien": "www.the-sports.org/handball-chambery-savoie-mt-blanc-hb-results-identity-equ73.html",
-              "note": "Résultats, identité et palmarès du Chambéry Savoie Mt-Blanc HB"
-            },
-            {
-              "titre": "Eurosport – Chambéry HB",
-              "lien": "www.eurosport.fr/handball/equipes/chambery-savoie-hb/equipe.shtml",
-              "note": "Fiche équipe, calendrier et scores en direct du club"
-            },
-            {
-              "titre": "ScoreNco – Chambéry SMBH",
-              "lien": "scorenco.com/hand/clubs/chambery-savoie-mont-blanc-handball-2jdo",
-              "note": "Équipes, matchs et classements du club, des jeunes aux seniors"
-            },
-            {
-              "titre": "Global Sports Archive – Chambéry SMBH",
-              "lien": "globalsportsarchive.com/team/handball/chambery-smbh/26602/",
-              "note": "Historique, résultats et calendrier du club (en anglais)"
-            },
-            {
-              "titre": "Sportmag – Erick Mathé prolongé",
-              "lien": "sportmag.fr/handball-erick-mathe-et-chambe-confiance-renouvelee",
-              "note": "Prolongation de l'entraîneur Erick Mathé à Chambéry jusqu'en 2027"
-            }
-          ]
-        },
-        {
-          "code": "SGP04-02",
-          "nom": "Football",
-          "sites": [
-            {
-              "titre": "Livefoot – Chambéry Savoie Football",
-              "lien": "www.livefoot.fr/equipe/chambery-savoie-football/actualite/6/",
-              "note": "Actualité et résultats du club en Régional 1"
-            },
-            {
-              "titre": "OL – partenariat avec Chambéry SF",
-              "lien": "www.olympique-et-lyonnais.com/lol-prolonge-son-partenariat-avec-le-chambery-savoie-football,412160.html",
-              "note": "Article sur la prolongation du partenariat entre l'OL et Chambéry Savoie Football"
-            }
-          ]
-        },
-        {
-          "code": "SGP04-03",
-          "nom": "Athlétisme",
-          "sites": [
-            {
-              "titre": "Entente Athlétique Chambéry",
-              "lien": "www.eachambery.com",
-              "note": "Club d'athlétisme de Chambéry, organisateur du cross des Éléphants"
-            }
+            { "titre": "ISO/IEC 42001", "lien": "www.iso.org/standard/81230.html", "note": "Norme de système de management de l'IA" },
+            { "titre": "AI Act (UE)", "lien": "artificialintelligenceact.eu", "note": "Texte et analyses du règlement européen sur l'IA" },
+            { "titre": "CNIL - IA", "lien": "www.cnil.fr/fr/intelligence-artificielle", "note": "Recommandations françaises sur IA et données personnelles" },
+            { "titre": "Perplexity", "lien": "www.perplexity.ai", "note": "Recherche conversationnelle avec sources pour la veille" }
           ]
         }
       ]
     },
     {
       "code": "SGP05",
-      "nom": "Culture et sorties",
+      "nom": "Formation et certification",
       "groupes": [
         {
+          "code": "SGP05-00",
+          "nom": "Organismes",
+          "sites": [
+            { "titre": "PeopleCert", "lien": "www.peoplecert.org", "note": "Examens et certifications ITIL officiels" },
+            { "titre": "ITTA", "lien": "www.itta.net", "note": "Formations ITIL et gestion de services en France" },
+            { "titre": "IB Cegos", "lien": "www.ib-formation.fr", "note": "Formations en systèmes d'information et référentiels IT" },
+            { "titre": "Global Knowledge", "lien": "www.globalknowledge.com/fr-fr", "note": "Formations IT et certifications" },
+            { "titre": "Digicomp", "lien": "digicomp.ch", "note": "Formations ITIL et IT en Suisse romande" }
+          ]
+        },
+        {
           "code": "SGP05-01",
-          "nom": "Tourisme et voisins",
+          "nom": "Apprentissage",
           "sites": [
-            {
-              "titre": "Chambéry Montagnes",
-              "lien": "www.chamberymontagnes.com",
-              "note": "Office de tourisme: sorties, hébergements, agenda et idées de visite"
-            },
-            {
-              "titre": "Agenda du week-end – 27 au 29 novembre",
-              "lien": "www.chamberymontagnes.com/app/uploads/chambery/2026/11/Agenda-du-weekend-du-27-au-29-novembre-2026.pdf",
-              "note": "Agenda du week-end: Noël à Chambéry, spectacles et animations"
-            },
-            {
-              "titre": "Ville de Challes-les-Eaux",
-              "lien": "www.ville-challesleseaux.fr/accueil",
-              "note": "Site de la commune voisine, citée dans l'agenda des sorties de Chambéry"
-            }
-          ]
-        },
-        {
-          "code": "SGP05-02",
-          "nom": "Guides et photos",
-          "sites": [
-            {
-              "titre": "Routard – photos de Chambéry",
-              "lien": "www.routard.com/fr/photo/p/chambery",
-              "note": "Photos de voyage de Chambéry partagées par la communauté du Routard"
-            },
-            {
-              "titre": "France This Way – Chambéry",
-              "lien": "www.fr.francethisway.com/gallery.php?place=Chambery",
-              "note": "Galerie de photos de Chambéry et de ses environs"
-            },
-            {
-              "titre": "France Voyage – Chambéry",
-              "lien": "www.france-voyage.com/cities-towns/chambery-29413.htm",
-              "note": "Photos, monuments et fiche touristique de la ville"
-            }
-          ]
-        },
-        {
-          "code": "SGP05-03",
-          "nom": "Spectacles",
-          "sites": [
-            {
-              "titre": "Malraux – Scène nationale",
-              "lien": "www.malrauxchambery.fr",
-              "note": "Spectacles, expositions et cinéma CinéMalraux, au Carré Curial"
-            },
-            {
-              "titre": "Le Théâtre 40",
-              "lien": "www.letheatre40.com",
-              "note": "Pièces de théâtre à venir à Chambéry"
-            }
-          ]
-        },
-        {
-          "code": "SGP05-04",
-          "nom": "Musées et lecture",
-          "sites": [
-            {
-              "titre": "Eurêka – culture scientifique",
-              "lien": "www.chambery.fr/35-eureka.htm",
-              "note": "Centre de culture scientifique de Chambéry: expositions et conférences"
-            },
-            {
-              "titre": "Patrimoine et musées de Chambéry",
-              "lien": "www.chambery.fr/97-patrimoine.htm",
-              "note": "Musée des Beaux-Arts, Charmettes, Museum et musée Savoisien, avec Nuit des musées"
-            },
-            {
-              "titre": "Bouquet des bibliothèques",
-              "lien": "www.lebouquetdesbibliotheques.fr/chambery",
-              "note": "Médiathèques de Chambéry: catalogue et animations, dont les Racontines"
-            },
-            {
-              "titre": "Fabula – colloque Beaux-Arts",
-              "lien": "www.fabula.org/actualites/137028/colloque-internationel-arts-litterature-et-politique-dans-les-etats-de.html",
-              "note": "Annonce d'un colloque international au musée des Beaux-Arts de Chambéry"
-            }
-          ]
-        },
-        {
-          "code": "SGP05-05",
-          "nom": "Salons",
-          "sites": [
-            {
-              "titre": "Motor1 – Chambéry Auto Moto Rétro",
-              "lien": "fr.motor1.com/news/817467/chambery-auto-moto-retro-2026-presentation/",
-              "note": "Salon des 5 et 6 décembre 2026 à Savoiexpo, pour sa 25e édition"
-            }
+            { "titre": "Comment Ça Marche", "lien": "www.commentcamarche.net", "note": "Tutoriels informatiques et dépannage" },
+            { "titre": "YouTube", "lien": "www.youtube.com", "note": "Vidéos de formation et conférences ITSM" },
+            { "titre": "Google Docs", "lien": "docs.google.com", "note": "Rédiger ses fiches de révision en ligne" }
           ]
         }
       ]
     },
     {
       "code": "SGP06",
-      "nom": "Études et emploi",
+      "nom": "Veille et communauté",
       "groupes": [
         {
-          "code": "SGP06-01",
-          "nom": "Université",
+          "code": "SGP06-00",
+          "nom": "Réseaux",
           "sites": [
-            {
-              "titre": "Université Savoie Mont Blanc",
-              "lien": "www.univ-smb.fr",
-              "note": "Formations, recherche et vie étudiante, avec le campus de Jacob-Bellecombette"
-            },
-            {
-              "titre": "Formations USMB",
-              "lien": "formations.univ-smb.fr",
-              "note": "Catalogue des formations et fiches de cours de l'université"
-            },
-            {
-              "titre": "IAE Savoie Mont Blanc",
-              "lien": "formations-iae.univ-smb.fr",
-              "note": "Fiches de cours de l'IAE, à Jacob-Bellecombette"
-            }
-          ]
-        },
-        {
-          "code": "SGP06-02",
-          "nom": "Orientation",
-          "sites": [
-            {
-              "titre": "ONISEP – USMB",
-              "lien": "www.onisep.fr/ressources/structures-enseignement/auvergne-rhone-alpes/savoie/universite-savoie-mont-blanc",
-              "note": "Fiche de l'université: adresse, contacts et 118 formations"
-            },
-            {
-              "titre": "Parcoursup – licence de droit",
-              "lien": "dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=8811",
-              "note": "Fiche Parcoursup de la licence de droit à Jacob-Bellecombette"
-            },
-            {
-              "titre": "HCERES – rapport sur l'USMB",
-              "lien": "www.hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/A2027-EV-0730858L-DEE-ETAB270026126-RD.pdf",
-              "note": "Rapport d'évaluation de l'université, publié le 26 novembre 2026"
-            }
-          ]
-        },
-        {
-          "code": "SGP06-03",
-          "nom": "Emploi",
-          "sites": [
-            {
-              "titre": "Choisir le service public",
-              "lien": "choisirleservicepublic.gouv.fr/offre-emploi/gestionnaire-administratif-fh-reference-2026-2360615/",
-              "note": "Offre de la fonction publique à Chambéry, à l'Université Savoie Mont Blanc"
-            },
-            {
-              "titre": "Welcome to the Jungle – Chambéry",
-              "lien": "www.welcometothejungle.com/fr/pages/emploi-chambery-73000",
-              "note": "Offres d'emploi en CDI à Chambéry (73000)"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "code": "SGP07",
-      "nom": "Logement et plans",
-      "groupes": [
-        {
-          "code": "SGP07-01",
-          "nom": "Immobilier particuliers",
-          "sites": [
-            {
-              "titre": "Orpi – Chambéry",
-              "lien": "www.orpi.com/immobilier-chambery/",
-              "note": "Biens à vendre et chiffres clés du marché immobilier à Chambéry"
-            },
-            {
-              "titre": "Orpi – quartier Centre-ville",
-              "lien": "www.orpi.com/immobilier-chambery-centre-ville/",
-              "note": "Commerces, restaurants et vie nocturne du centre-ville"
-            },
-            {
-              "titre": "SeLoger – édito",
-              "lien": "edito.seloger.com/node/13968",
-              "note": "Interview sur le dynamisme du marché du neuf dans le bassin chambérien"
-            },
-            {
-              "titre": "Le Site Immo – Chambéry",
-              "lien": "www.lesiteimmo.com/immobilier/chambery-73000",
-              "note": "Annonces, prix et marché local à Chambéry (73000)"
-            }
-          ]
-        },
-        {
-          "code": "SGP07-02",
-          "nom": "Immobilier professionnel",
-          "sites": [
-            {
-              "titre": "Capifrance – locaux pro",
-              "lien": "www.capifrance.fr/en/realestate/trades/realty/chambery_73",
-              "note": "Annonces de locaux d'entreprise et de fonds de commerce à Chambéry"
-            },
-            {
-              "titre": "Zimo – immobilier professionnel",
-              "lien": "www.zimo.fr/annonces/immobilier-professionnel/chambery-73000",
-              "note": "Annonces de bureaux, bars et restaurants à Chambéry"
-            },
-            {
-              "titre": "Cristal Habitat – Banque des Territoires",
-              "lien": "www.banquedesterritoires.fr/sites/default/files/2026-07/BDT%20REX%20Cristal%20habitat%20VF_juillet2026.pdf",
-              "note": "Note de juillet 2026 sur l'opérateur immobilier du cœur de ville"
-            }
-          ]
-        },
-        {
-          "code": "SGP07-03",
-          "nom": "Plans",
-          "sites": [
-            {
-              "titre": "Mappy – Chambéry 73000",
-              "lien": "fr.mappy.com/plan/73000-chambery",
-              "note": "Plan de Chambéry: hôtels, parkings et rues du 73000"
-            }
+            { "titre": "itSMF France", "lien": "www.itsmf.fr", "note": "Association française du service management" },
+            { "titre": "LinkedIn", "lien": "www.linkedin.com/feed/", "note": "Suivre les experts ITIL et groupes ITSM" },
+            { "titre": "Reddit r/ITIL", "lien": "www.reddit.com/r/ITIL/", "note": "Discussions de la communauté ITIL" },
+            { "titre": "Google Agenda", "lien": "calendar.google.com/calendar/u/0/r", "note": "Planifier révisions, examens et webinaires" }
           ]
         }
       ]
