@@ -8,192 +8,160 @@
           "code": "SGP00-00",
           "nom": "- Top -",
           "sites": [
-            { "titre": "Perplexity", "lien": "www.perplexity.ai", "note": "Moteur conversationnel qui cite ses sources" },
-            { "titre": "PeopleCert ITIL", "lien": "www.peoplecert.org", "note": "Éditeur officiel d'ITIL (Version 5), certifications et actualités" },
-            { "titre": "ITIL 5 - Guide indépendant", "lien": "www.itil-v5.com/fr", "note": "Nouveautés, comparatif ITIL 4 vs ITIL 5 et dates de sortie des modules" },
-            { "titre": "ITIL France", "lien": "www.itilfrance.com", "note": "Documents et présentation des innovations d'ITIL 5 en français" },
-            { "titre": "Google Search", "lien": "www.google.com", "note": "Moteur de recherche principal pour trouver une page ou une réponse rapide" },
-            { "titre": "GitHub", "lien": "github.com", "note": "Héberger et versionner du code, scripts et documentation" }
+            { "titre": "Perplexity", "lien": "www.perplexity.ai", "note": "Poser ses questions ITIL et obtenir des réponses sourcées" },
+            { "titre": "ITIL 5 - Guide indépendant", "lien": "www.itil-v5.com/fr", "note": "Point d'entrée : nouveautés, comparatif ITIL 4 et calendrier" },
+            { "titre": "PeopleCert ITIL", "lien": "www.peoplecert.org", "note": "Éditeur officiel d'ITIL (Version 5) et des examens" },
+            { "titre": "Nouveautés ITIL 5", "lien": "www.itil-v5.com/fr/whats-new", "note": "Cycle en 8 activités, nouveau vocabulaire et rôles" },
+            { "titre": "ITIL 4 vs ITIL 5", "lien": "www.itil-v5.com/fr/itil-4-vs-itil-5", "note": "Ce qui reste, ce qui est renommé, ce qui est nouveau" },
+            { "titre": "Google Docs", "lien": "docs.google.com", "note": "Prendre ses notes et fiches de révision" },
+            { "titre": "Google Agenda", "lien": "calendar.google.com/calendar/u/0/r", "note": "Planifier révisions et examens" }
           ]
         }
       ]
     },
     {
       "code": "SGP01",
-      "nom": "Référentiel ITIL 5",
+      "nom": "1 - Discover",
       "groupes": [
         {
           "code": "SGP01-00",
-          "nom": "Officiel",
+          "nom": "Métiers",
           "sites": [
-            { "titre": "PeopleCert", "lien": "www.peoplecert.org", "note": "Annonces officielles et explications d'ITIL (Version 5)" },
-            { "titre": "ITIL 5 - Nouveautés", "lien": "www.itil-v5.com/fr/whats-new", "note": "Changements clés par rapport à ITIL 4" },
-            { "titre": "ITIL 4 vs ITIL 5", "lien": "www.itil-v5.com/fr/itil-4-vs-itil-5", "note": "Comparatif concept par concept : identique, renommé, nouveau" },
-            { "titre": "Dates de sortie", "lien": "www.itil-v5.com/fr/release-dates", "note": "Calendrier de publication des modules et fin d'ITIL 4" },
-            { "titre": "Histoire d'ITIL", "lien": "www.itil-v5.com/fr/evolution", "note": "De ITIL v1 à ITIL 5, 1989 à 2026" }
+            { "titre": "Nomenclature des métiers SI (CIGREF)", "lien": "www.cigref.fr", "note": "Référentiel des métiers du SI : analyste métier, product owner, relation client" },
+            { "titre": "SFIA", "lien": "sfia-online.org", "note": "Cadre de compétences IT par niveau de responsabilité" },
+            { "titre": "France Travail", "lien": "www.francetravail.fr", "note": "Fiches métiers et offres du numérique" }
           ]
         },
         {
           "code": "SGP01-01",
-          "nom": "Articles et synthèses",
+          "nom": "Outils",
           "sites": [
-            { "titre": "ITTA - Nouveautés ITIL 5", "lien": "www.itta.net/blog/itil-5-quelles-sont-les-nouveautes-ditil-version-5/", "note": "Synthèse des nouveautés et calendrier des modules" },
-            { "titre": "IB Cegos - ITIL 5", "lien": "www.ib-formation.fr/home/mag/le-management-des-systemes-dinformation/referentiels-de-lit/itil-5-tout-ce-quil-faut-savoir-sur-la-nouvelle-version", "note": "Tout savoir sur la nouvelle version, en français" },
-            { "titre": "Digicomp - ITIL 5", "lien": "digicomp.ch/blognews/post/itil-version-5-les-nouveautes", "note": "Cycle de vie en 8 activités et flux de valeur" },
-            { "titre": "Edugroupe - ITIL 5", "lien": "edugroupe.com/itil-5-nouveautes-differences-itil-4/", "note": "Différences avec ITIL 4 et impact pour les organisations" },
-            { "titre": "Rhapsodies Conseil", "lien": "www.rhapsodiesconseil.fr/articles/ditil-4-a-itil-5-ce-qui-change-vraiment-pour-le-service-management-en-2026/", "note": "Ce qui change vraiment pour le service management" },
-            { "titre": "Global Knowledge - Annonce", "lien": "www.globalknowledge.com/fr-fr/resources/articles/announcing-itil-version-5-evolution-in-action", "note": "Annonce d'ITIL Version 5 et principales évolutions" }
+            { "titre": "Miro", "lien": "miro.com", "note": "Ateliers collaboratifs pour recueillir besoins et idées" },
+            { "titre": "Productboard", "lien": "www.productboard.com", "note": "Centraliser les retours utilisateurs et prioriser" },
+            { "titre": "Google Forms", "lien": "docs.google.com/forms", "note": "Enquêtes de besoins auprès des utilisateurs" }
+          ]
+        },
+        {
+          "code": "SGP01-02",
+          "nom": "Glossaire",
+          "sites": [
+            { "titre": "Vocabulaire ITIL 5", "lien": "www.itil-v5.com/fr/whats-new", "note": "Termes clés du syllabus : produit, service, sponsor, client, utilisateur" },
+            { "titre": "ITIL - Wikipédia", "lien": "fr.wikipedia.org/wiki/Information_Technology_Infrastructure_Library", "note": "Définitions générales et historique d'ITIL" }
+          ]
+        },
+        {
+          "code": "SGP01-03",
+          "nom": "Communautés",
+          "sites": [
+            { "titre": "Product Management - Reddit", "lien": "www.reddit.com/r/ProductManagement/", "note": "Échanges sur la découverte produit et les besoins utilisateurs" },
+            { "titre": "LinkedIn", "lien": "www.linkedin.com/feed/", "note": "Suivre experts ITIL et product management" }
+          ]
+        },
+        {
+          "code": "SGP01-04",
+          "nom": "Certifications",
+          "sites": [
+            { "titre": "ITIL Foundation (Version 5)", "lien": "www.peoplecert.org", "note": "Socle de base : principes, cycle de vie, vocabulaire" },
+            { "titre": "Scrum.org", "lien": "www.scrum.org", "note": "Product Owner : cadrer et prioriser les besoins" }
+          ]
+        },
+        {
+          "code": "SGP01-05",
+          "nom": "Référentiels",
+          "sites": [
+            { "titre": "Design Thinking (IDEO)", "lien": "designthinking.ideo.com", "note": "Méthode de compréhension des utilisateurs" },
+            { "titre": "BABOK (IIBA)", "lien": "www.iiba.org", "note": "Référentiel de l'analyse métier" }
           ]
         }
       ]
     },
     {
       "code": "SGP02",
-      "nom": "Cycle de vie (8 activités)",
+      "nom": "2 - Design",
       "groupes": [
         {
           "code": "SGP02-00",
-          "nom": "Discover",
+          "nom": "Métiers",
           "sites": [
-            { "titre": "Miro", "lien": "miro.com", "note": "Ateliers collaboratifs pour explorer besoins et opportunités" },
-            { "titre": "Productboard", "lien": "www.productboard.com", "note": "Recueillir les besoins utilisateurs et prioriser les idées produit" }
+            { "titre": "CIGREF - Métiers du SI", "lien": "www.cigref.fr", "note": "Architecte, designer de service, concepteur de solutions" },
+            { "titre": "e-CF", "lien": "www.ecompetences.eu", "note": "Cadre européen des compétences numériques" }
           ]
         },
         {
           "code": "SGP02-01",
-          "nom": "Design",
+          "nom": "Outils",
           "sites": [
-            { "titre": "Figma", "lien": "www.figma.com", "note": "Concevoir interfaces et parcours d'expérience utilisateur" },
-            { "titre": "Lucidchart", "lien": "www.lucidchart.com", "note": "Diagrammes de processus et d'architecture" },
-            { "titre": "draw.io", "lien": "www.drawio.com", "note": "Schémas gratuits de flux et d'architecture" }
+            { "titre": "Figma", "lien": "www.figma.com", "note": "Maquettes d'interfaces et parcours" },
+            { "titre": "draw.io", "lien": "www.drawio.com", "note": "Schémas de processus et d'architecture gratuits" },
+            { "titre": "Lucidchart", "lien": "www.lucidchart.com", "note": "Diagrammes collaboratifs" }
           ]
         },
         {
           "code": "SGP02-02",
-          "nom": "Acquire",
+          "nom": "Glossaire",
           "sites": [
-            { "titre": "Boond Manager", "lien": "www.boondmanager.com", "note": "Piloter achats, prestataires et ressources" },
-            { "titre": "Kissflow Procurement", "lien": "kissflow.com/procurement/", "note": "Gérer le processus d'achat et d'approvisionnement" }
+            { "titre": "Glossaire UX - Nielsen Norman", "lien": "www.nngroup.com", "note": "Termes UX et expérience utilisateur (en anglais)" },
+            { "titre": "Vocabulaire ITIL 5", "lien": "www.itil-v5.com/fr/whats-new", "note": "Définitions officielles liées à l'expérience" }
           ]
         },
         {
           "code": "SGP02-03",
-          "nom": "Build",
+          "nom": "Communautés",
           "sites": [
-            { "titre": "GitHub", "lien": "github.com", "note": "Code, revues et intégration continue" },
-            { "titre": "GitLab", "lien": "gitlab.com", "note": "Plateforme DevOps complète, du code au déploiement" },
-            { "titre": "Jenkins", "lien": "www.jenkins.io", "note": "Automatiser build et tests" }
+            { "titre": "UX Design - Reddit", "lien": "www.reddit.com/r/userexperience/", "note": "Échanges sur l'expérience utilisateur" },
+            { "titre": "Figma Community", "lien": "www.figma.com/community", "note": "Modèles et ressources partagés" }
           ]
         },
         {
           "code": "SGP02-04",
-          "nom": "Transition",
+          "nom": "Certifications",
           "sites": [
-            { "titre": "Ansible", "lien": "www.ansible.com", "note": "Automatiser déploiements et configurations" },
-            { "titre": "Terraform", "lien": "www.terraform.io", "note": "Infrastructure as code pour mises en production reproductibles" }
+            { "titre": "ITIL Product, Service et Experience", "lien": "www.itil-v5.com/fr/release-dates", "note": "Module avancé ITIL V5 couvrant conception et expérience" },
+            { "titre": "TOGAF (Open Group)", "lien": "www.opengroup.org/togaf", "note": "Certification en architecture d'entreprise" }
           ]
         },
         {
           "code": "SGP02-05",
-          "nom": "Operate",
+          "nom": "Référentiels",
           "sites": [
-            { "titre": "Zabbix", "lien": "www.zabbix.com", "note": "Supervision open source de l'infrastructure" },
-            { "titre": "Grafana", "lien": "grafana.com", "note": "Tableaux de bord et observabilité" },
-            { "titre": "Datadog", "lien": "www.datadoghq.com", "note": "Surveillance cloud, logs et performances applicatives" }
-          ]
-        },
-        {
-          "code": "SGP02-06",
-          "nom": "Deliver",
-          "sites": [
-            { "titre": "Atlassian Statuspage", "lien": "www.atlassian.com/software/statuspage", "note": "Communiquer l'état des services aux utilisateurs" },
-            { "titre": "PagerDuty", "lien": "www.pagerduty.com", "note": "Gérer astreintes et réponse aux incidents" }
-          ]
-        },
-        {
-          "code": "SGP02-07",
-          "nom": "Support",
-          "sites": [
-            { "titre": "Zendesk", "lien": "www.zendesk.fr", "note": "Support client et gestion de tickets" },
-            { "titre": "Freshservice", "lien": "www.freshworks.com/freshservice/", "note": "Service desk ITSM dans le cloud" }
+            { "titre": "WCAG (W3C)", "lien": "www.w3.org/WAI/standards-guidelines/wcag/", "note": "Accessibilité des services numériques" },
+            { "titre": "ArchiMate", "lien": "www.opengroup.org/archimate-forum", "note": "Langage de modélisation d'architecture" }
           ]
         }
       ]
     },
     {
       "code": "SGP03",
-      "nom": "Outils ITSM",
+      "nom": "3 - Acquire",
       "groupes": [
         {
           "code": "SGP03-00",
-          "nom": "Plateformes",
+          "nom": "Métiers",
           "sites": [
-            { "titre": "ServiceNow", "lien": "www.servicenow.com", "note": "Plateforme ITSM et workflows d'entreprise" },
-            { "titre": "Jira Service Management", "lien": "www.atlassian.com/software/jira/service-management", "note": "Service desk, incidents, changements et problèmes" },
-            { "titre": "GLPI", "lien": "glpi-project.org", "note": "Solution française open source de gestion de parc et de helpdesk" },
-            { "titre": "Freshservice", "lien": "www.freshworks.com/freshservice/", "note": "ITSM simple à déployer pour PME" },
-            { "titre": "iTop", "lien": "www.combodo.com/itop-193", "note": "CMDB et ITSM open source français" }
-          ]
-        }
-      ]
-    },
-    {
-      "code": "SGP04",
-      "nom": "IA et gouvernance",
-      "groupes": [
-        {
-          "code": "SGP04-00",
-          "nom": "IA et cadre réglementaire",
-          "sites": [
-            { "titre": "ISO/IEC 42001", "lien": "www.iso.org/standard/81230.html", "note": "Norme de système de management de l'IA" },
-            { "titre": "AI Act (UE)", "lien": "artificialintelligenceact.eu", "note": "Texte et analyses du règlement européen sur l'IA" },
-            { "titre": "CNIL - IA", "lien": "www.cnil.fr/fr/intelligence-artificielle", "note": "Recommandations françaises sur IA et données personnelles" },
-            { "titre": "Perplexity", "lien": "www.perplexity.ai", "note": "Recherche conversationnelle avec sources pour la veille" }
-          ]
-        }
-      ]
-    },
-    {
-      "code": "SGP05",
-      "nom": "Formation et certification",
-      "groupes": [
-        {
-          "code": "SGP05-00",
-          "nom": "Organismes",
-          "sites": [
-            { "titre": "PeopleCert", "lien": "www.peoplecert.org", "note": "Examens et certifications ITIL officiels" },
-            { "titre": "ITTA", "lien": "www.itta.net", "note": "Formations ITIL et gestion de services en France" },
-            { "titre": "IB Cegos", "lien": "www.ib-formation.fr", "note": "Formations en systèmes d'information et référentiels IT" },
-            { "titre": "Global Knowledge", "lien": "www.globalknowledge.com/fr-fr", "note": "Formations IT et certifications" },
-            { "titre": "Digicomp", "lien": "digicomp.ch", "note": "Formations ITIL et IT en Suisse romande" }
+            { "titre": "CIGREF - Métiers du SI", "lien": "www.cigref.fr", "note": "Acheteur IT, gestionnaire de contrats et de fournisseurs" },
+            { "titre": "SFIA - Sourcing", "lien": "sfia-online.org", "note": "Compétences de sourcing et gestion de fournisseurs" }
           ]
         },
         {
-          "code": "SGP05-01",
-          "nom": "Apprentissage",
+          "code": "SGP03-01",
+          "nom": "Outils",
           "sites": [
-            { "titre": "Comment Ça Marche", "lien": "www.commentcamarche.net", "note": "Tutoriels informatiques et dépannage" },
-            { "titre": "YouTube", "lien": "www.youtube.com", "note": "Vidéos de formation et conférences ITSM" },
-            { "titre": "Google Docs", "lien": "docs.google.com", "note": "Rédiger ses fiches de révision en ligne" }
+            { "titre": "GLPI", "lien": "glpi-project.org", "note": "Inventaire du parc, licences et contrats" },
+            { "titre": "iTop", "lien": "www.combodo.com/itop-193", "note": "CMDB et gestion des actifs" },
+            { "titre": "Boond Manager", "lien": "www.boondmanager.com", "note": "Pilotage de prestataires et ressources" }
           ]
-        }
-      ]
-    },
-    {
-      "code": "SGP06",
-      "nom": "Veille et communauté",
-      "groupes": [
+        },
         {
-          "code": "SGP06-00",
-          "nom": "Réseaux",
+          "code": "SGP03-02",
+          "nom": "Glossaire",
           "sites": [
-            { "titre": "itSMF France", "lien": "www.itsmf.fr", "note": "Association française du service management" },
-            { "titre": "LinkedIn", "lien": "www.linkedin.com/feed/", "note": "Suivre les experts ITIL et groupes ITSM" },
-            { "titre": "Reddit r/ITIL", "lien": "www.reddit.com/r/ITIL/", "note": "Discussions de la communauté ITIL" },
-            { "titre": "Google Agenda", "lien": "calendar.google.com/calendar/u/0/r", "note": "Planifier révisions, examens et webinaires" }
+            { "titre": "Vocabulaire ITIL 5", "lien": "www.itil-v5.com/fr/whats-new", "note": "Relations de service : basique, coopérative, collaborative" },
+            { "titre": "Glossaire achats - DAE", "lien": "www.compagnie-achats.fr", "note": "Vocabulaire de la fonction achats" }
           ]
-        }
-      ]
-    }
-  ]
-}
+        },
+        {
+          "code": "SGP03-03",
+          "nom": "Communautés",
+          "sites": [
+            { "titre": "Compagnie des achats", "lien": "www.compagnie-achats.fr", "note": "Communauté des acheteurs en France" },
+            { "titre":
