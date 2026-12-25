@@ -57,6 +57,13 @@
     vertical-align: middle;
     background: var(--accent-soft);
   }
+  #ZH1 a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  #ZH1 a:hover { opacity: 0.78; }
+  #ZH1 #tide-info { white-space: normal; }
   .mini-btn {
     padding: 3px 8px;
     border: 1px solid var(--border);
@@ -72,7 +79,28 @@
   .mini-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
   /* ===== ZH2 : carte de recherche ===== */
-  #ZH2 { padding: 10px 6px 14px; }
+  #ZH2 {
+    position: relative;
+    padding: 10px 6px 20px;
+  }
+
+  /* Cassure en relief rentrant entre la barre supérieure et le contenu */
+  #ZH2::after {
+    content: "";
+    position: absolute;
+    left: 8px;
+    right: 8px;
+    bottom: 3px;
+    height: 7px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--bg) 78%, #c5cad4);
+    box-shadow:
+      inset 0 2px 4px rgba(20, 28, 48, 0.22),
+      inset 0 -1px 2px rgba(255, 255, 255, 0.9);
+    pointer-events: none;
+  }
+
+  #ZP { padding-top: 10px; }
   #ZH2 form {
     width: 100%; max-width: 860px; overflow: hidden; text-align: left;
     background: #fff; border-radius: 20px;
@@ -654,6 +682,11 @@
   <span class="zh1-item">
     <img id="moon-img" alt="Phase de la lune" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23d0d0d0'/%3E%3C/svg%3E">
     <span id="moon-phase"></span>
+    · <a id="moon-calendar-link" href="https://www.calconi.com/fr/calendrier_lunaire/calculateur.php" target="_blank" rel="noopener noreferrer">Calendrier lunaire de la semaine</a>
+  </span>
+  <span class="zh1-item" id="tide-info">
+    🌊 Marées La Palmyre : <span id="tide-coefficient">Coefficient du 25/12/2026 : 97 / 99</span>
+    · <a id="tide-calendar-link" href="https://maree-live.fr/calendrier/la_palmyre/2026-12" target="_blank" rel="noopener noreferrer">Calendrier des marées de la semaine</a>
   </span>
   <button type="button" class="mini-btn" id="lock-palette-btn" aria-pressed="false" title="Verrouiller ou changer la palette pastel">🔓 Palette</button>
   <button type="button" class="mini-btn" id="shuffle-palette-btn" title="Tirer une nouvelle palette pastel">🎨</button>
@@ -759,6 +792,20 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
   const mois = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
   document.getElementById("current-date").textContent =
     jours[now.getDay()] + " " + now.getDate() + " " + mois[now.getMonth()] + " " + now.getFullYear();
+
+  // Le calendrier des marées suit automatiquement le mois affiché.
+  const tideMonth = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0");
+  document.getElementById("tide-calendar-link").href =
+    "https://maree-live.fr/calendrier/la_palmyre/" + tideMonth;
+
+  // Le coefficient ci-dessous est une valeur datée : ne pas afficher une ancienne
+  // valeur comme si elle était encore celle du jour après le 25/12/2026.
+  const tideCoefficient = document.getElementById("tide-coefficient");
+  if (now.getFullYear() === 2026 && now.getMonth() === 11 && now.getDate() === 25) {
+    tideCoefficient.textContent = "Coefficient du jour : 97 / 99";
+  } else {
+    tideCoefficient.textContent = "Coefficient du jour : consulter le calendrier";
+  }
 
   function moonPhase(date) {
     const known = new Date(2000, 0, 6, 18, 14, 0);
