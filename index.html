@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500&display=swap">
 <title>Damien Pinçon</title>
 <style>
   :root {
@@ -548,9 +549,64 @@
     .site-btn { width: 81px; height: 86px; font-size: 0.75rem; }
     .panel-title { min-width: 0; font-size: 0.75rem; }
   }
+
+  /* ===== Accueil sans ?data= : logo seul ===== */
+  #splash { display: none; }
+  html.accueil, html.accueil body { background: #FFFFFF; }
+  html.accueil body > * { display: none !important; }
+  html.accueil body > #splash {
+    display: flex !important;
+    position: fixed;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  html.accueil body > #splash {
+    flex-direction: column;
+    gap: 24px;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+  }
+  #splash img { max-width: 100%; max-height: calc(100% - 110px); object-fit: contain; mix-blend-mode: multiply; }
+
+  /* Bouton d'accueil */
+  .home-btn {
+    max-width: 100%;
+    padding: 15px clamp(20px, 6vw, 36px);
+    font: 500 clamp(0.95rem, 4.3vw, 1.05rem)/1.3 "Fredoka", Verdana, sans-serif;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: #fff;
+    background: #1f2a52;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(31,42,82,0.22);
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  }
+  #splash:hover .home-btn {
+    background: #2f3f78;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(31,42,82,0.28);
+  }
+  #splash:active .home-btn { transform: translateY(0); box-shadow: 0 3px 8px rgba(31,42,82,0.25); }
+  #splash:focus-visible { outline: none; }
+  #splash:focus-visible .home-btn { outline: 3px solid #5c6bc0; outline-offset: 4px; }
+  @media (prefers-reduced-motion: reduce) { .home-btn { transition: none; } }
 </style>
+<script>
+  // Aucun ?data=xxx dans l'adresse : page d'accueil avec le logo seul
+  if (!new URLSearchParams(window.location.search).get("data")) {
+    document.documentElement.classList.add("accueil");
+  }
+</script>
 </head>
 <body>
+
+<a id="splash" href="https://damien-pincon.com">
+  <img src="https://damienpincon.github.io/mes-liens/0623000623-Damien-Pincon.jpg" alt="Damien Pinçon : accéder au site damien-pincon.com">
+  <span class="home-btn">Cliquez pour en savoir plus</span>
+</a>
   
 
 
@@ -615,6 +671,9 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
 
 (function () {
   "use strict";
+
+  // Page d'accueil : ni chargement du JSON ni construction de l'interface
+  if (document.documentElement.classList.contains("accueil")) return;
 
   const STORAGE_KEYS = {
     paletteIdx: "dp_palette_idx_v1",
