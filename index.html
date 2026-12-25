@@ -198,6 +198,45 @@
     100% { transform: translateX(0); }
   }
 
+  /* ===== Groupe local : bouton et boîte de dialogue ===== */
+  .sur-btn.local-btn { border: 2px dashed var(--accent); }
+
+  #local-dialog {
+    margin: auto;
+    width: min(460px, calc(100vw - 16px));
+    max-height: calc(100vh - 16px);
+    overflow-y: auto;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 16px 50px rgba(0,0,0,0.25);
+    color: var(--text);
+    background: #fff;
+  }
+  #local-dialog::backdrop { background: rgba(26,26,46,0.45); }
+  #local-dialog h2 { font-size: 0.95rem; margin-bottom: 4px; }
+  #local-dialog p.hint { font-size: 0.72rem; opacity: 0.7; margin-bottom: 12px; line-height: 1.4; }
+  #local-dialog label { display: block; font-size: 0.75rem; font-weight: 700; margin-bottom: 10px; }
+  #local-dialog input {
+    display: block; width: 100%; margin-top: 4px; padding: 8px 10px;
+    border: 1px solid #c9ccd6; border-radius: 8px; font: 400 1rem Verdana, sans-serif;
+  }
+  #local-dialog input:focus { border-color: var(--accent); outline: 2px solid var(--accent); }
+  .local-error { color: #b00020; font-size: 0.75rem; margin-bottom: 8px; }
+  .local-error:empty { display: none; }
+  .local-status { font-size: 0.75rem; line-height: 1.4; margin-bottom: 8px; }
+  .local-status:empty { display: none; }
+  #local-dialog .mini-btn:disabled { opacity: 0.6; cursor: wait; }
+  .local-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+  #local-dialog .mini-btn { padding: 6px 12px; border-color: #c9ccd6; border-radius: 8px; }
+  #local-dialog .mini-btn.active { border-color: var(--accent); }
+  .local-list { list-style: none; margin-top: 14px; border-top: 1px solid var(--border); }
+  .local-list li {
+    display: flex; align-items: center; gap: 6px; padding: 8px 0;
+    border-bottom: 1px solid var(--border); font-size: 0.75rem;
+  }
+  .local-list li span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+
   /* ===== Panneaux de groupes (ColA) : largeur adaptative, côte à côte ===== */
   .panel {
     display: flex;
@@ -520,7 +559,7 @@
 <!-- ZH2 -->
 <div class="zh" id="ZH2">
   <form id="search-form" role="search">
-    <textarea id="search-input" rows="3" placeholder="Rechercher ou filtrer (/)… Entrée : Google, Maj+Entrée : à la ligne" aria-label="Recherche ou filtrage" autocomplete="off"></textarea>
+    <textarea id="search-input" rows="3" placeholder="Ajoutes ta demande et envoie sur une ia ou un web marchand" aria-label="Recherche ou filtrage" autocomplete="off"></textarea>
     <div class="zh2-bar">
       <div class="zh2-row">
         <span class="zh2-label">IA</span>
@@ -581,6 +620,7 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
     paletteIdx: "dp_palette_idx_v1",
     paletteLocked: "dp_palette_locked_v1",
     pins: "dp_pinned_sites_v1",
+    localSites: "dp_local_sites_v1",
     lastView: "dp_last_view_v1"
   };
 
@@ -731,10 +771,7 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
       pinnedSites.push({ titre: site.titre || "", lien: site.lien || "", note: site.note || "" });
     }
     localStorage.setItem(STORAGE_KEYS.pins, JSON.stringify(pinnedSites));
-    if (!azMode && activeCode) {
-      const sg = surGroups.find(s => s.code === activeCode);
-      if (sg) renderGroups(sg);
-    }
+    refreshView();
   }
 
   /* ---------- ZH2 : recherche Google, filtrage global & bouton AZ ---------- */
@@ -792,21 +829,17 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
     filterActive = !filterActive;
     filterColBtn.classList.toggle("active", filterActive);
     filterColBtn.setAttribute("aria-pressed", String(filterActive));
-    if (!azMode && activeCode) {
-      const sg = surGroups.find(s => s.code === activeCode);
-      if (sg) renderGroups(sg);
-    }
+    refreshView();
   });
 
   searchInput.addEventListener("input", () => {
-    if (filterActive && !azMode && activeCode) {
-      const sg = surGroups.find(s => s.code === activeCode);
-      if (sg) renderGroups(sg);
-    }
+    if (filterActive) refreshView();
   });
 
   /* ---------- Raccourcis clavier ---------- */
   document.addEventListener("keydown", (e) => {
+    // Boîte de dialogue ouverte : les raccourcis de la page sont suspendus
+    if (document.querySelector("dialog[open]")) return;
     const tag = (e.target && e.target.tagName) || "";
     const isTyping = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT";
     if (e.key === "/" && !isTyping) {
@@ -819,7 +852,7 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
         azMode = false;
         azBtn.classList.remove("active");
         azBtn.setAttribute("aria-pressed", "false");
-        ColA.innerHTML = "";
+        clearColA();
         localStorage.setItem(STORAGE_KEYS.lastView, JSON.stringify({ mode: "none" }));
       }
     }
@@ -1031,7 +1064,7 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
     let sortKey = "titre";
     let sortDir = 1;
 
-    ColA.innerHTML = "";
+    clearColA();
     const container = document.createElement("div");
     container.className = "az-container";
 
@@ -1234,7 +1267,7 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
       azMode = false;
       azBtn.classList.remove("active");
       azBtn.setAttribute("aria-pressed", "false");
-      ColA.innerHTML = "";
+      clearColA();
       localStorage.setItem(STORAGE_KEYS.lastView, JSON.stringify({ mode: "none" }));
       return;
     }
@@ -1243,6 +1276,7 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
 
   function renderSurGroups() {
     ColB.innerHTML = "";
+    ColB.appendChild(createLocalButton());
     const list = sortByName(surGroups, "nom");
     list.forEach((sg) => {
       const nbGroups = (sg.groupes || []).length;
@@ -1250,8 +1284,10 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
       const btn = document.createElement("button");
       btn.className = "sur-btn";
       btn.type = "button";
-      btn.setAttribute("aria-pressed", "false");
       btn.dataset.code = sg.code;
+      const isActive = sg.code === activeCode;
+      btn.classList.toggle("active", isActive);
+      btn.setAttribute("aria-pressed", String(isActive));
 
       const label = document.createElement("span");
       label.className = "sur-label";
@@ -1279,7 +1315,7 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
       btn.classList.remove("active");
       btn.setAttribute("aria-pressed", "false");
       activeCode = null;
-      ColA.innerHTML = "";
+      clearColA();
       localStorage.setItem(STORAGE_KEYS.lastView, JSON.stringify({ mode: "none" }));
       return;
     }
@@ -1292,31 +1328,276 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
     if (sg) renderGroups(sg);
   }
 
-  function renderGroups(sg) {
+  /* ---------- Panneaux toujours visibles : Groupe local et Épinglés ---------- */
+  function currentQuery() {
+    return filterActive ? (searchInput.value || "").trim().toLowerCase() : "";
+  }
+  function matchesQuery(s, q) {
+    return !q ||
+      (s.titre || "").toLowerCase().includes(q) ||
+      (s.note || "").toLowerCase().includes(q) ||
+      (s.lien || "").toLowerCase().includes(q);
+  }
+  function buildFixedPanel(name, sites) {
+    const panel = document.createElement("section");
+    panel.className = "panel";
+    panel.dataset.fixed = "1";
+    const wrap = document.createElement("div");
+    wrap.className = "panel-sites";
+    sortByName(sites, "titre").forEach(s => wrap.appendChild(createSiteTile(s, true)));
+    const title = document.createElement("div");
+    title.className = "panel-title";
+    title.textContent = name;
+    panel.append(wrap, title);
+    return panel;
+  }
+  function renderFixedPanels() {
+    hideTip();
+    ColA.querySelectorAll(":scope > [data-fixed]").forEach(el => el.remove());
+    const q = currentQuery();
+    const panels = [];
+    const local = localSites.filter(s => matchesQuery(s, q));
+    if (local.length) panels.push(buildFixedPanel("Groupe local", local));
+    const pins = pinnedSites.filter(s => matchesQuery(s, q));
+    if (pins.length) panels.push(buildFixedPanel("★ Épinglés", pins));
+    ColA.prepend(...panels);
+  }
+  function clearColA() {
     ColA.innerHTML = "";
-    const q = filterActive ? (searchInput.value || "").trim().toLowerCase() : "";
+    renderFixedPanels();
+  }
+  function refreshView() {
+    const sg = !azMode && activeCode && surGroups.find(s => s.code === activeCode);
+    if (sg) renderGroups(sg);
+    else renderFixedPanels();   // ne réinitialise pas l'annuaire AZ
+  }
 
-    // Bande "- Épinglés -" si non vide
-    const pinsFiltered = q
-      ? pinnedSites.filter(s =>
-          (s.titre || "").toLowerCase().includes(q) ||
-          (s.note || "").toLowerCase().includes(q) ||
-          (s.lien || "").toLowerCase().includes(q)
-        )
-      : pinnedSites;
+  /* ---------- Groupe local (localStorage, indépendant du JSON) ---------- */
+  function loadLocalSites() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(STORAGE_KEYS.localSites) || "[]");
+      return Array.isArray(raw) ? raw.filter(s => s && s.titre && s.lien) : [];
+    } catch (e) { return []; }
+  }
+  let localSites = loadLocalSites();
+  let editIndex = -1;
 
-    if (pinsFiltered.length > 0) {
-      const pinPanel = document.createElement("section");
-      pinPanel.className = "panel";
-      const pinWrap = document.createElement("div");
-      pinWrap.className = "panel-sites";
-      sortByName(pinsFiltered, "titre").forEach(s => pinWrap.appendChild(createSiteTile(s, true)));
-      const pinTitle = document.createElement("div");
-      pinTitle.className = "panel-title";
-      pinTitle.textContent = "★ Épinglés";
-      pinPanel.append(pinWrap, pinTitle);
-      ColA.appendChild(pinPanel);
+  const localDialog = document.createElement("dialog");
+  localDialog.id = "local-dialog";
+  localDialog.setAttribute("aria-labelledby", "local-title");
+  localDialog.innerHTML = `
+    <h2 id="local-title">Groupe local</h2>
+    <p class="hint">Ces sites sont enregistrés dans ce navigateur et restent affichés quel que soit le fichier JSON chargé. L'adresse d'un site public est transmise à Jina Reader (ou Microlink) pour lire son nom et sa description.</p>
+    <form novalidate>
+      <label>Adresse <input name="lien" type="url" placeholder="https://exemple.fr" autocomplete="off"></label>
+      <label>Nom (facultatif) <input name="titre" placeholder="Récupéré sur le site si vide" autocomplete="off"></label>
+      <label>Description (facultative) <input name="note" placeholder="Récupérée sur le site si vide" autocomplete="off"></label>
+      <div class="local-status" role="status"></div>
+      <div class="local-error" role="alert"></div>
+      <div class="local-actions">
+        <button type="button" class="mini-btn" data-close>Fermer</button>
+        <button type="submit" class="mini-btn active">Ajouter</button>
+      </div>
+    </form>
+    <ul class="local-list"></ul>`;
+  document.body.appendChild(localDialog);
+
+  const localForm = localDialog.querySelector("form");
+  const localError = localDialog.querySelector(".local-error");
+  const localSubmit = localForm.querySelector('[type="submit"]');
+
+  const localStatus = localDialog.querySelector(".local-status");
+  let pendingLookup = null;   // recherche du nom en cours
+
+  function resetLocalForm() {
+    if (pendingLookup) pendingLookup.abort();
+    pendingLookup = null;
+    localSubmit.disabled = false;
+    localStatus.textContent = "";
+    editIndex = -1;
+    localForm.reset();
+    localError.textContent = "";
+    localSubmit.textContent = "Ajouter";
+  }
+
+  function saveLocalSites(next) {
+    try {
+      localStorage.setItem(STORAGE_KEYS.localSites, JSON.stringify(next));
+    } catch (e) {
+      localError.textContent = "Enregistrement impossible : le stockage du navigateur est indisponible ou plein.";
+      return false;
     }
+    localSites = next;
+    return true;
+  }
+
+  // Répercute une modification ou une suppression sur l'épingle correspondante
+  function syncPin(oldSite, newSite) {
+    const k = siteKey(oldSite);
+    pinnedSites = pinnedSites.flatMap(p => siteKey(p) !== k ? [p] : (newSite ? [newSite] : []));
+    localStorage.setItem(STORAGE_KEYS.pins, JSON.stringify(pinnedSites));
+  }
+
+  function afterLocalChange() {
+    renderLocalList();
+    renderSurGroups();
+    refreshView();
+  }
+
+  function renderLocalList() {
+    const ul = localDialog.querySelector(".local-list");
+    ul.innerHTML = "";
+    ul.hidden = !localSites.length;
+    localSites.forEach((site, i) => {
+      const li = document.createElement("li");
+      const name = document.createElement("span");
+      name.textContent = site.titre;
+      const edit = document.createElement("button");
+      edit.type = "button";
+      edit.className = "mini-btn";
+      edit.textContent = "Modifier";
+      edit.addEventListener("click", () => {
+        resetLocalForm();
+        editIndex = i;
+        localForm.elements.titre.value = site.titre;
+        localForm.elements.lien.value = site.lien;
+        localForm.elements.note.value = site.note || "";
+        localSubmit.textContent = "Enregistrer";
+        localForm.elements.titre.focus();
+      });
+      const del = document.createElement("button");
+      del.type = "button";
+      del.className = "mini-btn";
+      del.textContent = "Supprimer";
+      del.addEventListener("click", () => {
+        if (!confirm("Supprimer « " + site.titre + " » du groupe local ?")) return;
+        resetLocalForm();
+        if (!saveLocalSites(localSites.filter((_, j) => j !== i))) return;
+        syncPin(site, null);
+        afterLocalChange();
+      });
+      li.append(name, edit, del);
+      ul.appendChild(li);
+    });
+  }
+
+  // Adresses du réseau local : inaccessibles aux services en ligne, on ne les transmet pas
+  function isPrivateHost(h) {
+    return !h.includes(".") || /\.(local|lan|home|internal)$/i.test(h) ||
+      /^(127|10)\.|^192\.168\.|^169\.254\.|^172\.(1[6-9]|2\d|3[01])\./.test(h) || h.startsWith("[");
+  }
+
+  async function fetchSiteInfo(url, signal) {
+    const services = [
+      "https://r.jina.ai/" + url.href,
+      "https://api.microlink.io/?url=" + encodeURIComponent(url.href)
+    ];
+    for (const endpoint of services) {
+      const ctrl = new AbortController();
+      const stop = () => ctrl.abort();
+      signal.addEventListener("abort", stop);
+      const timer = setTimeout(stop, 12000);
+      try {
+        const r = await fetch(endpoint, { headers: { Accept: "application/json" }, signal: ctrl.signal });
+        if (!r.ok) continue;
+        const d = (await r.json()).data || {};
+        const titre = String(d.title || "").trim();
+        // Page d'erreur ou de contrôle anti-robot : on essaie le service suivant
+        if (!titre || /^(just a moment|attention required|access denied|403|404)/i.test(titre)) continue;
+        const note = String(d.description || (d.metadata && d.metadata.description) || "").trim();
+        return { titre, note };
+      } catch (err) {
+        if (signal.aborted) break;
+      } finally {
+        clearTimeout(timer);
+        signal.removeEventListener("abort", stop);
+      }
+    }
+    return null;
+  }
+
+  localForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const site = {
+      titre: localForm.elements.titre.value.trim(),
+      lien: localForm.elements.lien.value.trim(),
+      note: localForm.elements.note.value.trim()
+    };
+    if (pendingLookup) return;
+    localError.textContent = "";
+    localStatus.textContent = "";
+    let url = null;
+    try { url = new URL(normalizeUrl(site.lien)); } catch (err) {}
+    if (!site.lien || /\s/.test(site.lien) || !url || !url.hostname) {
+      localError.textContent = "Saisissez une adresse valide. Exemple : https://exemple.fr";
+      return;
+    }
+    const sameLink = v => {
+      try { return new URL(normalizeUrl(v)).href === url.href; } catch (err) { return false; }
+    };
+    if (localSites.some((s, i) => i !== editIndex && sameLink(s.lien))) {
+      localError.textContent = "Ce site est déjà dans le groupe local.";
+      return;
+    }
+
+    let found = true;
+    if (!site.titre) {
+      let info = null;
+      if (!isPrivateHost(url.hostname)) {
+        const lookup = pendingLookup = new AbortController();
+        localSubmit.disabled = true;
+        localStatus.textContent = "Lecture du site en cours…";
+        info = await fetchSiteInfo(url, lookup.signal);
+        if (lookup.signal.aborted) return;
+        pendingLookup = null;
+        localSubmit.disabled = false;
+      }
+      found = !!info;
+      site.titre = info ? info.titre : url.hostname.replace(/^www\./, "");
+      if (info && !site.note) site.note = info.note;
+    }
+    const old = editIndex >= 0 ? localSites[editIndex] : null;
+    const next = old ? localSites.map((s, i) => i === editIndex ? site : s) : localSites.concat(site);
+    if (!saveLocalSites(next)) return;
+    if (old) syncPin(old, site);
+    resetLocalForm();
+    afterLocalChange();
+    localStatus.textContent = found
+      ? "Enregistré : " + site.titre
+      : "Enregistré sous « " + site.titre + " » : le nom du site n'a pas pu être lu. Utilisez Modifier pour le changer.";
+    localForm.elements.lien.focus();
+  });
+
+  localDialog.querySelector("[data-close]").addEventListener("click", () => localDialog.close());
+  localDialog.addEventListener("close", resetLocalForm);   // Fermer ou Échap annule la recherche
+
+  function openLocalDialog() {
+    hideTip();
+    resetLocalForm();
+    renderLocalList();
+    localDialog.showModal();
+    localForm.elements.lien.focus();
+  }
+
+  function createLocalButton() {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "sur-btn local-btn";
+    btn.setAttribute("aria-haspopup", "dialog");
+    const label = document.createElement("span");
+    label.className = "sur-label";
+    label.textContent = "Mes sites (Info stockées en local)";
+    const meta = document.createElement("span");
+    meta.className = "sur-meta";
+    meta.textContent = "＋ " + pad3(localSites.length);
+    btn.append(label, meta);
+    btn.addEventListener("click", openLocalDialog);
+    return btn;
+  }
+
+  function renderGroups(sg) {
+    clearColA();
+    const q = currentQuery();
 
     const groupes = sortByName(sg.groupes || [], "nom");
     groupes.forEach(g => {
@@ -1344,6 +1625,10 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
       ColA.appendChild(panel);
     });
   }
+
+  /* ---------- Affichage immédiat, sans attendre le JSON ---------- */
+  renderSurGroups();
+  renderFixedPanels();
 
   /* ---------- Chargement JSON ---------- */
   fetch(DATA_URL, { cache: "no-cache" })
@@ -1375,6 +1660,7 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
     .catch(err => {
       ColA.innerHTML = '<p style="padding:4px;color:#b00;">Impossible de charger les données : ' +
         err.message + "</p>";
+      renderFixedPanels();
     });
 
   /* ---------- Footer ---------- */
