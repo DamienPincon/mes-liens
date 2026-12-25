@@ -1,0 +1,485 @@
+{
+  "sur_groupes": [
+    {
+      "code": "SGP00",
+      "nom": "Découvrir Linux (enfants et débutants)",
+      "groupes": [
+        {
+          "code": "SGP00-01",
+          "nom": "Enfants et école",
+          "sites": [
+            {
+              "titre": "GCompris",
+              "lien": "gcompris.net",
+              "note": "Suite éducative libre pour les 2-10 ans, disponible sur Linux, Windows, Android et Raspberry Pi"
+            },
+            {
+              "titre": "PrimTux",
+              "lien": "primtux.fr",
+              "note": "Distribution éducative française conçue par des pédagogues pour l'école et la maison, reconnue par l'Éducation Nationale"
+            },
+            {
+              "titre": "Tux Paint",
+              "lien": "tuxpaint.org",
+              "note": "Logiciel de dessin libre pour les tout-petits, disponible sur de nombreux systèmes dont Linux"
+            }
+          ]
+        },
+        {
+          "code": "SGP00-02",
+          "nom": "Premiers pas et documentation généraliste",
+          "sites": [
+            {
+              "titre": "Ubuntu-FR",
+              "lien": "ubuntu-fr.org",
+              "note": "Association et communauté francophone Ubuntu : documentation participative, forum d'entraide et promotion de la distribution"
+            },
+            {
+              "titre": "Debian-Facile",
+              "lien": "debian-facile.org",
+              "note": "Site d'aide pour les nouveaux utilisateurs de Debian : wiki, forum et ISOs personnalisées pour grands débutants"
+            },
+            {
+              "titre": "Léa-Linux",
+              "lien": "lea-linux.org",
+              "note": "Site d'aide collaboratif généraliste sur GNU/Linux depuis 1998 : documentations, tutoriels, forums et canal IRC"
+            }
+          ]
+        },
+        {
+          "code": "SGP00-03",
+          "nom": "Livres et manuels libres",
+          "sites": [
+            {
+              "titre": "Framabook",
+              "lien": "framabook.org",
+              "note": "Livres libres gratuits en PDF et epub, dont le célèbre « Simple comme Ubuntu »"
+            },
+            {
+              "titre": "Wikilivres : Linux",
+              "lien": "fr.wikibooks.org/wiki/Le_système_d'exploitation_GNU-Linux",
+              "note": "Manuel libre en français sur GNU/Linux, du premier pas à l'administration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP01",
+      "nom": "Se former et étudier",
+      "groupes": [
+        {
+          "code": "SGP01-01",
+          "nom": "Cours en ligne et tutoriels",
+          "sites": [
+            {
+              "titre": "OpenClassrooms – Initiez-vous à Linux",
+              "lien": "openclassrooms.com/fr/courses/43538-initiez-vous-a-linux",
+              "note": "Cours débutant gratuit de 8 heures pour découvrir Linux et la ligne de commande, avec machine virtuelle"
+            },
+            {
+              "titre": "Zeste de Savoir",
+              "lien": "zestedesavoir.com",
+              "note": "Tutoriels communautaires francophones, dont « Reprendre le contrôle avec Linux » couvrant les bases du shell"
+            },
+            {
+              "titre": "Developpez.com Linux",
+              "lien": "linux.developpez.com",
+              "note": "Sélection de cours et tutoriels Linux du néophyte au sysadmin"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-02",
+          "nom": "Ressources académiques et références",
+          "sites": [
+            {
+              "titre": "Pro Git (livre en français)",
+              "lien": "git-scm.com/book/fr/v2",
+              "note": "La référence pour maîtriser Git sous Linux, traduction française officielle disponible en web, epub et PDF"
+            },
+            {
+              "titre": "Tuteurs ENS – Pages Unix",
+              "lien": "tuteurs.ens.fr",
+              "note": "Fiches Unix classiques et limpides de l'École normale supérieure : éditeurs, fichiers, droits d'accès, shell"
+            },
+            {
+              "titre": "Wikiversité",
+              "lien": "fr.wikiversity.org",
+              "note": "Cours et exercices sur Linux et le shell, partie de la communauté Wikimédia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP02",
+      "nom": "Choisir sa distribution",
+      "groupes": [
+        {
+          "code": "SGP02-01",
+          "nom": "Distributions et communautés francophones",
+          "sites": [
+            {
+              "titre": "Debian France",
+              "lien": "debian-france.org",
+              "note": "Association francophone Debian : bilan d'activités, soutien à DebConf et événements, promotion de Debian"
+            },
+            {
+              "titre": "Fedora-FR",
+              "lien": "fedora-fr.org",
+              "note": "Communauté francophone Fedora : forum, documentation et actualités"
+            },
+            {
+              "titre": "Arch Linux FR",
+              "lien": "archlinux.fr",
+              "note": "Wiki, forum et actualités de la distribution Arch Linux en français"
+            },
+            {
+              "titre": "Alionet",
+              "lien": "alionet.org",
+              "note": "Communauté francophone openSUSE : forum et lieu d'information sur openSUSE/SUSE (association dissoute, forum actif)"
+            },
+            {
+              "titre": "Mageia",
+              "lien": "mageia.fr",
+              "note": "Distribution communautaire née en France, association à but non lucratif avec forums, wiki et IRC"
+            },
+            {
+              "titre": "Emmabuntüs",
+              "lien": "emmabuntus.org",
+              "note": "Distribution solidaire pour redonner vie aux vieux PC, pensée pour les débutants et les associations humanitaires"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP03",
+      "nom": "S'informer et veiller",
+      "groupes": [
+        {
+          "code": "SGP03-01",
+          "nom": "Médias et actualités Linux/Free",
+          "sites": [
+            {
+              "titre": "LinuxFr",
+              "lien": "linuxfr.org",
+              "note": "Journal communautaire des logiciels libres en France : dépêches, journaux et forums"
+            },
+            {
+              "titre": "La Vache Libre",
+              "lien": "lavachelibre.fr",
+              "note": "Actualités Linux et logiciels libres"
+            },
+            {
+              "titre": "Korben",
+              "lien": "korben.info",
+              "note": "Tech et libre, actualité au quotidien"
+            },
+            {
+              "titre": "Next INpact",
+              "lien": "nextinpact.com",
+              "note": "Dossiers juridiques et techniques solides sur le numérique"
+            },
+            {
+              "titre": "Le Monde Informatique",
+              "lien": "lemondeinformatique.fr",
+              "note": "Actualité professionnelle, rubriques Linux et open source"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-02",
+          "nom": "Agrégateurs et blogs spécialisés",
+          "sites": [
+            {
+              "titre": "Journal du Hacker",
+              "lien": "journalduhacker.net",
+              "note": "Le « Hacker News » francophone : liens et discussions techniques"
+            },
+            {
+              "titre": "Planet Libre",
+              "lien": "planet-libre.org",
+              "note": "Agrégateur de dizaines de blogs Linux francophones, communauté de blogueurs engagés pour le logiciel libre"
+            },
+            {
+              "titre": "Carl Chenet",
+              "lien": "carlchenet.com",
+              "note": "Blog Debian, sécurité et automatisation"
+            },
+            {
+              "titre": "Nicolargo",
+              "lien": "nicolargo.fr",
+              "note": "Blog sysadmin/devops de référence en français"
+            },
+            {
+              "titre": "MémoLinux",
+              "lien": "memolinux.fr",
+              "note": "Mémos de commandes, guides de sécurité et distributions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP04",
+      "nom": "Éthique et logiciel libre",
+      "groupes": [
+        {
+          "code": "SGP04-01",
+          "nom": "Associations de promotion et de défense",
+          "sites": [
+            {
+              "titre": "Framasoft",
+              "lien": "framasoft.org",
+              "note": "Association d'éducation populaire au numérique et aux communs culturels, campagne « Réensauvager Internet », outils alternatifs"
+            },
+            {
+              "titre": "April",
+              "lien": "april.org",
+              "note": "Association pionnière de promotion et défense du logiciel libre en France depuis 1996, revue de presse et actions politiques"
+            },
+            {
+              "titre": "AFUL",
+              "lien": "aful.org",
+              "note": "Association francophone des utilisateurs de logiciels libres, interlocuteur de référence auprès des politiques et médias"
+            },
+            {
+              "titre": "La Quadrature du Net",
+              "lien": "laquadrature.net",
+              "note": "Défense des droits numériques, surveillance et libertés en ligne"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-02",
+          "nom": "Outils bureautiques libres",
+          "sites": [
+            {
+              "titre": "LibreOffice francophone",
+              "lien": "fr.libreoffice.org",
+              "note": "Suite bureautique libre, documentation et assistance en français"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP05",
+      "nom": "Tutoriels et dépannage",
+      "groupes": [
+        {
+          "code": "SGP05-01",
+          "nom": "Wikis et guides techniques",
+          "sites": [
+            {
+              "titre": "Linuxtricks",
+              "lien": "linuxtricks.fr",
+              "note": "Wiki de tutoriels très complet, du débutant au confirmé"
+            },
+            {
+              "titre": "IT-Connect",
+              "lien": "it-connect.fr",
+              "note": "Guides d'administration Linux orientés professionnels"
+            },
+            {
+              "titre": "Malekal",
+              "lien": "malekal.com",
+              "note": "Tutoriels d'installation, dépannage et commandes essentielles"
+            }
+          ]
+        },
+        {
+          "code": "SGP05-02",
+          "nom": "Matériel et hébergement",
+          "sites": [
+            {
+              "titre": "Framboise 314",
+              "lien": "framboise314.fr",
+              "note": "Site francophone de référence pour le Raspberry Pi"
+            },
+            {
+              "titre": "OVHcloud Docs",
+              "lien": "docs.ovh.com/fr",
+              "note": "Guides serveurs Linux en français d'un hébergeur français"
+            }
+          ]
+        },
+        {
+          "code": "SGP05-03",
+          "nom": "Magazines spécialisés",
+          "sites": [
+            {
+              "titre": "Éditions Diamond",
+              "lien": "editions-diamond.fr",
+              "note": "Magazines GNU/Linux Magazine et Linux Pratique"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP06",
+      "nom": "Jeu vidéo sur Linux",
+      "groupes": [
+        {
+          "code": "SGP06-01",
+          "nom": "Sites et gestionnaires de jeux",
+          "sites": [
+            {
+              "titre": "JeuxLinux",
+              "lien": "jeuxlinux.fr",
+              "note": "Tests de jeux natifs Linux depuis 2007"
+            },
+            {
+              "titre": "Lutris",
+              "lien": "lutris.net",
+              "note": "Gestionnaire de jeu open source d'origine française"
+            },
+            {
+              "titre": "PlayOnLinux",
+              "lien": "playonlinux.com",
+              "note": "Projet français pour faire tourner les jeux Windows sous Wine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP07",
+      "nom": "Serveur, sécurité et expert",
+      "groupes": [
+        {
+          "code": "SGP07-01",
+          "nom": "Auto-hébergement et documentation avancée",
+          "sites": [
+            {
+              "titre": "YunoHost",
+              "lien": "yunohost.org",
+              "note": "Auto-hébergement simplifié, projet 100 % francophone"
+            },
+            {
+              "titre": "ArchWiki (pages FR)",
+              "lien": "wiki.archlinux.fr",
+              "note": "Le wiki le plus précis pour comprendre Linux en profondeur, avec forum francophone associé"
+            },
+            {
+              "titre": "Wiki Debian FR",
+              "lien": "wiki.debian.org/fr",
+              "note": "Documentation collaborative Debian en français"
+            },
+            {
+              "titre": "Pages de manuel Debian",
+              "lien": "manpages.debian.org",
+              "note": "Pages man, dont les traductions françaises du projet manpages-fr"
+            }
+          ]
+        },
+        {
+          "code": "SGP07-02",
+          "nom": "Sécurité et challenges",
+          "sites": [
+            {
+              "titre": "Root-Me",
+              "lien": "root-me.org",
+              "note": "Challenges de sécurité informatique et sysadmin, du facile au très difficile"
+            },
+            {
+              "titre": "ANSSI",
+              "lien": "ssi.gouv.fr",
+              "note": "Guides officiels de sécurisation des systèmes, y compris Linux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP08",
+      "nom": "Emploi et carrière",
+      "groupes": [
+        {
+          "code": "SGP08-01",
+          "nom": "Offres d'emploi spécialisées",
+          "sites": [
+            {
+              "titre": "LinuxFr.org (section emploi)",
+              "lien": "linuxfr.org/emploi",
+              "note": "Offres d'emploi dans l'écosystème Linux et open source, y compris télétravail"
+            },
+            {
+              "titre": "Indeed (recherche open source Linux)",
+              "lien": "fr.indeed.com",
+              "note": "Agrégation d'offres d'emploi liées à l'open source"
+            },
+            {
+              "titre": "Welcome to the Jungle",
+              "lien": "welcometothejungle.com/fr",
+              "note": "Offres en start-up et entreprises tech, avec fiches culture d'entreprise"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP09",
+      "nom": "Calendrier et événements",
+      "groupes": [
+        {
+          "code": "SGP09-01",
+          "nom": "Agendas nationaux",
+          "sites": [
+            {
+              "titre": "Agenda du Libre",
+              "lien": "agendadulibre.org",
+              "note": "Calendrier d'événements des logiciels libres en France, agrégé par April"
+            },
+            {
+              "titre": "Libre en Fête",
+              "lien": "libre-en-fete.fr",
+              "note": "Événements annuels de découverte des logiciels libres organisés par April"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP10",
+      "nom": "Savoie – Local",
+      "groupes": [
+        {
+          "code": "SGP10-01",
+          "nom": "Alpinux et communauté locale",
+          "sites": [
+            {
+              "titre": "Alpinux – Groupe d'Utilisateurs Linux de Savoie",
+              "lien": "alpinux.org",
+              "note": "Association savoyarde de promotion du logiciel libre : ateliers, install-parties et permanences d'accompagnement"
+            },
+            {
+              "titre": "Alpinux – Wiki",
+              "lien": "wiki.alpinux.org",
+              "note": "Documentation et informations pratiques de l'association Alpinux"
+            }
+          ]
+        },
+        {
+          "code": "SGP10-02",
+          "nom": "Lieux et événements savoyards",
+          "sites": [
+            {
+              "titre": "La Dynamo (Chambéry)",
+              "lien": "ladynamo.org",
+              "note": "Lieu d'accueil des permanences et ateliers Alpinux à Chambéry"
+            },
+            {
+              "titre": "AlpOSS",
+              "lien": "alposs.fr",
+              "note": "Conférence annuelle sur les logiciels libres en Savoie, avec intervention d'Alpinux"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
