@@ -6,7 +6,7 @@
       "groupes": [
         {
           "code": "SGP00-00",
-          "nom": "- Top -",
+          "nom": "00 Favoris",
           "sites": [
             {
               "titre": "Amazon",
@@ -59,6 +59,11 @@
               "note": "Rédiger et stocker documents en ligne, accessibles depuis tout appareil"
             },
             {
+              "titre": "Google Maps",
+              "lien": "www.google.com/maps",
+              "note": "Maps"
+            },
+            {
               "titre": "Bing",
               "lien": "www.bing.com",
               "note": "Moteur de recherche alternatif, utile pour comparer les résultats de Google"
@@ -92,57 +97,6 @@
               "titre": "Temu",
               "lien": "www.temu.com",
               "note": "Petits articles et accessoires à prix cassés, livraison plus lente"
-            }
-          ]
-        },
-        {
-          "code": "SGP00-01",
-          "nom": "Web",
-          "sites": [
-            {
-              "titre": "Google Search",
-              "lien": "www.google.com",
-              "note": "Moteur de recherche principal pour trouver une page, un service ou une réponse rapide"
-            },
-            {
-              "titre": "Canva",
-              "lien": "www.canva.com/fr_fr/login",
-              "note": "Créer et modifier visuels, affiches et présentations en ligne depuis son compte"
-            },
-            {
-              "titre": "Google Agenda",
-              "lien": "calendar.google.com/calendar/u/0/r",
-              "note": "Voir et gérer son agenda Google, partagé entre ordinateur et téléphone"
-            },
-            {
-              "titre": "Facebook",
-              "lien": "www.facebook.com",
-              "note": "Garder le contact avec proches et groupes locaux"
-            },
-            {
-              "titre": "Google Docs",
-              "lien": "docs.google.com",
-              "note": "Rédiger et stocker documents en ligne, accessibles depuis tout appareil"
-            },
-            {
-              "titre": "Bing",
-              "lien": "www.bing.com",
-              "note": "Moteur de recherche alternatif, utile pour comparer les résultats de Google"
-            },
-            {
-              "titre": "PagesJaunes",
-              "lien": "www.pagesjaunes.fr",
-              "note": "Trouver un professionnel, un commerce ou un numéro près de chez soi"
-            },
-            {
-              "titre": "GitHub",
-              "lien": "github.com",
-              "note": "Héberger et versionner du code, suivre des projets open source"
-            },
-            {
-              "titre": "Comment Ça Marche",
-              "lien": "www.commentcamarche.net",
-              "note": "Tutoriels informatiques et dépannage pour débutants et avancés"
             }
           ]
         },
