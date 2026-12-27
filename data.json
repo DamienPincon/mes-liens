@@ -14,6 +14,26 @@
               "note": "Commander livres, matériel et produits du quotidien, livrés à domicile"
             },
             {
+              "titre": "Video Netflix",
+              "lien": "www.netflix.com/browse",
+              "note": "Films"
+            },
+            {
+              "titre": "Video C+",
+              "lien": "www.canalplus.com",
+              "note": "Films"
+            },
+            {
+              "titre": "Video Prime",
+              "lien": "www.primevideo.com/region/eu/storefront?tr=fr",
+              "note": "Films"
+            },
+            {
+              "titre": "Video P+",
+              "lien": "www.primevideo.com/region/eu/storefront?tr=fr",
+              "note": "Films"
+            },
+            {
               "titre": "Darty",
               "lien": "www.darty.com",
               "note": "Acheter électroménager et électronique, avec livraison et service après - vente"
