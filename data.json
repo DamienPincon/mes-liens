@@ -9,11 +9,6 @@
           "nom": "- Top -",
           "sites": [
             {
-              "titre": "Perplexity",
-              "lien": "www.perplexity.ai",
-              "note": "Moteur de conversationnel qui cite ses sources"
-            },
-            {
               "titre": "Amazon",
               "lien": "www.amazon.fr",
               "note": "Commander livres, matériel et produits du quotidien, livrés à domicile"
@@ -153,8 +148,13 @@
         },
         {
           "code": "SGP00-02A",
-          "nom": "IA – Assistants généralistes",
+          "nom": "01 IA Assistants généralistes",
           "sites": [
+            {
+              "titre": "Perplexity",
+              "lien": "www.perplexity.ai",
+              "note": "Moteur de conversationnel qui cite ses sources"
+            },            
             {
               "titre": "Gemini",
               "lien": "gemini.google.com",
