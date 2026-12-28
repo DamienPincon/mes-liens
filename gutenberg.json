@@ -1,0 +1,2258 @@
+{
+  "sur_groupes": [
+    {
+      "code": "LIV01",
+      "nom": "Nouvelles et humour",
+      "groupes": [
+        {
+          "code": "LIV01-01",
+          "nom": "Nouvelles réalistes",
+          "sites": [
+            {
+              "titre": "Contes de la Becasse",
+              "lien": "www.gutenberg.org/ebooks/11714.epub3.images",
+              "note": "Maupassant, Guy de"
+            },
+            {
+              "titre": "Boule de Suif",
+              "lien": "www.gutenberg.org/ebooks/10746.epub3.images",
+              "note": "Maupassant, Guy de"
+            },
+            {
+              "titre": "La Maison Tellier",
+              "lien": "www.gutenberg.org/ebooks/11596.epub3.images",
+              "note": "Maupassant, Guy de"
+            },
+            {
+              "titre": "Lettres de mon moulin",
+              "lien": "www.gutenberg.org/ebooks/36780.epub3.images",
+              "note": "Daudet, Alphonse"
+            },
+            {
+              "titre": "Trois contes",
+              "lien": "www.gutenberg.org/ebooks/12065.epub3.images",
+              "note": "Flaubert, Gustave"
+            }
+          ]
+        },
+        {
+          "code": "LIV01-02",
+          "nom": "Nouvelles sombres",
+          "sites": [
+            {
+              "titre": "Le Horla",
+              "lien": "www.gutenberg.org/ebooks/10775.epub3.images",
+              "note": "Maupassant, Guy de"
+            },
+            {
+              "titre": "Histoires extraordinaires",
+              "lien": "www.gutenberg.org/ebooks/20761.epub3.images",
+              "note": "Poe, Edgar Allan"
+            },
+            {
+              "titre": "Nouvelles histoires extraordinaires",
+              "lien": "www.gutenberg.org/ebooks/20790.epub3.images",
+              "note": "Poe, Edgar Allan"
+            },
+            {
+              "titre": "Contes cruels",
+              "lien": "www.gutenberg.org/ebooks/62874.epub3.images",
+              "note": "Villiers de L'Isle-Adam, Auguste, comte de"
+            },
+            {
+              "titre": "Quatre contes de Prosper Mérimée",
+              "lien": "www.gutenberg.org/ebooks/14115.epub3.images",
+              "note": "Mérimée, Prosper"
+            }
+          ]
+        },
+        {
+          "code": "LIV01-03",
+          "nom": "Contes drôles",
+          "sites": [
+            {
+              "titre": "À se tordre: Histoires chatnoiresques",
+              "lien": "www.gutenberg.org/ebooks/13834.epub3.images",
+              "note": "Allais, Alphonse"
+            },
+            {
+              "titre": "Deux et deux font cinq (2 + 2 = 5) oeuvres anthumes",
+              "lien": "www.gutenberg.org/ebooks/23444.epub3.images",
+              "note": "Allais, Alphonse"
+            },
+            {
+              "titre": "Pour cause de fin de bail OEuvres anthumes",
+              "lien": "www.gutenberg.org/ebooks/22111.epub3.images",
+              "note": "Allais, Alphonse"
+            },
+            {
+              "titre": "Contes humoristiques - Tome I",
+              "lien": "www.gutenberg.org/ebooks/18262.epub3.images",
+              "note": "Allais, Alphonse"
+            },
+            {
+              "titre": "Dictionnaire des idées reçues",
+              "lien": "www.gutenberg.org/ebooks/14156.epub3.images",
+              "note": "Flaubert, Gustave"
+            }
+          ]
+        },
+        {
+          "code": "LIV01-04",
+          "nom": "Romans et théâtre comiques",
+          "sites": [
+            {
+              "titre": "Messieurs les ronds-de-cuir",
+              "lien": "www.gutenberg.org/ebooks/74861.epub3.images",
+              "note": "Courteline, Georges"
+            },
+            {
+              "titre": "Ubu Roi, ou, les Polonais",
+              "lien": "www.gutenberg.org/ebooks/16884.epub3.images",
+              "note": "Jarry, Alfred"
+            },
+            {
+              "titre": "Aventures de Baron de Münchausen",
+              "lien": "www.gutenberg.org/ebooks/50398.epub3.images",
+              "note": "Raspe, Rudolf Erich"
+            },
+            {
+              "titre": "Tartarin de Tarascon",
+              "lien": "www.gutenberg.org/ebooks/10687.epub3.images",
+              "note": "Daudet, Alphonse. Édition scolaire avec notes en anglais"
+            },
+            {
+              "titre": "La faune des plateaux",
+              "lien": "www.gutenberg.org/ebooks/72205.epub3.images",
+              "note": "Bernard, Tristan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV02",
+      "nom": "Roman classique",
+      "groupes": [
+        {
+          "code": "LIV02-01",
+          "nom": "Réalisme",
+          "sites": [
+            {
+              "titre": "Madame Bovary",
+              "lien": "www.gutenberg.org/ebooks/14155.epub3.images",
+              "note": "Flaubert, Gustave"
+            },
+            {
+              "titre": "Le rouge et le noir: chronique du XIXe siècle",
+              "lien": "www.gutenberg.org/ebooks/798.epub3.images",
+              "note": "Stendhal"
+            },
+            {
+              "titre": "Eugénie Grandet",
+              "lien": "www.gutenberg.org/ebooks/11049.epub3.images",
+              "note": "Balzac, Honoré de"
+            },
+            {
+              "titre": "Une vie",
+              "lien": "www.gutenberg.org/ebooks/17457.epub3.images",
+              "note": "Maupassant, Guy de"
+            },
+            {
+              "titre": "Germinal",
+              "lien": "www.gutenberg.org/ebooks/5711.epub3.images",
+              "note": "Zola, Émile"
+            }
+          ]
+        },
+        {
+          "code": "LIV02-02",
+          "nom": "Romantisme",
+          "sites": [
+            {
+              "titre": "La Chartreuse De Parme",
+              "lien": "www.gutenberg.org/ebooks/796.epub3.images",
+              "note": "Stendhal"
+            },
+            {
+              "titre": "Les misérables Tome I: Fantine",
+              "lien": "www.gutenberg.org/ebooks/17489.epub3.images",
+              "note": "Hugo, Victor"
+            },
+            {
+              "titre": "Notre-Dame de Paris",
+              "lien": "www.gutenberg.org/ebooks/19657.epub3.images",
+              "note": "Hugo, Victor"
+            },
+            {
+              "titre": "Adolphe",
+              "lien": "www.gutenberg.org/ebooks/13861.epub3.images",
+              "note": "Constant, Benjamin"
+            },
+            {
+              "titre": "Cinq-Mars; ou, Une conjuration sous Louis XIII (Tome 1 of 2)",
+              "lien": "www.gutenberg.org/ebooks/44198.epub3.images",
+              "note": "Vigny, Alfred de"
+            }
+          ]
+        },
+        {
+          "code": "LIV02-03",
+          "nom": "Roman de mœurs",
+          "sites": [
+            {
+              "titre": "La princesse de Clèves",
+              "lien": "www.gutenberg.org/ebooks/18797.epub3.images",
+              "note": "La Fayette, Madame de (Marie-Madeleine Pioche de La Vergne)"
+            },
+            {
+              "titre": "L'Assommoir",
+              "lien": "www.gutenberg.org/ebooks/6497.epub3.images",
+              "note": "Zola, Émile"
+            },
+            {
+              "titre": "Nana",
+              "lien": "www.gutenberg.org/ebooks/5250.epub3.images",
+              "note": "Zola, Émile"
+            },
+            {
+              "titre": "Cara",
+              "lien": "www.gutenberg.org/ebooks/13027.epub3.images",
+              "note": "Malot, Hector"
+            },
+            {
+              "titre": "Le Ventre de Paris",
+              "lien": "www.gutenberg.org/ebooks/6470.epub3.images",
+              "note": "Zola, Émile"
+            }
+          ]
+        },
+        {
+          "code": "LIV02-04",
+          "nom": "Roman historique",
+          "sites": [
+            {
+              "titre": "Quatrevingt-Treize",
+              "lien": "www.gutenberg.org/ebooks/9645.epub3.images",
+              "note": "Hugo, Victor"
+            },
+            {
+              "titre": "Le comte de Monte-Cristo, Tome I",
+              "lien": "www.gutenberg.org/ebooks/17989.epub3.images",
+              "note": "Dumas, Alexandre"
+            },
+            {
+              "titre": "Le capitaine Fracasse",
+              "lien": "www.gutenberg.org/ebooks/60746.epub3.images",
+              "note": "Gautier, Théophile"
+            },
+            {
+              "titre": "Les compagnons de Jéhu",
+              "lien": "www.gutenberg.org/ebooks/13819.epub3.images",
+              "note": "Dumas, Alexandre"
+            },
+            {
+              "titre": "Ivanhoe (1/4) Le retour du croisé",
+              "lien": "www.gutenberg.org/ebooks/33315.epub3.images",
+              "note": "Scott, Walter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV03",
+      "nom": "Aventure",
+      "groupes": [
+        {
+          "code": "LIV03-01",
+          "nom": "Mer",
+          "sites": [
+            {
+              "titre": "Vingt Mille Lieues Sous Les Mers — Part 1",
+              "lien": "www.gutenberg.org/ebooks/5095.epub3.images",
+              "note": "Verne, Jules"
+            },
+            {
+              "titre": "L'île au trésor",
+              "lien": "www.gutenberg.org/ebooks/76225.epub3.images",
+              "note": "Stevenson, Robert Louis"
+            },
+            {
+              "titre": "Pêcheur d'Islande",
+              "lien": "www.gutenberg.org/ebooks/4785.epub3.images",
+              "note": "Loti, Pierre"
+            },
+            {
+              "titre": "Le Négrier, Vol. I Aventures de mer",
+              "lien": "www.gutenberg.org/ebooks/17714.epub3.images",
+              "note": "Corbière, Edouard"
+            },
+            {
+              "titre": "Scènes de mer, Tome I",
+              "lien": "www.gutenberg.org/ebooks/18111.epub3.images",
+              "note": "Corbière, Edouard"
+            }
+          ]
+        },
+        {
+          "code": "LIV03-02",
+          "nom": "Exploration",
+          "sites": [
+            {
+              "titre": "Le tour du monde en quatre-vingts jours",
+              "lien": "www.gutenberg.org/ebooks/800.epub3.images",
+              "note": "Verne, Jules"
+            },
+            {
+              "titre": "Voyage au Centre de la Terre",
+              "lien": "www.gutenberg.org/ebooks/4791.epub3.images",
+              "note": "Verne, Jules"
+            },
+            {
+              "titre": "Cinq Semaines En Ballon",
+              "lien": "www.gutenberg.org/ebooks/4548.epub3.images",
+              "note": "Verne, Jules"
+            },
+            {
+              "titre": "Michel Strogoff: De Moscou a Irkoutsk",
+              "lien": "www.gutenberg.org/ebooks/7442.epub3.images",
+              "note": "Verne, Jules"
+            },
+            {
+              "titre": "La Jangada: Huit cent lieues sur l'Amazone",
+              "lien": "www.gutenberg.org/ebooks/14806.epub3.images",
+              "note": "Verne, Jules"
+            }
+          ]
+        },
+        {
+          "code": "LIV03-03",
+          "nom": "Cape et épée",
+          "sites": [
+            {
+              "titre": "Les trois mousquetaires",
+              "lien": "www.gutenberg.org/ebooks/13951.epub3.images",
+              "note": "Dumas, Alexandre"
+            },
+            {
+              "titre": "Les Pardaillan — Tome 01",
+              "lien": "www.gutenberg.org/ebooks/13207.epub3.images",
+              "note": "Zévaco, Michel"
+            },
+            {
+              "titre": "Le Bossu: Aventures de Cape et d'Épée. Volume 1",
+              "lien": "www.gutenberg.org/ebooks/31939.epub3.images",
+              "note": "Féval, Paul"
+            },
+            {
+              "titre": "La Tulipe Noire",
+              "lien": "www.gutenberg.org/ebooks/1910.epub3.images",
+              "note": "Dumas, Alexandre"
+            },
+            {
+              "titre": "Le serment des hommes rouges: Aventures d'un enfant de Paris",
+              "lien": "www.gutenberg.org/ebooks/15811.epub3.images",
+              "note": "Ponson du Terrail"
+            }
+          ]
+        },
+        {
+          "code": "LIV03-04",
+          "nom": "Far West",
+          "sites": [
+            {
+              "titre": "Les chasseurs de chevelures",
+              "lien": "www.gutenberg.org/ebooks/10682.epub3.images",
+              "note": "Reid, Mayne"
+            },
+            {
+              "titre": "Le dernier des mohicans: Le roman de Bas-de-cuir",
+              "lien": "www.gutenberg.org/ebooks/16236.epub3.images",
+              "note": "Cooper, James Fenimore"
+            },
+            {
+              "titre": "Jim l'indien",
+              "lien": "www.gutenberg.org/ebooks/13598.epub3.images",
+              "note": "Auriac, J. Berlioz d' (Jules Berlioz)"
+            },
+            {
+              "titre": "Cœur de panthère",
+              "lien": "www.gutenberg.org/ebooks/36460.epub3.images",
+              "note": "Aimard, Gustave"
+            },
+            {
+              "titre": "L'éclaireur",
+              "lien": "www.gutenberg.org/ebooks/47903.epub3.images",
+              "note": "Aimard, Gustave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV04",
+      "nom": "Science-fiction",
+      "groupes": [
+        {
+          "code": "LIV04-01",
+          "nom": "Espace",
+          "sites": [
+            {
+              "titre": "De la terre à la lune: trajet direct en 97 heures 20 minutes",
+              "lien": "www.gutenberg.org/ebooks/799.epub3.images",
+              "note": "Verne, Jules"
+            },
+            {
+              "titre": "Autour de la Lune",
+              "lien": "www.gutenberg.org/ebooks/4717.epub3.images",
+              "note": "Verne, Jules"
+            },
+            {
+              "titre": "L'autre monde; ou, Histoire comique des Etats et Empires de la Lune",
+              "lien": "www.gutenberg.org/ebooks/51338.epub3.images",
+              "note": "Cyrano de Bergerac"
+            },
+            {
+              "titre": "Aventures extraordinaires d'un savant russe; I. La lune",
+              "lien": "www.gutenberg.org/ebooks/19738.epub3.images",
+              "note": "Le Faure, Georges"
+            },
+            {
+              "titre": "La guerre des mondes",
+              "lien": "www.gutenberg.org/ebooks/60656.epub3.images",
+              "note": "Wells, H. G. (Herbert George)"
+            }
+          ]
+        },
+        {
+          "code": "LIV04-02",
+          "nom": "Futur",
+          "sites": [
+            {
+              "titre": "Le Vingtième Siècle: La Vie Électrique",
+              "lien": "www.gutenberg.org/ebooks/35103.epub3.images",
+              "note": "Robida, Albert"
+            },
+            {
+              "titre": "Le monde tel qu'il sera",
+              "lien": "www.gutenberg.org/ebooks/60891.epub3.images",
+              "note": "Souvestre, Émile"
+            },
+            {
+              "titre": "L'Ève future",
+              "lien": "www.gutenberg.org/ebooks/26681.epub3.images",
+              "note": "Villiers de L'Isle-Adam, Auguste, comte de"
+            },
+            {
+              "titre": "La Mort de la Terre, roman, suivi de contes",
+              "lien": "www.gutenberg.org/ebooks/57687.epub3.images",
+              "note": "Rosny, J.-H., aîné"
+            },
+            {
+              "titre": "Les Xipéhuz",
+              "lien": "www.gutenberg.org/ebooks/65845.epub3.images",
+              "note": "Rosny, J.-H., aîné"
+            }
+          ]
+        },
+        {
+          "code": "LIV04-03",
+          "nom": "Savants",
+          "sites": [
+            {
+              "titre": "Les Cinq Cents Millions De La Bégum",
+              "lien": "www.gutenberg.org/ebooks/4968.epub3.images",
+              "note": "Verne, Jules"
+            },
+            {
+              "titre": "La chasse au météore",
+              "lien": "www.gutenberg.org/ebooks/76724.epub3.images",
+              "note": "Verne, Jules"
+            },
+            {
+              "titre": "Uranie",
+              "lien": "www.gutenberg.org/ebooks/52933.epub3.images",
+              "note": "Flammarion, Camille"
+            },
+            {
+              "titre": "Tribulat Bonhomet",
+              "lien": "www.gutenberg.org/ebooks/17399.epub3.images",
+              "note": "Villiers de L'Isle-Adam, Auguste, comte de"
+            }
+          ]
+        },
+        {
+          "code": "LIV04-04",
+          "nom": "Mondes perdus",
+          "sites": [
+            {
+              "titre": "L'île mystérieuse",
+              "lien": "www.gutenberg.org/ebooks/14287.epub3.images",
+              "note": "Verne, Jules"
+            },
+            {
+              "titre": "La Guerre du Feu: Roman des âges farouches",
+              "lien": "www.gutenberg.org/ebooks/61274.epub3.images",
+              "note": "Rosny, J.-H., aîné"
+            },
+            {
+              "titre": "Scènes préhistoriques",
+              "lien": "www.gutenberg.org/ebooks/27304.epub3.images",
+              "note": "Rosny, J.-H., aîné"
+            },
+            {
+              "titre": "Histoires grotesques et sérieuses",
+              "lien": "www.gutenberg.org/ebooks/48383.epub3.images",
+              "note": "Poe, Edgar Allan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV05",
+      "nom": "Policier",
+      "groupes": [
+        {
+          "code": "LIV05-01",
+          "nom": "Enquêtes",
+          "sites": [
+            {
+              "titre": "L'affaire Lerouge",
+              "lien": "www.gutenberg.org/ebooks/15579.epub3.images",
+              "note": "Gaboriau, Emile"
+            },
+            {
+              "titre": "Monsieur Lecoq — Volume 1 L'enquête",
+              "lien": "www.gutenberg.org/ebooks/8650.epub3.images",
+              "note": "Gaboriau, Emile"
+            },
+            {
+              "titre": "Le mystère de la chambre jaune",
+              "lien": "www.gutenberg.org/ebooks/13765.epub3.images",
+              "note": "Leroux, Gaston"
+            },
+            {
+              "titre": "Le parfum de la dame en noir",
+              "lien": "www.gutenberg.org/ebooks/15554.epub3.images",
+              "note": "Leroux, Gaston"
+            },
+            {
+              "titre": "Mémoires de Vidocq, chef de la police de Sureté jusqu'en 1827, tome I",
+              "lien": "www.gutenberg.org/ebooks/38057.epub3.images",
+              "note": "Vidocq, Eugène François"
+            }
+          ]
+        },
+        {
+          "code": "LIV05-02",
+          "nom": "Voleurs",
+          "sites": [
+            {
+              "titre": "Arsène Lupin, gentleman-cambrioleur",
+              "lien": "www.gutenberg.org/ebooks/32854.epub3.images",
+              "note": "Leblanc, Maurice"
+            },
+            {
+              "titre": "Plus fort que Sherlock Holmès",
+              "lien": "www.gutenberg.org/ebooks/11622.epub3.images",
+              "note": "Twain, Mark"
+            },
+            {
+              "titre": "La corde au cou",
+              "lien": "www.gutenberg.org/ebooks/15107.epub3.images",
+              "note": "Gaboriau, Emile"
+            },
+            {
+              "titre": "L'argent des autres: 1. Les hommes de paille",
+              "lien": "www.gutenberg.org/ebooks/11588.epub3.images",
+              "note": "Gaboriau, Emile"
+            }
+          ]
+        },
+        {
+          "code": "LIV05-03",
+          "nom": "Judiciaire",
+          "sites": [
+            {
+              "titre": "Le juif errant - Tome I",
+              "lien": "www.gutenberg.org/ebooks/15295.epub3.images",
+              "note": "Sue, Eugène"
+            },
+            {
+              "titre": "Les mystères de Paris, Tome I",
+              "lien": "www.gutenberg.org/ebooks/18921.epub3.images",
+              "note": "Sue, Eugène"
+            },
+            {
+              "titre": "Le dernier vivant",
+              "lien": "www.gutenberg.org/ebooks/18494.epub3.images",
+              "note": "Féval, Paul"
+            },
+            {
+              "titre": "La clique dorée",
+              "lien": "www.gutenberg.org/ebooks/31054.epub3.images",
+              "note": "Gaboriau, Emile"
+            }
+          ]
+        },
+        {
+          "code": "LIV05-04",
+          "nom": "Mystère",
+          "sites": [
+            {
+              "titre": "Le fauteuil hanté",
+              "lien": "www.gutenberg.org/ebooks/19035.epub3.images",
+              "note": "Leroux, Gaston"
+            },
+            {
+              "titre": "Le chateâu des Carpathes",
+              "lien": "www.gutenberg.org/ebooks/5082.epub3.images",
+              "note": "Verne, Jules"
+            },
+            {
+              "titre": "La Poupée Sanglante",
+              "lien": "www.gutenberg.org/ebooks/65878.epub3.images",
+              "note": "Leroux, Gaston"
+            },
+            {
+              "titre": "Le Fantôme de l'Opéra",
+              "lien": "www.gutenberg.org/ebooks/62215.epub3.images",
+              "note": "Leroux, Gaston"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV06",
+      "nom": "Fantastique",
+      "groupes": [
+        {
+          "code": "LIV06-01",
+          "nom": "Fantômes",
+          "sites": [
+            {
+              "titre": "La vampire",
+              "lien": "www.gutenberg.org/ebooks/10053.epub3.images",
+              "note": "Féval, Paul"
+            },
+            {
+              "titre": "Infernaliana Anecdotes, petits romans, nouvelles et contes sur les revenans, les spectres, les démons et les vampires",
+              "lien": "www.gutenberg.org/ebooks/18089.epub3.images",
+              "note": "Nodier, Charles"
+            },
+            {
+              "titre": "Smarra ou les démons de la nuit: Songes romantiques",
+              "lien": "www.gutenberg.org/ebooks/18083.epub3.images",
+              "note": "Nodier, Charles"
+            },
+            {
+              "titre": "Le diable amoureux",
+              "lien": "www.gutenberg.org/ebooks/52611.epub3.images",
+              "note": "Cazotte, Jacques"
+            }
+          ]
+        },
+        {
+          "code": "LIV06-02",
+          "nom": "Folie",
+          "sites": [
+            {
+              "titre": "Le rêve et la vie - Les filles du feu - La bohème galante",
+              "lien": "www.gutenberg.org/ebooks/55554.epub3.images",
+              "note": "Nerval, Gérard de"
+            },
+            {
+              "titre": "Frankenstein, ou le Prométhée moderne Volume 1 (of 3)",
+              "lien": "www.gutenberg.org/ebooks/62404.epub3.images",
+              "note": "Shelley, Mary Wollstonecraft"
+            },
+            {
+              "titre": "Le cas étrange du docteur Jekyll; Un logement pour la nuit",
+              "lien": "www.gutenberg.org/ebooks/76412.epub3.images",
+              "note": "Stevenson, Robert Louis"
+            },
+            {
+              "titre": "Thérèse Raquin",
+              "lien": "www.gutenberg.org/ebooks/7461.epub3.images",
+              "note": "Zola, Émile"
+            }
+          ]
+        },
+        {
+          "code": "LIV06-03",
+          "nom": "Légendes",
+          "sites": [
+            {
+              "titre": "Vieilles Histoires du Pays Breton",
+              "lien": "www.gutenberg.org/ebooks/62272.epub3.images",
+              "note": "Le Braz, Anatole"
+            },
+            {
+              "titre": "Au pays des pardons",
+              "lien": "www.gutenberg.org/ebooks/66682.epub3.images",
+              "note": "Le Braz, Anatole"
+            },
+            {
+              "titre": "Le sang de la sirène",
+              "lien": "www.gutenberg.org/ebooks/61718.epub3.images",
+              "note": "Le Braz, Anatole"
+            },
+            {
+              "titre": "La mythologie du Rhin",
+              "lien": "www.gutenberg.org/ebooks/56265.epub3.images",
+              "note": "Saintine, X.-B. (Xavier-Boniface)"
+            }
+          ]
+        },
+        {
+          "code": "LIV06-04",
+          "nom": "Merveilleux",
+          "sites": [
+            {
+              "titre": "Contes merveilleux, Tome I",
+              "lien": "www.gutenberg.org/ebooks/18244.epub3.images",
+              "note": "Andersen, H. C. (Hans Christian)"
+            },
+            {
+              "titre": "Contes merveilleux, Tome II",
+              "lien": "www.gutenberg.org/ebooks/18245.epub3.images",
+              "note": "Andersen, H. C. (Hans Christian)"
+            },
+            {
+              "titre": "Nouveaux contes de fées pour les petits enfants",
+              "lien": "www.gutenberg.org/ebooks/14247.epub3.images",
+              "note": "Ségur, Sophie, comtesse de"
+            },
+            {
+              "titre": "Histoire d'un casse-noisette",
+              "lien": "www.gutenberg.org/ebooks/5104.epub3.images",
+              "note": "Dumas, Alexandre"
+            },
+            {
+              "titre": "Contes d'une grand-mère",
+              "lien": "www.gutenberg.org/ebooks/12338.epub3.images",
+              "note": "Sand, George"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV07",
+      "nom": "Théâtre",
+      "groupes": [
+        {
+          "code": "LIV07-01",
+          "nom": "Comédie",
+          "sites": [
+            {
+              "titre": "L'Avare",
+              "lien": "www.gutenberg.org/ebooks/6318.epub3.images",
+              "note": "Molière"
+            },
+            {
+              "titre": "Les Précieuses ridicules",
+              "lien": "www.gutenberg.org/ebooks/5318.epub3.images",
+              "note": "Molière"
+            },
+            {
+              "titre": "Le médecin malgré lui",
+              "lien": "www.gutenberg.org/ebooks/20498.epub3.images",
+              "note": "Molière"
+            },
+            {
+              "titre": "La Folle Journée ou le Mariage de Figaro",
+              "lien": "www.gutenberg.org/ebooks/20577.epub3.images",
+              "note": "Beaumarchais, Pierre Augustin Caron de"
+            },
+            {
+              "titre": "Le Voyage de Monsieur Perrichon: Comédie en quatre actes",
+              "lien": "www.gutenberg.org/ebooks/9453.epub3.images",
+              "note": "Labiche, Eugène"
+            }
+          ]
+        },
+        {
+          "code": "LIV07-02",
+          "nom": "Tragédie",
+          "sites": [
+            {
+              "titre": "Mithridate",
+              "lien": "www.gutenberg.org/ebooks/27625.epub3.images",
+              "note": "Racine, Jean"
+            },
+            {
+              "titre": "L'Iliade",
+              "lien": "www.gutenberg.org/ebooks/14285.epub3.images",
+              "note": "Homer, 751? BCE-651? BCE"
+            },
+            {
+              "titre": "Roméo et Juliette Tragédie",
+              "lien": "www.gutenberg.org/ebooks/18143.epub3.images",
+              "note": "Shakespeare, William"
+            },
+            {
+              "titre": "Hamlet",
+              "lien": "www.gutenberg.org/ebooks/15032.epub3.images",
+              "note": "Shakespeare, William"
+            },
+            {
+              "titre": "Le roi Lear",
+              "lien": "www.gutenberg.org/ebooks/18312.epub3.images",
+              "note": "Shakespeare, William"
+            }
+          ]
+        },
+        {
+          "code": "LIV07-03",
+          "nom": "Drame",
+          "sites": [
+            {
+              "titre": "Cyrano de Bergerac",
+              "lien": "www.gutenberg.org/ebooks/1256.epub3.images",
+              "note": "Rostand, Edmond"
+            },
+            {
+              "titre": "Hernani",
+              "lien": "www.gutenberg.org/ebooks/9976.epub3.images",
+              "note": "Hugo, Victor"
+            },
+            {
+              "titre": "Ruy Blas: Drame",
+              "lien": "www.gutenberg.org/ebooks/60354.epub3.images",
+              "note": "Hugo, Victor"
+            },
+            {
+              "titre": "L'Aiglon: Drame en six actes, en vers",
+              "lien": "www.gutenberg.org/ebooks/66793.epub3.images",
+              "note": "Rostand, Edmond"
+            },
+            {
+              "titre": "La Samaritaine, évangile en trois tableaux, en vers",
+              "lien": "www.gutenberg.org/ebooks/58260.epub3.images",
+              "note": "Rostand, Edmond"
+            }
+          ]
+        },
+        {
+          "code": "LIV07-04",
+          "nom": "Vaudeville",
+          "sites": [
+            {
+              "titre": "Les Romanesques: comédie en trois actes en vers",
+              "lien": "www.gutenberg.org/ebooks/57839.epub3.images",
+              "note": "Rostand, Edmond"
+            },
+            {
+              "titre": "Le Mariage forcé",
+              "lien": "www.gutenberg.org/ebooks/5178.epub3.images",
+              "note": "Molière"
+            },
+            {
+              "titre": "Sganarelle, ou le Cocu imaginaire",
+              "lien": "www.gutenberg.org/ebooks/5644.epub3.images",
+              "note": "Molière"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV08",
+      "nom": "Poésie",
+      "groupes": [
+        {
+          "code": "LIV08-01",
+          "nom": "Classique",
+          "sites": [
+            {
+              "titre": "Fables de La Fontaine",
+              "lien": "www.gutenberg.org/ebooks/56327.epub3.images",
+              "note": "La Fontaine, Jean de"
+            },
+            {
+              "titre": "Œuvres complètes de François Villon Suivies d'un choix des poésies de ses disciples",
+              "lien": "www.gutenberg.org/ebooks/12246.epub3.images",
+              "note": "Villon, François"
+            },
+            {
+              "titre": "Le Lutrin, poème héroï-comique",
+              "lien": "www.gutenberg.org/ebooks/5158.epub3.images",
+              "note": "Boileau Despréaux, Nicolas"
+            },
+            {
+              "titre": "Fables de Florian",
+              "lien": "www.gutenberg.org/ebooks/58251.epub3.images",
+              "note": "Florian"
+            },
+            {
+              "titre": "Poésies choisies de André Chénier",
+              "lien": "www.gutenberg.org/ebooks/17899.epub3.images",
+              "note": "Chénier, André"
+            }
+          ]
+        },
+        {
+          "code": "LIV08-02",
+          "nom": "Romantique",
+          "sites": [
+            {
+              "titre": "Les contemplations: Autrefois, 1830-1843",
+              "lien": "www.gutenberg.org/ebooks/29843.epub3.images",
+              "note": "Hugo, Victor"
+            },
+            {
+              "titre": "Les contemplations: Aujourd'hui, 1843-1856",
+              "lien": "www.gutenberg.org/ebooks/29844.epub3.images",
+              "note": "Hugo, Victor"
+            },
+            {
+              "titre": "La Comédie de la mort",
+              "lien": "www.gutenberg.org/ebooks/10442.epub3.images",
+              "note": "Gautier, Théophile"
+            },
+            {
+              "titre": "Poésies de Charles d'Orléans",
+              "lien": "www.gutenberg.org/ebooks/14343.epub3.images",
+              "note": "Charles, d'Orléans"
+            }
+          ]
+        },
+        {
+          "code": "LIV08-03",
+          "nom": "Symboliste",
+          "sites": [
+            {
+              "titre": "Les Fleurs du Mal",
+              "lien": "www.gutenberg.org/ebooks/6099.epub3.images",
+              "note": "Baudelaire, Charles"
+            },
+            {
+              "titre": "Une saison en enfer",
+              "lien": "www.gutenberg.org/ebooks/56668.epub3.images",
+              "note": "Rimbaud, Arthur"
+            },
+            {
+              "titre": "Poésies complètes, avec préface de Paul Verlaine et notes de l'éditeur",
+              "lien": "www.gutenberg.org/ebooks/29302.epub3.images",
+              "note": "Rimbaud, Arthur"
+            },
+            {
+              "titre": "Émaux et Camées",
+              "lien": "www.gutenberg.org/ebooks/37733.epub3.images",
+              "note": "Gautier, Théophile"
+            },
+            {
+              "titre": "Les amours jaunes",
+              "lien": "www.gutenberg.org/ebooks/16883.epub3.images",
+              "note": "Corbière, Tristan"
+            }
+          ]
+        },
+        {
+          "code": "LIV08-04",
+          "nom": "Fables",
+          "sites": [
+            {
+              "titre": "Fables de La Fontaine. Tome Premier",
+              "lien": "www.gutenberg.org/ebooks/17941.epub3.images",
+              "note": "La Fontaine, Jean de"
+            },
+            {
+              "titre": "Fables de La Fontaine. Tome Second",
+              "lien": "www.gutenberg.org/ebooks/17942.epub3.images",
+              "note": "La Fontaine, Jean de"
+            },
+            {
+              "titre": "Fables de Florian",
+              "lien": "www.gutenberg.org/ebooks/58251.epub3.images",
+              "note": "Florian"
+            },
+            {
+              "titre": "Fables de La Fontaine",
+              "lien": "www.gutenberg.org/ebooks/56327.epub3.images",
+              "note": "La Fontaine, Jean de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV09",
+      "nom": "Philosophie",
+      "groupes": [
+        {
+          "code": "LIV09-01",
+          "nom": "Antique",
+          "sites": [
+            {
+              "titre": "Aristophane; Traduction nouvelle, tome premier",
+              "lien": "www.gutenberg.org/ebooks/19075.epub3.images",
+              "note": "Aristophanes, 447? BCE-386? BCE"
+            },
+            {
+              "titre": "Aristophane; Traduction nouvelle, tome second",
+              "lien": "www.gutenberg.org/ebooks/20664.epub3.images",
+              "note": "Aristophanes, 447? BCE-386? BCE"
+            }
+          ]
+        },
+        {
+          "code": "LIV09-02",
+          "nom": "Lumières",
+          "sites": [
+            {
+              "titre": "Candide, ou l'optimisme",
+              "lien": "www.gutenberg.org/ebooks/4650.epub3.images",
+              "note": "Voltaire"
+            },
+            {
+              "titre": "Zadig, ou la Destinée, histoire orientale",
+              "lien": "www.gutenberg.org/ebooks/4647.epub3.images",
+              "note": "Voltaire"
+            },
+            {
+              "titre": "Le neveu de Rameau",
+              "lien": "www.gutenberg.org/ebooks/13862.epub3.images",
+              "note": "Diderot, Denis"
+            },
+            {
+              "titre": "Lettres persanes, tome I",
+              "lien": "www.gutenberg.org/ebooks/30268.epub3.images",
+              "note": "Montesquieu, Charles de Secondat, baron de"
+            },
+            {
+              "titre": "Esprit des lois livres I à V, précédés d'une introduction de l'éditeur",
+              "lien": "www.gutenberg.org/ebooks/27573.epub3.images",
+              "note": "Montesquieu, Charles de Secondat, baron de"
+            }
+          ]
+        },
+        {
+          "code": "LIV09-03",
+          "nom": "Morale",
+          "sites": [
+            {
+              "titre": "Réflexions ou sentences et maximes morales",
+              "lien": "www.gutenberg.org/ebooks/14913.epub3.images",
+              "note": "La Rochefoucauld, François duc de"
+            },
+            {
+              "titre": "Les caractères",
+              "lien": "www.gutenberg.org/ebooks/17980.epub3.images",
+              "note": "La Bruyère, Jean de"
+            },
+            {
+              "titre": "Discours de la méthode",
+              "lien": "www.gutenberg.org/ebooks/13846.epub3.images",
+              "note": "Descartes, René"
+            },
+            {
+              "titre": "Les Rêveries du Promeneur Solitaire Ouvrage faisant suite aux Confessions",
+              "lien": "www.gutenberg.org/ebooks/65434.epub3.images",
+              "note": "Rousseau, Jean-Jacques"
+            },
+            {
+              "titre": "Aphorismes sur la sagesse dans la vie",
+              "lien": "www.gutenberg.org/ebooks/35444.epub3.images",
+              "note": "Schopenhauer, Arthur"
+            }
+          ]
+        },
+        {
+          "code": "LIV09-04",
+          "nom": "Politique",
+          "sites": [
+            {
+              "titre": "De la Démocratie en Amérique, tome premier et augmentée d'un Avertissement et d'un Examen comparatif de la Démocratie aux États-Unis et en Suisse",
+              "lien": "www.gutenberg.org/ebooks/30513.epub3.images",
+              "note": "Tocqueville, Alexis de"
+            },
+            {
+              "titre": "Esprit des lois livres I à V, précédés d'une introduction de l'éditeur",
+              "lien": "www.gutenberg.org/ebooks/27573.epub3.images",
+              "note": "Montesquieu, Charles de Secondat, baron de"
+            },
+            {
+              "titre": "Dialogue aux enfers entre Machiavel et Montesquieu ou la politique de Machiavel au XIXe Siècle par un contemporain",
+              "lien": "www.gutenberg.org/ebooks/13187.epub3.images",
+              "note": "Joly, Maurice"
+            },
+            {
+              "titre": "Ainsi Parlait Zarathoustra",
+              "lien": "www.gutenberg.org/ebooks/5258.epub3.images",
+              "note": "Nietzsche, Friedrich Wilhelm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV10",
+      "nom": "Histoire",
+      "groupes": [
+        {
+          "code": "LIV10-01",
+          "nom": "Antiquité",
+          "sites": [
+            {
+              "titre": "La Cité Antique Étude sur Le Culte, Le Droit, Les Institutions de la Grèce et de Rome",
+              "lien": "www.gutenberg.org/ebooks/8074.epub3.images",
+              "note": "Fustel de Coulanges"
+            },
+            {
+              "titre": "Panthéon égyptien",
+              "lien": "www.gutenberg.org/ebooks/74228.epub3.images",
+              "note": "Champollion, Jean-François"
+            },
+            {
+              "titre": "Mythes chaldéens",
+              "lien": "www.gutenberg.org/ebooks/13299.epub3.images",
+              "note": "Heuzey, Léon Alexandre"
+            }
+          ]
+        },
+        {
+          "code": "LIV10-02",
+          "nom": "Moyen Âge",
+          "sites": [
+            {
+              "titre": "Histoire du moyen âge 395-1270",
+              "lien": "www.gutenberg.org/ebooks/39429.epub3.images",
+              "note": "Langlois, Charles Victor"
+            },
+            {
+              "titre": "Vie de Jeanne d'Arc. Vol. 1 de 2",
+              "lien": "www.gutenberg.org/ebooks/33692.epub3.images",
+              "note": "France, Anatole"
+            },
+            {
+              "titre": "Vie de Jeanne d'Arc. Vol. 2 de 2",
+              "lien": "www.gutenberg.org/ebooks/33693.epub3.images",
+              "note": "France, Anatole"
+            },
+            {
+              "titre": "Histoire de l'hérésie des Albigeois, et de la sainte guerre entreprise contre eux de l'an 1203 à l'an 1218",
+              "lien": "www.gutenberg.org/ebooks/38313.epub3.images",
+              "note": "Petrus, Sarnensis, -1218"
+            },
+            {
+              "titre": "L'Inquisition médiévale",
+              "lien": "www.gutenberg.org/ebooks/74817.epub3.images",
+              "note": "Guiraud, Jean"
+            }
+          ]
+        },
+        {
+          "code": "LIV10-03",
+          "nom": "Révolution",
+          "sites": [
+            {
+              "titre": "Histoire de la Révolution française, Tome 01",
+              "lien": "www.gutenberg.org/ebooks/9945.epub3.images",
+              "note": "Thiers, Adolphe"
+            },
+            {
+              "titre": "Histoire de la Révolution française, Tome 02",
+              "lien": "www.gutenberg.org/ebooks/9894.epub3.images",
+              "note": "Thiers, Adolphe"
+            },
+            {
+              "titre": "Les Femmes de la Révolution",
+              "lien": "www.gutenberg.org/ebooks/18738.epub3.images",
+              "note": "Michelet, Jules"
+            },
+            {
+              "titre": "Histoire des Montagnards",
+              "lien": "www.gutenberg.org/ebooks/9643.epub3.images",
+              "note": "Esquiros, Alphonse"
+            },
+            {
+              "titre": "Les grands orateurs de la Révolution Mirabeau, Vergniaud, Danton, Robespierre",
+              "lien": "www.gutenberg.org/ebooks/8822.epub3.images",
+              "note": "Aulard, F.-A. (François-Alphonse)"
+            }
+          ]
+        },
+        {
+          "code": "LIV10-04",
+          "nom": "XIXe siècle",
+          "sites": [
+            {
+              "titre": "Histoire de Napoléon et de la Grande-Armée pendant l'année 1812. Tome I",
+              "lien": "www.gutenberg.org/ebooks/19972.epub3.images",
+              "note": "Ségur, Philippe-Paul, comte de"
+            },
+            {
+              "titre": "Mémoires du sergent Bourgogne",
+              "lien": "www.gutenberg.org/ebooks/11176.epub3.images",
+              "note": "Bourgogne, Adrien-Jean-Baptiste-François"
+            },
+            {
+              "titre": "Journal d'un sous-officier, 1870",
+              "lien": "www.gutenberg.org/ebooks/11893.epub3.images",
+              "note": "Delorme, Amédée"
+            },
+            {
+              "titre": "En ballon! Pendant le siege de Paris",
+              "lien": "www.gutenberg.org/ebooks/11038.epub3.images",
+              "note": "Tissandier, Gaston"
+            },
+            {
+              "titre": "L'ancien régime et la révolution",
+              "lien": "www.gutenberg.org/ebooks/54339.epub3.images",
+              "note": "Tocqueville, Alexis de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV11",
+      "nom": "Biographies",
+      "groupes": [
+        {
+          "code": "LIV11-01",
+          "nom": "Mémoires",
+          "sites": [
+            {
+              "titre": "Mémoires d'Outre-Tombe, Tome 1",
+              "lien": "www.gutenberg.org/ebooks/18864.epub3.images",
+              "note": "Chateaubriand, François-René, vicomte de"
+            },
+            {
+              "titre": "Mémoires du duc de Saint-Simon Siècle de Louis XIV, la régence, Louis XV",
+              "lien": "www.gutenberg.org/ebooks/17044.epub3.images",
+              "note": "Saint-Simon, Louis de Rouvroy, duc de"
+            },
+            {
+              "titre": "Histoire de ma Vie, Livre 1 (Vol. 1 - 4)",
+              "lien": "www.gutenberg.org/ebooks/39101.epub3.images",
+              "note": "Sand, George"
+            },
+            {
+              "titre": "Mémoires de Hector Berlioz comprenant ses voyages en Italie, en Allemagne, en Russie et en Angleterre, 1803-1865",
+              "lien": "www.gutenberg.org/ebooks/26370.epub3.images",
+              "note": "Berlioz, Hector"
+            },
+            {
+              "titre": "Mémoires de l'Impératrice Catherine II. Écrits par elle-même",
+              "lien": "www.gutenberg.org/ebooks/44749.epub3.images",
+              "note": "Catherine II, Empress of Russia"
+            }
+          ]
+        },
+        {
+          "code": "LIV11-02",
+          "nom": "Artistes",
+          "sites": [
+            {
+              "titre": "Souvenirs de Madame Louise-Élisabeth Vigée-Lebrun, Tome premier",
+              "lien": "www.gutenberg.org/ebooks/23019.epub3.images",
+              "note": "Vigée-Lebrun, Louise-Elisabeth"
+            },
+            {
+              "titre": "Journal de Eugène Delacroix, Tome 1 (de 3) 1823-1850",
+              "lien": "www.gutenberg.org/ebooks/54020.epub3.images",
+              "note": "Delacroix, Eugène"
+            },
+            {
+              "titre": "La vie de Rossini, tome I",
+              "lien": "www.gutenberg.org/ebooks/30977.epub3.images",
+              "note": "Stendhal"
+            },
+            {
+              "titre": "Vie de Beethoven",
+              "lien": "www.gutenberg.org/ebooks/66878.epub3.images",
+              "note": "Rolland, Romain"
+            }
+          ]
+        },
+        {
+          "code": "LIV11-03",
+          "nom": "Savants",
+          "sites": [
+            {
+              "titre": "Galileo Galilei: sa vie, son procès et ses contemporains",
+              "lien": "www.gutenberg.org/ebooks/79052.epub3.images",
+              "note": "Chasles, Philarète"
+            },
+            {
+              "titre": "Souvenirs entomologiques - Livre I Étude sur l'instinct et les moeurs des insectes",
+              "lien": "www.gutenberg.org/ebooks/16825.epub3.images",
+              "note": "Fabre, Jean-Henri"
+            },
+            {
+              "titre": "Discours de la méthode",
+              "lien": "www.gutenberg.org/ebooks/13846.epub3.images",
+              "note": "Descartes, René"
+            }
+          ]
+        },
+        {
+          "code": "LIV11-04",
+          "nom": "Souverains",
+          "sites": [
+            {
+              "titre": "Histoire de Marie-Antoinette Nouvelle édition revue et augmentée",
+              "lien": "www.gutenberg.org/ebooks/34351.epub3.images",
+              "note": "Goncourt, Edmond de"
+            },
+            {
+              "titre": "Histoire de Marie-Antoinette, Volume 1 (of 2)",
+              "lien": "www.gutenberg.org/ebooks/53502.epub3.images",
+              "note": "La Rocheterie, Maxime de"
+            },
+            {
+              "titre": "La Cour de Louis XIV",
+              "lien": "www.gutenberg.org/ebooks/10689.epub3.images",
+              "note": "Imbert de Saint-Amand"
+            },
+            {
+              "titre": "Louis XIV et Marie Mancini d'après de nouveaux documents",
+              "lien": "www.gutenberg.org/ebooks/50633.epub3.images",
+              "note": "Chantelauze, R. de (Régis)"
+            },
+            {
+              "titre": "Histoire de St. Louis, Roi de France",
+              "lien": "www.gutenberg.org/ebooks/12437.epub3.images",
+              "note": "Bury, Richard Girard de?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV12",
+      "nom": "Voyages",
+      "groupes": [
+        {
+          "code": "LIV12-01",
+          "nom": "Europe",
+          "sites": [
+            {
+              "titre": "Voyage en Espagne",
+              "lien": "www.gutenberg.org/ebooks/33157.epub3.images",
+              "note": "Gautier, Théophile"
+            },
+            {
+              "titre": "La Russie en 1839, Volume I",
+              "lien": "www.gutenberg.org/ebooks/25755.epub3.images",
+              "note": "Custine, Astolphe, marquis de"
+            },
+            {
+              "titre": "Au pays russe",
+              "lien": "www.gutenberg.org/ebooks/56558.epub3.images",
+              "note": "Legras, Jules"
+            },
+            {
+              "titre": "Le Speronare",
+              "lien": "www.gutenberg.org/ebooks/8863.epub3.images",
+              "note": "Dumas, Alexandre"
+            },
+            {
+              "titre": "Les vieilles villes des Flandres: Belgique et Flandre française",
+              "lien": "www.gutenberg.org/ebooks/44931.epub3.images",
+              "note": "Robida, Albert"
+            }
+          ]
+        },
+        {
+          "code": "LIV12-02",
+          "nom": "Asie",
+          "sites": [
+            {
+              "titre": "Voyage en Orient, Volume 2: Les nuits du Ramazan; De Paris à Cythère; Lorely",
+              "lien": "www.gutenberg.org/ebooks/46932.epub3.images",
+              "note": "Nerval, Gérard de"
+            },
+            {
+              "titre": "Vers Ispahan",
+              "lien": "www.gutenberg.org/ebooks/32138.epub3.images",
+              "note": "Loti, Pierre"
+            },
+            {
+              "titre": "Un Pélerin d'Angkor",
+              "lien": "www.gutenberg.org/ebooks/35854.epub3.images",
+              "note": "Loti, Pierre"
+            },
+            {
+              "titre": "Dans l'Inde (de Ceylan au Népal)",
+              "lien": "www.gutenberg.org/ebooks/77993.epub3.images",
+              "note": "Sylvain-Lévi, Désirée"
+            },
+            {
+              "titre": "De Paris à Pékin par terre: Sibérie-Mongolie",
+              "lien": "www.gutenberg.org/ebooks/76221.epub3.images",
+              "note": "Meignan, Victor"
+            }
+          ]
+        },
+        {
+          "code": "LIV12-03",
+          "nom": "Afrique",
+          "sites": [
+            {
+              "titre": "Voyage d'un faux musulman à travers l'Afrique Tombouctou, le Niger, Jenné et le Désert",
+              "lien": "www.gutenberg.org/ebooks/65530.epub3.images",
+              "note": "Caillié, René"
+            },
+            {
+              "titre": "Un été dans le Sahara",
+              "lien": "www.gutenberg.org/ebooks/37914.epub3.images",
+              "note": "Fromentin, Eugène"
+            },
+            {
+              "titre": "Au Sahara",
+              "lien": "www.gutenberg.org/ebooks/70754.epub3.images",
+              "note": "Le Roux, Hugues"
+            },
+            {
+              "titre": "Missions au Sahara, tome 1",
+              "lien": "www.gutenberg.org/ebooks/74092.epub3.images",
+              "note": "Gautier, E. F. (Emile Félix)"
+            },
+            {
+              "titre": "Voyage en Abyssinie et au Harrar",
+              "lien": "www.gutenberg.org/ebooks/73889.epub3.images",
+              "note": "Rimbaud, Arthur"
+            }
+          ]
+        },
+        {
+          "code": "LIV12-04",
+          "nom": "Amériques",
+          "sites": [
+            {
+              "titre": "Voyage dans le nord du Brésil fait durant les années 1613 et 1614",
+              "lien": "www.gutenberg.org/ebooks/67080.epub3.images",
+              "note": "Yves, d'Evreux?"
+            },
+            {
+              "titre": "Terre-Neuve et les Terre-Neuviennes",
+              "lien": "www.gutenberg.org/ebooks/21001.epub3.images",
+              "note": "La Chaume, Henri de"
+            },
+            {
+              "titre": "Une année au désert",
+              "lien": "www.gutenberg.org/ebooks/70084.epub3.images",
+              "note": "Nicaise, Auguste"
+            },
+            {
+              "titre": "Tableau du climat et du sol des États-Unis d'Amérique Suivi d'éclaircissemens sur la Floride, sur la colonie française au Scioto, sur quelques colonies canadiennes, et sur les sauvages",
+              "lien": "www.gutenberg.org/ebooks/46870.epub3.images",
+              "note": "Volney, C.-F. (Constantin-François)"
+            },
+            {
+              "titre": "Vers le cœur de l'Amérique",
+              "lien": "www.gutenberg.org/ebooks/77841.epub3.images",
+              "note": "Wagner, Charles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV13",
+      "nom": "Jeunesse",
+      "groupes": [
+        {
+          "code": "LIV13-01",
+          "nom": "Contes",
+          "sites": [
+            {
+              "titre": "Riquet à la Houppe: Conte",
+              "lien": "www.gutenberg.org/ebooks/17098.epub3.images",
+              "note": "Perrault, Charles"
+            },
+            {
+              "titre": "Nouveaux contes de fées pour les petits enfants",
+              "lien": "www.gutenberg.org/ebooks/14247.epub3.images",
+              "note": "Ségur, Sophie, comtesse de"
+            },
+            {
+              "titre": "Contes, Tome I",
+              "lien": "www.gutenberg.org/ebooks/18367.epub3.images",
+              "note": "Aulnoy, Madame d' (Marie-Catherine)"
+            },
+            {
+              "titre": "Contes d'une grand-mère",
+              "lien": "www.gutenberg.org/ebooks/12338.epub3.images",
+              "note": "Sand, George"
+            },
+            {
+              "titre": "Contes choisis de la famille",
+              "lien": "www.gutenberg.org/ebooks/12250.epub3.images",
+              "note": "Grimm, Jacob"
+            }
+          ]
+        },
+        {
+          "code": "LIV13-02",
+          "nom": "Aventures",
+          "sites": [
+            {
+              "titre": "Aventures d'Alice au pays des merveilles",
+              "lien": "www.gutenberg.org/ebooks/55456.epub3.images",
+              "note": "Carroll, Lewis"
+            },
+            {
+              "titre": "Le livre de la Jungle",
+              "lien": "www.gutenberg.org/ebooks/54183.epub3.images",
+              "note": "Kipling, Rudyard"
+            },
+            {
+              "titre": "La Guerre des Boutons: Roman de ma douzième année",
+              "lien": "www.gutenberg.org/ebooks/56646.epub3.images",
+              "note": "Pergaud, Louis"
+            },
+            {
+              "titre": "Les malheurs de Sophie",
+              "lien": "www.gutenberg.org/ebooks/15058.epub3.images",
+              "note": "Ségur, Sophie, comtesse de"
+            },
+            {
+              "titre": "Les deux nigauds",
+              "lien": "www.gutenberg.org/ebooks/13456.epub3.images",
+              "note": "Ségur, Sophie, comtesse de"
+            }
+          ]
+        },
+        {
+          "code": "LIV13-03",
+          "nom": "Animaux",
+          "sites": [
+            {
+              "titre": "Les Mémoires d'un âne.",
+              "lien": "www.gutenberg.org/ebooks/12783.epub3.images",
+              "note": "Ségur, Sophie, comtesse de"
+            },
+            {
+              "titre": "Le roman de Miraut - Chien de chasse",
+              "lien": "www.gutenberg.org/ebooks/14397.epub3.images",
+              "note": "Pergaud, Louis"
+            },
+            {
+              "titre": "Croc-Blanc",
+              "lien": "www.gutenberg.org/ebooks/65402.epub3.images",
+              "note": "London, Jack"
+            },
+            {
+              "titre": "Kazan",
+              "lien": "www.gutenberg.org/ebooks/72127.epub3.images",
+              "note": "Curwood, James Oliver"
+            },
+            {
+              "titre": "Le Merveilleux voyage de Nils Holgersson à travers la Suède",
+              "lien": "www.gutenberg.org/ebooks/66480.epub3.images",
+              "note": "Lagerlöf, Selma"
+            }
+          ]
+        },
+        {
+          "code": "LIV13-04",
+          "nom": "Éducatif",
+          "sites": [
+            {
+              "titre": "Le tour de la France par deux enfants Devoir et Patrie",
+              "lien": "www.gutenberg.org/ebooks/27782.epub3.images",
+              "note": "Bruno, G."
+            },
+            {
+              "titre": "Les aventures de Télémaque suivies des aventures d'Aristonoüs",
+              "lien": "www.gutenberg.org/ebooks/30779.epub3.images",
+              "note": "Fénelon, François de Salignac de La Mothe-"
+            },
+            {
+              "titre": "Contes à mes petites amies",
+              "lien": "www.gutenberg.org/ebooks/12251.epub3.images",
+              "note": "Bouilly, Jean Nicolas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV14",
+      "nom": "Sciences",
+      "groupes": [
+        {
+          "code": "LIV14-01",
+          "nom": "Astronomie",
+          "sites": [
+            {
+              "titre": "La terre et la lune: forme extérieure et structure interne",
+              "lien": "www.gutenberg.org/ebooks/29397.epub3.images",
+              "note": "Puiseux, P. (Pierre Henri)"
+            },
+            {
+              "titre": "Galileo Galilei: sa vie, son procès et ses contemporains",
+              "lien": "www.gutenberg.org/ebooks/79052.epub3.images",
+              "note": "Chasles, Philarète"
+            }
+          ]
+        },
+        {
+          "code": "LIV14-02",
+          "nom": "Nature",
+          "sites": [
+            {
+              "titre": "Souvenirs entomologiques - Livre I Étude sur l'instinct et les moeurs des insectes",
+              "lien": "www.gutenberg.org/ebooks/16825.epub3.images",
+              "note": "Fabre, Jean-Henri"
+            },
+            {
+              "titre": "Nouveaux souvenirs entomologiques - Livre II Étude sur l'instinct et les moeurs des insectes",
+              "lien": "www.gutenberg.org/ebooks/18081.epub3.images",
+              "note": "Fabre, Jean-Henri"
+            },
+            {
+              "titre": "La mer",
+              "lien": "www.gutenberg.org/ebooks/23279.epub3.images",
+              "note": "Michelet, Jules"
+            },
+            {
+              "titre": "L'oiseau",
+              "lien": "www.gutenberg.org/ebooks/28568.epub3.images",
+              "note": "Michelet, Jules"
+            },
+            {
+              "titre": "Histoire naturelle des oiseaux d'Afrique, t. 1",
+              "lien": "www.gutenberg.org/ebooks/56390.epub3.images",
+              "note": "Le Vaillant, François"
+            }
+          ]
+        },
+        {
+          "code": "LIV14-03",
+          "nom": "Physique",
+          "sites": [
+            {
+              "titre": "Traité élémentaire de chimie, tome 1 Présenté dans un ordre nouveau et d'après les découvertes modernes; avec Figures",
+              "lien": "www.gutenberg.org/ebooks/52487.epub3.images",
+              "note": "Lavoisier, Antoine Laurent"
+            },
+            {
+              "titre": "Traité élémentaire de chimie, tome 2 Présenté dans un ordre nouveau et d'après les découvertes modernes; avec Figures",
+              "lien": "www.gutenberg.org/ebooks/52488.epub3.images",
+              "note": "Lavoisier, Antoine Laurent"
+            },
+            {
+              "titre": "Expériences et observations sur l'électricité faites à Philadelphie en Amérique",
+              "lien": "www.gutenberg.org/ebooks/27610.epub3.images",
+              "note": "Franklin, Benjamin"
+            },
+            {
+              "titre": "Pour comprendre Einstein",
+              "lien": "www.gutenberg.org/ebooks/78128.epub3.images",
+              "note": "Moreux, Théophile"
+            },
+            {
+              "titre": "Einstein et l'univers: Une lueur dans le mystère des choses",
+              "lien": "www.gutenberg.org/ebooks/41903.epub3.images",
+              "note": "Nordmann, Charles"
+            }
+          ]
+        },
+        {
+          "code": "LIV14-04",
+          "nom": "Médecine ancienne",
+          "sites": [
+            {
+              "titre": "Avis au peuple sur sa santé ou traité des maladies les plus fréquentes",
+              "lien": "www.gutenberg.org/ebooks/61258.epub3.images",
+              "note": "Tissot, S. A. D. (Samuel Auguste David). Médecine ancienne : ne pas appliquer"
+            },
+            {
+              "titre": "Introduction à l'étude de la médecine expérimentale",
+              "lien": "www.gutenberg.org/ebooks/16234.epub3.images",
+              "note": "Bernard, Claude"
+            },
+            {
+              "titre": "Étude sur les maladies éteintes et les maladies nouvelles pour servir à l'histoire des évolutions séculaires de la pathologie",
+              "lien": "www.gutenberg.org/ebooks/59140.epub3.images",
+              "note": "Anglada, Charles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV15",
+      "nom": "Cuisine",
+      "groupes": [
+        {
+          "code": "LIV15-01",
+          "nom": "Traités",
+          "sites": [
+            {
+              "titre": "L'Art du Cuisinier, Volume 1",
+              "lien": "www.gutenberg.org/ebooks/64976.epub3.images",
+              "note": "Beauvilliers, A. B. (Antoine B.)"
+            },
+            {
+              "titre": "Traité General de la Cuisine Maigre Potages, entrées et relevés, entremets de légumes, sauces, entremets sucrés, traité de hors d'oeuvre et savoureux",
+              "lien": "www.gutenberg.org/ebooks/6966.epub3.images",
+              "note": "Hélie, Auguste"
+            },
+            {
+              "titre": "Le ménagier de Paris (v. 1 & 2)",
+              "lien": "www.gutenberg.org/ebooks/44070.epub3.images",
+              "note": "Anonymous"
+            },
+            {
+              "titre": "Le viandier de Taillevent",
+              "lien": "www.gutenberg.org/ebooks/26567.epub3.images",
+              "note": "Taillevent"
+            }
+          ]
+        },
+        {
+          "code": "LIV15-02",
+          "nom": "Recettes et conserves",
+          "sites": [
+            {
+              "titre": "Le livre de tous les ménages ou l'art de conserver pendant plusieurs années toutes les substances animales et végétales",
+              "lien": "www.gutenberg.org/ebooks/46022.epub3.images",
+              "note": "Appert, Nicolas. Intérêt historique : ne pas suivre ces méthodes de conservation"
+            },
+            {
+              "titre": "La maniere d'amolir les os, et de faire cuire toutes sortes de viandes en fort peu de temps, & à peu de frais.",
+              "lien": "www.gutenberg.org/ebooks/53183.epub3.images",
+              "note": "Papin, Denis. Intérêt historique : ne pas appliquer"
+            }
+          ]
+        },
+        {
+          "code": "LIV15-03",
+          "nom": "Pâtisserie",
+          "sites": []
+        },
+        {
+          "code": "LIV15-04",
+          "nom": "Gastronomie",
+          "sites": [
+            {
+              "titre": "Physiologie du goût",
+              "lien": "www.gutenberg.org/ebooks/22741.epub3.images",
+              "note": "Brillat-Savarin"
+            },
+            {
+              "titre": "La nouvelle cuisinière bourgeoise: Plaisirs de la table et soucis du ménage",
+              "lien": "www.gutenberg.org/ebooks/66852.epub3.images",
+              "note": "Franc-Nohain"
+            },
+            {
+              "titre": "Petit bréviaire de la Gourmandise",
+              "lien": "www.gutenberg.org/ebooks/67129.epub3.images",
+              "note": "Tailhade, Laurent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV16",
+      "nom": "Jardin et campagne",
+      "groupes": [
+        {
+          "code": "LIV16-01",
+          "nom": "Potager",
+          "sites": [
+            {
+              "titre": "Manuel pratique de Jardinage contenant la manière de cultiver soi-même un jardin ou d'en diriger la culture",
+              "lien": "www.gutenberg.org/ebooks/39889.epub3.images",
+              "note": "Courtois-Gérard"
+            },
+            {
+              "titre": "Histoire des légumes",
+              "lien": "www.gutenberg.org/ebooks/66715.epub3.images",
+              "note": "Gibault, Georges"
+            },
+            {
+              "titre": "Voyage autour de mon jardin",
+              "lien": "www.gutenberg.org/ebooks/38385.epub3.images",
+              "note": "Karr, Alphonse"
+            }
+          ]
+        },
+        {
+          "code": "LIV16-02",
+          "nom": "Fleurs",
+          "sites": [
+            {
+              "titre": "Les fleurs animées - Tome 1",
+              "lien": "www.gutenberg.org/ebooks/54972.epub3.images",
+              "note": "Grandville, J. J."
+            },
+            {
+              "titre": "Les fleurs animées - Tome 2",
+              "lien": "www.gutenberg.org/ebooks/66839.epub3.images",
+              "note": "Grandville, J. J."
+            },
+            {
+              "titre": "L'intelligence des fleurs",
+              "lien": "www.gutenberg.org/ebooks/62114.epub3.images",
+              "note": "Maeterlinck, Maurice"
+            }
+          ]
+        },
+        {
+          "code": "LIV16-03",
+          "nom": "Élevage",
+          "sites": [
+            {
+              "titre": "Les abeilles",
+              "lien": "www.gutenberg.org/ebooks/35445.epub3.images",
+              "note": "Pérez, Jean M."
+            },
+            {
+              "titre": "La vie des abeilles",
+              "lien": "www.gutenberg.org/ebooks/38527.epub3.images",
+              "note": "Maeterlinck, Maurice"
+            }
+          ]
+        },
+        {
+          "code": "LIV16-04",
+          "nom": "Agriculture",
+          "sites": [
+            {
+              "titre": "Voyages en France pendant les années 1787, 1788, 1789",
+              "lien": "www.gutenberg.org/ebooks/15556.epub3.images",
+              "note": "Young, Arthur"
+            },
+            {
+              "titre": "L'art de faire le vin avec les raisins secs",
+              "lien": "www.gutenberg.org/ebooks/42421.epub3.images",
+              "note": "Audibert, J.-F. (Joseph-François)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV17",
+      "nom": "Arts",
+      "groupes": [
+        {
+          "code": "LIV17-01",
+          "nom": "Peinture",
+          "sites": [
+            {
+              "titre": "Histoire de la peinture en Italie",
+              "lien": "www.gutenberg.org/ebooks/48933.epub3.images",
+              "note": "Stendhal"
+            },
+            {
+              "titre": "Traité élémentaire de la peinture, avec 58 figures d'après les dessins originaux de Le Poussin, dont 34 en taille-douce",
+              "lien": "www.gutenberg.org/ebooks/35971.epub3.images",
+              "note": "Leonardo, da Vinci"
+            },
+            {
+              "titre": "Journal de Eugène Delacroix, Tome 1 (de 3) 1823-1850",
+              "lien": "www.gutenberg.org/ebooks/54020.epub3.images",
+              "note": "Delacroix, Eugène"
+            },
+            {
+              "titre": "Les Peintres Provençaux Loubon et son temps - Aiguier - Ricard - Monticelli - Paul Guigou",
+              "lien": "www.gutenberg.org/ebooks/42836.epub3.images",
+              "note": "Gouirand, André"
+            },
+            {
+              "titre": "Le musée du Louvre, tome 1 (of 2)",
+              "lien": "www.gutenberg.org/ebooks/51023.epub3.images",
+              "note": "Dayot, Armand"
+            }
+          ]
+        },
+        {
+          "code": "LIV17-02",
+          "nom": "Musique",
+          "sites": [
+            {
+              "titre": "Histoire de la musique",
+              "lien": "www.gutenberg.org/ebooks/45428.epub3.images",
+              "note": "Lavoix, Henri"
+            },
+            {
+              "titre": "Musiciens d'autrefois",
+              "lien": "www.gutenberg.org/ebooks/39687.epub3.images",
+              "note": "Rolland, Romain"
+            },
+            {
+              "titre": "A travers chants: études musicales, adorations, boutades et critiques",
+              "lien": "www.gutenberg.org/ebooks/37534.epub3.images",
+              "note": "Berlioz, Hector"
+            },
+            {
+              "titre": "Portraits et souvenirs",
+              "lien": "www.gutenberg.org/ebooks/32963.epub3.images",
+              "note": "Saint-Saëns, Camille"
+            },
+            {
+              "titre": "Souvenirs d'un musicien précédés de notes biographiques écrites par lui même",
+              "lien": "www.gutenberg.org/ebooks/60806.epub3.images",
+              "note": "Adam, Adolphe"
+            }
+          ]
+        },
+        {
+          "code": "LIV17-03",
+          "nom": "Architecture",
+          "sites": [
+            {
+              "titre": "Comment on construit une maison",
+              "lien": "www.gutenberg.org/ebooks/26101.epub3.images",
+              "note": "Viollet-le-Duc, Eugène-Emmanuel"
+            },
+            {
+              "titre": "Du style gothique au dix-neuvième siècle",
+              "lien": "www.gutenberg.org/ebooks/18919.epub3.images",
+              "note": "Viollet-le-Duc, Eugène-Emmanuel"
+            },
+            {
+              "titre": "L'Architecture romane",
+              "lien": "www.gutenberg.org/ebooks/64453.epub3.images",
+              "note": "Corroyer, Édouard"
+            },
+            {
+              "titre": "L'Architecture Gothique",
+              "lien": "www.gutenberg.org/ebooks/64867.epub3.images",
+              "note": "Corroyer, Édouard"
+            },
+            {
+              "titre": "Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 1 - (A)",
+              "lien": "www.gutenberg.org/ebooks/30781.epub3.images",
+              "note": "Viollet-le-Duc, Eugène-Emmanuel"
+            }
+          ]
+        },
+        {
+          "code": "LIV17-04",
+          "nom": "Littérature",
+          "sites": [
+            {
+              "titre": "Portraits littéraires, Tome I",
+              "lien": "www.gutenberg.org/ebooks/13594.epub3.images",
+              "note": "Sainte-Beuve, Charles Augustin"
+            },
+            {
+              "titre": "La vie littéraire. Première série",
+              "lien": "www.gutenberg.org/ebooks/19249.epub3.images",
+              "note": "France, Anatole"
+            },
+            {
+              "titre": "Préfaces et manifestes littéraires",
+              "lien": "www.gutenberg.org/ebooks/37051.epub3.images",
+              "note": "Goncourt, Edmond de"
+            },
+            {
+              "titre": "Littérature Française (Première Année)",
+              "lien": "www.gutenberg.org/ebooks/22751.epub3.images",
+              "note": "Aubert, Eugène"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV18",
+      "nom": "Société",
+      "groupes": [
+        {
+          "code": "LIV18-01",
+          "nom": "Éducation",
+          "sites": [
+            {
+              "titre": "Éducation et sociologie",
+              "lien": "www.gutenberg.org/ebooks/55501.epub3.images",
+              "note": "Durkheim, Émile"
+            },
+            {
+              "titre": "Psychologie de l'éducation",
+              "lien": "www.gutenberg.org/ebooks/31505.epub3.images",
+              "note": "Le Bon, Gustave"
+            },
+            {
+              "titre": "Notes d'une mère: Cours d'éducation maternelle",
+              "lien": "www.gutenberg.org/ebooks/18197.epub3.images",
+              "note": "Alq, Louise d'"
+            },
+            {
+              "titre": "Essai sur l'éducation des aveugles",
+              "lien": "www.gutenberg.org/ebooks/26609.epub3.images",
+              "note": "Haüy, Valentin"
+            }
+          ]
+        },
+        {
+          "code": "LIV18-02",
+          "nom": "Économie",
+          "sites": [
+            {
+              "titre": "Œuvres Complètes de Frédéric Bastiat, tome 1 mises en ordre, revues et annotées d'après les manuscrits de l'auteur",
+              "lien": "www.gutenberg.org/ebooks/35390.epub3.images",
+              "note": "Bastiat, Frédéric"
+            },
+            {
+              "titre": "Essai sur le commerce",
+              "lien": "www.gutenberg.org/ebooks/62318.epub3.images",
+              "note": "Cantillon, Richard, -1734"
+            }
+          ]
+        },
+        {
+          "code": "LIV18-03",
+          "nom": "Droit",
+          "sites": [
+            {
+              "titre": "Esprit des lois livres I à V, précédés d'une introduction de l'éditeur",
+              "lien": "www.gutenberg.org/ebooks/27573.epub3.images",
+              "note": "Montesquieu, Charles de Secondat, baron de"
+            },
+            {
+              "titre": "Traité du Pouvoir du Magistrat Politique sur les choses sacrées",
+              "lien": "www.gutenberg.org/ebooks/14905.epub3.images",
+              "note": "Grotius, Hugo"
+            },
+            {
+              "titre": "Curiosités judiciaires et historiques du moyen âge. Procès contre les animaux",
+              "lien": "www.gutenberg.org/ebooks/23211.epub3.images",
+              "note": "Agnel, Émile"
+            }
+          ]
+        },
+        {
+          "code": "LIV18-04",
+          "nom": "Savoir-vivre",
+          "sites": [
+            {
+              "titre": "Manuel de la politesse des usages du monde et du savoir-vivre",
+              "lien": "www.gutenberg.org/ebooks/39171.epub3.images",
+              "note": "Rostaing, Jules"
+            },
+            {
+              "titre": "Les Usages du Siècle : lettres, conseils pratiques, le Savoir-vivre",
+              "lien": "www.gutenberg.org/ebooks/40399.epub3.images",
+              "note": ""
+            },
+            {
+              "titre": "Ce que vaut une femme: Traité d'éducation morale et pratique des jeunes filles",
+              "lien": "www.gutenberg.org/ebooks/22192.epub3.images",
+              "note": "Roch, Éline"
+            },
+            {
+              "titre": "La vie simple",
+              "lien": "www.gutenberg.org/ebooks/44323.epub3.images",
+              "note": "Wagner, Charles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV19",
+      "nom": "Religions et mythes",
+      "groupes": [
+        {
+          "code": "LIV19-01",
+          "nom": "Textes sacrés",
+          "sites": [
+            {
+              "titre": "L'imitation de Jésus-Christ Traduction nouvelle avec des réflexions à la fin de chaque chapitre",
+              "lien": "www.gutenberg.org/ebooks/57824.epub3.images",
+              "note": "Thomas, à Kempis"
+            }
+          ]
+        },
+        {
+          "code": "LIV19-02",
+          "nom": "Mythologie",
+          "sites": [
+            {
+              "titre": "L'Odyssée",
+              "lien": "www.gutenberg.org/ebooks/14286.epub3.images",
+              "note": "Homer, 751? BCE-651? BCE"
+            },
+            {
+              "titre": "Le cycle mythologique irlandais et la mythologie celtique Cours de littérature celtique, tome II",
+              "lien": "www.gutenberg.org/ebooks/50718.epub3.images",
+              "note": "Arbois de Jubainville, H. d' (Henry)"
+            },
+            {
+              "titre": "La mythologie du Rhin",
+              "lien": "www.gutenberg.org/ebooks/56265.epub3.images",
+              "note": "Saintine, X.-B. (Xavier-Boniface)"
+            },
+            {
+              "titre": "Mythes chaldéens",
+              "lien": "www.gutenberg.org/ebooks/13299.epub3.images",
+              "note": "Heuzey, Léon Alexandre"
+            },
+            {
+              "titre": "Panthéon égyptien",
+              "lien": "www.gutenberg.org/ebooks/74228.epub3.images",
+              "note": "Champollion, Jean-François"
+            }
+          ]
+        },
+        {
+          "code": "LIV19-03",
+          "nom": "Histoire des religions",
+          "sites": [
+            {
+              "titre": "L'Inquisition médiévale",
+              "lien": "www.gutenberg.org/ebooks/74817.epub3.images",
+              "note": "Guiraud, Jean"
+            },
+            {
+              "titre": "Histoire de l'idée laïque en France au XIXe siècle",
+              "lien": "www.gutenberg.org/ebooks/78903.epub3.images",
+              "note": "Weill, Georges"
+            },
+            {
+              "titre": "Essai sur l'Histoire Religieuse des Nations Slaves (traduit de l'anglais)",
+              "lien": "www.gutenberg.org/ebooks/41066.epub3.images",
+              "note": "Krasinski, Valerian, Count"
+            },
+            {
+              "titre": "L'évolution religieuse de l'Espagne au XVIe siècle",
+              "lien": "www.gutenberg.org/ebooks/78284.epub3.images",
+              "note": "Dieulafoy, Jane"
+            }
+          ]
+        },
+        {
+          "code": "LIV19-04",
+          "nom": "Spiritualité",
+          "sites": [
+            {
+              "titre": "Les confessions de saint Augustin, évêque d'Hippone: précédées de sa vie par S. Possidius, évêque de Calame... ; traduction nouvelle par L. Moreau",
+              "lien": "www.gutenberg.org/ebooks/67320.epub3.images",
+              "note": "Augustine, of Hippo, Saint"
+            },
+            {
+              "titre": "Les Sources",
+              "lien": "www.gutenberg.org/ebooks/70319.epub3.images",
+              "note": "Gratry, Alphonse"
+            },
+            {
+              "titre": "Écrits spirituels de Charles de Foucauld",
+              "lien": "www.gutenberg.org/ebooks/76465.epub3.images",
+              "note": "Foucauld, Charles de"
+            },
+            {
+              "titre": "Rusbrock l'Admirable (œuvres choisies)",
+              "lien": "www.gutenberg.org/ebooks/74694.epub3.images",
+              "note": "Ruusbroec, Jan van"
+            },
+            {
+              "titre": "Ma confession",
+              "lien": "www.gutenberg.org/ebooks/46447.epub3.images",
+              "note": "Tolstoy, Leo, graf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LIV20",
+      "nom": "Langue et référence",
+      "groupes": [
+        {
+          "code": "LIV20-01",
+          "nom": "Grammaire",
+          "sites": [
+            {
+              "titre": "Observations grammaticales sur quelques articles du Dictionnaire du mauvais langage",
+              "lien": "www.gutenberg.org/ebooks/38660.epub3.images",
+              "note": "Deplace, Guy-Marie"
+            },
+            {
+              "titre": "Dictionnaire des barbarismes et des solécismes",
+              "lien": "www.gutenberg.org/ebooks/28578.epub3.images",
+              "note": "Cyr, Narcisse"
+            },
+            {
+              "titre": "Dictionnaire grammatical du mauvais langage ou, Recueil des expressions et des phrases vicieuses usitées en France, et notamment à Lyon",
+              "lien": "www.gutenberg.org/ebooks/23596.epub3.images",
+              "note": "Molard, Étienne"
+            }
+          ]
+        },
+        {
+          "code": "LIV20-02",
+          "nom": "Argot",
+          "sites": [
+            {
+              "titre": "Dictionnaire Argot-Français",
+              "lien": "www.gutenberg.org/ebooks/18024.epub3.images",
+              "note": "Hayard, Napoléon"
+            },
+            {
+              "titre": "Dictionnaire de la langue verte",
+              "lien": "www.gutenberg.org/ebooks/54482.epub3.images",
+              "note": "Delvau, Alfred"
+            },
+            {
+              "titre": "Dictionnaire d'argot fin-de-siècle",
+              "lien": "www.gutenberg.org/ebooks/57656.epub3.images",
+              "note": "Virmaître, Charles"
+            },
+            {
+              "titre": "Dictionnaire complet de l'argot employé dans les Mystères de Paris",
+              "lien": "www.gutenberg.org/ebooks/24867.epub3.images",
+              "note": "Anonymous"
+            }
+          ]
+        },
+        {
+          "code": "LIV20-03",
+          "nom": "Proverbes",
+          "sites": [
+            {
+              "titre": "Dictionnaire étymologique, historique et anecdotique des proverbes et des locutions proverbiales de la Langue Française en rapport avec de proverbes et des locutions proverbiales des autres langues",
+              "lien": "www.gutenberg.org/ebooks/51631.epub3.images",
+              "note": "Quitard, P.-M. (Pierre-Marie)"
+            },
+            {
+              "titre": "Proverbes sur les femmes, l'amitié, l'amour et le mariage",
+              "lien": "www.gutenberg.org/ebooks/63380.epub3.images",
+              "note": "Quitard, P.-M. (Pierre-Marie)"
+            },
+            {
+              "titre": "Les proverbes communs",
+              "lien": "www.gutenberg.org/ebooks/64130.epub3.images",
+              "note": "La Véprie, Jean de?"
+            }
+          ]
+        },
+        {
+          "code": "LIV20-04",
+          "nom": "Lexiques",
+          "sites": [
+            {
+              "titre": "Pathologie Verbale, ou Lésions de certains mots dans le cours de l'usage",
+              "lien": "www.gutenberg.org/ebooks/4935.epub3.images",
+              "note": "Littré, Emile"
+            },
+            {
+              "titre": "Glossaire franco-canadien et vocabulaire de locutions vicieuses usitées au Canada",
+              "lien": "www.gutenberg.org/ebooks/13230.epub3.images",
+              "note": "Dunn, Oscar"
+            },
+            {
+              "titre": "Dictionnaire raisonné des onomatopées françaises",
+              "lien": "www.gutenberg.org/ebooks/41577.epub3.images",
+              "note": "Nodier, Charles"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
