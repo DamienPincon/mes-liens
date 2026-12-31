@@ -1,0 +1,524 @@
+{
+  "sur_groupes": [
+    {
+      "code": "SGP01",
+      "nom": "Rock'n'Roll Pionnier & Rockabilly",
+      "groupes": [
+        {
+          "code": "SGP01-01",
+          "nom": "Chuck Berry",
+          "sites": [
+            {
+              "titre": "Maybellene (1955)",
+              "lien": "www.youtube.com/results?search_query=Chuck+Berry+Maybellene+%281955%29+official+audio",
+              "note": "Acte fondateur du rock'n'roll chez Chess Records"
+            },
+            {
+              "titre": "Roll Over Beethoven (1956)",
+              "lien": "www.youtube.com/results?search_query=Chuck+Berry+Roll+Over+Beethoven+%281956%29+official+audio",
+              "note": "Riff de guitare iconique et énergie rythmique implacable"
+            },
+            {
+              "titre": "Johnny B. Goode (1958)",
+              "lien": "www.youtube.com/results?search_query=Chuck+Berry+Johnny+B.+Goode+%281958%29+official+audio",
+              "note": "Introduction de guitare légendaire et standard absolu du rock"
+            },
+            {
+              "titre": "Sweet Little Sixteen (1958)",
+              "lien": "www.youtube.com/results?search_query=Chuck+Berry+Sweet+Little+Sixteen+%281958%29+official+audio",
+              "note": "Piano boogie de Johnnie Johnson et narration adolescente"
+            },
+            {
+              "titre": "Promised Land (1964)",
+              "lien": "www.youtube.com/results?search_query=Chuck+Berry+Promised+Land+%281964%29+official+audio",
+              "note": "Chronique ferroviaire effrénée de la maturité Chess"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-02",
+          "nom": "Elvis Presley",
+          "sites": [
+            {
+              "titre": "Heartbreak Hotel (1956)",
+              "lien": "www.youtube.com/results?search_query=Elvis+Presley+Heartbreak+Hotel+%281956%29+official+audio",
+              "note": "Premier numéro 1 national chez RCA avec l'écho sombre de Nashville"
+            },
+            {
+              "titre": "Hound Dog (1956)",
+              "lien": "www.youtube.com/results?search_query=Elvis+Presley+Hound+Dog+%281956%29+official+audio",
+              "note": "Puissance rythmique et guitare incendiaire de Scotty Moore"
+            },
+            {
+              "titre": "Jailhouse Rock (1957)",
+              "lien": "www.youtube.com/results?search_query=Elvis+Presley+Jailhouse+Rock+%281957%29+official+audio",
+              "note": "Composition nerveuse de Leiber et Stoller"
+            },
+            {
+              "titre": "Can't Help Falling in Love (1961)",
+              "lien": "www.youtube.com/results?search_query=Elvis+Presley+Can%27t+Help+Falling+in+Love+%281961%29+official+audio",
+              "note": "Ballade orchestrale intemporelle tirée de Blue Hawaii"
+            },
+            {
+              "titre": "Suspicious Minds / In the Ghetto (ère Sun/RCA 50s : Mystery Train, 1955)",
+              "lien": "www.youtube.com/results?search_query=Elvis+Presley+Suspicious+Minds+%2F+In+the+Ghetto+%28%C3%A8re+Sun%2FRCA+50s+%3A+Mystery+Train%2C+1955%29+official+audio",
+              "note": "Chef-d'œuvre rockabilly enregistré chez Sun Records à Memphis"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-03",
+          "nom": "Little Richard",
+          "sites": [
+            {
+              "titre": "Tutti Frutti (1955)",
+              "lien": "www.youtube.com/results?search_query=Little+Richard+Tutti+Frutti+%281955%29+official+audio",
+              "note": "Explosion vocale et piano boogie enregistrés à La Nouvelle-Orléans"
+            },
+            {
+              "titre": "Long Tall Sally (1956)",
+              "lien": "www.youtube.com/results?search_query=Little+Richard+Long+Tall+Sally+%281956%29+official+audio",
+              "note": "Tempo furieux et performance vocale survoltée"
+            },
+            {
+              "titre": "Lucille (1957)",
+              "lien": "www.youtube.com/results?search_query=Little+Richard+Lucille+%281957%29+official+audio",
+              "note": "Riff lourd préfigurant le hard rock"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-04",
+          "nom": "Buddy Holly, Jerry Lee Lewis & Eddie Cochran",
+          "sites": [
+            {
+              "titre": "Buddy Holly – That'll Be the Day (1957)",
+              "lien": "www.youtube.com/results?search_query=Buddy+Holly%2C+Jerry+Lee+Lewis+%26+Eddie+Cochran+Buddy+Holly+%E2%80%93+That%27ll+Be+the+Day+%281957%29+official+audio",
+              "note": "Pop-rock cristalline qui inspirera directement les Beatles"
+            },
+            {
+              "titre": "Buddy Holly – Peggy Sue (1957)",
+              "lien": "www.youtube.com/results?search_query=Buddy+Holly%2C+Jerry+Lee+Lewis+%26+Eddie+Cochran+Buddy+Holly+%E2%80%93+Peggy+Sue+%281957%29+official+audio",
+              "note": "Roulements de batterie hypnotiques de Jerry Allison"
+            },
+            {
+              "titre": "Jerry Lee Lewis – Whole Lotta Shakin' Goin' On (1957)",
+              "lien": "www.youtube.com/results?search_query=Buddy+Holly%2C+Jerry+Lee+Lewis+%26+Eddie+Cochran+Jerry+Lee+Lewis+%E2%80%93+Whole+Lotta+Shakin%27+Goin%27+On+%281957%29+official+audio",
+              "note": "Piano boogie-woogie sauvage enregistré chez Sun Records"
+            },
+            {
+              "titre": "Jerry Lee Lewis – Great Balls of Fire (1957)",
+              "lien": "www.youtube.com/results?search_query=Buddy+Holly%2C+Jerry+Lee+Lewis+%26+Eddie+Cochran+Jerry+Lee+Lewis+%E2%80%93+Great+Balls+of+Fire+%281957%29+official+audio",
+              "note": "Classique incandescent du rock'n'roll pionnier"
+            },
+            {
+              "titre": "Eddie Cochran – Summertime Blues (1958)",
+              "lien": "www.youtube.com/results?search_query=Buddy+Holly%2C+Jerry+Lee+Lewis+%26+Eddie+Cochran+Eddie+Cochran+%E2%80%93+Summertime+Blues+%281958%29+official+audio",
+              "note": "Guitare rythmique mordante et claquements de mains cultes"
+            },
+            {
+              "titre": "Gene Vincent – Be-Bop-A-Lula (1956)",
+              "lien": "www.youtube.com/results?search_query=Buddy+Holly%2C+Jerry+Lee+Lewis+%26+Eddie+Cochran+Gene+Vincent+%E2%80%93+Be-Bop-A-Lula+%281956%29+official+audio",
+              "note": "Rockabilly atmosphérique à l'écho slapback envoûtant"
+            },
+            {
+              "titre": "Bo Diddley – Bo Diddley (1955)",
+              "lien": "www.youtube.com/results?search_query=Buddy+Holly%2C+Jerry+Lee+Lewis+%26+Eddie+Cochran+Bo+Diddley+%E2%80%93+Bo+Diddley+%281955%29+official+audio",
+              "note": "Rythme syncopé fondateur de toute l'histoire du rock"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP02",
+      "nom": "British Invasion, Pop & Folk-Rock",
+      "groupes": [
+        {
+          "code": "SGP02-01",
+          "nom": "The Beatles",
+          "sites": [
+            {
+              "titre": "Please Please Me (1963)",
+              "lien": "www.youtube.com/results?search_query=The+Beatles+Please+Please+Me+%281963%29+official+audio",
+              "note": "Premier grand hit britannique aux harmonies vocales éclatantes"
+            },
+            {
+              "titre": "She Loves You (1963)",
+              "lien": "www.youtube.com/results?search_query=The+Beatles+She+Loves+You+%281963%29+official+audio",
+              "note": "Explosion de la Beatlemania avec ses célèbres 'Yeah, Yeah, Yeah'"
+            },
+            {
+              "titre": "I Want to Hold Your Hand (1963)",
+              "lien": "www.youtube.com/results?search_query=The+Beatles+I+Want+to+Hold+Your+Hand+%281963%29+official+audio",
+              "note": "Conquête des États-Unis et production énergique de George Martin"
+            },
+            {
+              "titre": "A Hard Day's Night (1964)",
+              "lien": "www.youtube.com/results?search_query=The+Beatles+A+Hard+Day%27s+Night+%281964%29+official+audio",
+              "note": "Accord d'ouverture mythique et pop-rock cinématographique"
+            },
+            {
+              "titre": "Yesterday (1965)",
+              "lien": "www.youtube.com/results?search_query=The+Beatles+Yesterday+%281965%29+official+audio",
+              "note": "Ballade acoustique accompagnée d'un quatuor à cordes"
+            },
+            {
+              "titre": "In My Life (1965)",
+              "lien": "www.youtube.com/results?search_query=The+Beatles+In+My+Life+%281965%29+official+audio",
+              "note": "Chef-d'œuvre introspectif de l'album Rubber Soul"
+            },
+            {
+              "titre": "Norwegian Wood (1965)",
+              "lien": "www.youtube.com/results?search_query=The+Beatles+Norwegian+Wood+%281965%29+official+audio",
+              "note": "Introduction du sitar dans la pop occidentale"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-02",
+          "nom": "The Rolling Stones",
+          "sites": [
+            {
+              "titre": "Not Fade Away (1964)",
+              "lien": "www.youtube.com/results?search_query=The+Rolling+Stones+Not+Fade+Away+%281964%29+official+audio",
+              "note": "Reprise nerveuse de Buddy Holly au rythme Bo Diddley"
+            },
+            {
+              "titre": "It's All Over Now (1964)",
+              "lien": "www.youtube.com/results?search_query=The+Rolling+Stones+It%27s+All+Over+Now+%281964%29+official+audio",
+              "note": "Premier numéro 1 britannique porté par les guitares entrelacées"
+            },
+            {
+              "titre": "The Last Time (1965)",
+              "lien": "www.youtube.com/results?search_query=The+Rolling+Stones+The+Last+Time+%281965%29+official+audio",
+              "note": "Première grande composition originale de Jagger et Richards"
+            },
+            {
+              "titre": "(I Can't Get No) Satisfaction (1965)",
+              "lien": "www.youtube.com/results?search_query=The+Rolling+Stones+%28I+Can%27t+Get+No%29+Satisfaction+%281965%29+official+audio",
+              "note": "Riff fuzz légendaire de Keith Richards enregistré chez RCA Hollywood"
+            },
+            {
+              "titre": "Paint It Black / Get Off of My Cloud (1965)",
+              "lien": "www.youtube.com/results?search_query=The+Rolling+Stones+Paint+It+Black+%2F+Get+Off+of+My+Cloud+%281965%29+official+audio",
+              "note": "Énergie garage-rock brute et batterie percutante de Charlie Watts"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-03",
+          "nom": "The Kinks, The Who & The Animals",
+          "sites": [
+            {
+              "titre": "The Kinks – You Really Got Me (1964)",
+              "lien": "www.youtube.com/results?search_query=The+Kinks%2C+The+Who+%26+The+Animals+The+Kinks+%E2%80%93+You+Really+Got+Me+%281964%29+official+audio",
+              "note": "Riff distordu fondateur du hard rock et du punk"
+            },
+            {
+              "titre": "The Kinks – Tired of Waiting for You (1965)",
+              "lien": "www.youtube.com/results?search_query=The+Kinks%2C+The+Who+%26+The+Animals+The+Kinks+%E2%80%93+Tired+of+Waiting+for+You+%281965%29+official+audio",
+              "note": "Pop-rock mélodique aux guitares saturées"
+            },
+            {
+              "titre": "The Who – My Generation (1965)",
+              "lien": "www.youtube.com/results?search_query=The+Kinks%2C+The+Who+%26+The+Animals+The+Who+%E2%80%93+My+Generation+%281965%29+official+audio",
+              "note": "Hymne mod explosif avec solo de basse de John Entwistle"
+            },
+            {
+              "titre": "The Animals – The House of the Rising Sun (1964)",
+              "lien": "www.youtube.com/results?search_query=The+Kinks%2C+The+Who+%26+The+Animals+The+Animals+%E2%80%93+The+House+of+the+Rising+Sun+%281964%29+official+audio",
+              "note": "Folk-rock électrique porté par la voix puissante d'Eric Burdon et l'orgue d'Alan Price"
+            },
+            {
+              "titre": "The Yardbirds – For Your Love (1965)",
+              "lien": "www.youtube.com/results?search_query=The+Kinks%2C+The+Who+%26+The+Animals+The+Yardbirds+%E2%80%93+For+Your+Love+%281965%29+official+audio",
+              "note": "Pop psychédélique naissante avec clavecin et bongos"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-04",
+          "nom": "Bob Dylan & The Byrds (Folk-Rock)",
+          "sites": [
+            {
+              "titre": "Bob Dylan – Blowin' in the Wind (1963)",
+              "lien": "www.youtube.com/results?search_query=Bob+Dylan+%26+The+Byrds+%28Folk-Rock%29+Bob+Dylan+%E2%80%93+Blowin%27+in+the+Wind+%281963%29+official+audio",
+              "note": "Hymne folk acoustique majeur de l'album The Freewheelin' Bob Dylan"
+            },
+            {
+              "titre": "Bob Dylan – The Times They Are a-Changin' (1964)",
+              "lien": "www.youtube.com/results?search_query=Bob+Dylan+%26+The+Byrds+%28Folk-Rock%29+Bob+Dylan+%E2%80%93+The+Times+They+Are+a-Changin%27+%281964%29+official+audio",
+              "note": "Chanson protestataire acoustique devenue universelle"
+            },
+            {
+              "titre": "Bob Dylan – Subterranean Homesick Blues (1965)",
+              "lien": "www.youtube.com/results?search_query=Bob+Dylan+%26+The+Byrds+%28Folk-Rock%29+Bob+Dylan+%E2%80%93+Subterranean+Homesick+Blues+%281965%29+official+audio",
+              "note": "Virage électrique nerveux et débit poétique torrentiel"
+            },
+            {
+              "titre": "Bob Dylan – Like a Rolling Stone (1965)",
+              "lien": "www.youtube.com/results?search_query=Bob+Dylan+%26+The+Byrds+%28Folk-Rock%29+Bob+Dylan+%E2%80%93+Like+a+Rolling+Stone+%281965%29+official+audio",
+              "note": "Révolution rock de six minutes avec l'orgue d'Al Kooper"
+            },
+            {
+              "titre": "The Byrds – Mr. Tambourine Man (1965)",
+              "lien": "www.youtube.com/results?search_query=Bob+Dylan+%26+The+Byrds+%28Folk-Rock%29+The+Byrds+%E2%80%93+Mr.+Tambourine+Man+%281965%29+official+audio",
+              "note": "Guitare Rickenbacker 12 cordes fondatrice du folk-rock californien"
+            },
+            {
+              "titre": "Simon & Garfunkel – The Sound of Silence (version électrique 1965)",
+              "lien": "www.youtube.com/results?search_query=Bob+Dylan+%26+The+Byrds+%28Folk-Rock%29+Simon+%26+Garfunkel+%E2%80%93+The+Sound+of+Silence+%28version+%C3%A9lectrique+1965%29+official+audio",
+              "note": "Harmonies vocales cristallines sublimées par l'arrangement folk-rock"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-05",
+          "nom": "The Beach Boys & Phil Spector Wall of Sound",
+          "sites": [
+            {
+              "titre": "The Beach Boys – Surfin' U.S.A. (1963)",
+              "lien": "www.youtube.com/results?search_query=The+Beach+Boys+%26+Phil+Spector+Wall+of+Sound+The+Beach+Boys+%E2%80%93+Surfin%27+U.S.A.+%281963%29+official+audio",
+              "note": "Son surf californien lumineux et harmonies vocales complexes"
+            },
+            {
+              "titre": "The Beach Boys – I Get Around (1964)",
+              "lien": "www.youtube.com/results?search_query=The+Beach+Boys+%26+Phil+Spector+Wall+of+Sound+The+Beach+Boys+%E2%80%93+I+Get+Around+%281964%29+official+audio",
+              "note": "Production pop sophistiquée signée Brian Wilson"
+            },
+            {
+              "titre": "The Beach Boys – California Girls (1965)",
+              "lien": "www.youtube.com/results?search_query=The+Beach+Boys+%26+Phil+Spector+Wall+of+Sound+The+Beach+Boys+%E2%80%93+California+Girls+%281965%29+official+audio",
+              "note": "Introduction orchestrale majestueuse et chœurs impeccables"
+            },
+            {
+              "titre": "The Ronettes – Be My Baby (1963)",
+              "lien": "www.youtube.com/results?search_query=The+Beach+Boys+%26+Phil+Spector+Wall+of+Sound+The+Ronettes+%E2%80%93+Be+My+Baby+%281963%29+official+audio",
+              "note": "Sommet du 'Wall of Sound' produit par Phil Spector"
+            },
+            {
+              "titre": "The Righteous Brothers – You've Lost That Lovin' Feelin' (1964)",
+              "lien": "www.youtube.com/results?search_query=The+Beach+Boys+%26+Phil+Spector+Wall+of+Sound+The+Righteous+Brothers+%E2%80%93+You%27ve+Lost+That+Lovin%27+Feelin%27+%281964%29+official+audio",
+              "note": "Ballade symphonique monumentale produite par Phil Spector"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP03",
+      "nom": "Soul, Rhythm & Blues, Motown & Blues",
+      "groupes": [
+        {
+          "code": "SGP03-01",
+          "nom": "Ray Charles & Sam Cooke",
+          "sites": [
+            {
+              "titre": "Ray Charles – I've Got a Woman (1955)",
+              "lien": "www.youtube.com/results?search_query=Ray+Charles+%26+Sam+Cooke+Ray+Charles+%E2%80%93+I%27ve+Got+a+Woman+%281955%29+official+audio",
+              "note": "Fusion fondatrice entre gospel et rhythm & blues chez Atlantic"
+            },
+            {
+              "titre": "Ray Charles – What'd I Say (1959)",
+              "lien": "www.youtube.com/results?search_query=Ray+Charles+%26+Sam+Cooke+Ray+Charles+%E2%80%93+What%27d+I+Say+%281959%29+official+audio",
+              "note": "Piano électrique Wurlitzer et appel-réponse incandescent"
+            },
+            {
+              "titre": "Ray Charles – Georgia on My Mind (1960)",
+              "lien": "www.youtube.com/results?search_query=Ray+Charles+%26+Sam+Cooke+Ray+Charles+%E2%80%93+Georgia+on+My+Mind+%281960%29+official+audio",
+              "note": "Ballade soul orchestrale d'une émotion absolue"
+            },
+            {
+              "titre": "Sam Cooke – You Send Me (1957)",
+              "lien": "www.youtube.com/results?search_query=Ray+Charles+%26+Sam+Cooke+Sam+Cooke+%E2%80%93+You+Send+Me+%281957%29+official+audio",
+              "note": "Voix de velours annonçant l'avènement de la soul moderne"
+            },
+            {
+              "titre": "Sam Cooke – A Change Is Gonna Come (1964)",
+              "lien": "www.youtube.com/results?search_query=Ray+Charles+%26+Sam+Cooke+Sam+Cooke+%E2%80%93+A+Change+Is+Gonna+Come+%281964%29+official+audio",
+              "note": "Chef-d'œuvre symphonique et hymne des droits civiques"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-02",
+          "nom": "James Brown, Otis Redding & Marvin Gaye",
+          "sites": [
+            {
+              "titre": "James Brown – Please, Please, Please (1956)",
+              "lien": "www.youtube.com/results?search_query=James+Brown%2C+Otis+Redding+%26+Marvin+Gaye+James+Brown+%E2%80%93+Please%2C+Please%2C+Please+%281956%29+official+audio",
+              "note": "Supplique soul intense enregistrée avec The Famous Flames"
+            },
+            {
+              "titre": "James Brown – Papa's Got a Brand New Bag (1965)",
+              "lien": "www.youtube.com/results?search_query=James+Brown%2C+Otis+Redding+%26+Marvin+Gaye+James+Brown+%E2%80%93+Papa%27s+Got+a+Brand+New+Bag+%281965%29+official+audio",
+              "note": "Acte de naissance du funk grâce à l'accent mis sur le premier temps"
+            },
+            {
+              "titre": "Otis Redding – These Arms of Mine (1962)",
+              "lien": "www.youtube.com/results?search_query=James+Brown%2C+Otis+Redding+%26+Marvin+Gaye+Otis+Redding+%E2%80%93+These+Arms+of+Mine+%281962%29+official+audio",
+              "note": "Ballade soul brute enregistrée chez Stax à Memphis"
+            },
+            {
+              "titre": "Otis Redding – Respect (1965)",
+              "lien": "www.youtube.com/results?search_query=James+Brown%2C+Otis+Redding+%26+Marvin+Gaye+Otis+Redding+%E2%80%93+Respect+%281965%29+official+audio",
+              "note": "Version originale cuivrée et nerveuse chez Volt/Stax"
+            },
+            {
+              "titre": "Marvin Gaye – How Sweet It Is (To Be Loved by You) (1964)",
+              "lien": "www.youtube.com/results?search_query=James+Brown%2C+Otis+Redding+%26+Marvin+Gaye+Marvin+Gaye+%E2%80%93+How+Sweet+It+Is+%28To+Be+Loved+by+You%29+%281964%29+official+audio",
+              "note": "Classique Motown produit par Holland-Dozier-Holland"
+            },
+            {
+              "titre": "The Supremes – Where Did Our Love Go (1964)",
+              "lien": "www.youtube.com/results?search_query=James+Brown%2C+Otis+Redding+%26+Marvin+Gaye+The+Supremes+%E2%80%93+Where+Did+Our+Love+Go+%281964%29+official+audio",
+              "note": "Son Motown emblématique de Detroit"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-03",
+          "nom": "Nina Simone, Etta James & Aretha Franklin",
+          "sites": [
+            {
+              "titre": "Nina Simone – My Baby Just Cares for Me (1958)",
+              "lien": "www.youtube.com/results?search_query=Nina+Simone%2C+Etta+James+%26+Aretha+Franklin+Nina+Simone+%E2%80%93+My+Baby+Just+Cares+for+Me+%281958%29+official+audio",
+              "note": "Piano jazz contrapuntique et swing irrésistible"
+            },
+            {
+              "titre": "Nina Simone – Sinnerman (1965)",
+              "lien": "www.youtube.com/results?search_query=Nina+Simone%2C+Etta+James+%26+Aretha+Franklin+Nina+Simone+%E2%80%93+Sinnerman+%281965%29+official+audio",
+              "note": "Fresque gospel-jazz hypnotique de dix minutes"
+            },
+            {
+              "titre": "Etta James – At Last (1960)",
+              "lien": "www.youtube.com/results?search_query=Nina+Simone%2C+Etta+James+%26+Aretha+Franklin+Etta+James+%E2%80%93+At+Last+%281960%29+official+audio",
+              "note": "Ballade orchestrale soul-blues chez Chess Records"
+            },
+            {
+              "titre": "Aretha Franklin – Won't Be Long (1961)",
+              "lien": "www.youtube.com/results?search_query=Nina+Simone%2C+Etta+James+%26+Aretha+Franklin+Aretha+Franklin+%E2%80%93+Won%27t+Be+Long+%281961%29+official+audio",
+              "note": "Période jazz-soul chez Columbia avant son explosion chez Atlantic"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-04",
+          "nom": "Muddy Waters, Howlin' Wolf & B.B. King (Blues)",
+          "sites": [
+            {
+              "titre": "Muddy Waters – Mannish Boy (1955)",
+              "lien": "www.youtube.com/results?search_query=Muddy+Waters%2C+Howlin%27+Wolf+%26+B.B.+King+%28Blues%29+Muddy+Waters+%E2%80%93+Mannish+Boy+%281955%29+official+audio",
+              "note": "Chicago blues électrique lourd et hypnotique"
+            },
+            {
+              "titre": "Howlin' Wolf – Smokestack Lightnin' (1956)",
+              "lien": "www.youtube.com/results?search_query=Muddy+Waters%2C+Howlin%27+Wolf+%26+B.B.+King+%28Blues%29+Howlin%27+Wolf+%E2%80%93+Smokestack+Lightnin%27+%281956%29+official+audio",
+              "note": "Riff lancinant et voix caverneuse légendaire"
+            },
+            {
+              "titre": "B.B. King – Every Day I Have the Blues (1955)",
+              "lien": "www.youtube.com/results?search_query=Muddy+Waters%2C+Howlin%27+Wolf+%26+B.B.+King+%28Blues%29+B.B.+King+%E2%80%93+Every+Day+I+Have+the+Blues+%281955%29+official+audio",
+              "note": "Guitare expressive et orchestre swing-blues"
+            },
+            {
+              "titre": "John Lee Hooker – Boom Boom (1961)",
+              "lien": "www.youtube.com/results?search_query=Muddy+Waters%2C+Howlin%27+Wolf+%26+B.B.+King+%28Blues%29+John+Lee+Hooker+%E2%80%93+Boom+Boom+%281961%29+official+audio",
+              "note": "Boogie blues électrique enregistré avec les musiciens de la Motown"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP04",
+      "nom": "Jazz Modal, Hard Bop & Crooners",
+      "groupes": [
+        {
+          "code": "SGP04-01",
+          "nom": "Miles Davis & John Coltrane",
+          "sites": [
+            {
+              "titre": "Miles Davis – So What (1959)",
+              "lien": "www.youtube.com/results?search_query=Miles+Davis+%26+John+Coltrane+Miles+Davis+%E2%80%93+So+What+%281959%29+official+audio",
+              "note": "Manifeste du jazz modal tiré de l'album Kind of Blue"
+            },
+            {
+              "titre": "Miles Davis – Blue in Green (1959)",
+              "lien": "www.youtube.com/results?search_query=Miles+Davis+%26+John+Coltrane+Miles+Davis+%E2%80%93+Blue+in+Green+%281959%29+official+audio",
+              "note": "Ballade nocturne sublime avec Bill Evans au piano"
+            },
+            {
+              "titre": "John Coltrane – Giant Steps (1960)",
+              "lien": "www.youtube.com/results?search_query=Miles+Davis+%26+John+Coltrane+John+Coltrane+%E2%80%93+Giant+Steps+%281960%29+official+audio",
+              "note": "Virtuosité harmonique révolutionnaire au saxophone ténor"
+            },
+            {
+              "titre": "John Coltrane – My Favorite Things (1961)",
+              "lien": "www.youtube.com/results?search_query=Miles+Davis+%26+John+Coltrane+John+Coltrane+%E2%80%93+My+Favorite+Things+%281961%29+official+audio",
+              "note": "Relecture hypnotique au saxophone soprano"
+            },
+            {
+              "titre": "John Coltrane – A Love Supreme, Pt. 1 : Acknowledgement (1965)",
+              "lien": "www.youtube.com/results?search_query=Miles+Davis+%26+John+Coltrane+John+Coltrane+%E2%80%93+A+Love+Supreme%2C+Pt.+1+%3A+Acknowledgement+%281965%29+official+audio",
+              "note": "Sommet spirituel du jazz moderne enregistré chez Impulse!"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-02",
+          "nom": "Dave Brubeck, Charles Mingus & Bill Evans",
+          "sites": [
+            {
+              "titre": "The Dave Brubeck Quartet – Take Five (1959)",
+              "lien": "www.youtube.com/results?search_query=Dave+Brubeck%2C+Charles+Mingus+%26+Bill+Evans+The+Dave+Brubeck+Quartet+%E2%80%93+Take+Five+%281959%29+official+audio",
+              "note": "Standard jazz en mesure 5/4 composé par Paul Desmond"
+            },
+            {
+              "titre": "Charles Mingus – Goodbye Pork Pie Hat (1959)",
+              "lien": "www.youtube.com/results?search_query=Dave+Brubeck%2C+Charles+Mingus+%26+Bill+Evans+Charles+Mingus+%E2%80%93+Goodbye+Pork+Pie+Hat+%281959%29+official+audio",
+              "note": "Élégie blues bouleversante dédiée à Lester Young"
+            },
+            {
+              "titre": "Bill Evans Trio – Waltz for Debby (live 1961)",
+              "lien": "www.youtube.com/results?search_query=Dave+Brubeck%2C+Charles+Mingus+%26+Bill+Evans+Bill+Evans+Trio+%E2%80%93+Waltz+for+Debby+%28live+1961%29+official+audio",
+              "note": "Enregistrement mythique au Village Vanguard de New York"
+            },
+            {
+              "titre": "Stan Getz & João Gilberto – The Girl from Ipanema (1964)",
+              "lien": "www.youtube.com/results?search_query=Dave+Brubeck%2C+Charles+Mingus+%26+Bill+Evans+Stan+Getz+%26+Jo%C3%A3o+Gilberto+%E2%80%93+The+Girl+from+Ipanema+%281964%29+official+audio",
+              "note": "Rencontre historique entre jazz cool et bossa nova"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-03",
+          "nom": "Frank Sinatra, Ella Fitzgerald & Nat King Cole",
+          "sites": [
+            {
+              "titre": "Frank Sinatra – I've Got You Under My Skin (1956)",
+              "lien": "www.youtube.com/results?search_query=Frank+Sinatra%2C+Ella+Fitzgerald+%26+Nat+King+Cole+Frank+Sinatra+%E2%80%93+I%27ve+Got+You+Under+My+Skin+%281956%29+official+audio",
+              "note": "Arrangement orchestral légendaire de Nelson Riddle"
+            },
+            {
+              "titre": "Frank Sinatra – Fly Me to the Moon (1964)",
+              "lien": "www.youtube.com/results?search_query=Frank+Sinatra%2C+Ella+Fitzgerald+%26+Nat+King+Cole+Frank+Sinatra+%E2%80%93+Fly+Me+to+the+Moon+%281964%29+official+audio",
+              "note": "Version swing enregistrée avec l'orchestre de Count Basie"
+            },
+            {
+              "titre": "Ella Fitzgerald & Louis Armstrong – Summertime (1957)",
+              "lien": "www.youtube.com/results?search_query=Frank+Sinatra%2C+Ella+Fitzgerald+%26+Nat+King+Cole+Ella+Fitzgerald+%26+Louis+Armstrong+%E2%80%93+Summertime+%281957%29+official+audio",
+              "note": "Duo vocal et trompette au sommet de l'art jazz"
+            },
+            {
+              "titre": "Nat King Cole – Unforgettable / L-O-V-E (1964)",
+              "lien": "www.youtube.com/results?search_query=Frank+Sinatra%2C+Ella+Fitzgerald+%26+Nat+King+Cole+Nat+King+Cole+%E2%80%93+Unforgettable+%2F+L-O-V-E+%281964%29+official+audio",
+              "note": "Élégance vocale et swing orchestral intemporel"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

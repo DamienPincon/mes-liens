@@ -1,0 +1,585 @@
+{
+  "sur_groupes": [
+    {
+      "code": "SGP01",
+      "nom": "Rock Psychédélique, Garage & Folk-Rock (1966-1975)",
+      "groupes": [
+        {
+          "code": "SGP01-01",
+          "nom": "The Beatles",
+          "sites": [
+            {
+              "titre": "Tomorrow Never Knows (1966)",
+              "lien": "www.youtube.com/results?search_query=The+Beatles+Tomorrow+Never+Knows+%281966%29+official+audio",
+              "note": "Révolution psychédélique avec boucles magnétiques et batterie hypnotique"
+            },
+            {
+              "titre": "Eleanor Rigby (1966)",
+              "lien": "www.youtube.com/results?search_query=The+Beatles+Eleanor+Rigby+%281966%29+official+audio",
+              "note": "Pop baroque portée exclusivement par un octuor à cordes"
+            },
+            {
+              "titre": "Strawberry Fields Forever (1967)",
+              "lien": "www.youtube.com/results?search_query=The+Beatles+Strawberry+Fields+Forever+%281967%29+official+audio",
+              "note": "Chef-d'œuvre psychédélique au mellotron et montage de deux prises"
+            },
+            {
+              "titre": "A Day in the Life (1967)",
+              "lien": "www.youtube.com/results?search_query=The+Beatles+A+Day+in+the+Life+%281967%29+official+audio",
+              "note": "Sommet symphonique de Sgt. Pepper's Lonely Hearts Club Band"
+            },
+            {
+              "titre": "While My Guitar Gently Weeps (1968)",
+              "lien": "www.youtube.com/results?search_query=The+Beatles+While+My+Guitar+Gently+Weeps+%281968%29+official+audio",
+              "note": "Composition de George Harrison avec Eric Clapton à la guitare solo"
+            },
+            {
+              "titre": "Come Together (1969)",
+              "lien": "www.youtube.com/results?search_query=The+Beatles+Come+Together+%281969%29+official+audio",
+              "note": "Groove lourd et production cristalline d'Abbey Road"
+            },
+            {
+              "titre": "Let It Be (1970)",
+              "lien": "www.youtube.com/results?search_query=The+Beatles+Let+It+Be+%281970%29+official+audio",
+              "note": "Ballade gospel-rock emblématique de la fin du groupe"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-02",
+          "nom": "The Jimi Hendrix Experience",
+          "sites": [
+            {
+              "titre": "Purple Haze (1967)",
+              "lien": "www.youtube.com/results?search_query=The+Jimi+Hendrix+Experience+Purple+Haze+%281967%29+official+audio",
+              "note": "Riff psychédélique incandescent enregistré à Londres"
+            },
+            {
+              "titre": "Hey Joe (1966)",
+              "lien": "www.youtube.com/results?search_query=The+Jimi+Hendrix+Experience+Hey+Joe+%281966%29+official+audio",
+              "note": "Reprise ralentie et électrique d'une intensité dramatique"
+            },
+            {
+              "titre": "The Wind Cries Mary (1967)",
+              "lien": "www.youtube.com/results?search_query=The+Jimi+Hendrix+Experience+The+Wind+Cries+Mary+%281967%29+official+audio",
+              "note": "Ballade soul-psychédélique d'une grande finesse mélodique"
+            },
+            {
+              "titre": "All Along the Watchtower (1968)",
+              "lien": "www.youtube.com/results?search_query=The+Jimi+Hendrix+Experience+All+Along+the+Watchtower+%281968%29+official+audio",
+              "note": "Relecture électrique magistrale du titre de Bob Dylan"
+            },
+            {
+              "titre": "Voodoo Child (Slight Return) (1968)",
+              "lien": "www.youtube.com/results?search_query=The+Jimi+Hendrix+Experience+Voodoo+Child+%28Slight+Return%29+%281968%29+official+audio",
+              "note": "Démonstration ultime de guitare wah-wah et de blues-rock psychédélique"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-03",
+          "nom": "The Doors & Jefferson Airplane",
+          "sites": [
+            {
+              "titre": "The Doors – Light My Fire (1967)",
+              "lien": "www.youtube.com/results?search_query=The+Doors+%26+Jefferson+Airplane+The+Doors+%E2%80%93+Light+My+Fire+%281967%29+official+audio",
+              "note": "Orgue Vox Continental de Ray Manzarek et voix magnétique de Jim Morrison"
+            },
+            {
+              "titre": "The Doors – The End (1967)",
+              "lien": "www.youtube.com/results?search_query=The+Doors+%26+Jefferson+Airplane+The+Doors+%E2%80%93+The+End+%281967%29+official+audio",
+              "note": "Odyssée psychédélique sombre de onze minutes"
+            },
+            {
+              "titre": "The Doors – Riders on the Storm (1971)",
+              "lien": "www.youtube.com/results?search_query=The+Doors+%26+Jefferson+Airplane+The+Doors+%E2%80%93+Riders+on+the+Storm+%281971%29+official+audio",
+              "note": "Atmosphère pluvieuse au piano électrique Fender Rhodes"
+            },
+            {
+              "titre": "Jefferson Airplane – White Rabbit (1967)",
+              "lien": "www.youtube.com/results?search_query=The+Doors+%26+Jefferson+Airplane+Jefferson+Airplane+%E2%80%93+White+Rabbit+%281967%29+official+audio",
+              "note": "Boléro psychédélique inspiré d'Alice au pays des merveilles"
+            },
+            {
+              "titre": "The Velvet Underground & Nico – Venus in Furs (1967)",
+              "lien": "www.youtube.com/results?search_query=The+Doors+%26+Jefferson+Airplane+The+Velvet+Underground+%26+Nico+%E2%80%93+Venus+in+Furs+%281967%29+official+audio",
+              "note": "Avant-garde rock hypnotique produit par Andy Warhol"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-04",
+          "nom": "Cream, The Rolling Stones & Creedence Clearwater Revival",
+          "sites": [
+            {
+              "titre": "Cream – Sunshine of Your Love (1967)",
+              "lien": "www.youtube.com/results?search_query=Cream%2C+The+Rolling+Stones+%26+Creedence+Clearwater+Revival+Cream+%E2%80%93+Sunshine+of+Your+Love+%281967%29+official+audio",
+              "note": "Riff blues-rock lourd porté par Eric Clapton et Jack Bruce"
+            },
+            {
+              "titre": "Cream – White Room (1968)",
+              "lien": "www.youtube.com/results?search_query=Cream%2C+The+Rolling+Stones+%26+Creedence+Clearwater+Revival+Cream+%E2%80%93+White+Room+%281968%29+official+audio",
+              "note": "Rock psychédélique orchestral à la pédale wah-wah"
+            },
+            {
+              "titre": "The Rolling Stones – Paint It Black (1966)",
+              "lien": "www.youtube.com/results?search_query=Cream%2C+The+Rolling+Stones+%26+Creedence+Clearwater+Revival+The+Rolling+Stones+%E2%80%93+Paint+It+Black+%281966%29+official+audio",
+              "note": "Sitar psychédélique de Brian Jones et rythme effréné"
+            },
+            {
+              "titre": "The Rolling Stones – Sympathy for the Devil (1968)",
+              "lien": "www.youtube.com/results?search_query=Cream%2C+The+Rolling+Stones+%26+Creedence+Clearwater+Revival+The+Rolling+Stones+%E2%80%93+Sympathy+for+the+Devil+%281968%29+official+audio",
+              "note": "Samba-rock hypnotique tirée de Beggars Banquet"
+            },
+            {
+              "titre": "The Rolling Stones – Gimme Shelter (1969)",
+              "lien": "www.youtube.com/results?search_query=Cream%2C+The+Rolling+Stones+%26+Creedence+Clearwater+Revival+The+Rolling+Stones+%E2%80%93+Gimme+Shelter+%281969%29+official+audio",
+              "note": "Chef-d'œuvre rock crépusculaire avec la voix fulgurante de Merry Clayton"
+            },
+            {
+              "titre": "Creedence Clearwater Revival – Fortunate Son (1969)",
+              "lien": "www.youtube.com/results?search_query=Cream%2C+The+Rolling+Stones+%26+Creedence+Clearwater+Revival+Creedence+Clearwater+Revival+%E2%80%93+Fortunate+Son+%281969%29+official+audio",
+              "note": "Rock sudiste direct et protestataire de John Fogerty"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-05",
+          "nom": "Neil Young, Joni Mitchell, Nick Drake & Leonard Cohen",
+          "sites": [
+            {
+              "titre": "Neil Young – Heart of Gold (1972)",
+              "lien": "www.youtube.com/results?search_query=Neil+Young%2C+Joni+Mitchell%2C+Nick+Drake+%26+Leonard+Cohen+Neil+Young+%E2%80%93+Heart+of+Gold+%281972%29+official+audio",
+              "note": "Classique folk-rock acoustique tiré de l'album Harvest"
+            },
+            {
+              "titre": "Neil Young – Old Man (1972)",
+              "lien": "www.youtube.com/results?search_query=Neil+Young%2C+Joni+Mitchell%2C+Nick+Drake+%26+Leonard+Cohen+Neil+Young+%E2%80%93+Old+Man+%281972%29+official+audio",
+              "note": "Guitare acoustique et banjo intimiste"
+            },
+            {
+              "titre": "Joni Mitchell – Both Sides, Now (1969)",
+              "lien": "www.youtube.com/results?search_query=Neil+Young%2C+Joni+Mitchell%2C+Nick+Drake+%26+Leonard+Cohen+Joni+Mitchell+%E2%80%93+Both+Sides%2C+Now+%281969%29+official+audio",
+              "note": "Poésie folk cristalline et accords ouverts"
+            },
+            {
+              "titre": "Joni Mitchell – A Case of You (1971)",
+              "lien": "www.youtube.com/results?search_query=Neil+Young%2C+Joni+Mitchell%2C+Nick+Drake+%26+Leonard+Cohen+Joni+Mitchell+%E2%80%93+A+Case+of+You+%281971%29+official+audio",
+              "note": "Chef-d'œuvre intimiste au dulcimer de l'album Blue"
+            },
+            {
+              "titre": "Nick Drake – River Man (1969)",
+              "lien": "www.youtube.com/results?search_query=Neil+Young%2C+Joni+Mitchell%2C+Nick+Drake+%26+Leonard+Cohen+Nick+Drake+%E2%80%93+River+Man+%281969%29+official+audio",
+              "note": "Folk chambre mélancolique aux cordes arrangées par Harry Kirby"
+            },
+            {
+              "titre": "Leonard Cohen – Suzanne (1967)",
+              "lien": "www.youtube.com/results?search_query=Neil+Young%2C+Joni+Mitchell%2C+Nick+Drake+%26+Leonard+Cohen+Leonard+Cohen+%E2%80%93+Suzanne+%281967%29+official+audio",
+              "note": "Poésie littéraire portée par une guitare arpégée minimaliste"
+            },
+            {
+              "titre": "Cat Stevens – Father and Son (1970)",
+              "lien": "www.youtube.com/results?search_query=Neil+Young%2C+Joni+Mitchell%2C+Nick+Drake+%26+Leonard+Cohen+Cat+Stevens+%E2%80%93+Father+and+Son+%281970%29+official+audio",
+              "note": "Dialogue folk-pop émouvant tiré de Tea for the Tillerman"
+            },
+            {
+              "titre": "Simon & Garfunkel – Bridge Over Troubled Water (1970)",
+              "lien": "www.youtube.com/results?search_query=Neil+Young%2C+Joni+Mitchell%2C+Nick+Drake+%26+Leonard+Cohen+Simon+%26+Garfunkel+%E2%80%93+Bridge+Over+Troubled+Water+%281970%29+official+audio",
+              "note": "Ballade symphonique magistrale chantée par Art Garfunkel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP02",
+      "nom": "Hard Rock, Heavy Metal & Glam Rock (1966-1975)",
+      "groupes": [
+        {
+          "code": "SGP02-01",
+          "nom": "Led Zeppelin",
+          "sites": [
+            {
+              "titre": "Whole Lotta Love (1969)",
+              "lien": "www.youtube.com/results?search_query=Led+Zeppelin+Whole+Lotta+Love+%281969%29+official+audio",
+              "note": "Riff blues-rock monumental et section psychédélique centrale"
+            },
+            {
+              "titre": "Immigrant Song (1970)",
+              "lien": "www.youtube.com/results?search_query=Led+Zeppelin+Immigrant+Song+%281970%29+official+audio",
+              "note": "Rythme galopant et cri primal de Robert Plant"
+            },
+            {
+              "titre": "Stairway to Heaven (1971)",
+              "lien": "www.youtube.com/results?search_query=Led+Zeppelin+Stairway+to+Heaven+%281971%29+official+audio",
+              "note": "Fresque acoustique puis électrique devenue un monument du rock"
+            },
+            {
+              "titre": "Black Dog (1971)",
+              "lien": "www.youtube.com/results?search_query=Led+Zeppelin+Black+Dog+%281971%29+official+audio",
+              "note": "Riff complexe à contretemps et puissance rythmique de John Bonham"
+            },
+            {
+              "titre": "Kashmir (1975)",
+              "lien": "www.youtube.com/results?search_query=Led+Zeppelin+Kashmir+%281975%29+official+audio",
+              "note": "Épopée symphonique et orientale de Physical Graffiti"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-02",
+          "nom": "Deep Purple & Black Sabbath",
+          "sites": [
+            {
+              "titre": "Deep Purple – Child in Time (1970)",
+              "lien": "www.youtube.com/results?search_query=Deep+Purple+%26+Black+Sabbath+Deep+Purple+%E2%80%93+Child+in+Time+%281970%29+official+audio",
+              "note": "Montée vocale vertigineuse d'Ian Gillan et orgue Hammond de Jon Lord"
+            },
+            {
+              "titre": "Deep Purple – Smoke on the Water (1972)",
+              "lien": "www.youtube.com/results?search_query=Deep+Purple+%26+Black+Sabbath+Deep+Purple+%E2%80%93+Smoke+on+the+Water+%281972%29+official+audio",
+              "note": "Riff de guitare universel enregistré à Montreux"
+            },
+            {
+              "titre": "Deep Purple – Highway Star (1972)",
+              "lien": "www.youtube.com/results?search_query=Deep+Purple+%26+Black+Sabbath+Deep+Purple+%E2%80%93+Highway+Star+%281972%29+official+audio",
+              "note": "Hard rock ultra-rapide aux solos néoclassiques"
+            },
+            {
+              "titre": "Black Sabbath – Paranoid (1970)",
+              "lien": "www.youtube.com/results?search_query=Deep+Purple+%26+Black+Sabbath+Black+Sabbath+%E2%80%93+Paranoid+%281970%29+official+audio",
+              "note": "Riff fondateur du heavy metal britannique"
+            },
+            {
+              "titre": "Black Sabbath – War Pigs (1970)",
+              "lien": "www.youtube.com/results?search_query=Deep+Purple+%26+Black+Sabbath+Black+Sabbath+%E2%80%93+War+Pigs+%281970%29+official+audio",
+              "note": "Fresque anti-guerre lourde et doom"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-03",
+          "nom": "David Bowie & T. Rex (Glam Rock)",
+          "sites": [
+            {
+              "titre": "David Bowie – Space Oddity (1969)",
+              "lien": "www.youtube.com/results?search_query=David+Bowie+%26+T.+Rex+%28Glam+Rock%29+David+Bowie+%E2%80%93+Space+Oddity+%281969%29+official+audio",
+              "note": "Ballade spatiale au stylophone et arrangements orchestraux"
+            },
+            {
+              "titre": "David Bowie – Life on Mars? (1971)",
+              "lien": "www.youtube.com/results?search_query=David+Bowie+%26+T.+Rex+%28Glam+Rock%29+David+Bowie+%E2%80%93+Life+on+Mars%3F+%281971%29+official+audio",
+              "note": "Chef-d'œuvre glam symphonique avec Rick Wakeman au piano"
+            },
+            {
+              "titre": "David Bowie – Starman (1972)",
+              "lien": "www.youtube.com/results?search_query=David+Bowie+%26+T.+Rex+%28Glam+Rock%29+David+Bowie+%E2%80%93+Starman+%281972%29+official+audio",
+              "note": "Hymne glam-pop tiré de Ziggy Stardust"
+            },
+            {
+              "titre": "David Bowie – Rebel Rebel (1974)",
+              "lien": "www.youtube.com/results?search_query=David+Bowie+%26+T.+Rex+%28Glam+Rock%29+David+Bowie+%E2%80%93+Rebel+Rebel+%281974%29+official+audio",
+              "note": "Riff glam-rock incisif joué par Bowie lui-même"
+            },
+            {
+              "titre": "T. Rex – Get It On (Bang a Gong) (1971)",
+              "lien": "www.youtube.com/results?search_query=David+Bowie+%26+T.+Rex+%28Glam+Rock%29+T.+Rex+%E2%80%93+Get+It+On+%28Bang+a+Gong%29+%281971%29+official+audio",
+              "note": "Boogie glam sensuel mené par Marc Bolan"
+            },
+            {
+              "titre": "Lou Reed – Walk on the Wild Side (1972)",
+              "lien": "www.youtube.com/results?search_query=David+Bowie+%26+T.+Rex+%28Glam+Rock%29+Lou+Reed+%E2%80%93+Walk+on+the+Wild+Side+%281972%29+official+audio",
+              "note": "Ligne de contrebasse culte produite par David Bowie et Mick Ronson"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-04",
+          "nom": "Queen, Elton John & Fleetwood Mac",
+          "sites": [
+            {
+              "titre": "Queen – Killer Queen (1974)",
+              "lien": "www.youtube.com/results?search_query=Queen%2C+Elton+John+%26+Fleetwood+Mac+Queen+%E2%80%93+Killer+Queen+%281974%29+official+audio",
+              "note": "Pop-rock théâtrale aux harmonies vocales ciselées"
+            },
+            {
+              "titre": "Queen – Bohemian Rhapsody (1975)",
+              "lien": "www.youtube.com/results?search_query=Queen%2C+Elton+John+%26+Fleetwood+Mac+Queen+%E2%80%93+Bohemian+Rhapsody+%281975%29+official+audio",
+              "note": "Opéra-rock révolutionnaire en plusieurs mouvements"
+            },
+            {
+              "titre": "Elton John – Your Song (1970)",
+              "lien": "www.youtube.com/results?search_query=Queen%2C+Elton+John+%26+Fleetwood+Mac+Elton+John+%E2%80%93+Your+Song+%281970%29+official+audio",
+              "note": "Ballade piano-voix intemporelle écrite avec Bernie Taupin"
+            },
+            {
+              "titre": "Elton John – Rocket Man (1972)",
+              "lien": "www.youtube.com/results?search_query=Queen%2C+Elton+John+%26+Fleetwood+Mac+Elton+John+%E2%80%93+Rocket+Man+%281972%29+official+audio",
+              "note": "Pop spatiale aux chœurs aériens"
+            },
+            {
+              "titre": "Fleetwood Mac – Rhiannon (1975)",
+              "lien": "www.youtube.com/results?search_query=Queen%2C+Elton+John+%26+Fleetwood+Mac+Fleetwood+Mac+%E2%80%93+Rhiannon+%281975%29+official+audio",
+              "note": "Pop-rock californienne envoûtante portée par Stevie Nicks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP03",
+      "nom": "Rock Progressif & Symphonique (1966-1975)",
+      "groupes": [
+        {
+          "code": "SGP03-01",
+          "nom": "Pink Floyd",
+          "sites": [
+            {
+              "titre": "See Emily Play (1967)",
+              "lien": "www.youtube.com/results?search_query=Pink+Floyd+See+Emily+Play+%281967%29+official+audio",
+              "note": "Pop psychédélique britannique de l'ère Syd Barrett"
+            },
+            {
+              "titre": "Echoes (1971)",
+              "lien": "www.youtube.com/results?search_query=Pink+Floyd+Echoes+%281971%29+official+audio",
+              "note": "Odyssée progressive et atmosphérique de 23 minutes tirée de Meddle"
+            },
+            {
+              "titre": "Time (1973)",
+              "lien": "www.youtube.com/results?search_query=Pink+Floyd+Time+%281973%29+official+audio",
+              "note": "Chef-d'œuvre de The Dark Side of the Moon au solo de guitare déchirant"
+            },
+            {
+              "titre": "Money (1973)",
+              "lien": "www.youtube.com/results?search_query=Pink+Floyd+Money+%281973%29+official+audio",
+              "note": "Groove rock en mesure 7/4 avec effets sonores de caisses enregistreuses"
+            },
+            {
+              "titre": "Shine On You Crazy Diamond (Pts. 1-5) (1975)",
+              "lien": "www.youtube.com/results?search_query=Pink+Floyd+Shine+On+You+Crazy+Diamond+%28Pts.+1-5%29+%281975%29+official+audio",
+              "note": "Hommage symphonique et planant à Syd Barrett"
+            },
+            {
+              "titre": "Wish You Were Here (1975)",
+              "lien": "www.youtube.com/results?search_query=Pink+Floyd+Wish+You+Were+Here+%281975%29+official+audio",
+              "note": "Ballade acoustique et électrique universelle"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-02",
+          "nom": "King Crimson & Yes",
+          "sites": [
+            {
+              "titre": "King Crimson – 21st Century Schizoid Man (1969)",
+              "lien": "www.youtube.com/results?search_query=King+Crimson+%26+Yes+King+Crimson+%E2%80%93+21st+Century+Schizoid+Man+%281969%29+official+audio",
+              "note": "Jazz-metal progressif apocalyptique fondateur"
+            },
+            {
+              "titre": "King Crimson – Epitaph (1969)",
+              "lien": "www.youtube.com/results?search_query=King+Crimson+%26+Yes+King+Crimson+%E2%80%93+Epitaph+%281969%29+official+audio",
+              "note": "Ballade tragique au mellotron chantée par Greg Lake"
+            },
+            {
+              "titre": "King Crimson – Starless (1974)",
+              "lien": "www.youtube.com/results?search_query=King+Crimson+%26+Yes+King+Crimson+%E2%80%93+Starless+%281974%29+official+audio",
+              "note": "Monument progressif sombre et cathartique de l'album Red"
+            },
+            {
+              "titre": "Yes – Roundabout (1971)",
+              "lien": "www.youtube.com/results?search_query=King+Crimson+%26+Yes+Yes+%E2%80%93+Roundabout+%281971%29+official+audio",
+              "note": "Virtuosité progressive mêlant basse Rickenbacker, orgue et guitare acoustique"
+            },
+            {
+              "titre": "Yes – Close to the Edge (1972)",
+              "lien": "www.youtube.com/results?search_query=King+Crimson+%26+Yes+Yes+%E2%80%93+Close+to+the+Edge+%281972%29+official+audio",
+              "note": "Symphonie rock en quatre mouvements de 18 minutes"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-03",
+          "nom": "Genesis, Jethro Tull & Supertramp",
+          "sites": [
+            {
+              "titre": "Genesis – Firth of Fifth (1973)",
+              "lien": "www.youtube.com/results?search_query=Genesis%2C+Jethro+Tull+%26+Supertramp+Genesis+%E2%80%93+Firth+of+Fifth+%281973%29+official+audio",
+              "note": "Introduction au piano classique et solo de guitare lyrique de Steve Hackett"
+            },
+            {
+              "titre": "Genesis – The Carpet Crawlers (1974)",
+              "lien": "www.youtube.com/results?search_query=Genesis%2C+Jethro+Tull+%26+Supertramp+Genesis+%E2%80%93+The+Carpet+Crawlers+%281974%29+official+audio",
+              "note": "Mélodie hypnotique de l'album concept The Lamb Lies Down on Broadway"
+            },
+            {
+              "titre": "Jethro Tull – Aqualung (1971)",
+              "lien": "www.youtube.com/results?search_query=Genesis%2C+Jethro+Tull+%26+Supertramp+Jethro+Tull+%E2%80%93+Aqualung+%281971%29+official+audio",
+              "note": "Hard rock progressif porté par la flûte traversière d'Ian Anderson"
+            },
+            {
+              "titre": "Supertramp – School (1974)",
+              "lien": "www.youtube.com/results?search_query=Genesis%2C+Jethro+Tull+%26+Supertramp+Supertramp+%E2%80%93+School+%281974%29+official+audio",
+              "note": "Montée dramatique au piano électrique et harmonica tirée de Crime of the Century"
+            },
+            {
+              "titre": "The Moody Blues – Nights in White Satin (1967)",
+              "lien": "www.youtube.com/results?search_query=Genesis%2C+Jethro+Tull+%26+Supertramp+The+Moody+Blues+%E2%80%93+Nights+in+White+Satin+%281967%29+official+audio",
+              "note": "Ballade symphonique pionnière avec orchestre et mellotron"
+            },
+            {
+              "titre": "Procol Harum – A Whiter Shade of Pale (1967)",
+              "lien": "www.youtube.com/results?search_query=Genesis%2C+Jethro+Tull+%26+Supertramp+Procol+Harum+%E2%80%93+A+Whiter+Shade+of+Pale+%281967%29+official+audio",
+              "note": "Orgue Hammond inspiré de Bach devenu un classique absolu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP04",
+      "nom": "Soul, Funk, Reggae & Jazz Fusion (1966-1975)",
+      "groupes": [
+        {
+          "code": "SGP04-01",
+          "nom": "Aretha Franklin & Marvin Gaye",
+          "sites": [
+            {
+              "titre": "Aretha Franklin – Respect (1967)",
+              "lien": "www.youtube.com/results?search_query=Aretha+Franklin+%26+Marvin+Gaye+Aretha+Franklin+%E2%80%93+Respect+%281967%29+official+audio",
+              "note": "Hymne soul explosif enregistré à Muscle Shoals"
+            },
+            {
+              "titre": "Aretha Franklin – (You Make Me Feel Like) A Natural Woman (1967)",
+              "lien": "www.youtube.com/results?search_query=Aretha+Franklin+%26+Marvin+Gaye+Aretha+Franklin+%E2%80%93+%28You+Make+Me+Feel+Like%29+A+Natural+Woman+%281967%29+official+audio",
+              "note": "Ballade soul majestueuse écrite par Carole King et Gerry Goffin"
+            },
+            {
+              "titre": "Marvin Gaye – I Heard It Through the Grapevine (1968)",
+              "lien": "www.youtube.com/results?search_query=Aretha+Franklin+%26+Marvin+Gaye+Marvin+Gaye+%E2%80%93+I+Heard+It+Through+the+Grapevine+%281968%29+official+audio",
+              "note": "Production sombre et hypnotique de Norman Whitfield"
+            },
+            {
+              "titre": "Marvin Gaye – What's Going On (1971)",
+              "lien": "www.youtube.com/results?search_query=Aretha+Franklin+%26+Marvin+Gaye+Marvin+Gaye+%E2%80%93+What%27s+Going+On+%281971%29+official+audio",
+              "note": "Chef-d'œuvre soul engagé aux arrangements jazz-orchestraux"
+            },
+            {
+              "titre": "Al Green – Let's Stay Together (1971)",
+              "lien": "www.youtube.com/results?search_query=Aretha+Franklin+%26+Marvin+Gaye+Al+Green+%E2%80%93+Let%27s+Stay+Together+%281971%29+official+audio",
+              "note": "Soul chaleureuse produite par Willie Mitchell à Memphis"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-02",
+          "nom": "Stevie Wonder & Curtis Mayfield",
+          "sites": [
+            {
+              "titre": "Stevie Wonder – Superstition (1972)",
+              "lien": "www.youtube.com/results?search_query=Stevie+Wonder+%26+Curtis+Mayfield+Stevie+Wonder+%E2%80%93+Superstition+%281972%29+official+audio",
+              "note": "Clavinet Hohner légendaire et groove funk imparable"
+            },
+            {
+              "titre": "Stevie Wonder – Living for the City (1973)",
+              "lien": "www.youtube.com/results?search_query=Stevie+Wonder+%26+Curtis+Mayfield+Stevie+Wonder+%E2%80%93+Living+for+the+City+%281973%29+official+audio",
+              "note": "Fresque sociale et synthétiseurs novateurs de Innervisions"
+            },
+            {
+              "titre": "Curtis Mayfield – Move On Up (1970)",
+              "lien": "www.youtube.com/results?search_query=Stevie+Wonder+%26+Curtis+Mayfield+Curtis+Mayfield+%E2%80%93+Move+On+Up+%281970%29+official+audio",
+              "note": "Soul-funk cuivrée et percussive d'une énergie solaire"
+            },
+            {
+              "titre": "Bill Withers – Ain't No Sunshine (1971)",
+              "lien": "www.youtube.com/results?search_query=Stevie+Wonder+%26+Curtis+Mayfield+Bill+Withers+%E2%80%93+Ain%27t+No+Sunshine+%281971%29+official+audio",
+              "note": "Minimalisme soul bouleversant produit par Booker T. Jones"
+            },
+            {
+              "titre": "Otis Redding – (Sittin' On) The Dock of the Bay (1968)",
+              "lien": "www.youtube.com/results?search_query=Stevie+Wonder+%26+Curtis+Mayfield+Otis+Redding+%E2%80%93+%28Sittin%27+On%29+The+Dock+of+the+Bay+%281968%29+official+audio",
+              "note": "Ballade folk-soul intemporelle enregistrée quelques jours avant sa mort"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-03",
+          "nom": "James Brown, Sly & The Family Stone & Funkadelic",
+          "sites": [
+            {
+              "titre": "James Brown – Get Up (I Feel Like Being a) Sex Machine (1970)",
+              "lien": "www.youtube.com/results?search_query=James+Brown%2C+Sly+%26+The+Family+Stone+%26+Funkadelic+James+Brown+%E2%80%93+Get+Up+%28I+Feel+Like+Being+a%29+Sex+Machine+%281970%29+official+audio",
+              "note": "Sommet absolu du funk pur avec Bootsy Collins à la basse"
+            },
+            {
+              "titre": "Sly & The Family Stone – Everyday People (1968)",
+              "lien": "www.youtube.com/results?search_query=James+Brown%2C+Sly+%26+The+Family+Stone+%26+Funkadelic+Sly+%26+The+Family+Stone+%E2%80%93+Everyday+People+%281968%29+official+audio",
+              "note": "Soul psychédélique festive et fédératrice"
+            },
+            {
+              "titre": "Funkadelic – Maggot Brain (1971)",
+              "lien": "www.youtube.com/results?search_query=James+Brown%2C+Sly+%26+The+Family+Stone+%26+Funkadelic+Funkadelic+%E2%80%93+Maggot+Brain+%281971%29+official+audio",
+              "note": "Solo de guitare psychédélique de dix minutes par Eddie Hazel"
+            },
+            {
+              "titre": "Isaac Hayes – Theme from Shaft (1971)",
+              "lien": "www.youtube.com/results?search_query=James+Brown%2C+Sly+%26+The+Family+Stone+%26+Funkadelic+Isaac+Hayes+%E2%80%93+Theme+from+Shaft+%281971%29+official+audio",
+              "note": "Guitare wah-wah et orchestration soul-funk cinématographique"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-04",
+          "nom": "Bob Marley & Reggae Roots",
+          "sites": [
+            {
+              "titre": "Bob Marley & The Wailers – Stir It Up (1973)",
+              "lien": "www.youtube.com/results?search_query=Bob+Marley+%26+Reggae+Roots+Bob+Marley+%26+The+Wailers+%E2%80%93+Stir+It+Up+%281973%29+official+audio",
+              "note": "Reggae roots lumineux de l'album Catch a Fire"
+            },
+            {
+              "titre": "Bob Marley & The Wailers – Get Up, Stand Up (1973)",
+              "lien": "www.youtube.com/results?search_query=Bob+Marley+%26+Reggae+Roots+Bob+Marley+%26+The+Wailers+%E2%80%93+Get+Up%2C+Stand+Up+%281973%29+official+audio",
+              "note": "Hymne militant coécrit avec Peter Tosh"
+            },
+            {
+              "titre": "Bob Marley & The Wailers – No Woman, No Cry (live 1975)",
+              "lien": "www.youtube.com/results?search_query=Bob+Marley+%26+Reggae+Roots+Bob+Marley+%26+The+Wailers+%E2%80%93+No+Woman%2C+No+Cry+%28live+1975%29+official+audio",
+              "note": "Enregistrement historique au Lyceum Theatre de Londres"
+            },
+            {
+              "titre": "Jimmy Cliff – Many Rivers to Cross (1969)",
+              "lien": "www.youtube.com/results?search_query=Bob+Marley+%26+Reggae+Roots+Jimmy+Cliff+%E2%80%93+Many+Rivers+to+Cross+%281969%29+official+audio",
+              "note": "Ballade soul-reggae portée par l'orgue gospel"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-05",
+          "nom": "Miles Davis, Herbie Hancock & Jazz Fusion",
+          "sites": [
+            {
+              "titre": "Miles Davis – In a Silent Way (1969)",
+              "lien": "www.youtube.com/results?search_query=Miles+Davis%2C+Herbie+Hancock+%26+Jazz+Fusion+Miles+Davis+%E2%80%93+In+a+Silent+Way+%281969%29+official+audio",
+              "note": "Naissance du jazz fusion électrique et atmosphérique"
+            },
+            {
+              "titre": "Miles Davis – Pharaoh's Dance (Bitches Brew, 1970)",
+              "lien": "www.youtube.com/results?search_query=Miles+Davis%2C+Herbie+Hancock+%26+Jazz+Fusion+Miles+Davis+%E2%80%93+Pharaoh%27s+Dance+%28Bitches+Brew%2C+1970%29+official+audio",
+              "note": "Révolution jazz-rock psychédélique aux claviers électriques"
+            },
+            {
+              "titre": "Herbie Hancock – Chameleon (1973)",
+              "lien": "www.youtube.com/results?search_query=Miles+Davis%2C+Herbie+Hancock+%26+Jazz+Fusion+Herbie+Hancock+%E2%80%93+Chameleon+%281973%29+official+audio",
+              "note": "Basse synthétique ARP Odyssey culte de l'album Head Hunters"
+            },
+            {
+              "titre": "Mahavishnu Orchestra – Meeting of the Spirits (1971)",
+              "lien": "www.youtube.com/results?search_query=Miles+Davis%2C+Herbie+Hancock+%26+Jazz+Fusion+Mahavishnu+Orchestra+%E2%80%93+Meeting+of+the+Spirits+%281971%29+official+audio",
+              "note": "Fusion jazz-rock virtuose menée par John McLaughlin"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

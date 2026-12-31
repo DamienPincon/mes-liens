@@ -1,0 +1,1031 @@
+{
+  "sur_groupes": [
+    {
+      "code": "SGP01",
+      "nom": "Chanson à texte & Rive Gauche",
+      "groupes": [
+        {
+          "code": "SGP01-01",
+          "nom": "Jacques Brel",
+          "sites": [
+            {
+              "titre": "Ne me quitte pas (1959)",
+              "lien": "www.youtube.com/watch?v=e0esAGxzP6Y",
+              "note": "Audio officiel – Chef-d'œuvre dramatique enregistré chez Philips"
+            },
+            {
+              "titre": "La valse à mille temps (1959)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Brel+La+valse+%C3%A0+mille+temps+%281959%29+audio+officiel",
+              "note": "Crescendo orchestral vertigineux emblématique de Brel"
+            },
+            {
+              "titre": "Les Flamandes (1959)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Brel+Les+Flamandes+%281959%29+audio+officiel",
+              "note": "Satire rythmée et mordante de la bourgeoisie flamande"
+            },
+            {
+              "titre": "Le plat pays (1962)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Brel+Le+plat+pays+%281962%29+audio+officiel",
+              "note": "Hommage poétique et puissant à sa terre natale"
+            },
+            {
+              "titre": "Les Bourgeois (1962)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Brel+Les+Bourgeois+%281962%29+audio+officiel",
+              "note": "Chanson satirique portée par une orchestration nerveuse"
+            },
+            {
+              "titre": "Amsterdam (1964)",
+              "lien": "www.youtube.com/watch?v=V3BSj1cHX-M",
+              "note": "Enregistrement mythique à l'Olympia 1964 – intensité vocale absolue"
+            },
+            {
+              "titre": "Jef (1964)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Brel+Jef+%281964%29+audio+officiel",
+              "note": "Fresque humaine fraternelle et déchirante"
+            },
+            {
+              "titre": "Les vieux (1963)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Brel+Les+vieux+%281963%29+audio+officiel",
+              "note": "Méditation bouleversante sur le temps qui passe"
+            },
+            {
+              "titre": "Mathilde (1964)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Brel+Mathilde+%281964%29+audio+officiel",
+              "note": "Montée en tension théâtrale sur un rythme effréné"
+            },
+            {
+              "titre": "Ces gens-là (1965)",
+              "lien": "www.youtube.com/watch?v=O6MGGh8WUco",
+              "note": "Portrait théâtral sombre et hypnotique – version 1965"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-02",
+          "nom": "Georges Brassens",
+          "sites": [
+            {
+              "titre": "Chanson pour l'Auvergnat (1955)",
+              "lien": "www.youtube.com/watch?v=6_KJxoh3X7E",
+              "note": "Audio officiel Mercury – Hymne à la générosité et à la fraternité"
+            },
+            {
+              "titre": "Les sabots d'Hélène (1955)",
+              "lien": "www.youtube.com/results?search_query=Georges+Brassens+Les+sabots+d%27H%C3%A9l%C3%A8ne+%281955%29+audio+officiel",
+              "note": "Ballade poétique et rustique accompagnée à la guitare sèche"
+            },
+            {
+              "titre": "Auprès de mon arbre (1956)",
+              "lien": "www.youtube.com/results?search_query=Georges+Brassens+Aupr%C3%A8s+de+mon+arbre+%281956%29+audio+officiel",
+              "note": "Classique tendre et ironique de la période Polydor"
+            },
+            {
+              "titre": "L'orage (1960)",
+              "lien": "www.youtube.com/results?search_query=Georges+Brassens+L%27orage+%281960%29+audio+officiel",
+              "note": "Récit plein d'esprit sur un coup de foudre amoureux"
+            },
+            {
+              "titre": "Les trompettes de la renommée (1962)",
+              "lien": "www.youtube.com/results?search_query=Georges+Brassens+Les+trompettes+de+la+renomm%C3%A9e+%281962%29+audio+officiel",
+              "note": "Satire mordante de la célébrité et des ragots"
+            },
+            {
+              "titre": "Les copains d'abord (1964)",
+              "lien": "www.youtube.com/watch?v=PT7U_GzRIv0",
+              "note": "Audio officiel Mercury – Hymne intemporel à l'amitié"
+            },
+            {
+              "titre": "La complainte des filles de joie (1961)",
+              "lien": "www.youtube.com/results?search_query=Georges+Brassens+La+complainte+des+filles+de+joie+%281961%29+audio+officiel",
+              "note": "Regard humaniste et empathique porté par une mélodie sobre"
+            },
+            {
+              "titre": "Saturne (1964)",
+              "lien": "www.youtube.com/results?search_query=Georges+Brassens+Saturne+%281964%29+audio+officiel",
+              "note": "Poème mélancolique sur l'automne de la vie"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-03",
+          "nom": "Léo Ferré",
+          "sites": [
+            {
+              "titre": "Paris canaille (1953/1955)",
+              "lien": "www.youtube.com/results?search_query=L%C3%A9o+Ferr%C3%A9+Paris+canaille+%281953%2F1955%29+audio+officiel",
+              "note": "Portrait réaliste et gouailleur du Paris populaire"
+            },
+            {
+              "titre": "Jolie môme (1960)",
+              "lien": "www.youtube.com/watch?v=CaQrYg5WlNc",
+              "note": "Audio officiel Barclay – Arrangement de Paul Mauriat"
+            },
+            {
+              "titre": "Les poètes (1960)",
+              "lien": "www.youtube.com/results?search_query=L%C3%A9o+Ferr%C3%A9+Les+po%C3%A8tes+%281960%29+audio+officiel",
+              "note": "Manifeste poétique lyrique et orchestral"
+            },
+            {
+              "titre": "L'affiche rouge (1961)",
+              "lien": "www.youtube.com/results?search_query=L%C3%A9o+Ferr%C3%A9+L%27affiche+rouge+%281961%29+audio+officiel",
+              "note": "Mise en musique bouleversante du poème de Louis Aragon"
+            },
+            {
+              "titre": "Vingt ans (1961)",
+              "lien": "www.youtube.com/results?search_query=L%C3%A9o+Ferr%C3%A9+Vingt+ans+%281961%29+audio+officiel",
+              "note": "Évocation nostalgique et nerveuse de la jeunesse"
+            },
+            {
+              "titre": "Paname (1960)",
+              "lien": "www.youtube.com/results?search_query=L%C3%A9o+Ferr%C3%A9+Paname+%281960%29+audio+officiel",
+              "note": "Déclaration d'amour passionnée à la capitale"
+            },
+            {
+              "titre": "Merde à Vauban (1960)",
+              "lien": "www.youtube.com/results?search_query=L%C3%A9o+Ferr%C3%A9+Merde+%C3%A0+Vauban+%281960%29+audio+officiel",
+              "note": "Chanson libertaire aux cuivres percutants"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-04",
+          "nom": "Barbara",
+          "sites": [
+            {
+              "titre": "Dis, quand reviendras-tu ? (1962)",
+              "lien": "www.youtube.com/watch?v=XhHjpfU99Bw",
+              "note": "Audio officiel – Piano-voix intimiste sur l'attente amoureuse"
+            },
+            {
+              "titre": "Nantes (1964)",
+              "lien": "www.youtube.com/results?search_query=Barbara+Nantes+%281964%29+audio+officiel",
+              "note": "Récit autobiographique poignant écrit après la mort de son père"
+            },
+            {
+              "titre": "Göttingen (1964)",
+              "lien": "www.youtube.com/results?search_query=Barbara+G%C3%B6ttingen+%281964%29+audio+officiel",
+              "note": "Chanson symbole de la réconciliation franco-allemande"
+            },
+            {
+              "titre": "Pierre (1964)",
+              "lien": "www.youtube.com/results?search_query=Barbara+Pierre+%281964%29+audio+officiel",
+              "note": "Ballade dramatique d'une grande finesse d'écriture"
+            },
+            {
+              "titre": "Au bois de Saint-Amand (1964)",
+              "lien": "www.youtube.com/results?search_query=Barbara+Au+bois+de+Saint-Amand+%281964%29+audio+officiel",
+              "note": "Mélodie délicate et nostalgique au piano"
+            },
+            {
+              "titre": "Une petite cantate (1965)",
+              "lien": "www.youtube.com/results?search_query=Barbara+Une+petite+cantate+%281965%29+audio+officiel",
+              "note": "Hommage lumineux et aérien à son amie Liliane Benelli"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-05",
+          "nom": "Serge Gainsbourg",
+          "sites": [
+            {
+              "titre": "Le poinçonneur des Lilas (1958)",
+              "lien": "www.youtube.com/watch?v=eWkWCFzkOvU",
+              "note": "Premier grand classique – arrangement jazz d'Alain Goraguer"
+            },
+            {
+              "titre": "La recette de l'amour fou (1958)",
+              "lien": "www.youtube.com/results?search_query=Serge+Gainsbourg+La+recette+de+l%27amour+fou+%281958%29+audio+officiel",
+              "note": "Chanson Rive Gauche mordante portée par une rythmique jazz"
+            },
+            {
+              "titre": "L'eau à la bouche (1960)",
+              "lien": "www.youtube.com/results?search_query=Serge+Gainsbourg+L%27eau+%C3%A0+la+bouche+%281960%29+audio+officiel",
+              "note": "Bande originale culte au swing feutré et sensuel"
+            },
+            {
+              "titre": "La chanson de Prévert (1961)",
+              "lien": "www.youtube.com/results?search_query=Serge+Gainsbourg+La+chanson+de+Pr%C3%A9vert+%281961%29+audio+officiel",
+              "note": "Hommage raffiné aux Feuilles mortes sur un tempo bossa-jazz"
+            },
+            {
+              "titre": "Les goémons (1962)",
+              "lien": "www.youtube.com/results?search_query=Serge+Gainsbourg+Les+go%C3%A9mons+%281962%29+audio+officiel",
+              "note": "Atmosphère marine sombre et orchestrations sophistiquées"
+            },
+            {
+              "titre": "La Javanaise (1963)",
+              "lien": "www.youtube.com/watch?v=51pK2k_Sa4o",
+              "note": "Audio officiel Mercury – Valse poétique écrite pour Juliette Gréco"
+            },
+            {
+              "titre": "Couleur Café (1964)",
+              "lien": "www.youtube.com/results?search_query=Serge+Gainsbourg+Couleur+Caf%C3%A9+%281964%29+audio+officiel",
+              "note": "Percussions afro-cubaines et texte ciselé de l'album Gainsbourg Percussions"
+            },
+            {
+              "titre": "New York U.S.A. (1964)",
+              "lien": "www.youtube.com/results?search_query=Serge+Gainsbourg+New+York+U.S.A.+%281964%29+audio+officiel",
+              "note": "Fusion percussive et jazzy d'avant-garde"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-06",
+          "nom": "Boris Vian",
+          "sites": [
+            {
+              "titre": "Le déserteur (1955)",
+              "lien": "www.youtube.com/results?search_query=Boris+Vian+Le+d%C3%A9serteur+%281955%29+audio+officiel",
+              "note": "Chanson pacifiste historique interdite d'antenne à sa sortie"
+            },
+            {
+              "titre": "La java des bombes atomiques (1955)",
+              "lien": "www.youtube.com/results?search_query=Boris+Vian+La+java+des+bombes+atomiques+%281955%29+audio+officiel",
+              "note": "Humour noir corrosif sur la guerre froide"
+            },
+            {
+              "titre": "Je bois (1955)",
+              "lien": "www.youtube.com/results?search_query=Boris+Vian+Je+bois+%281955%29+audio+officiel",
+              "note": "Blues ironique et désabusé de la période cabaret"
+            },
+            {
+              "titre": "Fais-moi mal Johnny (1956)",
+              "lien": "www.youtube.com/results?search_query=Boris+Vian+Fais-moi+mal+Johnny+%281956%29+audio+officiel",
+              "note": "Pastiche rock'n'roll parodique écrit pour Magali Noël"
+            },
+            {
+              "titre": "La complainte du progrès (1956)",
+              "lien": "www.youtube.com/results?search_query=Boris+Vian+La+complainte+du+progr%C3%A8s+%281956%29+audio+officiel",
+              "note": "Satire visionnaire de la société de consommation"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-07",
+          "nom": "Juliette Gréco",
+          "sites": [
+            {
+              "titre": "Sous le ciel de Paris (1955)",
+              "lien": "www.youtube.com/results?search_query=Juliette+Gr%C3%A9co+Sous+le+ciel+de+Paris+%281955%29+audio+officiel",
+              "note": "Interprétation habitée de la célèbre valse parisienne"
+            },
+            {
+              "titre": "Jolie môme (1961)",
+              "lien": "www.youtube.com/results?search_query=Juliette+Gr%C3%A9co+Jolie+m%C3%B4me+%281961%29+audio+officiel",
+              "note": "Version sombre et théâtrale du titre de Léo Ferré"
+            },
+            {
+              "titre": "Déshabillez-moi (1967/1965)",
+              "lien": "www.youtube.com/results?search_query=Juliette+Gr%C3%A9co+D%C3%A9shabillez-moi+%281967%2F1965%29+audio+officiel",
+              "note": "Interprétation féline et magnétique de la chanson de Robert Nyel"
+            },
+            {
+              "titre": "Accordéon (1962)",
+              "lien": "www.youtube.com/results?search_query=Juliette+Gr%C3%A9co+Accord%C3%A9on+%281962%29+audio+officiel",
+              "note": "Chanson écrite par Serge Gainsbourg à l'atmosphère feutrée"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-08",
+          "nom": "Jean Ferrat",
+          "sites": [
+            {
+              "titre": "Ma Môme (1960)",
+              "lien": "www.youtube.com/results?search_query=Jean+Ferrat+Ma+M%C3%B4me+%281960%29+audio+officiel",
+              "note": "Premier succès populaire au rythme swing-valse"
+            },
+            {
+              "titre": "Nuit et brouillard (1963)",
+              "lien": "www.youtube.com/results?search_query=Jean+Ferrat+Nuit+et+brouillard+%281963%29+audio+officiel",
+              "note": "Chanson mémoire bouleversante sur la déportation"
+            },
+            {
+              "titre": "La montagne (1964)",
+              "lien": "www.youtube.com/results?search_query=Jean+Ferrat+La+montagne+%281964%29+audio+officiel",
+              "note": "Fresque lyrique sur l'exode rural et la nature ardéchoise"
+            },
+            {
+              "titre": "C'est beau la vie (1963)",
+              "lien": "www.youtube.com/results?search_query=Jean+Ferrat+C%27est+beau+la+vie+%281963%29+audio+officiel",
+              "note": "Hymne lumineux coécrit avec Claude Delécluse"
+            },
+            {
+              "titre": "Que serais-je sans toi (1964)",
+              "lien": "www.youtube.com/results?search_query=Jean+Ferrat+Que+serais-je+sans+toi+%281964%29+audio+officiel",
+              "note": "Poème d'Aragon sublimé par la voix ample de Ferrat"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-09",
+          "nom": "Boby Lapointe",
+          "sites": [
+            {
+              "titre": "Aragon et Castille (1960)",
+              "lien": "www.youtube.com/results?search_query=Boby+Lapointe+Aragon+et+Castille+%281960%29+audio+officiel",
+              "note": "Festival de calembours et virtuosité rythmique"
+            },
+            {
+              "titre": "Ta Katie t'a quitté (1960)",
+              "lien": "www.youtube.com/results?search_query=Boby+Lapointe+Ta+Katie+t%27a+quitt%C3%A9+%281960%29+audio+officiel",
+              "note": "Jonglerie verbale culte de la scène Rive Gauche"
+            },
+            {
+              "titre": "Framboise (1960)",
+              "lien": "www.youtube.com/results?search_query=Boby+Lapointe+Framboise+%281960%29+audio+officiel",
+              "note": "Humour absurde et mélodie entraînante"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-10",
+          "nom": "Anne Sylvestre & Guy Béart",
+          "sites": [
+            {
+              "titre": "Anne Sylvestre – Mon mari est parti (1961)",
+              "lien": "www.youtube.com/results?search_query=Anne+Sylvestre+%26+Guy+B%C3%A9art+Anne+Sylvestre+%E2%80%93+Mon+mari+est+parti+%281961%29+audio+officiel",
+              "note": "Chanson folklorique et tragique d'une grande pureté vocale"
+            },
+            {
+              "titre": "Anne Sylvestre – Porteuse d'eau (1959)",
+              "lien": "www.youtube.com/results?search_query=Anne+Sylvestre+%26+Guy+B%C3%A9art+Anne+Sylvestre+%E2%80%93+Porteuse+d%27eau+%281959%29+audio+officiel",
+              "note": "Premier grand titre poétique de la chanteuse"
+            },
+            {
+              "titre": "Guy Béart – L'eau vive (1958)",
+              "lien": "www.youtube.com/results?search_query=Anne+Sylvestre+%26+Guy+B%C3%A9art+Guy+B%C3%A9art+%E2%80%93+L%27eau+vive+%281958%29+audio+officiel",
+              "note": "Classique pastoral écrit pour le film de François Villiers"
+            },
+            {
+              "titre": "Guy Béart – Bal chez Temporel (1958)",
+              "lien": "www.youtube.com/results?search_query=Anne+Sylvestre+%26+Guy+B%C3%A9art+Guy+B%C3%A9art+%E2%80%93+Bal+chez+Temporel+%281958%29+audio+officiel",
+              "note": "Évocation poétique du Saint-Germain-des-Prés littéraire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP02",
+      "nom": "Grands Interprètes & Variété Orchestrale",
+      "groupes": [
+        {
+          "code": "SGP02-01",
+          "nom": "Édith Piaf",
+          "sites": [
+            {
+              "titre": "L'homme à la moto (1956)",
+              "lien": "www.youtube.com/results?search_query=%C3%89dith+Piaf+L%27homme+%C3%A0+la+moto+%281956%29+audio+officiel",
+              "note": "Adaptation dramatique et rock'n'roll de Black Denim Trousers"
+            },
+            {
+              "titre": "La foule (1957)",
+              "lien": "www.youtube.com/watch?v=dl7WD0IA1NE",
+              "note": "Audio officiel – Valse péruvienne vertigineuse enregistrée chez Pathé"
+            },
+            {
+              "titre": "Milord (1959)",
+              "lien": "www.youtube.com/results?search_query=%C3%89dith+Piaf+Milord+%281959%29+audio+officiel",
+              "note": "Chef-d'œuvre gouailleur écrit par Georges Moustaki"
+            },
+            {
+              "titre": "Mon manège à moi (1958)",
+              "lien": "www.youtube.com/results?search_query=%C3%89dith+Piaf+Mon+man%C3%A8ge+%C3%A0+moi+%281958%29+audio+officiel",
+              "note": "Tourbillon orchestral joyeux et haletant"
+            },
+            {
+              "titre": "Non, je ne regrette rien (1960)",
+              "lien": "www.youtube.com/watch?v=Q3Kvu6Kgp88",
+              "note": "Hymne universel composé par Charles Dumont"
+            },
+            {
+              "titre": "Les amants d'un jour (1956)",
+              "lien": "www.youtube.com/results?search_query=%C3%89dith+Piaf+Les+amants+d%27un+jour+%281956%29+audio+officiel",
+              "note": "Tragédie réaliste écrite par Claude Delécluse et Michelle Senlis"
+            },
+            {
+              "titre": "À quoi ça sert l'amour (1962)",
+              "lien": "www.youtube.com/results?search_query=%C3%89dith+Piaf+%C3%80+quoi+%C3%A7a+sert+l%27amour+%281962%29+audio+officiel",
+              "note": "Duo espiègle et émouvant avec Théo Sarapo"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-02",
+          "nom": "Charles Aznavour",
+          "sites": [
+            {
+              "titre": "Sur ma vie (1955)",
+              "lien": "www.youtube.com/results?search_query=Charles+Aznavour+Sur+ma+vie+%281955%29+audio+officiel",
+              "note": "Premier triomphe qui lance la carrière d'interprète d'Aznavour"
+            },
+            {
+              "titre": "Je m'voyais déjà (1960)",
+              "lien": "www.youtube.com/results?search_query=Charles+Aznavour+Je+m%27voyais+d%C3%A9j%C3%A0+%281960%29+audio+officiel",
+              "note": "Récit théâtral poignant d'un artiste de music-hall"
+            },
+            {
+              "titre": "Il faut savoir (1961)",
+              "lien": "www.youtube.com/results?search_query=Charles+Aznavour+Il+faut+savoir+%281961%29+audio+officiel",
+              "note": "Ballade dramatique aux arrangements de Paul Mauriat"
+            },
+            {
+              "titre": "Les comédiens (1962)",
+              "lien": "www.youtube.com/results?search_query=Charles+Aznavour+Les+com%C3%A9diens+%281962%29+audio+officiel",
+              "note": "Tableau festif et nostalgique des troupes itinérantes"
+            },
+            {
+              "titre": "For me... formidable (1963)",
+              "lien": "www.youtube.com/results?search_query=Charles+Aznavour+For+me...+formidable+%281963%29+audio+officiel",
+              "note": "Swing franco-anglais espiègle et entraînant"
+            },
+            {
+              "titre": "La mamma (1963)",
+              "lien": "www.youtube.com/results?search_query=Charles+Aznavour+La+mamma+%281963%29+audio+officiel",
+              "note": "Fresque familiale méditerranéenne d'une grande intensité"
+            },
+            {
+              "titre": "Hier encore (1964)",
+              "lien": "www.youtube.com/results?search_query=Charles+Aznavour+Hier+encore+%281964%29+audio+officiel",
+              "note": "Méditation universelle sur la jeunesse perdue"
+            },
+            {
+              "titre": "La bohème (1965)",
+              "lien": "www.youtube.com/watch?v=fVfnEyLOkrM",
+              "note": "Audio officiel – Chef-d'œuvre narratif sur le Montmartre des peintres"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-03",
+          "nom": "Yves Montand",
+          "sites": [
+            {
+              "titre": "Les feuilles mortes (version 1955/1958)",
+              "lien": "www.youtube.com/watch?v=Xo1C6E7jbPw",
+              "note": "Poème de Jacques Prévert et musique de Joseph Kosma"
+            },
+            {
+              "titre": "À Paris (1955)",
+              "lien": "www.youtube.com/watch?v=PdKTOjOxDLo",
+              "note": "Audio officiel remasterisé – Valse lumineuse de Francis Lemarque"
+            },
+            {
+              "titre": "Les grands boulevards (1955)",
+              "lien": "www.youtube.com/results?search_query=Yves+Montand+Les+grands+boulevards+%281955%29+audio+officiel",
+              "note": "Flânerie parisienne portée par le phrasé chaleureux de Montand"
+            },
+            {
+              "titre": "La bicyclette (1968/1965 répertoire)",
+              "lien": "www.youtube.com/results?search_query=Yves+Montand+La+bicyclette+%281968%2F1965+r%C3%A9pertoire%29+audio+officiel",
+              "note": "Ballade bucolique de Francis Lai et Pierre Barouh"
+            },
+            {
+              "titre": "Sanguine (1955)",
+              "lien": "www.youtube.com/results?search_query=Yves+Montand+Sanguine+%281955%29+audio+officiel",
+              "note": "Mise en musique sensuelle d'un texte de Jacques Prévert"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-04",
+          "nom": "Dalida",
+          "sites": [
+            {
+              "titre": "Bambino (1956)",
+              "lien": "www.youtube.com/results?search_query=Dalida+Bambino+%281956%29+audio+officiel",
+              "note": "Premier disque d'or et succès fulgurant aux accents napolitains"
+            },
+            {
+              "titre": "Gondolier (1957)",
+              "lien": "www.youtube.com/results?search_query=Dalida+Gondolier+%281957%29+audio+officiel",
+              "note": "Romance méditerranéenne orchestrée par Raymond Lefèvre"
+            },
+            {
+              "titre": "Histoire d'un amour (1957)",
+              "lien": "www.youtube.com/results?search_query=Dalida+Histoire+d%27un+amour+%281957%29+audio+officiel",
+              "note": "Boléro dramatique devenu un standard international"
+            },
+            {
+              "titre": "Come prima (1958)",
+              "lien": "www.youtube.com/results?search_query=Dalida+Come+prima+%281958%29+audio+officiel",
+              "note": "Interprétation passionnée d'un grand classique italien"
+            },
+            {
+              "titre": "Les enfants du Pirée (1960)",
+              "lien": "www.youtube.com/results?search_query=Dalida+Les+enfants+du+Pir%C3%A9e+%281960%29+audio+officiel",
+              "note": "Succès solaire inspiré du film Jamais le dimanche"
+            },
+            {
+              "titre": "Itzi bitzi petit bikini (1960)",
+              "lien": "www.youtube.com/results?search_query=Dalida+Itzi+bitzi+petit+bikini+%281960%29+audio+officiel",
+              "note": "Adaptation légère et pétillante du tube américain"
+            },
+            {
+              "titre": "Le temps des fleurs (1968/répertoire 60s)",
+              "lien": "www.youtube.com/results?search_query=Dalida+Le+temps+des+fleurs+%281968%2Fr%C3%A9pertoire+60s%29+audio+officiel",
+              "note": "Grande fresque orchestrale slave et nostalgique"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-05",
+          "nom": "Gilbert Bécaud",
+          "sites": [
+            {
+              "titre": "Mes mains (1955)",
+              "lien": "www.youtube.com/results?search_query=Gilbert+B%C3%A9caud+Mes+mains+%281955%29+audio+officiel",
+              "note": "Chanson fondatrice du style dynamique de Monsieur 100 000 Volts"
+            },
+            {
+              "titre": "Le jour où la pluie viendra (1957)",
+              "lien": "www.youtube.com/results?search_query=Gilbert+B%C3%A9caud+Le+jour+o%C3%B9+la+pluie+viendra+%281957%29+audio+officiel",
+              "note": "Mélodie lyrique écrite avec Pierre Delanoë"
+            },
+            {
+              "titre": "Et maintenant (1961)",
+              "lien": "www.youtube.com/results?search_query=Gilbert+B%C3%A9caud+Et+maintenant+%281961%29+audio+officiel",
+              "note": "Boléro symphonique monumental repris dans le monde entier"
+            },
+            {
+              "titre": "Nathalie (1964)",
+              "lien": "www.youtube.com/results?search_query=Gilbert+B%C3%A9caud+Nathalie+%281964%29+audio+officiel",
+              "note": "Récit romanesque à Moscou aux accents de balalaïka"
+            },
+            {
+              "titre": "L'orange (1964)",
+              "lien": "www.youtube.com/results?search_query=Gilbert+B%C3%A9caud+L%27orange+%281964%29+audio+officiel",
+              "note": "Chœur dramatique et montée en puissance saisissante"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-06",
+          "nom": "Claude Nougaro",
+          "sites": [
+            {
+              "titre": "Une petite fille (1962)",
+              "lien": "www.youtube.com/results?search_query=Claude+Nougaro+Une+petite+fille+%281962%29+audio+officiel",
+              "note": "Récit poétique intense sur un rythme jazz-valse"
+            },
+            {
+              "titre": "Le cinéma (1962)",
+              "lien": "www.youtube.com/results?search_query=Claude+Nougaro+Le+cin%C3%A9ma+%281962%29+audio+officiel",
+              "note": "Hommage swing et brillant au septième art"
+            },
+            {
+              "titre": "Cécile, ma fille (1962)",
+              "lien": "www.youtube.com/results?search_query=Claude+Nougaro+C%C3%A9cile%2C+ma+fille+%281962%29+audio+officiel",
+              "note": "Déclaration de tendresse paternelle écrite à la naissance de sa fille"
+            },
+            {
+              "titre": "Le jazz et la java (1962)",
+              "lien": "www.youtube.com/results?search_query=Claude+Nougaro+Le+jazz+et+la+java+%281962%29+audio+officiel",
+              "note": "Fusion jubilatoire entre thèmes de Haydn, jazz et musette"
+            },
+            {
+              "titre": "Toulouse (1967/1965)",
+              "lien": "www.youtube.com/results?search_query=Claude+Nougaro+Toulouse+%281967%2F1965%29+audio+officiel",
+              "note": "Hymne passionné et orchestral à sa ville natale"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-07",
+          "nom": "Henri Salvador & Sacha Distel",
+          "sites": [
+            {
+              "titre": "Henri Salvador – Syracuse (1962)",
+              "lien": "www.youtube.com/results?search_query=Henri+Salvador+%26+Sacha+Distel+Henri+Salvador+%E2%80%93+Syracuse+%281962%29+audio+officiel",
+              "note": "Chef-d'œuvre mélodique écrit avec Bernard Dimey"
+            },
+            {
+              "titre": "Henri Salvador – Dans mon île (1958)",
+              "lien": "www.youtube.com/results?search_query=Henri+Salvador+%26+Sacha+Distel+Henri+Salvador+%E2%80%93+Dans+mon+%C3%AEle+%281958%29+audio+officiel",
+              "note": "Précurseur direct de la bossa nova avec guitare douce"
+            },
+            {
+              "titre": "Henri Salvador – Zorro est arrivé (1964)",
+              "lien": "www.youtube.com/results?search_query=Henri+Salvador+%26+Sacha+Distel+Henri+Salvador+%E2%80%93+Zorro+est+arriv%C3%A9+%281964%29+audio+officiel",
+              "note": "Humour burlesque et arrangements western irrésistibles"
+            },
+            {
+              "titre": "Sacha Distel – Scoubidou (1959)",
+              "lien": "www.youtube.com/results?search_query=Henri+Salvador+%26+Sacha+Distel+Sacha+Distel+%E2%80%93+Scoubidou+%281959%29+audio+officiel",
+              "note": "Swing jazz vocal léger et emblématique de la fin des années 50"
+            },
+            {
+              "titre": "Sacha Distel – La belle vie (1962)",
+              "lien": "www.youtube.com/results?search_query=Henri+Salvador+%26+Sacha+Distel+Sacha+Distel+%E2%80%93+La+belle+vie+%281962%29+audio+officiel",
+              "note": "Standard jazz international composé par Sacha Distel"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-08",
+          "nom": "Petula Clark & Serge Reggiani",
+          "sites": [
+            {
+              "titre": "Petula Clark – Chariot (1962)",
+              "lien": "www.youtube.com/results?search_query=Petula+Clark+%26+Serge+Reggiani+Petula+Clark+%E2%80%93+Chariot+%281962%29+audio+officiel",
+              "note": "Production pop orchestrale puissante signée Franck Pourcel"
+            },
+            {
+              "titre": "Petula Clark – Ya Ya Twist (1962)",
+              "lien": "www.youtube.com/results?search_query=Petula+Clark+%26+Serge+Reggiani+Petula+Clark+%E2%80%93+Ya+Ya+Twist+%281962%29+audio+officiel",
+              "note": "Classique twist franco-britannique plein d'énergie"
+            },
+            {
+              "titre": "Petula Clark – Downtown / Dans le temps (1964)",
+              "lien": "www.youtube.com/results?search_query=Petula+Clark+%26+Serge+Reggiani+Petula+Clark+%E2%80%93+Downtown+%2F+Dans+le+temps+%281964%29+audio+officiel",
+              "note": "Arrangements riches de Tony Hatch – sommet pop 60s"
+            },
+            {
+              "titre": "Serge Reggiani – Le déserteur (1964)",
+              "lien": "www.youtube.com/results?search_query=Petula+Clark+%26+Serge+Reggiani+Serge+Reggiani+%E2%80%93+Le+d%C3%A9serteur+%281964%29+audio+officiel",
+              "note": "Interprétation sobre et grave du texte de Boris Vian"
+            },
+            {
+              "titre": "Serge Reggiani – Les loups sont entrés dans Paris (1965)",
+              "lien": "www.youtube.com/results?search_query=Petula+Clark+%26+Serge+Reggiani+Serge+Reggiani+%E2%80%93+Les+loups+sont+entr%C3%A9s+dans+Paris+%281965%29+audio+officiel",
+              "note": "Chanson dramatique portée par une diction théâtrale unique"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP03",
+      "nom": "Rock'n'Roll, Twist & Yéyé",
+      "groupes": [
+        {
+          "code": "SGP03-01",
+          "nom": "Johnny Hallyday",
+          "sites": [
+            {
+              "titre": "Souvenirs, souvenirs (1960)",
+              "lien": "www.youtube.com/watch?v=lN6ypUw_7gE",
+              "note": "L'acte de naissance du rock'n'roll en France"
+            },
+            {
+              "titre": "Laisse les filles (1960)",
+              "lien": "www.youtube.com/results?search_query=Johnny+Hallyday+Laisse+les+filles+%281960%29+audio+officiel",
+              "note": "Premier single électrique et nerveux chez Vogue"
+            },
+            {
+              "titre": "Viens danser le twist (1961)",
+              "lien": "www.youtube.com/results?search_query=Johnny+Hallyday+Viens+danser+le+twist+%281961%29+audio+officiel",
+              "note": "Explosion de la vague twist sur les scènes françaises"
+            },
+            {
+              "titre": "Retiens la nuit (1961)",
+              "lien": "www.youtube.com/watch?v=fw_ADOnIYmY",
+              "note": "Audio officiel Mercury – Slow culte écrit par Charles Aznavour"
+            },
+            {
+              "titre": "L'idole des jeunes (1962)",
+              "lien": "www.youtube.com/results?search_query=Johnny+Hallyday+L%27idole+des+jeunes+%281962%29+audio+officiel",
+              "note": "Ballade rock emblématique de la génération Salut les copains"
+            },
+            {
+              "titre": "Da dou ron ron (1963)",
+              "lien": "www.youtube.com/results?search_query=Johnny+Hallyday+Da+dou+ron+ron+%281963%29+audio+officiel",
+              "note": "Adaptation française explosive du mur du son de Phil Spector"
+            },
+            {
+              "titre": "Pour moi la vie va commencer (1963)",
+              "lien": "www.youtube.com/results?search_query=Johnny+Hallyday+Pour+moi+la+vie+va+commencer+%281963%29+audio+officiel",
+              "note": "Rock mélodique issu du film D'où viens-tu Johnny ?"
+            },
+            {
+              "titre": "Le pénitencier (1964)",
+              "lien": "www.youtube.com/results?search_query=Johnny+Hallyday+Le+p%C3%A9nitencier+%281964%29+audio+officiel",
+              "note": "Reprise magistrale de The House of the Rising Sun avec orgue puissant"
+            },
+            {
+              "titre": "Quand revient la nuit (1965)",
+              "lien": "www.youtube.com/results?search_query=Johnny+Hallyday+Quand+revient+la+nuit+%281965%29+audio+officiel",
+              "note": "Adaptation électrique de Mr. Lonely enregistrée à Londres"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-02",
+          "nom": "Françoise Hardy",
+          "sites": [
+            {
+              "titre": "Tous les garçons et les filles (1962)",
+              "lien": "www.youtube.com/watch?v=oPwB9Rj01t4",
+              "note": "Audio officiel remasterisé Vogue – Mélancolie yéyé intemporelle"
+            },
+            {
+              "titre": "Le temps de l'amour (1962)",
+              "lien": "www.youtube.com/results?search_query=Fran%C3%A7oise+Hardy+Le+temps+de+l%27amour+%281962%29+audio+officiel",
+              "note": "Guitare twangy et ambiance mod culte de Jacques Dutronc"
+            },
+            {
+              "titre": "J'suis d'accord (1962)",
+              "lien": "www.youtube.com/results?search_query=Fran%C3%A7oise+Hardy+J%27suis+d%27accord+%281962%29+audio+officiel",
+              "note": "Rythme entraînant et écriture directe de la jeune auteure-compositrice"
+            },
+            {
+              "titre": "Le premier bonheur du jour (1963)",
+              "lien": "www.youtube.com/results?search_query=Fran%C3%A7oise+Hardy+Le+premier+bonheur+du+jour+%281963%29+audio+officiel",
+              "note": "Pop douce et raffinée aux arrangements délicats"
+            },
+            {
+              "titre": "Mon amie la rose (1964)",
+              "lien": "www.youtube.com/results?search_query=Fran%C3%A7oise+Hardy+Mon+amie+la+rose+%281964%29+audio+officiel",
+              "note": "Chef-d'œuvre poétique et mélancolique aux cordes baroques"
+            },
+            {
+              "titre": "L'amitié (1965)",
+              "lien": "www.youtube.com/results?search_query=Fran%C3%A7oise+Hardy+L%27amiti%C3%A9+%281965%29+audio+officiel",
+              "note": "Ballade folk-pop d'une grande élégance vocale"
+            },
+            {
+              "titre": "Ce petit cœur (1965)",
+              "lien": "www.youtube.com/results?search_query=Fran%C3%A7oise+Hardy+Ce+petit+c%C5%93ur+%281965%29+audio+officiel",
+              "note": "Pop orchestrale subtile enregistrée à Londres"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-03",
+          "nom": "France Gall",
+          "sites": [
+            {
+              "titre": "Ne sois pas si bête (1963)",
+              "lien": "www.youtube.com/results?search_query=France+Gall+Ne+sois+pas+si+b%C3%AAte+%281963%29+audio+officiel",
+              "note": "Premier succès yéyé pétillant produit par Denis Bourgeois"
+            },
+            {
+              "titre": "N'écoute pas les idoles (1964)",
+              "lien": "www.youtube.com/results?search_query=France+Gall+N%27%C3%A9coute+pas+les+idoles+%281964%29+audio+officiel",
+              "note": "Première collaboration avec Serge Gainsbourg – pop nerveuse"
+            },
+            {
+              "titre": "Laisse tomber les filles (1964)",
+              "lien": "www.youtube.com/results?search_query=France+Gall+Laisse+tomber+les+filles+%281964%29+audio+officiel",
+              "note": "Rythme soul-pop percutant signé Serge Gainsbourg"
+            },
+            {
+              "titre": "Sacré Charlemagne (1964)",
+              "lien": "www.youtube.com/watch?v=Cb7ftpx58do",
+              "note": "Audio officiel – Tube populaire mondial aux cuivres joyeux"
+            },
+            {
+              "titre": "Poupée de cire, poupée de son (1965)",
+              "lien": "www.youtube.com/watch?v=rRva0YOVtcI",
+              "note": "Version Stéréo HQ – Grand Prix de l'Eurovision 1965 signé Gainsbourg"
+            },
+            {
+              "titre": "Attends ou va-t'en (1965)",
+              "lien": "www.youtube.com/results?search_query=France+Gall+Attends+ou+va-t%27en+%281965%29+audio+officiel",
+              "note": "Pop baroque mélancolique écrite par Serge Gainsbourg"
+            },
+            {
+              "titre": "Baby Pop (1965)",
+              "lien": "www.youtube.com/results?search_query=France+Gall+Baby+Pop+%281965%29+audio+officiel",
+              "note": "Critique acidulée du show-business sous une mélodie sucrée"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-04",
+          "nom": "Eddy Mitchell & Les Chaussettes Noires",
+          "sites": [
+            {
+              "titre": "Les Chaussettes Noires – Daniela (1961)",
+              "lien": "www.youtube.com/results?search_query=Eddy+Mitchell+%26+Les+Chaussettes+Noires+Les+Chaussettes+Noires+%E2%80%93+Daniela+%281961%29+audio+officiel",
+              "note": "Rock'n'roll français culte aux guitares claires"
+            },
+            {
+              "titre": "Les Chaussettes Noires – Be Bop a Lula (1961)",
+              "lien": "www.youtube.com/results?search_query=Eddy+Mitchell+%26+Les+Chaussettes+Noires+Les+Chaussettes+Noires+%E2%80%93+Be+Bop+a+Lula+%281961%29+audio+officiel",
+              "note": "Reprise française survoltée du classique de Gene Vincent"
+            },
+            {
+              "titre": "Les Chaussettes Noires – Le twist du Saint-Tropez (1961)",
+              "lien": "www.youtube.com/results?search_query=Eddy+Mitchell+%26+Les+Chaussettes+Noires+Les+Chaussettes+Noires+%E2%80%93+Le+twist+du+Saint-Tropez+%281961%29+audio+officiel",
+              "note": "Haute énergie twist emblématique de l'été 1961"
+            },
+            {
+              "titre": "Eddy Mitchell – Toujours un coin qui me rappelle (1964)",
+              "lien": "www.youtube.com/results?search_query=Eddy+Mitchell+%26+Les+Chaussettes+Noires+Eddy+Mitchell+%E2%80%93+Toujours+un+coin+qui+me+rappelle+%281964%29+audio+officiel",
+              "note": "Adaptation soul-pop magnifique d'une mélodie de Burt Bacharach"
+            },
+            {
+              "titre": "Eddy Mitchell – Fauché (1964)",
+              "lien": "www.youtube.com/results?search_query=Eddy+Mitchell+%26+Les+Chaussettes+Noires+Eddy+Mitchell+%E2%80%93+Fauch%C3%A9+%281964%29+audio+officiel",
+              "note": "Rhythm & blues français aux cuivres rutilants"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-05",
+          "nom": "Sylvie Vartan",
+          "sites": [
+            {
+              "titre": "Tous mes copains (1962)",
+              "lien": "www.youtube.com/results?search_query=Sylvie+Vartan+Tous+mes+copains+%281962%29+audio+officiel",
+              "note": "Premier grand succès yéyé écrit par Jean-Jacques Debout"
+            },
+            {
+              "titre": "En écoutant la pluie (1963)",
+              "lien": "www.youtube.com/results?search_query=Sylvie+Vartan+En+%C3%A9coutant+la+pluie+%281963%29+audio+officiel",
+              "note": "Adaptation délicate de Rhythm of the Rain"
+            },
+            {
+              "titre": "La plus belle pour aller danser (1964)",
+              "lien": "www.youtube.com/watch?v=ePFIXYop1Vg",
+              "note": "Audio officiel RCA – Classique absolu composé par Charles Aznavour"
+            },
+            {
+              "titre": "Si je chante (1963)",
+              "lien": "www.youtube.com/results?search_query=Sylvie+Vartan+Si+je+chante+%281963%29+audio+officiel",
+              "note": "Adaptation française de My Whole World Ended / I'm Telling You Now"
+            },
+            {
+              "titre": "Cette lettre-là (1965)",
+              "lien": "www.youtube.com/results?search_query=Sylvie+Vartan+Cette+lettre-l%C3%A0+%281965%29+audio+officiel",
+              "note": "Production pop américaine enregistrée à Nashville"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-06",
+          "nom": "Richard Anthony",
+          "sites": [
+            {
+              "titre": "Nouvelle vague (1959)",
+              "lien": "www.youtube.com/results?search_query=Richard+Anthony+Nouvelle+vague+%281959%29+audio+officiel",
+              "note": "Pionnier du rock doux et du doo-wop en français"
+            },
+            {
+              "titre": "J'entends siffler le train (1962)",
+              "lien": "www.youtube.com/results?search_query=Richard+Anthony+J%27entends+siffler+le+train+%281962%29+audio+officiel",
+              "note": "Ballade folk-pop mélancolique au succès colossal"
+            },
+            {
+              "titre": "Fiche le camp Jack (1961)",
+              "lien": "www.youtube.com/results?search_query=Richard+Anthony+Fiche+le+camp+Jack+%281961%29+audio+officiel",
+              "note": "Adaptation rythmée de Hit the Road Jack de Ray Charles"
+            },
+            {
+              "titre": "À présent tu peux t'en aller (1964)",
+              "lien": "www.youtube.com/results?search_query=Richard+Anthony+%C3%80+pr%C3%A9sent+tu+peux+t%27en+aller+%281964%29+audio+officiel",
+              "note": "Grande production pop orchestrale dramatique"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-07",
+          "nom": "Claude François",
+          "sites": [
+            {
+              "titre": "Belles ! Belles ! Belles ! (1962)",
+              "lien": "www.youtube.com/results?search_query=Claude+Fran%C3%A7ois+Belles+%21+Belles+%21+Belles+%21+%281962%29+audio+officiel",
+              "note": "Premier triomphe sur un rythme rhythm & blues entraînant"
+            },
+            {
+              "titre": "Marche tout droit (1963)",
+              "lien": "www.youtube.com/results?search_query=Claude+Fran%C3%A7ois+Marche+tout+droit+%281963%29+audio+officiel",
+              "note": "Adaptation folk-pop lumineuse de Walk Right In"
+            },
+            {
+              "titre": "Si j'avais un marteau (1963)",
+              "lien": "www.youtube.com/results?search_query=Claude+Fran%C3%A7ois+Si+j%27avais+un+marteau+%281963%29+audio+officiel",
+              "note": "Hymne populaire yéyé adapté de Pete Seeger"
+            },
+            {
+              "titre": "Donna, Donna (1964)",
+              "lien": "www.youtube.com/results?search_query=Claude+Fran%C3%A7ois+Donna%2C+Donna+%281964%29+audio+officiel",
+              "note": "Ballade folk mélancolique aux chœurs soignés"
+            },
+            {
+              "titre": "Même si tu revenais (1965)",
+              "lien": "www.youtube.com/results?search_query=Claude+Fran%C3%A7ois+M%C3%AAme+si+tu+revenais+%281965%29+audio+officiel",
+              "note": "Slow pop orchestral emblématique du milieu des années 60"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-08",
+          "nom": "Dick Rivers, Sheila & Scène Garage/Mod",
+          "sites": [
+            {
+              "titre": "Les Chats Sauvages – Twist à Saint-Tropez (1961)",
+              "lien": "www.youtube.com/results?search_query=Dick+Rivers%2C+Sheila+%26+Sc%C3%A8ne+Garage%2FMod+Les+Chats+Sauvages+%E2%80%93+Twist+%C3%A0+Saint-Tropez+%281961%29+audio+officiel",
+              "note": "Rock français nerveux emmené par Dick Rivers"
+            },
+            {
+              "titre": "Les Chats Sauvages – Est-ce que tu le sais ? (1961)",
+              "lien": "www.youtube.com/results?search_query=Dick+Rivers%2C+Sheila+%26+Sc%C3%A8ne+Garage%2FMod+Les+Chats+Sauvages+%E2%80%93+Est-ce+que+tu+le+sais+%3F+%281961%29+audio+officiel",
+              "note": "Adaptation électrique de What'd I Say de Ray Charles"
+            },
+            {
+              "titre": "Sheila – L'école est finie (1963)",
+              "lien": "www.youtube.com/results?search_query=Dick+Rivers%2C+Sheila+%26+Sc%C3%A8ne+Garage%2FMod+Sheila+%E2%80%93+L%27%C3%A9cole+est+finie+%281963%29+audio+officiel",
+              "note": "Tube yéyé emblématique produit par Claude Carrère"
+            },
+            {
+              "titre": "Sheila – Vous les copains, je ne vous oublierai jamais (1964)",
+              "lien": "www.youtube.com/results?search_query=Dick+Rivers%2C+Sheila+%26+Sc%C3%A8ne+Garage%2FMod+Sheila+%E2%80%93+Vous+les+copains%2C+je+ne+vous+oublierai+jamais+%281964%29+audio+officiel",
+              "note": "Chanson culte de la génération radio"
+            },
+            {
+              "titre": "Nino Ferrer – C'est irréparable (1965)",
+              "lien": "www.youtube.com/results?search_query=Dick+Rivers%2C+Sheila+%26+Sc%C3%A8ne+Garage%2FMod+Nino+Ferrer+%E2%80%93+C%27est+irr%C3%A9parable+%281965%29+audio+officiel",
+              "note": "Ballade soul intense avant ses grands tubes comiques"
+            },
+            {
+              "titre": "Ronnie Bird – Elle m'attend (1965)",
+              "lien": "www.youtube.com/results?search_query=Dick+Rivers%2C+Sheila+%26+Sc%C3%A8ne+Garage%2FMod+Ronnie+Bird+%E2%80%93+Elle+m%27attend+%281965%29+audio+officiel",
+              "note": "Pépite freakbeat et mod française enregistrée avec des musiciens anglais"
+            },
+            {
+              "titre": "Gillian Hills – Zou bisou bisou (1961)",
+              "lien": "www.youtube.com/results?search_query=Dick+Rivers%2C+Sheila+%26+Sc%C3%A8ne+Garage%2FMod+Gillian+Hills+%E2%80%93+Zou+bisou+bisou+%281961%29+audio+officiel",
+              "note": "Pop yéyé espiègle et charmeuse au groove léger"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP04",
+      "nom": "Jazz, Bossa Nova & Musiques de Films",
+      "groupes": [
+        {
+          "code": "SGP04-01",
+          "nom": "Bandes Originales Cultes (Nouvelle Vague)",
+          "sites": [
+            {
+              "titre": "Miles Davis – Générique (Ascenseur pour l'échafaud, 1957)",
+              "lien": "www.youtube.com/results?search_query=Bandes+Originales+Cultes+%28Nouvelle+Vague%29+Miles+Davis+%E2%80%93+G%C3%A9n%C3%A9rique+%28Ascenseur+pour+l%27%C3%A9chafaud%2C+1957%29+audio+officiel",
+              "note": "Improvisation nocturne mythique enregistrée à Paris pour Louis Malle"
+            },
+            {
+              "titre": "Alain Goraguer – Des femmes disparaissent (1959)",
+              "lien": "www.youtube.com/results?search_query=Bandes+Originales+Cultes+%28Nouvelle+Vague%29+Alain+Goraguer+%E2%80%93+Des+femmes+disparaissent+%281959%29+audio+officiel",
+              "note": "Jazz noir et percutant composé pour le film d'Édouard Molinaro"
+            },
+            {
+              "titre": "Martial Solal – Thème d'À bout de souffle (1960)",
+              "lien": "www.youtube.com/results?search_query=Bandes+Originales+Cultes+%28Nouvelle+Vague%29+Martial+Solal+%E2%80%93+Th%C3%A8me+d%27%C3%80+bout+de+souffle+%281960%29+audio+officiel",
+              "note": "Jazz moderne nerveux emblématique du film de Jean-Luc Godard"
+            },
+            {
+              "titre": "Georges Delerue – Thème de Camille (Le Mépris, 1963)",
+              "lien": "www.youtube.com/results?search_query=Bandes+Originales+Cultes+%28Nouvelle+Vague%29+Georges+Delerue+%E2%80%93+Th%C3%A8me+de+Camille+%28Le+M%C3%A9pris%2C+1963%29+audio+officiel",
+              "note": "Adagio orchestral bouleversant devenu une référence absolue du cinéma"
+            },
+            {
+              "titre": "Michel Legrand – Les Parapluies de Cherbourg (1964)",
+              "lien": "www.youtube.com/results?search_query=Bandes+Originales+Cultes+%28Nouvelle+Vague%29+Michel+Legrand+%E2%80%93+Les+Parapluies+de+Cherbourg+%281964%29+audio+officiel",
+              "note": "Chef-d'œuvre symphonique et jazz-pop de Jacques Demy"
+            },
+            {
+              "titre": "Antoine Duhamel – Pierrot le Fou : Ferdinand (1965)",
+              "lien": "www.youtube.com/results?search_query=Bandes+Originales+Cultes+%28Nouvelle+Vague%29+Antoine+Duhamel+%E2%80%93+Pierrot+le+Fou+%3A+Ferdinand+%281965%29+audio+officiel",
+              "note": "Musique de film poétique et décalée de la Nouvelle Vague"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-02",
+          "nom": "Jazz Vocal, Swing & Bossa Française",
+          "sites": [
+            {
+              "titre": "Blossom Dearie – Plus je t'embrasse (1956)",
+              "lien": "www.youtube.com/results?search_query=Jazz+Vocal%2C+Swing+%26+Bossa+Fran%C3%A7aise+Blossom+Dearie+%E2%80%93+Plus+je+t%27embrasse+%281956%29+audio+officiel",
+              "note": "Jazz vocal feutré et raffiné enregistré à Paris chez Barclay"
+            },
+            {
+              "titre": "Jeanne Moreau – Le tourbillon (Jules et Jim, 1962)",
+              "lien": "www.youtube.com/results?search_query=Jazz+Vocal%2C+Swing+%26+Bossa+Fran%C3%A7aise+Jeanne+Moreau+%E2%80%93+Le+tourbillon+%28Jules+et+Jim%2C+1962%29+audio+officiel",
+              "note": "Chanson acoustique culte écrite par Serge Rezvani"
+            },
+            {
+              "titre": "Pierre Barouh – Samba Saravah (1966/ses sessions 65)",
+              "lien": "www.youtube.com/results?search_query=Jazz+Vocal%2C+Swing+%26+Bossa+Fran%C3%A7aise+Pierre+Barouh+%E2%80%93+Samba+Saravah+%281966%2Fses+sessions+65%29+audio+officiel",
+              "note": "Rencontre historique entre la chanson française et la bossa nova brésilienne"
+            },
+            {
+              "titre": "Les Double Six – Boplicity (1960)",
+              "lien": "www.youtube.com/results?search_query=Jazz+Vocal%2C+Swing+%26+Bossa+Fran%C3%A7aise+Les+Double+Six+%E2%80%93+Boplicity+%281960%29+audio+officiel",
+              "note": "Virtuosité vocale jazz polyphonique menée par Mimi Perrin"
+            },
+            {
+              "titre": "Stéphane Grappelli & Barney Wilen – Nuages (sessions 50s/60s)",
+              "lien": "www.youtube.com/results?search_query=Jazz+Vocal%2C+Swing+%26+Bossa+Fran%C3%A7aise+St%C3%A9phane+Grappelli+%26+Barney+Wilen+%E2%80%93+Nuages+%28sessions+50s%2F60s%29+audio+officiel",
+              "note": "Élégance intemporelle du jazz français"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

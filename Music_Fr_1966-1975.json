@@ -1,0 +1,852 @@
+{
+  "sur_groupes": [
+    {
+      "code": "SGP01",
+      "nom": "Chanson à texte & Poésie",
+      "groupes": [
+        {
+          "code": "SGP01-01",
+          "nom": "Jacques Brel",
+          "sites": [
+            {
+              "titre": "Ces gens-là (version 1966)",
+              "lien": "www.youtube.com/watch?v=ij5j7_mkQI8",
+              "note": "Audio officiel Barclay – Interprétation théâtrale magistrale et crescendo dramatique"
+            },
+            {
+              "titre": "La chanson des vieux amants (1967)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Brel+La+chanson+des+vieux+amants+%281967%29+audio+officiel",
+              "note": "Chef-d'œuvre de tendresse et de lucidité amoureuse"
+            },
+            {
+              "titre": "Mon enfance (1967)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Brel+Mon+enfance+%281967%29+audio+officiel",
+              "note": "Récit autobiographique poignant aux arrangements sobres"
+            },
+            {
+              "titre": "Vesoul (1968)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Brel+Vesoul+%281968%29+audio+officiel",
+              "note": "Tourbillon verbal et accordéon virtuose de Marcel Azzola"
+            },
+            {
+              "titre": "J'arrive (1968)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Brel+J%27arrive+%281968%29+audio+officiel",
+              "note": "Méditation dramatique sur le crépuscule de la vie"
+            },
+            {
+              "titre": "Ne me quitte pas (réenregistrement 1972)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Brel+Ne+me+quitte+pas+%28r%C3%A9enregistrement+1972%29+audio+officiel",
+              "note": "Version orchestrale plus lente et plus sombre enregistrée chez Barclay"
+            },
+            {
+              "titre": "L'homme de la Mancha (1968)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Brel+L%27homme+de+la+Mancha+%281968%29+audio+officiel",
+              "note": "Extrait phare de l'adaptation française de la comédie musicale"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-02",
+          "nom": "Léo Ferré",
+          "sites": [
+            {
+              "titre": "C'est extra (1969)",
+              "lien": "www.youtube.com/results?search_query=L%C3%A9o+Ferr%C3%A9+C%27est+extra+%281969%29+audio+officiel",
+              "note": "Ballade sensuelle et électrique emblématique de la fin des années 60"
+            },
+            {
+              "titre": "Les anarchistes (1969)",
+              "lien": "www.youtube.com/results?search_query=L%C3%A9o+Ferr%C3%A9+Les+anarchistes+%281969%29+audio+officiel",
+              "note": "Hymne libertaire porté par la voix grave et engagée de Ferré"
+            },
+            {
+              "titre": "La mémoire et la mer (1970)",
+              "lien": "www.youtube.com/results?search_query=L%C3%A9o+Ferr%C3%A9+La+m%C3%A9moire+et+la+mer+%281970%29+audio+officiel",
+              "note": "Poème maritime monumental aux images surréalistes"
+            },
+            {
+              "titre": "Avec le temps (1971)",
+              "lien": "www.youtube.com/results?search_query=L%C3%A9o+Ferr%C3%A9+Avec+le+temps+%281971%29+audio+officiel",
+              "note": "Sommet absolu de la chanson poétique française, orchestration sombre"
+            },
+            {
+              "titre": "Ton style (1971)",
+              "lien": "www.youtube.com/results?search_query=L%C3%A9o+Ferr%C3%A9+Ton+style+%281971%29+audio+officiel",
+              "note": "Déclamation poétique accompagnée par le groupe rock Zoo"
+            },
+            {
+              "titre": "La solitude (1971)",
+              "lien": "www.youtube.com/results?search_query=L%C3%A9o+Ferr%C3%A9+La+solitude+%281971%29+audio+officiel",
+              "note": "Long poème symphonique et rock d'une intensité rare"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-03",
+          "nom": "Barbara",
+          "sites": [
+            {
+              "titre": "Le soleil noir (1968)",
+              "lien": "www.youtube.com/results?search_query=Barbara+Le+soleil+noir+%281968%29+audio+officiel",
+              "note": "Piano-voix dramatique aux accents mystiques"
+            },
+            {
+              "titre": "Ma plus belle histoire d'amour (1967)",
+              "lien": "www.youtube.com/results?search_query=Barbara+Ma+plus+belle+histoire+d%27amour+%281967%29+audio+officiel",
+              "note": "Déclaration vibrante à son public enregistrée en public"
+            },
+            {
+              "titre": "L'aigle noir (1970)",
+              "lien": "www.youtube.com/results?search_query=Barbara+L%27aigle+noir+%281970%29+audio+officiel",
+              "note": "Chef-d'œuvre onirique et symbolique devenu son titre le plus célèbre"
+            },
+            {
+              "titre": "Marienbad (1973)",
+              "lien": "www.youtube.com/results?search_query=Barbara+Marienbad+%281973%29+audio+officiel",
+              "note": "Atmosphère hypnotique et littéraire arrangée par Michel Colombier"
+            },
+            {
+              "titre": "La louve (1973)",
+              "lien": "www.youtube.com/results?search_query=Barbara+La+louve+%281973%29+audio+officiel",
+              "note": "Titre puissant issu de l'album produit avec William Sheller"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-04",
+          "nom": "Georges Brassens",
+          "sites": [
+            {
+              "titre": "Supplique pour être enterré à la plage de Sète (1966)",
+              "lien": "www.youtube.com/results?search_query=Georges+Brassens+Supplique+pour+%C3%AAtre+enterr%C3%A9+%C3%A0+la+plage+de+S%C3%A8te+%281966%29+audio+officiel",
+              "note": "Testament poétique et plein d'humour face à la mort"
+            },
+            {
+              "titre": "La non-demande en mariage (1966)",
+              "lien": "www.youtube.com/results?search_query=Georges+Brassens+La+non-demande+en+mariage+%281966%29+audio+officiel",
+              "note": "Éloge délicat de l'amour libre de toute contrainte sociale"
+            },
+            {
+              "titre": "Mourir pour des idées (1972)",
+              "lien": "www.youtube.com/results?search_query=Georges+Brassens+Mourir+pour+des+id%C3%A9es+%281972%29+audio+officiel",
+              "note": "Plaidoyer pacifiste et ironique contre tous les fanatismes"
+            },
+            {
+              "titre": "Fernande (1972)",
+              "lien": "www.youtube.com/results?search_query=Georges+Brassens+Fernande+%281972%29+audio+officiel",
+              "note": "Chanson paillarde et réjouissante au rythme entraînant"
+            },
+            {
+              "titre": "Les passantes (1972)",
+              "lien": "www.youtube.com/results?search_query=Georges+Brassens+Les+passantes+%281972%29+audio+officiel",
+              "note": "Poème d'Antoine Pol sublimé par une mélodie mélancolique"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-05",
+          "nom": "Serge Reggiani",
+          "sites": [
+            {
+              "titre": "Les loups sont entrés dans Paris (1967)",
+              "lien": "www.youtube.com/results?search_query=Serge+Reggiani+Les+loups+sont+entr%C3%A9s+dans+Paris+%281967%29+audio+officiel",
+              "note": "Chanson dramatique portée par une diction théâtrale unique"
+            },
+            {
+              "titre": "Il suffirait de presque rien (1968)",
+              "lien": "www.youtube.com/watch?v=HsiSmRzSKgQ",
+              "note": "Audio officiel Polydor – Texte de Jean-Loup Dabadie"
+            },
+            {
+              "titre": "Votre fille a vingt ans (1968)",
+              "lien": "www.youtube.com/results?search_query=Serge+Reggiani+Votre+fille+a+vingt+ans+%281968%29+audio+officiel",
+              "note": "Regard tendre et grave sur le passage à l'âge adulte"
+            },
+            {
+              "titre": "Ma solitude (1968)",
+              "lien": "www.youtube.com/results?search_query=Serge+Reggiani+Ma+solitude+%281968%29+audio+officiel",
+              "note": "Chanson écrite par Georges Moustaki d'une grande sobriété"
+            },
+            {
+              "titre": "Sarah (1968)",
+              "lien": "www.youtube.com/results?search_query=Serge+Reggiani+Sarah+%281968%29+audio+officiel",
+              "note": "Portrait féminin bouleversant signé Georges Moustaki"
+            },
+            {
+              "titre": "L'Italien (1971)",
+              "lien": "www.youtube.com/results?search_query=Serge+Reggiani+L%27Italien+%281971%29+audio+officiel",
+              "note": "Récit autobiographique sur l'exil et la double culture"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-06",
+          "nom": "Jean Ferrat & Georges Moustaki",
+          "sites": [
+            {
+              "titre": "Jean Ferrat – Potemkine (1965/1966)",
+              "lien": "www.youtube.com/results?search_query=Jean+Ferrat+%26+Georges+Moustaki+Jean+Ferrat+%E2%80%93+Potemkine+%281965%2F1966%29+audio+officiel",
+              "note": "Fresque historique épique et engagée"
+            },
+            {
+              "titre": "Jean Ferrat – Ma France (1969)",
+              "lien": "www.youtube.com/results?search_query=Jean+Ferrat+%26+Georges+Moustaki+Jean+Ferrat+%E2%80%93+Ma+France+%281969%29+audio+officiel",
+              "note": "Hommage lyrique et politique censuré à la télévision à sa sortie"
+            },
+            {
+              "titre": "Jean Ferrat – Aimer à perdre la raison (1971)",
+              "lien": "www.youtube.com/results?search_query=Jean+Ferrat+%26+Georges+Moustaki+Jean+Ferrat+%E2%80%93+Aimer+%C3%A0+perdre+la+raison+%281971%29+audio+officiel",
+              "note": "Poème de Louis Aragon mis en musique avec ferveur"
+            },
+            {
+              "titre": "Georges Moustaki – Le Métèque (1969)",
+              "lien": "www.youtube.com/results?search_query=Jean+Ferrat+%26+Georges+Moustaki+Georges+Moustaki+%E2%80%93+Le+M%C3%A9t%C3%A8que+%281969%29+audio+officiel",
+              "note": "Ballade méditerranéenne devenue un hymne générationnel"
+            },
+            {
+              "titre": "Georges Moustaki – Ma liberté (1969)",
+              "lien": "www.youtube.com/results?search_query=Jean+Ferrat+%26+Georges+Moustaki+Georges+Moustaki+%E2%80%93+Ma+libert%C3%A9+%281969%29+audio+officiel",
+              "note": "Déclaration d'indépendance acoustique et lumineuse"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-07",
+          "nom": "Maxime Le Forestier & Yves Simon",
+          "sites": [
+            {
+              "titre": "Maxime Le Forestier – San Francisco (1972)",
+              "lien": "www.youtube.com/results?search_query=Maxime+Le+Forestier+%26+Yves+Simon+Maxime+Le+Forestier+%E2%80%93+San+Francisco+%281972%29+audio+officiel",
+              "note": "Chronique folk de la communauté hippie de la maison bleue"
+            },
+            {
+              "titre": "Maxime Le Forestier – Mon frère (1972)",
+              "lien": "www.youtube.com/results?search_query=Maxime+Le+Forestier+%26+Yves+Simon+Maxime+Le+Forestier+%E2%80%93+Mon+fr%C3%A8re+%281972%29+audio+officiel",
+              "note": "Ballade acoustique intimiste emblématique des années 70"
+            },
+            {
+              "titre": "Maxime Le Forestier – Éducation sentimentale (1972)",
+              "lien": "www.youtube.com/results?search_query=Maxime+Le+Forestier+%26+Yves+Simon+Maxime+Le+Forestier+%E2%80%93+%C3%89ducation+sentimentale+%281972%29+audio+officiel",
+              "note": "Mélodie folk-pop délicate coécrite avec Jean-Pierre Kernoa"
+            },
+            {
+              "titre": "Yves Simon – Au pays des merveilles de Juliet (1973)",
+              "lien": "www.youtube.com/results?search_query=Maxime+Le+Forestier+%26+Yves+Simon+Yves+Simon+%E2%80%93+Au+pays+des+merveilles+de+Juliet+%281973%29+audio+officiel",
+              "note": "Chanson littéraire portée par une guitare folk nerveuse"
+            },
+            {
+              "titre": "Yves Simon – Les gauloises bleues (1974)",
+              "lien": "www.youtube.com/results?search_query=Maxime+Le+Forestier+%26+Yves+Simon+Yves+Simon+%E2%80%93+Les+gauloises+bleues+%281974%29+audio+officiel",
+              "note": "Chronique générationnelle douce-amère des années 70"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP02",
+      "nom": "Pop Orchestrale, Baroque & Soul Française",
+      "groupes": [
+        {
+          "code": "SGP02-01",
+          "nom": "Serge Gainsbourg & Jane Birkin",
+          "sites": [
+            {
+              "titre": "Bonnie and Clyde (1968)",
+              "lien": "www.youtube.com/results?search_query=Serge+Gainsbourg+%26+Jane+Birkin+Bonnie+and+Clyde+%281968%29+audio+officiel",
+              "note": "Duo mythique avec Brigitte Bardot sur un sample de Duane Eddy"
+            },
+            {
+              "titre": "Initials B.B. (1968)",
+              "lien": "www.youtube.com/results?search_query=Serge+Gainsbourg+%26+Jane+Birkin+Initials+B.B.+%281968%29+audio+officiel",
+              "note": "Pop symphonique majestueuse inspirée de la Symphonie du Nouveau Monde"
+            },
+            {
+              "titre": "Requiem pour un con (1968)",
+              "lien": "www.youtube.com/watch?v=MtF1FWAkrOs",
+              "note": "Audio officiel BO Le Pacha – Groove percussif original non remixé"
+            },
+            {
+              "titre": "Je t'aime... moi non plus (1969)",
+              "lien": "www.youtube.com/results?search_query=Serge+Gainsbourg+%26+Jane+Birkin+Je+t%27aime...+moi+non+plus+%281969%29+audio+officiel",
+              "note": "Ballade sulfureuse portée par l'orgue Hammond et les cordes"
+            },
+            {
+              "titre": "Ballade de Melody Nelson (1971)",
+              "lien": "www.youtube.com/results?search_query=Serge+Gainsbourg+%26+Jane+Birkin+Ballade+de+Melody+Nelson+%281971%29+audio+officiel",
+              "note": "Chef-d'œuvre de pop symphonique arrangé par Jean-Claude Vannier"
+            },
+            {
+              "titre": "L'hôtel particulier (1971)",
+              "lien": "www.youtube.com/results?search_query=Serge+Gainsbourg+%26+Jane+Birkin+L%27h%C3%B4tel+particulier+%281971%29+audio+officiel",
+              "note": "Basse lourde et cordes luxuriantes de l'album Histoire de Melody Nelson"
+            },
+            {
+              "titre": "La décadanse (1971)",
+              "lien": "www.youtube.com/results?search_query=Serge+Gainsbourg+%26+Jane+Birkin+La+d%C3%A9cadanse+%281971%29+audio+officiel",
+              "note": "Slow langoureux et orchestral en duo avec Jane Birkin"
+            },
+            {
+              "titre": "Jane Birkin – Di doo dah (1973)",
+              "lien": "www.youtube.com/results?search_query=Serge+Gainsbourg+%26+Jane+Birkin+Jane+Birkin+%E2%80%93+Di+doo+dah+%281973%29+audio+officiel",
+              "note": "Pop baroque espiègle écrite et produite par Serge Gainsbourg"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-02",
+          "nom": "Michel Polnareff",
+          "sites": [
+            {
+              "titre": "La poupée qui fait non (1966)",
+              "lien": "www.youtube.com/results?search_query=Michel+Polnareff+La+poup%C3%A9e+qui+fait+non+%281966%29+audio+officiel",
+              "note": "Premier tube pop-folk enregistré à Londres avec Jimmy Page"
+            },
+            {
+              "titre": "Love Me, Please Love Me (1966)",
+              "lien": "www.youtube.com/results?search_query=Michel+Polnareff+Love+Me%2C+Please+Love+Me+%281966%29+audio+officiel",
+              "note": "Ballade baroque grandiose au piano et aux cuivres"
+            },
+            {
+              "titre": "L'amour avec toi (1966)",
+              "lien": "www.youtube.com/results?search_query=Michel+Polnareff+L%27amour+avec+toi+%281966%29+audio+officiel",
+              "note": "Mélodie raffinée aux arrangements de clavecin et cordes"
+            },
+            {
+              "titre": "Âme câline (1967)",
+              "lien": "www.youtube.com/results?search_query=Michel+Polnareff+%C3%82me+c%C3%A2line+%281967%29+audio+officiel",
+              "note": "Pop psychédélique douce et sophistiquée"
+            },
+            {
+              "titre": "Le bal des Laze (1968)",
+              "lien": "www.youtube.com/results?search_query=Michel+Polnareff+Le+bal+des+Laze+%281968%29+audio+officiel",
+              "note": "Fresque romanesque sombre aux orchestrations dramatiques"
+            },
+            {
+              "titre": "Tous les bateaux, tous les oiseaux (1969)",
+              "lien": "www.youtube.com/results?search_query=Michel+Polnareff+Tous+les+bateaux%2C+tous+les+oiseaux+%281969%29+audio+officiel",
+              "note": "Pop lumineuse aux chœurs aériens"
+            },
+            {
+              "titre": "Lettre à France (1977/période US 75)",
+              "lien": "www.youtube.com/results?search_query=Michel+Polnareff+Lettre+%C3%A0+France+%281977%2Fp%C3%A9riode+US+75%29+audio+officiel",
+              "note": "Ballade symphonique emblématique de son exil américain"
+            },
+            {
+              "titre": "Holidays (1972)",
+              "lien": "www.youtube.com/results?search_query=Michel+Polnareff+Holidays+%281972%29+audio+officiel",
+              "note": "Chef-d'œuvre de pop mélancolique et orchestrale"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-03",
+          "nom": "Christophe",
+          "sites": [
+            {
+              "titre": "Aline (1965/1966)",
+              "lien": "www.youtube.com/results?search_query=Christophe+Aline+%281965%2F1966%29+audio+officiel",
+              "note": "Slow mythique à l'orgue Farfisa et à la voix haut perchée"
+            },
+            {
+              "titre": "Les marionnettes (1966)",
+              "lien": "www.youtube.com/results?search_query=Christophe+Les+marionnettes+%281966%29+audio+officiel",
+              "note": "Pop orchestrale dramatique de ses débuts chez Disc'AZ"
+            },
+            {
+              "titre": "Les paradis perdus (1973)",
+              "lien": "www.youtube.com/results?search_query=Christophe+Les+paradis+perdus+%281973%29+audio+officiel",
+              "note": "Virage pop-rock cosmique produit avec Jean-Michel Jarre"
+            },
+            {
+              "titre": "Les mots bleus (1974)",
+              "lien": "www.youtube.com/results?search_query=Christophe+Les+mots+bleus+%281974%29+audio+officiel",
+              "note": "Chef-d'œuvre aérien écrit par Jean-Michel Jarre"
+            },
+            {
+              "titre": "Señorita (1974)",
+              "lien": "www.youtube.com/results?search_query=Christophe+Se%C3%B1orita+%281974%29+audio+officiel",
+              "note": "Atmosphère nocturne et synthétique d'une grande élégance"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-04",
+          "nom": "Nino Ferrer",
+          "sites": [
+            {
+              "titre": "Mirza (1966)",
+              "lien": "www.youtube.com/results?search_query=Nino+Ferrer+Mirza+%281966%29+audio+officiel",
+              "note": "Rhythm & blues explosif aux cuivres soul"
+            },
+            {
+              "titre": "Les cornichons (1966)",
+              "lien": "www.youtube.com/results?search_query=Nino+Ferrer+Les+cornichons+%281966%29+audio+officiel",
+              "note": "Groove soul-jazz humoristique irrésistible"
+            },
+            {
+              "titre": "Le Téléfon (1967)",
+              "lien": "www.youtube.com/results?search_query=Nino+Ferrer+Le+T%C3%A9l%C3%A9fon+%281967%29+audio+officiel",
+              "note": "Pop-soul cuivrée à l'énergie communicative"
+            },
+            {
+              "titre": "La maison près de la fontaine (1971)",
+              "lien": "www.youtube.com/results?search_query=Nino+Ferrer+La+maison+pr%C3%A8s+de+la+fontaine+%281971%29+audio+officiel",
+              "note": "Ballade folk-pop nostalgique et écologiste"
+            },
+            {
+              "titre": "Looking for You (1973)",
+              "lien": "www.youtube.com/results?search_query=Nino+Ferrer+Looking+for+You+%281973%29+audio+officiel",
+              "note": "Pépite soul-rock enregistrée avec le groupe britannique Radiah"
+            },
+            {
+              "titre": "Le Sud (1975)",
+              "lien": "www.youtube.com/results?search_query=Nino+Ferrer+Le+Sud+%281975%29+audio+officiel",
+              "note": "Ballade soul-folk crépusculaire devenue un classique absolu"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-05",
+          "nom": "Françoise Hardy",
+          "sites": [
+            {
+              "titre": "La maison où j'ai grandi (1966)",
+              "lien": "www.youtube.com/results?search_query=Fran%C3%A7oise+Hardy+La+maison+o%C3%B9+j%27ai+grandi+%281966%29+audio+officiel",
+              "note": "Ballade nostalgique emblématique de la fin des années 60"
+            },
+            {
+              "titre": "Voilà (1967)",
+              "lien": "www.youtube.com/results?search_query=Fran%C3%A7oise+Hardy+Voil%C3%A0+%281967%29+audio+officiel",
+              "note": "Pop chambre sombre et sophistiquée"
+            },
+            {
+              "titre": "Comment te dire adieu (1968)",
+              "lien": "www.youtube.com/results?search_query=Fran%C3%A7oise+Hardy+Comment+te+dire+adieu+%281968%29+audio+officiel",
+              "note": "Texte de Serge Gainsbourg sur une mélodie soul-pop"
+            },
+            {
+              "titre": "La question (1971)",
+              "lien": "www.youtube.com/results?search_query=Fran%C3%A7oise+Hardy+La+question+%281971%29+audio+officiel",
+              "note": "Chef-d'œuvre acoustique et intimiste coécrit avec la guitariste brésilienne Tuca"
+            },
+            {
+              "titre": "Message personnel (1973)",
+              "lien": "www.youtube.com/results?search_query=Fran%C3%A7oise+Hardy+Message+personnel+%281973%29+audio+officiel",
+              "note": "Monologue parlé-chanté écrit et produit par Michel Berger"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-06",
+          "nom": "Véronique Sanson & France Gall",
+          "sites": [
+            {
+              "titre": "Véronique Sanson – Amoureuse (1972)",
+              "lien": "www.youtube.com/results?search_query=V%C3%A9ronique+Sanson+%26+France+Gall+V%C3%A9ronique+Sanson+%E2%80%93+Amoureuse+%281972%29+audio+officiel",
+              "note": "Piano-voix intense produit par Michel Berger"
+            },
+            {
+              "titre": "Véronique Sanson – Besoin de personne (1972)",
+              "lien": "www.youtube.com/results?search_query=V%C3%A9ronique+Sanson+%26+France+Gall+V%C3%A9ronique+Sanson+%E2%80%93+Besoin+de+personne+%281972%29+audio+officiel",
+              "note": "Pop-rock au piano percussif et vibrato unique"
+            },
+            {
+              "titre": "Véronique Sanson – Chanson sur ma drôle de vie (1972)",
+              "lien": "www.youtube.com/results?search_query=V%C3%A9ronique+Sanson+%26+France+Gall+V%C3%A9ronique+Sanson+%E2%80%93+Chanson+sur+ma+dr%C3%B4le+de+vie+%281972%29+audio+officiel",
+              "note": "Groove joyeux et mélodie solaire"
+            },
+            {
+              "titre": "Véronique Sanson – Vancouver (1976/sessions 75)",
+              "lien": "www.youtube.com/results?search_query=V%C3%A9ronique+Sanson+%26+France+Gall+V%C3%A9ronique+Sanson+%E2%80%93+Vancouver+%281976%2Fsessions+75%29+audio+officiel",
+              "note": "Son californien ample enregistré avec les musiciens de Stephen Stills"
+            },
+            {
+              "titre": "France Gall – Les sucettes (1966)",
+              "lien": "www.youtube.com/results?search_query=V%C3%A9ronique+Sanson+%26+France+Gall+France+Gall+%E2%80%93+Les+sucettes+%281966%29+audio+officiel",
+              "note": "Pop baroque acidulée écrite par Serge Gainsbourg"
+            },
+            {
+              "titre": "France Gall – La déclaration d'amour (1974)",
+              "lien": "www.youtube.com/results?search_query=V%C3%A9ronique+Sanson+%26+France+Gall+France+Gall+%E2%80%93+La+d%C3%A9claration+d%27amour+%281974%29+audio+officiel",
+              "note": "Tournant musical majeur signé Michel Berger"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-07",
+          "nom": "Gérard Manset & William Sheller",
+          "sites": [
+            {
+              "titre": "Gérard Manset – Animal on est mal (1968)",
+              "lien": "www.youtube.com/results?search_query=G%C3%A9rard+Manset+%26+William+Sheller+G%C3%A9rard+Manset+%E2%80%93+Animal+on+est+mal+%281968%29+audio+officiel",
+              "note": "Pop baroque hallucinée aux cordes grandioses"
+            },
+            {
+              "titre": "Gérard Manset – La mort d'Orion (1970)",
+              "lien": "www.youtube.com/results?search_query=G%C3%A9rard+Manset+%26+William+Sheller+G%C3%A9rard+Manset+%E2%80%93+La+mort+d%27Orion+%281970%29+audio+officiel",
+              "note": "Oratorio rock symphonique monumental"
+            },
+            {
+              "titre": "Gérard Manset – Il voyage en solitaire (1975)",
+              "lien": "www.youtube.com/results?search_query=G%C3%A9rard+Manset+%26+William+Sheller+G%C3%A9rard+Manset+%E2%80%93+Il+voyage+en+solitaire+%281975%29+audio+officiel",
+              "note": "Rock symphonique et planant emblématique des années 70"
+            },
+            {
+              "titre": "William Sheller – Rock'n'Dollars (1975)",
+              "lien": "www.youtube.com/results?search_query=G%C3%A9rard+Manset+%26+William+Sheller+William+Sheller+%E2%80%93+Rock%27n%27Dollars+%281975%29+audio+officiel",
+              "note": "Satire pop symphonique brillante et ironique"
+            },
+            {
+              "titre": "William Sheller – Dans un vieux rock'n'roll (1975)",
+              "lien": "www.youtube.com/results?search_query=G%C3%A9rard+Manset+%26+William+Sheller+William+Sheller+%E2%80%93+Dans+un+vieux+rock%27n%27roll+%281975%29+audio+officiel",
+              "note": "Mélodie orchestrale riche et mélancolique"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-08",
+          "nom": "Variété Grand Format (Aznavour, Hallyday, Bécaud, Claude François)",
+          "sites": [
+            {
+              "titre": "Charles Aznavour – Emmenez-moi (1967)",
+              "lien": "www.youtube.com/results?search_query=Vari%C3%A9t%C3%A9+Grand+Format+%28Aznavour%2C+Hallyday%2C+B%C3%A9caud%2C+Claude+Fran%C3%A7ois%29+Charles+Aznavour+%E2%80%93+Emmenez-moi+%281967%29+audio+officiel",
+              "note": "Fresque maritime entraînante aux accents tziganes"
+            },
+            {
+              "titre": "Charles Aznavour – Comme ils disent (1972)",
+              "lien": "www.youtube.com/results?search_query=Vari%C3%A9t%C3%A9+Grand+Format+%28Aznavour%2C+Hallyday%2C+B%C3%A9caud%2C+Claude+Fran%C3%A7ois%29+Charles+Aznavour+%E2%80%93+Comme+ils+disent+%281972%29+audio+officiel",
+              "note": "Chanson pionnière d'une grande justesse dramatique"
+            },
+            {
+              "titre": "Johnny Hallyday – Noir c'est noir (1966)",
+              "lien": "www.youtube.com/results?search_query=Vari%C3%A9t%C3%A9+Grand+Format+%28Aznavour%2C+Hallyday%2C+B%C3%A9caud%2C+Claude+Fran%C3%A7ois%29+Johnny+Hallyday+%E2%80%93+Noir+c%27est+noir+%281966%29+audio+officiel",
+              "note": "Adaptation électrique puissante enregistrée à Londres"
+            },
+            {
+              "titre": "Johnny Hallyday – Que je t'aime (1969)",
+              "lien": "www.youtube.com/results?search_query=Vari%C3%A9t%C3%A9+Grand+Format+%28Aznavour%2C+Hallyday%2C+B%C3%A9caud%2C+Claude+Fran%C3%A7ois%29+Johnny+Hallyday+%E2%80%93+Que+je+t%27aime+%281969%29+audio+officiel",
+              "note": "Arrangement orchestral monumental de Jean-Claude Vannier"
+            },
+            {
+              "titre": "Claude François – Comme d'habitude (1967)",
+              "lien": "www.youtube.com/results?search_query=Vari%C3%A9t%C3%A9+Grand+Format+%28Aznavour%2C+Hallyday%2C+B%C3%A9caud%2C+Claude+Fran%C3%A7ois%29+Claude+Fran%C3%A7ois+%E2%80%93+Comme+d%27habitude+%281967%29+audio+officiel",
+              "note": "Ballade dramatique devenue mondialement célèbre sous le titre My Way"
+            },
+            {
+              "titre": "Joe Dassin – Les Champs-Élysées (1969)",
+              "lien": "www.youtube.com/results?search_query=Vari%C3%A9t%C3%A9+Grand+Format+%28Aznavour%2C+Hallyday%2C+B%C3%A9caud%2C+Claude+Fran%C3%A7ois%29+Joe+Dassin+%E2%80%93+Les+Champs-%C3%89lys%C3%A9es+%281969%29+audio+officiel",
+              "note": "Pop solaire et insouciante arrangée par Johnny Arthey"
+            },
+            {
+              "titre": "Joe Dassin – L'été indien (1975)",
+              "lien": "www.youtube.com/results?search_query=Vari%C3%A9t%C3%A9+Grand+Format+%28Aznavour%2C+Hallyday%2C+B%C3%A9caud%2C+Claude+Fran%C3%A7ois%29+Joe+Dassin+%E2%80%93+L%27%C3%A9t%C3%A9+indien+%281975%29+audio+officiel",
+              "note": "Slow orchestral emblématique de l'été 1975"
+            },
+            {
+              "titre": "Michel Delpech – Pour un flirt (1971)",
+              "lien": "www.youtube.com/results?search_query=Vari%C3%A9t%C3%A9+Grand+Format+%28Aznavour%2C+Hallyday%2C+B%C3%A9caud%2C+Claude+Fran%C3%A7ois%29+Michel+Delpech+%E2%80%93+Pour+un+flirt+%281971%29+audio+officiel",
+              "note": "Pop légère et entraînante typique du début des années 70"
+            },
+            {
+              "titre": "Michel Fugain – Une belle histoire (1972)",
+              "lien": "www.youtube.com/results?search_query=Vari%C3%A9t%C3%A9+Grand+Format+%28Aznavour%2C+Hallyday%2C+B%C3%A9caud%2C+Claude+Fran%C3%A7ois%29+Michel+Fugain+%E2%80%93+Une+belle+histoire+%281972%29+audio+officiel",
+              "note": "Hymne vocal collectif porté par le Big Bazar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP03",
+      "nom": "Rock Psychédélique, Garage & Folk Avant-Garde",
+      "groupes": [
+        {
+          "code": "SGP03-01",
+          "nom": "Jacques Dutronc",
+          "sites": [
+            {
+              "titre": "Et moi, et moi, et moi (1966)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Dutronc+Et+moi%2C+et+moi%2C+et+moi+%281966%29+audio+officiel",
+              "note": "Garage rock français mordant écrit avec Jacques Lanzmann"
+            },
+            {
+              "titre": "Les play-boys (1966)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Dutronc+Les+play-boys+%281966%29+audio+officiel",
+              "note": "Rythme mod nerveux et ironie mordante"
+            },
+            {
+              "titre": "Les cactus (1967)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Dutronc+Les+cactus+%281967%29+audio+officiel",
+              "note": "Riff garage fuzz culte de la scène française 60s"
+            },
+            {
+              "titre": "J'aime les filles (1967)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Dutronc+J%27aime+les+filles+%281967%29+audio+officiel",
+              "note": "Pop-rock sautillante au texte caustique"
+            },
+            {
+              "titre": "Il est cinq heures, Paris s'éveille (1968)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Dutronc+Il+est+cinq+heures%2C+Paris+s%27%C3%A9veille+%281968%29+audio+officiel",
+              "note": "Chef-d'œuvre pop psychédélique avec solo de flûte traversière de Roger Bourdin"
+            },
+            {
+              "titre": "L'opportuniste (1968)",
+              "lien": "www.youtube.com/results?search_query=Jacques+Dutronc+L%27opportuniste+%281968%29+audio+officiel",
+              "note": "Satire politique rock incisive enregistrée en mai 68"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-02",
+          "nom": "Brigitte Fontaine & Areski Belkacem",
+          "sites": [
+            {
+              "titre": "Brigitte Fontaine – Comme à la radio (1969)",
+              "lien": "www.youtube.com/results?search_query=Brigitte+Fontaine+%26+Areski+Belkacem+Brigitte+Fontaine+%E2%80%93+Comme+%C3%A0+la+radio+%281969%29+audio+officiel",
+              "note": "Ovni avant-gardiste et psyché enregistré avec l'Art Ensemble of Chicago"
+            },
+            {
+              "titre": "Brigitte Fontaine – Le goudron (1969)",
+              "lien": "www.youtube.com/results?search_query=Brigitte+Fontaine+%26+Areski+Belkacem+Brigitte+Fontaine+%E2%80%93+Le+goudron+%281969%29+audio+officiel",
+              "note": "Poésie électrique et hypnose percussive sur le label Saravah"
+            },
+            {
+              "titre": "Brigitte Fontaine & Areski – C'est normal (1973)",
+              "lien": "www.youtube.com/results?search_query=Brigitte+Fontaine+%26+Areski+Belkacem+Brigitte+Fontaine+%26+Areski+%E2%80%93+C%27est+normal+%281973%29+audio+officiel",
+              "note": "Folk expérimental minimaliste et envoûtant"
+            },
+            {
+              "titre": "Brigitte Fontaine & Areski – Vous et nous (1977/sessions 75)",
+              "lien": "www.youtube.com/results?search_query=Brigitte+Fontaine+%26+Areski+Belkacem+Brigitte+Fontaine+%26+Areski+%E2%80%93+Vous+et+nous+%281977%2Fsessions+75%29+audio+officiel",
+              "note": "Chanson libre et poétique hors des formats commerciaux"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-03",
+          "nom": "Catherine Ribeiro + Alpes",
+          "sites": [
+            {
+              "titre": "Sœur de race (1970)",
+              "lien": "www.youtube.com/results?search_query=Catherine+Ribeiro+%2B+Alpes+S%C5%93ur+de+race+%281970%29+audio+officiel",
+              "note": "Rock psychédélique incantatoire porté par le cosmophone"
+            },
+            {
+              "titre": "Paix (1972)",
+              "lien": "www.youtube.com/results?search_query=Catherine+Ribeiro+%2B+Alpes+Paix+%281972%29+audio+officiel",
+              "note": "Fresque psychédélique et lyrique de 15 minutes, sommet de l'underground français"
+            },
+            {
+              "titre": "Jusqu'à ce que la force de t'aimer me manque (1972)",
+              "lien": "www.youtube.com/results?search_query=Catherine+Ribeiro+%2B+Alpes+Jusqu%27%C3%A0+ce+que+la+force+de+t%27aimer+me+manque+%281972%29+audio+officiel",
+              "note": "Ballade électrique hallucinée et sauvage"
+            },
+            {
+              "titre": "Un regard clair (obscur) (1974)",
+              "lien": "www.youtube.com/results?search_query=Catherine+Ribeiro+%2B+Alpes+Un+regard+clair+%28obscur%29+%281974%29+audio+officiel",
+              "note": "Folk-rock mystique et progressif d'une intensité vocale unique"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-04",
+          "nom": "Aphrodite's Child (Vangelis & Demis Roussos à Paris)",
+          "sites": [
+            {
+              "titre": "Rain and Tears (1968)",
+              "lien": "www.youtube.com/results?search_query=Aphrodite%27s+Child+%28Vangelis+%26+Demis+Roussos+%C3%A0+Paris%29+Rain+and+Tears+%281968%29+audio+officiel",
+              "note": "Pop baroque psychédélique enregistrée à Paris sur le canon de Pachelbel"
+            },
+            {
+              "titre": "It's Five O'Clock (1969)",
+              "lien": "www.youtube.com/results?search_query=Aphrodite%27s+Child+%28Vangelis+%26+Demis+Roussos+%C3%A0+Paris%29+It%27s+Five+O%27Clock+%281969%29+audio+officiel",
+              "note": "Ballade psychédélique mélancolique aux orgues amples"
+            },
+            {
+              "titre": "The Four Horsemen (1972)",
+              "lien": "www.youtube.com/watch?v=8r7eA1wBfvo",
+              "note": "Audio officiel Vertigo – Rock psychédélique et progressif culte issu de l'album 666"
+            },
+            {
+              "titre": "Babylon (1972)",
+              "lien": "www.youtube.com/results?search_query=Aphrodite%27s+Child+%28Vangelis+%26+Demis+Roussos+%C3%A0+Paris%29+Babylon+%281972%29+audio+officiel",
+              "note": "Rock acide et orientaliste enregistré aux studios Europa Sonor à Paris"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-05",
+          "nom": "Scène Rock, Psyché & Garage (Les Variations, Martin Circus, Triangle)",
+          "sites": [
+            {
+              "titre": "Les Variations – Nador (1970)",
+              "lien": "www.youtube.com/results?search_query=Sc%C3%A8ne+Rock%2C+Psych%C3%A9+%26+Garage+%28Les+Variations%2C+Martin+Circus%2C+Triangle%29+Les+Variations+%E2%80%93+Nador+%281970%29+audio+officiel",
+              "note": "Hard rock psychédélique franco-marocain aux guitares acérées"
+            },
+            {
+              "titre": "Martin Circus – Je m'éclate au Sénégal (1971)",
+              "lien": "www.youtube.com/results?search_query=Sc%C3%A8ne+Rock%2C+Psych%C3%A9+%26+Garage+%28Les+Variations%2C+Martin+Circus%2C+Triangle%29+Martin+Circus+%E2%80%93+Je+m%27%C3%A9clate+au+S%C3%A9n%C3%A9gal+%281971%29+audio+officiel",
+              "note": "Pop-rock psychédélique festif et débridé"
+            },
+            {
+              "titre": "Triangle – Peut-être demain (1970)",
+              "lien": "www.youtube.com/results?search_query=Sc%C3%A8ne+Rock%2C+Psych%C3%A9+%26+Garage+%28Les+Variations%2C+Martin+Circus%2C+Triangle%29+Triangle+%E2%80%93+Peut-%C3%AAtre+demain+%281970%29+audio+officiel",
+              "note": "Rock progressif et soul français aux harmonies vocales soignées"
+            },
+            {
+              "titre": "Dynastie Crisis – Faust 72 (1972)",
+              "lien": "www.youtube.com/results?search_query=Sc%C3%A8ne+Rock%2C+Psych%C3%A9+%26+Garage+%28Les+Variations%2C+Martin+Circus%2C+Triangle%29+Dynastie+Crisis+%E2%80%93+Faust+72+%281972%29+audio+officiel",
+              "note": "Rock psychédélique cuivré emblématique du label Pathé"
+            },
+            {
+              "titre": "Il était une fois – J'ai encore rêvé d'elle (1975)",
+              "lien": "www.youtube.com/results?search_query=Sc%C3%A8ne+Rock%2C+Psych%C3%A9+%26+Garage+%28Les+Variations%2C+Martin+Circus%2C+Triangle%29+Il+%C3%A9tait+une+fois+%E2%80%93+J%27ai+encore+r%C3%AAv%C3%A9+d%27elle+%281975%29+audio+officiel",
+              "note": "Pop-folk mélodique aux harmonies vocales lumineuses"
+            },
+            {
+              "titre": "Dick Annegarn – Bruxelles (1974)",
+              "lien": "www.youtube.com/results?search_query=Sc%C3%A8ne+Rock%2C+Psych%C3%A9+%26+Garage+%28Les+Variations%2C+Martin+Circus%2C+Triangle%29+Dick+Annegarn+%E2%80%93+Bruxelles+%281974%29+audio+officiel",
+              "note": "Chanson folk acoustique singulière au jeu de guitare percussif"
+            },
+            {
+              "titre": "Alan Stivell – Tri Martolod (1972)",
+              "lien": "www.youtube.com/results?search_query=Sc%C3%A8ne+Rock%2C+Psych%C3%A9+%26+Garage+%28Les+Variations%2C+Martin+Circus%2C+Triangle%29+Alan+Stivell+%E2%80%93+Tri+Martolod+%281972%29+audio+officiel",
+              "note": "Révolution folk-rock celtique enregistrée à l'Olympia"
+            },
+            {
+              "titre": "Malicorne – Pierre de Grenoble (1973)",
+              "lien": "www.youtube.com/results?search_query=Sc%C3%A8ne+Rock%2C+Psych%C3%A9+%26+Garage+%28Les+Variations%2C+Martin+Circus%2C+Triangle%29+Malicorne+%E2%80%93+Pierre+de+Grenoble+%281973%29+audio+officiel",
+              "note": "Folk-rock électrique réinventant le répertoire traditionnel français"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP04",
+      "nom": "Rock Progressif, Jazz-Rock, Électronique & Cinéma",
+      "groupes": [
+        {
+          "code": "SGP04-01",
+          "nom": "Magma & Gong",
+          "sites": [
+            {
+              "titre": "Magma – Kobaïa (1970)",
+              "lien": "www.youtube.com/results?search_query=Magma+%26+Gong+Magma+%E2%80%93+Koba%C3%AFa+%281970%29+audio+officiel",
+              "note": "Acte de naissance de la zeuhl mêlant jazz-rock, chœurs opératiques et langue imaginaire"
+            },
+            {
+              "titre": "Magma – Mëkanïk Dëstruktïẁ Kömmandöh (1973)",
+              "lien": "www.youtube.com/results?search_query=Magma+%26+Gong+Magma+%E2%80%93+M%C3%ABkan%C3%AFk+D%C3%ABstrukt%C3%AF%E1%BA%81+K%C3%B6mmand%C3%B6h+%281973%29+audio+officiel",
+              "note": "Chef-d'œuvre hypnotique et percussif de Christian Vander"
+            },
+            {
+              "titre": "Gong – Radio Gnome Invisible (1973)",
+              "lien": "www.youtube.com/results?search_query=Magma+%26+Gong+Gong+%E2%80%93+Radio+Gnome+Invisible+%281973%29+audio+officiel",
+              "note": "Rock psychédélique spatial et jazz-rock enregistré en France"
+            },
+            {
+              "titre": "Gong – Master Builder (1974)",
+              "lien": "www.youtube.com/results?search_query=Magma+%26+Gong+Gong+%E2%80%93+Master+Builder+%281974%29+audio+officiel",
+              "note": "Hypnose jazz-rock et synthétiseurs cosmiques de l'album You"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-02",
+          "nom": "Ange, Pulsar & Rock Progressif Français",
+          "sites": [
+            {
+              "titre": "Ange – Caricatures (1972)",
+              "lien": "www.youtube.com/results?search_query=Ange%2C+Pulsar+%26+Rock+Progressif+Fran%C3%A7ais+Ange+%E2%80%93+Caricatures+%281972%29+audio+officiel",
+              "note": "Rock progressif théâtral inspiré par Jacques Brel et King Crimson"
+            },
+            {
+              "titre": "Ange – Ces gens-là (1973)",
+              "lien": "www.youtube.com/results?search_query=Ange%2C+Pulsar+%26+Rock+Progressif+Fran%C3%A7ais+Ange+%E2%80%93+Ces+gens-l%C3%A0+%281973%29+audio+officiel",
+              "note": "Relecture rock progressif épique et hallucinée du classique de Brel"
+            },
+            {
+              "titre": "Ange – Sur la trace des fées (1974)",
+              "lien": "www.youtube.com/results?search_query=Ange%2C+Pulsar+%26+Rock+Progressif+Fran%C3%A7ais+Ange+%E2%80%93+Sur+la+trace+des+f%C3%A9es+%281974%29+audio+officiel",
+              "note": "Fresque symphonique au mellotron tirée de l'album Au-delà du délire"
+            },
+            {
+              "titre": "Pulsar – Pollen (1975)",
+              "lien": "www.youtube.com/results?search_query=Ange%2C+Pulsar+%26+Rock+Progressif+Fran%C3%A7ais+Pulsar+%E2%80%93+Pollen+%281975%29+audio+officiel",
+              "note": "Rock progressif planant et symphonique venu de Lyon"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-03",
+          "nom": "Pionniers Électroniques & Musiques Expérimentales",
+          "sites": [
+            {
+              "titre": "Pierre Henry – Psyché Rock (1967)",
+              "lien": "www.youtube.com/results?search_query=Pionniers+%C3%89lectroniques+%26+Musiques+Exp%C3%A9rimentales+Pierre+Henry+%E2%80%93+Psych%C3%A9+Rock+%281967%29+audio+officiel",
+              "note": "Fusion culte entre musique concrète et rythme jerk-rock"
+            },
+            {
+              "titre": "Jean-Jacques Perrey – E.V.A. (1970)",
+              "lien": "www.youtube.com/results?search_query=Pionniers+%C3%89lectroniques+%26+Musiques+Exp%C3%A9rimentales+Jean-Jacques+Perrey+%E2%80%93+E.V.A.+%281970%29+audio+officiel",
+              "note": "Musique électronique joyeuse et psychédélique au synthétiseur Moog"
+            },
+            {
+              "titre": "François de Roubaix – Dernier domicile connu (1970)",
+              "lien": "www.youtube.com/results?search_query=Pionniers+%C3%89lectroniques+%26+Musiques+Exp%C3%A9rimentales+Fran%C3%A7ois+de+Roubaix+%E2%80%93+Dernier+domicile+connu+%281970%29+audio+officiel",
+              "note": "Thème de film culte mêlant clavecin, flûte et rythmes électroniques"
+            },
+            {
+              "titre": "Jean-Claude Vannier – L'enfant assassin des mouches (1972)",
+              "lien": "www.youtube.com/results?search_query=Pionniers+%C3%89lectroniques+%26+Musiques+Exp%C3%A9rimentales+Jean-Claude+Vannier+%E2%80%93+L%27enfant+assassin+des+mouches+%281972%29+audio+officiel",
+              "note": "Chef-d'œuvre symphonique et psychédélique instrumental"
+            },
+            {
+              "titre": "Heldon (Richard Pinhas) – Ouais Marchais, mieux qu'en 68 (1974)",
+              "lien": "www.youtube.com/results?search_query=Pionniers+%C3%89lectroniques+%26+Musiques+Exp%C3%A9rimentales+Heldon+%28Richard+Pinhas%29+%E2%80%93+Ouais+Marchais%2C+mieux+qu%27en+68+%281974%29+audio+officiel",
+              "note": "Rock électronique minimaliste influencé par Robert Fripp et Deleuze"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-04",
+          "nom": "Bandes Originales Cultes (1966-1975)",
+          "sites": [
+            {
+              "titre": "Francis Lai – Un homme et une femme (1966)",
+              "lien": "www.youtube.com/results?search_query=Bandes+Originales+Cultes+%281966-1975%29+Francis+Lai+%E2%80%93+Un+homme+et+une+femme+%281966%29+audio+officiel",
+              "note": "Thème bossa-pop mondialement célèbre avec les voix de Nicole Croisille et Pierre Barouh"
+            },
+            {
+              "titre": "Michel Legrand – Les Moulins de mon cœur (1968)",
+              "lien": "www.youtube.com/results?search_query=Bandes+Originales+Cultes+%281966-1975%29+Michel+Legrand+%E2%80%93+Les+Moulins+de+mon+c%C5%93ur+%281968%29+audio+officiel",
+              "note": "Chef-d'œuvre mélodique et orchestral issu de L'Affaire Thomas Crown"
+            },
+            {
+              "titre": "Ennio Morricone & Joan Baez – Here's to You (1971)",
+              "lien": "www.youtube.com/results?search_query=Bandes+Originales+Cultes+%281966-1975%29+Ennio+Morricone+%26+Joan+Baez+%E2%80%93+Here%27s+to+You+%281971%29+audio+officiel",
+              "note": "Hymne international produit et diffusé massivement en France pour Sacco et Vanzetti"
+            },
+            {
+              "titre": "Alain Goraguer – La Planète Sauvage (1973)",
+              "lien": "www.youtube.com/results?search_query=Bandes+Originales+Cultes+%281966-1975%29+Alain+Goraguer+%E2%80%93+La+Plan%C3%A8te+Sauvage+%281973%29+audio+officiel",
+              "note": "Bande originale funk psychédélique et spatiale culte"
+            },
+            {
+              "titre": "Vladimir Cosma – Le Grand Blond avec une chaussure noire (1972)",
+              "lien": "www.youtube.com/results?search_query=Bandes+Originales+Cultes+%281966-1975%29+Vladimir+Cosma+%E2%80%93+Le+Grand+Blond+avec+une+chaussure+noire+%281972%29+audio+officiel",
+              "note": "Thème célèbre à la flûte de pan de Gheorghe Zamfir"
+            },
+            {
+              "titre": "Serge Gainsbourg – Je t'aime moi non plus (BO, 1975/1976)",
+              "lien": "www.youtube.com/results?search_query=Bandes+Originales+Cultes+%281966-1975%29+Serge+Gainsbourg+%E2%80%93+Je+t%27aime+moi+non+plus+%28BO%2C+1975%2F1976%29+audio+officiel",
+              "note": "Ballade instrumentale mélancolique et cinématographique"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
