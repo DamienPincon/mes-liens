@@ -700,7 +700,11 @@
 const params = new URLSearchParams(window.location.search);
 const nomjson = params.get('data') || 'data';
 const debugMode = params.get('debug') === '1';
-const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json";
+// Plusieurs sources possibles, séparées par des virgules : ?data=fichier1,fichier2
+const noms = [...new Set(nomjson.split(',').map(n => n.trim()).filter(Boolean))];
+if (!noms.length) noms.push('data');
+const DATA_URLS = noms.map(n => "https://damienpincon.github.io/mes-liens/" + n + ".json");
+const DATA_URL = DATA_URLS.join(" , ");
 
 (function () {
   "use strict";
@@ -1737,10 +1741,56 @@ const DATA_URL = "https://damienpincon.github.io/mes-liens/" + nomjson + ".json"
   renderFixedPanels();
 
   /* ---------- Chargement JSON ---------- */
-  fetch(DATA_URL, { cache: "no-cache" })
-    .then(r => {
+  function loadJson(url) {
+    return fetch(url, { cache: "no-cache" }).then(r => {
       if (!r.ok) throw new Error("HTTP " + r.status);
       return r.json();
+    });
+  }
+
+  // Réunit plusieurs fichiers : les sur-groupes (et groupes) de même nom sont fusionnés
+  function mergeData(list) {
+    if (list.length === 1) return list[0];
+    const key = o => cleanLabel(o.nom).trim().toLowerCase();
+    const used = new Set();
+    const uniqueCode = code => {
+      const base = String(code ?? "sg");
+      let c = base, i = 2;
+      while (used.has(c)) c = base + "_" + i++;
+      used.add(c);
+      return c;
+    };
+    const merged = new Map();
+    list.forEach(data => (data.sur_groupes || []).forEach(sg => {
+      let cible = merged.get(key(sg));
+      if (!cible) {
+        cible = { ...sg, code: uniqueCode(sg.code), groupes: [] };
+        merged.set(key(sg), cible);
+      }
+      (sg.groupes || []).forEach(g => {
+        const groupe = cible.groupes.find(x => key(x) === key(g));
+        if (!groupe) {
+          cible.groupes.push({ ...g, sites: [...(g.sites || [])] });
+          return;
+        }
+        const vus = new Set(groupe.sites.map(siteKey));
+        groupe.sites.push(...(g.sites || []).filter(s => !vus.has(siteKey(s))));
+      });
+    }));
+    return { sur_groupes: [...merged.values()] };
+  }
+
+  Promise.allSettled(DATA_URLS.map(loadJson))
+    .then(results => {
+      const ok = results.filter(r => r.status === "fulfilled");
+      if (!ok.length) throw results[0].reason;
+      // Fichiers introuvables ou illisibles : signalés en bas de page
+      const absents = noms.filter((n, i) => results[i].status === "rejected");
+      if (absents.length) {
+        document.getElementById("footer").append(
+          " · Non chargé : " + absents.map(n => n + ".json").join(", "));
+      }
+      return mergeData(ok.map(r => r.value));
     })
     .then(data => {
       surGroups = data.sur_groupes || [];
