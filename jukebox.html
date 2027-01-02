@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jukebox Chrome 1960</title>
+  <style>
+    :root {
+      --bg-diner: #14171d;
+      --chrome-grad: linear-gradient(180deg, #ffffff 0%, #e4e8ef 18%, #aeb6c4 48%, #d8dee8 52%, #f7f9fc 84%, #9aa3b2 100%);
+      --chrome-dark-grad: linear-gradient(180deg, #4b5262 0%, #2a2f3a 48%, #1d2129 52%, #39404e 100%);
+      --chrome-btn-grad: linear-gradient(180deg, #f8fafc 0%, #cbd5e1 46%, #94a3b8 51%, #e2e8f0 100%);
+      --chrome-btn-active: linear-gradient(180deg, #ff5252 0%, #d91c2b 48%, #990f1b 52%, #e62e3d 100%);
+      --diner-red: #d91c2b;
+      --diner-red-bright: #ff3b4a;
+      --diner-cream: #fdf8ee;
+      --card-paper: #faf4e6;
+      --card-paper-hover: #fffdf7;
+      --ink-dark: #181a20;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg-diner);
+      color: var(--diner-cream);
+      min-height: 100vh;
+      line-height: 1.38;
+    }
+
+    /* Console supérieure chromée compacte */
+    .chrome-console {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--chrome-dark-grad);
+      padding: 0.55rem 1rem;
+    }
+
+    .console-inner {
+      max-width: 1480px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .console-top-row {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    /* Cadran rétro-éclairé */
+    .dial-window {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.32rem 0.7rem;
+      background: linear-gradient(180deg, #1b0709 0%, #360c11 100%);
+      border: 2px solid #cbd5e1;
+      border-radius: 3px;
+      box-shadow:
+        inset 0 2px 6px rgba(0, 0, 0, 0.85),
+        0 1px 0 rgba(255, 255, 255, 0.45);
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #ffedd5;
+      text-shadow: 0 0 6px rgba(255, 180, 100, 0.75);
+    }
+
+    .dial-file {
+      max-width: 220px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      color: #fde68a;
+    }
+
+    .dial-count {
+      color: #5eead4;
+      text-shadow: 0 0 6px rgba(94, 234, 212, 0.6);
+      white-space: nowrap;
+    }
+
+    /* Champ de recherche */
+    .search-housing {
+      position: relative;
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .search-housing input {
+      width: 100%;
+      padding: 0.38rem 0.75rem 0.38rem 2rem;
+      background: #fdf8ee;
+      color: #181a20;
+      border: 2px solid #94a3b8;
+      border-radius: 3px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.35), 0 1px 0 rgba(255, 255, 255, 0.4);
+      outline: none;
+    }
+
+    .search-housing input::placeholder {
+      color: #64748b;
+      font-weight: 500;
+    }
+
+    .search-housing input:focus {
+      border-color: var(--diner-red);
+      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.25), 0 0 0 2px rgba(217, 28, 43, 0.45);
+    }
+
+    .search-housing svg {
+      position: absolute;
+      left: 0.6rem;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 14px;
+      height: 14px;
+      color: var(--diner-red);
+      pointer-events: none;
+    }
+
+    /* Touches rectangulaires fines style bord de K7 audio */
+    .cassette-keys-group {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      background: #0a0c10;
+      padding: 2px;
+      border-radius: 2px;
+      border: 1px solid #64748b;
+      box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.9);
+    }
+
+    .cassette-key {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.3rem;
+      height: 32px;
+      padding: 0 0.6rem;
+      border-radius: 1px;
+      border-top: 1px solid #ffffff;
+      border-left: 1px solid #e2e8f0;
+      border-right: 1px solid #64748b;
+      border-bottom: 3px solid #334155;
+      background: var(--chrome-btn-grad);
+      color: #0f172a;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      cursor: pointer;
+      user-select: none;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+      transition: transform 0.06s ease, border-bottom-width 0.06s ease, filter 0.12s ease;
+      white-space: nowrap;
+      position: relative;
+    }
+
+    .cassette-key::after {
+      content: "";
+      position: absolute;
+      top: 1px;
+      left: 12%;
+      right: 12%;
+      height: 2px;
+      background: repeating-linear-gradient(90deg, rgba(15, 23, 42, 0.32) 0px, rgba(15, 23, 42, 0.32) 1.5px, transparent 1.5px, transparent 3px);
+    }
+
+    .cassette-key:hover {
+      filter: brightness(1.07);
+      color: #000000;
+    }
+
+    .cassette-key:active {
+      transform: translateY(2px);
+      border-bottom-width: 1px;
+      box-shadow: none;
+    }
+
+    .cassette-key.active {
+      background: var(--chrome-btn-active);
+      color: #ffffff;
+      border-top-color: #fda4af;
+      border-left-color: #fb7185;
+      border-right-color: #881337;
+      border-bottom: 1px solid #4c0519;
+      transform: translateY(2px);
+      text-shadow: 0 1px 1px rgba(0, 0, 0, 0.7);
+    }
+
+    .cassette-key.active::after {
+      background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.38) 0px, rgba(255, 255, 255, 0.38) 1.5px, transparent 1.5px, transparent 3px);
+    }
+
+    #fileInput {
+      display: none;
+    }
+
+    .deck-strip {
+      display: flex;
+      gap: 2px;
+      overflow-x: auto;
+      background: #0a0c10;
+      padding: 2px;
+      border-radius: 2px;
+      border: 1px solid #64748b;
+      box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.9);
+      scrollbar-width: thin;
+    }
+
+    /* Conteneur principal */
+    main {
+      max-width: 1480px;
+      margin: 0 auto;
+      padding: 1.25rem 1rem 3.5rem;
+    }
+
+    .rack-block {
+      margin-bottom: 2.25rem;
+    }
+
+    /* Barre des titres SGP... façon afficheur LED noir plat avec chenillard gauche <-> droite */
+    .led-marquee-bar {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.5rem 0.85rem;
+      margin-bottom: 1rem;
+      background-color: #050507;
+      background-image: radial-gradient(rgba(255, 176, 32, 0.14) 1px, transparent 0);
+      background-size: 4px 4px;
+      border: 1px solid #262930;
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .led-marquee-bar::before,
+    .led-marquee-bar::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 35%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent 0%, #ff3b4a 30%, #ffbe3b 50%, #ff3b4a 70%, transparent 100%);
+      animation: ledSweep 3.6s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+
+    .led-marquee-bar::before {
+      top: 0;
+    }
+
+    .led-marquee-bar::after {
+      bottom: 0;
+      animation-delay: -1.8s;
+    }
+
+    @keyframes ledSweep {
+      0% { transform: translateX(-20%); }
+      100% { transform: translateX(210%); }
+    }
+
+    .led-code {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 0.12rem 0.45rem;
+      background: #120608;
+      color: #ff4d5a;
+      border: 1px solid rgba(255, 77, 90, 0.45);
+      border-radius: 2px;
+      text-shadow: 0 0 8px rgba(255, 59, 74, 0.85);
+      flex-shrink: 0;
+    }
+
+    .led-title {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 1.02rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #ffbe3b;
+      text-shadow:
+        0 0 6px rgba(255, 190, 59, 0.85),
+        0 0 14px rgba(255, 140, 0, 0.45);
+    }
+
+    .group-section {
+      margin-bottom: 1.4rem;
+    }
+
+    .group-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .group-heading {
+      font-size: 0.86rem;
+      text-transform: uppercase;
+    }
+
+    /* Grille de touches de pistes façon bord de cassette audio (enfoncement mécanique) */
+    .cassette-deck-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 4px;
+      background: #0a0c10;
+      padding: 4px;
+      border-radius: 3px;
+      border: 1px solid #475569;
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.9);
+    }
+
+    /* Bouton de piste façon touche rectangulaire de K7 audio */
+    a.k7-track-key {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-decoration: none;
+      color: var(--ink-dark);
+      background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 14%, #e2e8f0 86%, #cbd5e1 100%);
+      border-top: 2px solid #ffffff;
+      border-left: 1px solid #f8fafc;
+      border-right: 1px solid #94a3b8;
+      border-bottom: 5px solid #475569;
+      border-radius: 2px;
+      padding: 0.3rem;
+      position: relative;
+      user-select: none;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.75);
+      transition: transform 0.07s ease, border-bottom-width 0.07s ease, background 0.15s ease, box-shadow 0.07s ease;
+    }
+
+    /* Stries antidérapantes gravées sur le rebord supérieur comme une touche K7 */
+    a.k7-track-key::before {
+      content: "";
+      position: absolute;
+      top: 2px;
+      left: 8%;
+      right: 8%;
+      height: 3px;
+      background: repeating-linear-gradient(
+        90deg,
+        rgba(15, 23, 42, 0.26) 0px,
+        rgba(15, 23, 42, 0.26) 2px,
+        transparent 2px,
+        transparent 5px
+      );
+      pointer-events: none;
+    }
+
+    a.k7-track-key:hover {
+      background: linear-gradient(180deg, #ffffff 0%, #fffbeb 20%, #fef3c7 88%, #fde68a 100%);
+      border-top-color: #ffffff;
+      border-bottom-color: #b91c1c;
+    }
+
+    /* Effet d'enfoncement mécanique de touche K7 au clic */
+    a.k7-track-key:active {
+      transform: translateY(3px);
+      border-bottom-width: 2px;
+      box-shadow: 0 1px 1px rgba(0, 0, 0, 0.9);
+    }
+
+    .k7-top {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin-top: 2px;
+      padding-bottom: 0.24rem;
+      margin-bottom: 0.28rem;
+      border-bottom: 1px solid var(--diner-red);
+    }
+
+    /* Étiquette A01... conservée */
+    .k7-code {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 0.78rem;
+      font-weight: 900;
+      color: #0f172a;
+      padding: 0.05rem 0.34rem;
+      border-radius: 2px;
+      border: 1px solid #64748b;
+      flex-shrink: 0;
+    }
+
+    a.k7-track-key:hover .k7-code {
+      background: linear-gradient(180deg, #ff6b78 0%, #d91c2b 50%, #990f1b 100%);
+      color: #ffffff;
+      border-color: #7f1d1d;
+    }
+
+    .k7-artist {
+      flex: 1;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--diner-red);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .k7-year {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #ffffff;
+      background: #1e293b;
+      padding: 0.05rem 0.34rem;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .k7-song {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.24;
+      margin-bottom: 0.22rem;
+    }
+
+    .k7-note {
+      font-size: 0.77rem;
+      font-weight: 500;
+      color: #334155;
+      line-height: 1.32;
+    }
+
+    .status-msg {
+      text-align: center;
+      padding: 3rem 1rem;
+      color: #cbd5e1;
+      font-weight: 600;
+      display: none;
+    }
+
+    @media (max-width: 640px) {
+      .cassette-deck-grid {
+        grid-template-columns: 1fr;
+      }
+      .dial-file {
+        max-width: 130px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="chrome-console">
+    <div class="console-inner">
+      <div class="console-top-row">
+        <div class="dial-window" title="Fichier actif et nombre de sélections">
+          <span class="dial-file" id="activeFileName">music_hall.json</span>
+          <span>•</span>
+          <span class="dial-count" id="itemCounter">0 PISTES</span>
+        </div>
+
+        <div class="search-housing">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="searchInput" placeholder="Rechercher une piste, un film, une année, un artiste..." />
+        </div>
+
+        <div class="cassette-keys-group">
+          <button type="button" class="cassette-key" id="randomBtn" title="Lancer une piste au hasard">
+            Hasard
+          </button>
+          <label class="cassette-key" title="Charger un fichier JSON local depuis votre disque">
+            Charger JSON
+            <input type="file" id="fileInput" accept=".json" />
+          </label>
+        </div>
+      </div>
+
+      <div class="deck-strip" id="tabsBar"></div>
+    </div>
+  </header>
+
+  <main id="catalogContainer"></main>
+
+  <div class="status-msg" id="statusMsg"></div>
+
+  <script id="embedded-data" type="application/json">
+{"sur_groupes": [{"code": "SGP01", "nom": "L'Âge d'Or d'Hollywood, Claquette & Jazz (Années 1930-1940)", "groupes": [{"code": "SGP01-01", "nom": "Fred Astaire & Ginger Rogers", "sites": [{"titre": "The Gay Divorcee – The Continental (1934)", "note": "Premier Oscar de la meilleure chanson originale de l'histoire du cinéma", "lien": "www.youtube.com/results?search_query=The+Gay+Divorcee+%E2%80%93+The+Continental+%281934%29+movie+scene"}, {"titre": "Top Hat – Cheek to Cheek (1935)", "note": "Danse de salon légendaire sur une musique d'Irving Berlin", "lien": "www.youtube.com/results?search_query=Top+Hat+%E2%80%93+Cheek+to+Cheek+%281935%29+movie+scene"}, {"titre": "Top Hat – Top Hat, White Tie and Tails (1935)", "note": "Solo de claquettes iconique en frac avec canne", "lien": "www.youtube.com/results?search_query=Top+Hat+%E2%80%93+Top+Hat%2C+White+Tie+and+Tails+%281935%29+movie+scene"}, {"titre": "Swing Time – The Way You Look Tonight (1936)", "note": "Oscar de la meilleure chanson originale signée Jerome Kern", "lien": "www.youtube.com/results?search_query=Swing+Time+%E2%80%93+The+Way+You+Look+Tonight+%281936%29+movie+scene"}, {"titre": "Shall We Dance – Let's Call the Whole Thing Off (1937)", "note": "Numéro culte en patins à roulettes composé par George et Ira Gershwin", "lien": "www.youtube.com/results?search_query=Shall+We+Dance+%E2%80%93+Let%27s+Call+the+Whole+Thing+Off+%281937%29+movie+scene"}]}, {"code": "SGP01-02", "nom": "Busby Berkeley, Eleanor Powell & Grands Spectacles", "sites": [{"titre": "42nd Street – 42nd Street (1933)", "note": "Chorégraphies géométriques kaléidoscopiques emblématiques des années 30", "lien": "www.youtube.com/results?search_query=42nd+Street+%E2%80%93+42nd+Street+%281933%29+movie+scene"}, {"titre": "Gold Diggers of 1933 – We're in the Money (1933)", "note": "Numéro d'ouverture scintillant en pleine Grande Dépression", "lien": "www.youtube.com/results?search_query=Gold+Diggers+of+1933+%E2%80%93+We%27re+in+the+Money+%281933%29+movie+scene"}, {"titre": "Footlight Parade – By a Waterfall (1933)", "note": "Ballet aquatique monumental chorégraphié par Busby Berkeley", "lien": "www.youtube.com/results?search_query=Footlight+Parade+%E2%80%93+By+a+Waterfall+%281933%29+movie+scene"}, {"titre": "Broadway Melody of 1940 – Begin the Beguine (1940)", "note": "Duel de claquettes virtuose entre Fred Astaire et Eleanor Powell sur du Cole Porter", "lien": "www.youtube.com/results?search_query=Broadway+Melody+of+1940+%E2%80%93+Begin+the+Beguine+%281940%29+movie+scene"}, {"titre": "Stormy Weather – Jumpin' Jive (1943)", "note": "Performance acrobatique époustouflante des Nicholas Brothers avec Cab Calloway", "lien": "www.youtube.com/results?search_query=Stormy+Weather+%E2%80%93+Jumpin%27+Jive+%281943%29+movie+scene"}, {"titre": "Yankee Doodle Dandy – The Yankee Doodle Boy (1942)", "note": "Performance énergique de James Cagney récompensée par l'Oscar du meilleur acteur", "lien": "www.youtube.com/results?search_query=Yankee+Doodle+Dandy+%E2%80%93+The+Yankee+Doodle+Boy+%281942%29+movie+scene"}]}, {"code": "SGP01-03", "nom": "Judy Garland & La Magie MGM des Années 40", "sites": [{"titre": "The Wizard of Oz – Over the Rainbow (1939)", "note": "Chanson la plus célèbre de l'histoire du cinéma musical", "lien": "www.youtube.com/results?search_query=The+Wizard+of+Oz+%E2%80%93+Over+the+Rainbow+%281939%29+movie+scene"}, {"titre": "The Wizard of Oz – We're Off to See the Wizard (1939)", "note": "Marche joyeuse sur la route de briques jaunes", "lien": "www.youtube.com/results?search_query=The+Wizard+of+Oz+%E2%80%93+We%27re+Off+to+See+the+Wizard+%281939%29+movie+scene"}, {"titre": "Meet Me in St. Louis – The Trolley Song (1944)", "note": "Numéro entraînant réalisé par Vincente Minnelli", "lien": "www.youtube.com/results?search_query=Meet+Me+in+St.+Louis+%E2%80%93+The+Trolley+Song+%281944%29+movie+scene"}, {"titre": "Meet Me in St. Louis – Have Yourself a Merry Little Christmas (1944)", "note": "Ballade intimiste devenue un classique de Noël", "lien": "www.youtube.com/results?search_query=Meet+Me+in+St.+Louis+%E2%80%93+Have+Yourself+a+Merry+Little+Christmas+%281944%29+movie+scene"}, {"titre": "Easter Parade – We're a Couple of Swells (1948)", "note": "Duo comique inoubliable entre Judy Garland et Fred Astaire", "lien": "www.youtube.com/results?search_query=Easter+Parade+%E2%80%93+We%27re+a+Couple+of+Swells+%281948%29+movie+scene"}, {"titre": "White Christmas – White Christmas (1954)", "note": "Standard d'Irving Berlin interprété par Bing Crosby et Danny Kaye", "lien": "www.youtube.com/results?search_query=White+Christmas+%E2%80%93+White+Christmas+%281954%29+movie+scene"}]}]}, {"code": "SGP02", "nom": "L'Apogée de la MGM & Broadway à l'Écran (Années 1950)", "groupes": [{"code": "SGP02-01", "nom": "Gene Kelly & Stanley Donen", "sites": [{"titre": "On the Town – New York, New York (1949)", "note": "Première comédie musicale tournée en extérieur dans les rues de New York", "lien": "www.youtube.com/results?search_query=On+the+Town+%E2%80%93+New+York%2C+New+York+%281949%29+movie+scene"}, {"titre": "An American in Paris – Ballet final (1951)", "note": "Fresque dansée de 17 minutes inspirée des peintres impressionnistes", "lien": "www.youtube.com/results?search_query=An+American+in+Paris+%E2%80%93+Ballet+final+%281951%29+movie+scene"}, {"titre": "An American in Paris – I Got Rhythm (1951)", "note": "Numéro de claquettes joyeux avec les enfants parisiens", "lien": "www.youtube.com/results?search_query=An+American+in+Paris+%E2%80%93+I+Got+Rhythm+%281951%29+movie+scene"}, {"titre": "Singin' in the Rain – Singin' in the Rain (1952)", "note": "Considérée comme la plus grande comédie musicale de tous les temps", "lien": "www.youtube.com/results?search_query=Singin%27+in+the+Rain+%E2%80%93+Singin%27+in+the+Rain+%281952%29+movie+scene"}, {"titre": "Singin' in the Rain – Make 'Em Laugh (1952)", "note": "Prouesse physique et burlesque légendaire de Donald O'Connor", "lien": "www.youtube.com/results?search_query=Singin%27+in+the+Rain+%E2%80%93+Make+%27Em+Laugh+%281952%29+movie+scene"}, {"titre": "Singin' in the Rain – Good Morning (1952)", "note": "Trio dansé mémorable avec Gene Kelly, Debbie Reynolds et Donald O'Connor", "lien": "www.youtube.com/results?search_query=Singin%27+in+the+Rain+%E2%80%93+Good+Morning+%281952%29+movie+scene"}, {"titre": "It's Always Fair Weather – Trash Can Dance (1955)", "note": "Danse inventive avec des couvercles de poubelles dans les rues de New York", "lien": "www.youtube.com/results?search_query=It%27s+Always+Fair+Weather+%E2%80%93+Trash+Can+Dance+%281955%29+movie+scene"}]}, {"code": "SGP02-02", "nom": "Les Grands Classiques MGM & Fox", "sites": [{"titre": "Show Boat – Ol' Man River (1951)", "note": "Fresque dramatique sur le Mississippi portée par William Warfield", "lien": "www.youtube.com/results?search_query=Show+Boat+%E2%80%93+Ol%27+Man+River+%281951%29+movie+scene"}, {"titre": "The Band Wagon – That's Entertainment! (1953)", "note": "Hymne officiel au spectacle hollywoodien réalisé par Vincente Minnelli", "lien": "www.youtube.com/results?search_query=The+Band+Wagon+%E2%80%93+That%27s+Entertainment%21+%281953%29+movie+scene"}, {"titre": "Gentlemen Prefer Blondes – Diamonds Are a Girl's Best Friend (1953)", "note": "Numéro glamour iconique de Marilyn Monroe en robe rose", "lien": "www.youtube.com/results?search_query=Gentlemen+Prefer+Blondes+%E2%80%93+Diamonds+Are+a+Girl%27s+Best+Friend+%281953%29+movie+scene"}, {"titre": "Calamity Jane – The Deadwood Stage (1953)", "note": "Énergie débordante de Doris Day dans un musical western", "lien": "www.youtube.com/results?search_query=Calamity+Jane+%E2%80%93+The+Deadwood+Stage+%281953%29+movie+scene"}, {"titre": "Seven Brides for Seven Brothers – Barn Dance (1954)", "note": "Chorégraphie acrobatique explosive signée Michael Kidd", "lien": "www.youtube.com/results?search_query=Seven+Brides+for+Seven+Brothers+%E2%80%93+Barn+Dance+%281954%29+movie+scene"}, {"titre": "A Star Is Born – The Man That Got Away (1954)", "note": "Performance dramatique magistrale de Judy Garland signée George Cukor", "lien": "www.youtube.com/results?search_query=A+Star+Is+Born+%E2%80%93+The+Man+That+Got+Away+%281954%29+movie+scene"}, {"titre": "Funny Face – Bonjour, Paris! (1957)", "note": "Comédie musicale élégante réunissant Audrey Hepburn et Fred Astaire", "lien": "www.youtube.com/results?search_query=Funny+Face+%E2%80%93+Bonjour%2C+Paris%21+%281957%29+movie+scene"}, {"titre": "Gigi – Thank Heaven for Little Girls (1958)", "note": "Triomphe aux Oscars (9 statuettes) avec Maurice Chevalier et Leslie Caron", "lien": "www.youtube.com/results?search_query=Gigi+%E2%80%93+Thank+Heaven+for+Little+Girls+%281958%29+movie+scene"}]}, {"code": "SGP02-03", "nom": "Rodgers & Hammerstein et les Adaptations de Broadway", "sites": [{"titre": "Carmen Jones – Dat's Love (Habanera) (1954)", "note": "Adaptation moderne de l'opéra de Bizet avec Dorothy Dandridge et Harry Belafonte", "lien": "www.youtube.com/results?search_query=Carmen+Jones+%E2%80%93+Dat%27s+Love+%28Habanera%29+%281954%29+movie+scene"}, {"titre": "Guys and Dolls – Luck Be a Lady (1955)", "note": "Numéro culte interprété par Marlon Brando et Frank Sinatra", "lien": "www.youtube.com/results?search_query=Guys+and+Dolls+%E2%80%93+Luck+Be+a+Lady+%281955%29+movie+scene"}, {"titre": "Oklahoma! – Oh, What a Beautiful Mornin' (1955)", "note": "Premier grand musical tourné en procédé grand format Todd-AO", "lien": "www.youtube.com/results?search_query=Oklahoma%21+%E2%80%93+Oh%2C+What+a+Beautiful+Mornin%27+%281955%29+movie+scene"}, {"titre": "The King and I – Shall We Dance? (1956)", "note": "Polka royale mémorable portée par Yul Brynner et Deborah Kerr", "lien": "www.youtube.com/results?search_query=The+King+and+I+%E2%80%93+Shall+We+Dance%3F+%281956%29+movie+scene"}, {"titre": "South Pacific – Some Enchanted Evening (1958)", "note": "Fresque exotique adaptée du chef-d'œuvre de Broadway", "lien": "www.youtube.com/results?search_query=South+Pacific+%E2%80%93+Some+Enchanted+Evening+%281958%29+movie+scene"}, {"titre": "Some Like It Hot – I Wanna Be Loved by You (1959)", "note": "Chanson culte de Marilyn Monroe dans le chef-d'œuvre de Billy Wilder", "lien": "www.youtube.com/results?search_query=Some+Like+It+Hot+%E2%80%93+I+Wanna+Be+Loved+by+You+%281959%29+movie+scene"}]}]}, {"code": "SGP03", "nom": "Superproductions & Comédies Musicales Modernes (Années 1960)", "groupes": [{"code": "SGP03-01", "nom": "West Side Story & Le Renouveau Dramatique", "sites": [{"titre": "West Side Story – Prologue (1961)", "note": "Ouverture dansée révolutionnaire filmée dans les rues de Manhattan", "lien": "www.youtube.com/results?search_query=West+Side+Story+%E2%80%93+Prologue+%281961%29+movie+scene"}, {"titre": "West Side Story – America (1961)", "note": "Chorégraphie électrique de Jerome Robbins sur la musique de Leonard Bernstein", "lien": "www.youtube.com/results?search_query=West+Side+Story+%E2%80%93+America+%281961%29+movie+scene"}, {"titre": "West Side Story – Tonight Quintet (1961)", "note": "Montage dramatique et polyphonie vocale avant l'affrontement des gangs", "lien": "www.youtube.com/results?search_query=West+Side+Story+%E2%80%93+Tonight+Quintet+%281961%29+movie+scene"}, {"titre": "My Fair Lady – I Could Have Danced All Night (1964)", "note": "Adaptation somptueuse couronnée de 8 Oscars avec Audrey Hepburn", "lien": "www.youtube.com/results?search_query=My+Fair+Lady+%E2%80%93+I+Could+Have+Danced+All+Night+%281964%29+movie+scene"}, {"titre": "My Fair Lady – The Rain in Spain (1964)", "note": "Scène de diction jubilatoire entre Rex Harrison et Audrey Hepburn", "lien": "www.youtube.com/results?search_query=My+Fair+Lady+%E2%80%93+The+Rain+in+Spain+%281964%29+movie+scene"}, {"titre": "Sweet Charity – Big Spender (1969)", "note": "Premier long-métrage réalisé par Bob Fosse avec Shirley MacLaine", "lien": "www.youtube.com/results?search_query=Sweet+Charity+%E2%80%93+Big+Spender+%281969%29+movie+scene"}]}, {"code": "SGP03-02", "nom": "Julie Andrews, Barbra Streisand & Les Succès Familiaux", "sites": [{"titre": "Mary Poppins – Supercalifragilisticexpialidocious (1964)", "note": "Mélange révolutionnaire de prises de vues réelles et d'animation Disney", "lien": "www.youtube.com/results?search_query=Mary+Poppins+%E2%80%93+Supercalifragilisticexpialidocious+%281964%29+movie+scene"}, {"titre": "Mary Poppins – Chim Chim Cher-ee (1964)", "note": "Danse sur les toits de Londres récompensée par l'Oscar de la meilleure chanson", "lien": "www.youtube.com/results?search_query=Mary+Poppins+%E2%80%93+Chim+Chim+Cher-ee+%281964%29+movie+scene"}, {"titre": "The Sound of Music – The Sound of Music (1965)", "note": "Plan d'ouverture aérien iconique de Julie Andrews dans les Alpes autrichiennes", "lien": "www.youtube.com/results?search_query=The+Sound+of+Music+%E2%80%93+The+Sound+of+Music+%281965%29+movie+scene"}, {"titre": "The Sound of Music – Do-Re-Mi (1965)", "note": "Leçon de solfège devenue universelle", "lien": "www.youtube.com/results?search_query=The+Sound+of+Music+%E2%80%93+Do-Re-Mi+%281965%29+movie+scene"}, {"titre": "The Sound of Music – Edelweiss (1965)", "note": "Ballade émouvante de Christopher Plummer avant la fuite d'Autriche", "lien": "www.youtube.com/results?search_query=The+Sound+of+Music+%E2%80%93+Edelweiss+%281965%29+movie+scene"}, {"titre": "Funny Girl – Don't Rain on My Parade (1968)", "note": "Performance vocale monumentale de Barbra Streisand pour son premier film", "lien": "www.youtube.com/results?search_query=Funny+Girl+%E2%80%93+Don%27t+Rain+on+My+Parade+%281968%29+movie+scene"}, {"titre": "Oliver! – Consider Yourself (1968)", "note": "Fresque victorienne joyeuse signée Carol Reed (Oscar du meilleur film)", "lien": "www.youtube.com/results?search_query=Oliver%21+%E2%80%93+Consider+Yourself+%281968%29+movie+scene"}, {"titre": "Hello, Dolly! – Hello, Dolly! (1969)", "note": "Duo légendaire entre Barbra Streisand et Louis Armstrong", "lien": "www.youtube.com/results?search_query=Hello%2C+Dolly%21+%E2%80%93+Hello%2C+Dolly%21+%281969%29+movie+scene"}]}, {"code": "SGP03-03", "nom": "Jacques Demy & La Comédie Musicale Française", "sites": [{"titre": "Les Parapluies de Cherbourg – Générique et thème (1964)", "note": "Film entièrement chanté sublimé par la partition de Michel Legrand et Palme d'Or", "lien": "www.youtube.com/results?search_query=Les+Parapluies+de+Cherbourg+%E2%80%93+G%C3%A9n%C3%A9rique+et+th%C3%A8me+%281964%29+movie+scene"}, {"titre": "Les Demoiselles de Rochefort – Chanson des jumelles (1967)", "note": "Hommage coloré à Hollywood réunissant Catherine Deneuve et Françoise Dorléac", "lien": "www.youtube.com/results?search_query=Les+Demoiselles+de+Rochefort+%E2%80%93+Chanson+des+jumelles+%281967%29+movie+scene"}, {"titre": "Les Demoiselles de Rochefort – Chanson de Maxence (1967)", "note": "Numéro poétique porté par Jacques Perrin", "lien": "www.youtube.com/results?search_query=Les+Demoiselles+de+Rochefort+%E2%80%93+Chanson+de+Maxence+%281967%29+movie+scene"}, {"titre": "Peau d'Âne – Recette pour un cake d'amour (1970)", "note": "Conte musical féerique avec Catherine Deneuve et musique de Michel Legrand", "lien": "www.youtube.com/results?search_query=Peau+d%27%C3%82ne+%E2%80%93+Recette+pour+un+cake+d%27amour+%281970%29+movie+scene"}]}]}, {"code": "SGP04", "nom": "Contre-Culture, Rock & Années Disco (Années 1970-1980)", "groupes": [{"code": "SGP04-01", "nom": "Bob Fosse & Le Musical Sombre", "sites": [{"titre": "Cabaret – Mein Herr (1972)", "note": "Chorégraphie anguleuse culte de Bob Fosse avec Liza Minnelli dans le Berlin des années 30", "lien": "www.youtube.com/results?search_query=Cabaret+%E2%80%93+Mein+Herr+%281972%29+movie+scene"}, {"titre": "Cabaret – Cabaret (1972)", "note": "Final bouleversant couronné par 8 Oscars", "lien": "www.youtube.com/results?search_query=Cabaret+%E2%80%93+Cabaret+%281972%29+movie+scene"}, {"titre": "All That Jazz – On Broadway (1979)", "note": "Chef-d'œuvre autobiographique nerveux récompensé par la Palme d'Or", "lien": "www.youtube.com/results?search_query=All+That+Jazz+%E2%80%93+On+Broadway+%281979%29+movie+scene"}, {"titre": "All That Jazz – Bye Bye Life (1979)", "note": "Numéro final hallucinatoire et spectaculaire", "lien": "www.youtube.com/results?search_query=All+That+Jazz+%E2%80%93+Bye+Bye+Life+%281979%29+movie+scene"}]}, {"code": "SGP04-02", "nom": "Opéras-Rock & Films Cultes", "sites": [{"titre": "Fiddler on the Roof – If I Were a Rich Man (1971)", "note": "Fresque émouvante de Norman Jewison portée par Topol", "lien": "www.youtube.com/results?search_query=Fiddler+on+the+Roof+%E2%80%93+If+I+Were+a+Rich+Man+%281971%29+movie+scene"}, {"titre": "Jesus Christ Superstar – Superstar (1973)", "note": "Opéra-rock d'Andrew Lloyd Webber et Tim Rice porté à l'écran", "lien": "www.youtube.com/results?search_query=Jesus+Christ+Superstar+%E2%80%93+Superstar+%281973%29+movie+scene"}, {"titre": "Phantom of the Paradise – Faust (1974)", "note": "Opéra-rock baroque et satirique réalisé par Brian De Palma", "lien": "www.youtube.com/results?search_query=Phantom+of+the+Paradise+%E2%80%93+Faust+%281974%29+movie+scene"}, {"titre": "The Rocky Horror Picture Show – Time Warp (1975)", "note": "Film culte absolu du cinéma de minuit mêlant glam rock et parodie d'horreur", "lien": "www.youtube.com/results?search_query=The+Rocky+Horror+Picture+Show+%E2%80%93+Time+Warp+%281975%29+movie+scene"}, {"titre": "The Rocky Horror Picture Show – Sweet Transvestite (1975)", "note": "Entrée théâtrale légendaire de Tim Curry", "lien": "www.youtube.com/results?search_query=The+Rocky+Horror+Picture+Show+%E2%80%93+Sweet+Transvestite+%281975%29+movie+scene"}, {"titre": "Hair – Aquarius / Let the Sunshine In (1979)", "note": "Fresque hippie pacifiste réalisée par Miloš Forman", "lien": "www.youtube.com/results?search_query=Hair+%E2%80%93+Aquarius+%2F+Let+the+Sunshine+In+%281979%29+movie+scene"}, {"titre": "The Blues Brothers – Shake a Tail Feather (1980)", "note": "Hommage explosif à la soul et au R&B avec Ray Charles, Aretha Franklin et James Brown", "lien": "www.youtube.com/results?search_query=The+Blues+Brothers+%E2%80%93+Shake+a+Tail+Feather+%281980%29+movie+scene"}, {"titre": "Little Shop of Horrors – Feed Me (Git It) (1986)", "note": "Comédie musicale horrifique d'Alan Menken avec Rick Moranis", "lien": "www.youtube.com/results?search_query=Little+Shop+of+Horrors+%E2%80%93+Feed+Me+%28Git+It%29+%281986%29+movie+scene"}]}, {"code": "SGP04-03", "nom": "Nostalgie Pop & Danse Urbaine", "sites": [{"titre": "Saturday Night Fever – Stayin' Alive (1977)", "note": "Démarche iconique de John Travolta sur le tube disco des Bee Gees", "lien": "www.youtube.com/results?search_query=Saturday+Night+Fever+%E2%80%93+Stayin%27+Alive+%281977%29+movie+scene"}, {"titre": "Grease – Summer Nights (1978)", "note": "Hymne adolescent nostalgique des années 50", "lien": "www.youtube.com/results?search_query=Grease+%E2%80%93+Summer+Nights+%281978%29+movie+scene"}, {"titre": "Grease – You're the One That I Want (1978)", "note": "Phénomène mondial porté par John Travolta et Olivia Newton-John", "lien": "www.youtube.com/results?search_query=Grease+%E2%80%93+You%27re+the+One+That+I+Want+%281978%29+movie+scene"}, {"titre": "Fame – Fame (1980)", "note": "Danse spontanée sur les taxis new-yorkais signée Alan Parker", "lien": "www.youtube.com/results?search_query=Fame+%E2%80%93+Fame+%281980%29+movie+scene"}, {"titre": "Flashdance – What a Feeling (1983)", "note": "Audition finale iconique d'Irene Cara et Jennifer Beals", "lien": "www.youtube.com/results?search_query=Flashdance+%E2%80%93+What+a+Feeling+%281983%29+movie+scene"}, {"titre": "Footloose – Footloose (1984)", "note": "Danse rebelle de Kevin Bacon sur le tube de Kenny Loggins", "lien": "www.youtube.com/results?search_query=Footloose+%E2%80%93+Footloose+%281984%29+movie+scene"}, {"titre": "Dirty Dancing – (I've Had) The Time of My Life (1987)", "note": "Porté final culte entre Patrick Swayze et Jennifer Grey", "lien": "www.youtube.com/results?search_query=Dirty+Dancing+%E2%80%93+%28I%27ve+Had%29+The+Time+of+My+Life+%281987%29+movie+scene"}]}]}, {"code": "SGP05", "nom": "Renaissance Moderne & Spectacles Contemporains (Années 1990 à nos jours)", "groupes": [{"code": "SGP05-01", "nom": "Le Renouveau Post-Moderne & Le Retour aux Oscars", "sites": [{"titre": "Evita – Don't Cry for Me Argentina (1996)", "note": "Fresque d'Andrew Lloyd Webber portée par Madonna et Antonio Banderas", "lien": "www.youtube.com/results?search_query=Evita+%E2%80%93+Don%27t+Cry+for+Me+Argentina+%281996%29+movie+scene"}, {"titre": "Dancer in the Dark – I've Seen It All (2000)", "note": "Drame musical avant-gardiste de Lars von Trier avec Björk (Palme d'Or)", "lien": "www.youtube.com/results?search_query=Dancer+in+the+Dark+%E2%80%93+I%27ve+Seen+It+All+%282000%29+movie+scene"}, {"titre": "Moulin Rouge! – El Tango de Roxanne (2001)", "note": "Révolution jukebox baroque et frénétique orchestrée par Baz Luhrmann", "lien": "www.youtube.com/results?search_query=Moulin+Rouge%21+%E2%80%93+El+Tango+de+Roxanne+%282001%29+movie+scene"}, {"titre": "Moulin Rouge! – Your Song (2001)", "note": "Duo aérien et romantique entre Ewan McGregor et Nicole Kidman", "lien": "www.youtube.com/results?search_query=Moulin+Rouge%21+%E2%80%93+Your+Song+%282001%29+movie+scene"}, {"titre": "Chicago – Cell Block Tango (2002)", "note": "Premier film musical à remporter l'Oscar du meilleur film depuis Oliver! en 1969", "lien": "www.youtube.com/results?search_query=Chicago+%E2%80%93+Cell+Block+Tango+%282002%29+movie+scene"}, {"titre": "Chicago – All That Jazz (2002)", "note": "Numéro d'ouverture électrisant de Catherine Zeta-Jones", "lien": "www.youtube.com/results?search_query=Chicago+%E2%80%93+All+That+Jazz+%282002%29+movie+scene"}, {"titre": "Hairspray – You Can't Stop the Beat (2007)", "note": "Final joyeux et engagé dans le Baltimore des années 60", "lien": "www.youtube.com/results?search_query=Hairspray+%E2%80%93+You+Can%27t+Stop+the+Beat+%282007%29+movie+scene"}, {"titre": "Mamma Mia! – Dancing Queen (2008)", "note": "Triomphe solaire fondé sur le répertoire d'ABBA", "lien": "www.youtube.com/results?search_query=Mamma+Mia%21+%E2%80%93+Dancing+Queen+%282008%29+movie+scene"}, {"titre": "Les Misérables – One Day More (2012)", "note": "Adaptation épique de Tom Hooper enregistrée en chant direct sur le plateau", "lien": "www.youtube.com/results?search_query=Les+Mis%C3%A9rables+%E2%80%93+One+Day+More+%282012%29+movie+scene"}]}, {"code": "SGP05-02", "nom": "La Nouvelle Vague Contemporaine (2016 à nos jours)", "sites": [{"titre": "La La Land – Another Day of Sun (2016)", "note": "Plan-séquence d'ouverture virtuose sur une autoroute de Los Angeles signé Damien Chazelle", "lien": "www.youtube.com/results?search_query=La+La+Land+%E2%80%93+Another+Day+of+Sun+%282016%29+movie+scene"}, {"titre": "La La Land – City of Stars (2016)", "note": "Ballade mélancolique Oscarisée de Ryan Gosling et Emma Stone", "lien": "www.youtube.com/results?search_query=La+La+Land+%E2%80%93+City+of+Stars+%282016%29+movie+scene"}, {"titre": "The Greatest Showman – This Is Me (2017)", "note": "Comédie musicale pop contemporaine au succès populaire mondial avec Hugh Jackman", "lien": "www.youtube.com/results?search_query=The+Greatest+Showman+%E2%80%93+This+Is+Me+%282017%29+movie+scene"}, {"titre": "Rocketman – Rocket Man (2019)", "note": "Biopic musical fantaisiste sur Elton John porté par Taron Egerton", "lien": "www.youtube.com/results?search_query=Rocketman+%E2%80%93+Rocket+Man+%282019%29+movie+scene"}, {"titre": "Tick, Tick... Boom! – 30/90 (2021)", "note": "Hommage vibrant à Jonathan Larson réalisé par Lin-Manuel Miranda avec Andrew Garfield", "lien": "www.youtube.com/results?search_query=Tick%2C+Tick...+Boom%21+%E2%80%93+30%2F90+%282021%29+movie+scene"}, {"titre": "West Side Story – America (2021)", "note": "Relecture magistrale de Steven Spielberg portée par Ariana DeBose", "lien": "www.youtube.com/results?search_query=West+Side+Story+%E2%80%93+America+%282021%29+movie+scene"}, {"titre": "Wonka – Pure Imagination (2023)", "note": "Préquelle musicale enchantée avec Timothée Chalamet", "lien": "www.youtube.com/results?search_query=Wonka+%E2%80%93+Pure+Imagination+%282023%29+movie+scene"}, {"titre": "Wicked – Defying Gravity (2024)", "note": "Adaptation événement de Broadway portée par Cynthia Erivo et Ariana Grande", "lien": "www.youtube.com/results?search_query=Wicked+%E2%80%93+Defying+Gravity+%282024%29+movie+scene"}]}]}, {"code": "SGP06", "nom": "Grands Classiques de l'Animation Musicale", "groupes": [{"code": "SGP06-01", "nom": "L'Âge d'Or de l'Animation Disney (1937-1967)", "sites": [{"titre": "Snow White and the Seven Dwarfs – Heigh-Ho (1937)", "note": "Premier long-métrage d'animation sonore et en couleurs de l'histoire du cinéma", "lien": "www.youtube.com/results?search_query=Snow+White+and+the+Seven+Dwarfs+%E2%80%93+Heigh-Ho+%281937%29+movie+scene"}, {"titre": "Pinocchio – When You Wish Upon a Star (1940)", "note": "Hymne officiel des studios Disney récompensé par l'Oscar de la meilleure chanson", "lien": "www.youtube.com/results?search_query=Pinocchio+%E2%80%93+When+You+Wish+Upon+a+Star+%281940%29+movie+scene"}, {"titre": "Cinderella – Bibbidi-Bobbidi-Boo (1950)", "note": "Transformation féerique orchestrée par la Marraine la Bonne Fée", "lien": "www.youtube.com/results?search_query=Cinderella+%E2%80%93+Bibbidi-Bobbidi-Boo+%281950%29+movie+scene"}, {"titre": "The Jungle Book – The Bare Necessities (1967)", "note": "Numéro jazz irrésistible interprété par Baloo sur une musique de Terry Gilkyson", "lien": "www.youtube.com/results?search_query=The+Jungle+Book+%E2%80%93+The+Bare+Necessities+%281967%29+movie+scene"}, {"titre": "The Jungle Book – I Wan'na Be Like You (1967)", "note": "Duo swing légendaire entre le Roi Louie et Baloo", "lien": "www.youtube.com/results?search_query=The+Jungle+Book+%E2%80%93+I+Wan%27na+Be+Like+You+%281967%29+movie+scene"}]}, {"code": "SGP06-02", "nom": "La Renaissance Disney & Tim Burton (Années 1990)", "sites": [{"titre": "The Little Mermaid – Under the Sea (1989)", "note": "Triomphe calypso d'Alan Menken et Howard Ashman relançant la comédie musicale animée", "lien": "www.youtube.com/results?search_query=The+Little+Mermaid+%E2%80%93+Under+the+Sea+%281989%29+movie+scene"}, {"titre": "Beauty and the Beast – Be Our Guest (1991)", "note": "Numéro cabaret digne de Busby Berkeley dans le premier film d'animation nommé à l'Oscar du meilleur film", "lien": "www.youtube.com/results?search_query=Beauty+and+the+Beast+%E2%80%93+Be+Our+Guest+%281991%29+movie+scene"}, {"titre": "Aladdin – Friend Like Me (1992)", "note": "Numéro big band survolté porté par l'improvisation vocale de Robin Williams", "lien": "www.youtube.com/results?search_query=Aladdin+%E2%80%93+Friend+Like+Me+%281992%29+movie+scene"}, {"titre": "The Nightmare Before Christmas – This Is Halloween (1993)", "note": "Comédie musicale gothique en stop-motion composée par Danny Elfman", "lien": "www.youtube.com/results?search_query=The+Nightmare+Before+Christmas+%E2%80%93+This+Is+Halloween+%281993%29+movie+scene"}, {"titre": "The Lion King – Circle of Life (1994)", "note": "Ouverture symphonique monumentale composée par Elton John, Tim Rice et Hans Zimmer", "lien": "www.youtube.com/results?search_query=The+Lion+King+%E2%80%93+Circle+of+Life+%281994%29+movie+scene"}, {"titre": "The Lion King – Hakuna Matata (1994)", "note": "Hymne optimiste culte de Timon, Pumbaa et Simba", "lien": "www.youtube.com/results?search_query=The+Lion+King+%E2%80%93+Hakuna+Matata+%281994%29+movie+scene"}, {"titre": "The Prince of Egypt – When You Believe (1998)", "note": "Fresque épique DreamWorks récompensée par l'Oscar de la meilleure chanson", "lien": "www.youtube.com/results?search_query=The+Prince+of+Egypt+%E2%80%93+When+You+Believe+%281998%29+movie+scene"}]}, {"code": "SGP06-03", "nom": "L'Animation Musicale Contemporaine (Années 2010 à nos jours)", "sites": [{"titre": "Tangled – I See the Light (2010)", "note": "Scène des lanternes romantique composée par Alan Menken", "lien": "www.youtube.com/results?search_query=Tangled+%E2%80%93+I+See+the+Light+%282010%29+movie+scene"}, {"titre": "Frozen – Let It Go (2013)", "note": "Phénomène planétaire interprété par Idina Menzel sur une musique de Kristen Anderson-Lopez et Robert Lopez", "lien": "www.youtube.com/results?search_query=Frozen+%E2%80%93+Let+It+Go+%282013%29+movie+scene"}, {"titre": "Moana – How Far I'll Go (2016)", "note": "Ballade d'aventure écrite par Lin-Manuel Miranda", "lien": "www.youtube.com/results?search_query=Moana+%E2%80%93+How+Far+I%27ll+Go+%282016%29+movie+scene"}, {"titre": "Coco – Remember Me (2017)", "note": "Chef-d'œuvre émotionnel des studios Pixar récompensé par deux Oscars", "lien": "www.youtube.com/results?search_query=Coco+%E2%80%93+Remember+Me+%282017%29+movie+scene"}, {"titre": "Encanto – We Don't Talk About Bruno (2021)", "note": "Numéro choral polyphonique signé Lin-Manuel Miranda classé numéro 1 aux États-Unis", "lien": "www.youtube.com/results?search_query=Encanto+%E2%80%93+We+Don%27t+Talk+About+Bruno+%282021%29+movie+scene"}]}]}]}
+  </script>
+
+  <script>
+    const REMOTE_BASE_URL = 'https://damienpincon.github.io/mes-liens/';
+    let catalogData = JSON.parse(document.getElementById('embedded-data').textContent);
+    let activeCode = 'ALL';
+    let searchQuery = '';
+    let visibleUrls = [];
+
+    const catalogContainer = document.getElementById('catalogContainer');
+    const tabsBar = document.getElementById('tabsBar');
+    const searchInput = document.getElementById('searchInput');
+    const itemCounter = document.getElementById('itemCounter');
+    const activeFileName = document.getElementById('activeFileName');
+    const statusMsg = document.getElementById('statusMsg');
+    const fileInput = document.getElementById('fileInput');
+    const randomBtn = document.getElementById('randomBtn');
+
+    function showStatus(text) {
+      statusMsg.textContent = text;
+      statusMsg.style.display = text ? 'block' : 'none';
+    }
+
+    function parseTitle(rawTitle) {
+      const yearMatch = rawTitle.match(/\((\d{4})\)\s*$/);
+      const year = yearMatch ? yearMatch[1] : '';
+      const clean = rawTitle.replace(/\s*\(\d{4}\)\s*$/, '').trim();
+      const parts = clean.split(/\s+[–-]\s+/);
+      if (parts.length >= 2) {
+        return {
+          kicker: parts[0].trim(),
+          mainTitle: parts.slice(1).join(' – ').trim(),
+          year
+        };
+      }
+      return {
+        kicker: '',
+        mainTitle: clean,
+        year
+      };
+    }
+
+    function normalizeUrl(link) {
+      if (!link) return '#';
+      if (link.startsWith('http://') || link.startsWith('https://')) return link;
+      return 'https://' + link;
+    }
+
+    function formatSlotCode(index) {
+      const letters = "ABCDEFGHJKLMNPQRSTUVWXYZ";
+      const letter = letters[Math.floor((index - 1) / 99) % letters.length];
+      const num = String(((index - 1) % 99) + 1).padStart(2, '0');
+      return `${letter}${num}`;
+    }
+
+    function renderTabs() {
+      tabsBar.innerHTML = '';
+
+      const allBtn = document.createElement('button');
+      allBtn.type = 'button';
+      allBtn.className = 'cassette-key' + (activeCode === 'ALL' ? ' active' : '');
+      allBtn.textContent = 'Tout (A–Z)';
+      allBtn.onclick = () => {
+        activeCode = 'ALL';
+        renderTabs();
+        renderCatalog();
+      };
+      tabsBar.appendChild(allBtn);
+
+      catalogData.sur_groupes.forEach(sg => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'cassette-key' + (activeCode === sg.code ? ' active' : '');
+        btn.textContent = sg.nom.replace(/\s*\(.*?\)/, '');
+        btn.title = sg.nom;
+        btn.onclick = () => {
+          activeCode = sg.code;
+          renderTabs();
+          renderCatalog();
+        };
+        tabsBar.appendChild(btn);
+      });
+    }
+
+    function renderCatalog() {
+      catalogContainer.innerHTML = '';
+      visibleUrls = [];
+      const q = searchQuery.toLowerCase().trim();
+      let trackIndex = 0;
+
+      catalogData.sur_groupes.forEach(sg => {
+        if (activeCode !== 'ALL' && sg.code !== activeCode) return;
+
+        const rackEl = document.createElement('section');
+        rackEl.className = 'rack-block';
+
+        const bannerEl = document.createElement('div');
+        bannerEl.className = 'led-marquee-bar';
+        bannerEl.innerHTML = `
+          <span class="led-code">${sg.code}</span>
+          <h2 class="led-title">${sg.nom}</h2>
+        `;
+        rackEl.appendChild(bannerEl);
+
+        let hasContent = false;
+
+        sg.groupes.forEach(g => {
+          const matches = g.sites.filter(site => {
+            if (!q) return true;
+            const text = `${sg.nom} ${g.nom} ${site.titre} ${site.note}`.toLowerCase();
+            return text.includes(q);
+          });
+
+          if (matches.length === 0) return;
+          hasContent = true;
+
+          const groupEl = document.createElement('div');
+          groupEl.className = 'group-section';
+
+          const headingEl = document.createElement('h3');
+          headingEl.className = 'group-heading';
+          headingEl.textContent = g.nom;
+          groupEl.appendChild(headingEl);
+
+          const gridEl = document.createElement('div');
+          gridEl.className = 'cassette-deck-grid';
+
+          matches.forEach(site => {
+            trackIndex += 1;
+            const slotCode = formatSlotCode(trackIndex);
+            const { kicker, mainTitle, year } = parseTitle(site.titre);
+            const url = normalizeUrl(site.lien);
+            visibleUrls.push(url);
+
+            const keyBtn = document.createElement('a');
+            keyBtn.className = 'k7-track-key';
+            keyBtn.href = url;
+            keyBtn.target = '_blank';
+            keyBtn.rel = 'noopener noreferrer';
+            keyBtn.title = `${slotCode} • ${site.titre}`;
+
+            keyBtn.innerHTML = `
+              <div>
+                <div class="k7-top">
+                  <span class="k7-code">${slotCode}</span>
+                  <span class="k7-artist">${kicker || g.nom}</span>
+                  ${year ? `<span class="k7-year">${year}</span>` : ''}
+                </div>
+                <div class="k7-song">${mainTitle}</div>
+              </div>
+              <div class="k7-note">${site.note}</div>
+            `;
+
+            gridEl.appendChild(keyBtn);
+          });
+
+          groupEl.appendChild(gridEl);
+          rackEl.appendChild(groupEl);
+        });
+
+        if (hasContent) {
+          catalogContainer.appendChild(rackEl);
+        }
+      });
+
+      itemCounter.textContent = `${trackIndex} PISTE${trackIndex > 1 ? 'S' : ''}`;
+      showStatus(trackIndex === 0 ? 'Aucune piste ne correspond à votre sélection.' : '');
+    }
+
+    async function loadRemoteDataFromQuery() {
+      const params = new URLSearchParams(window.location.search);
+      const dataParam = params.get('data');
+      if (!dataParam) {
+        renderTabs();
+        renderCatalog();
+        return;
+      }
+
+      // Sécuriser le nom du fichier demandé via ?data=...
+      const cleanName = dataParam.replace(/[^a-zA-Z0-9_-]/g, '');
+      if (!cleanName) {
+        renderTabs();
+        renderCatalog();
+        return;
+      }
+
+      const fileName = `${cleanName}.json`;
+      const targetUrl = `${REMOTE_BASE_URL}${fileName}`;
+
+      activeFileName.textContent = fileName;
+      activeFileName.title = targetUrl;
+      catalogContainer.innerHTML = '';
+      showStatus(`Chargement de ${targetUrl}...`);
+
+      try {
+        const response = await fetch(targetUrl);
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
+        const remoteJson = await response.json();
+        if (remoteJson && Array.isArray(remoteJson.sur_groupes)) {
+          catalogData = remoteJson;
+          activeCode = 'ALL';
+          showStatus('');
+          renderTabs();
+          renderCatalog();
+        } else {
+          throw new Error("Structure JSON invalide ('sur_groupes' manquant)");
+        }
+      } catch (err) {
+        showStatus(`Impossible de charger ${targetUrl} (${err.message}).`);
+      }
+    }
+
+    searchInput.addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderCatalog();
+    });
+
+    randomBtn.addEventListener('click', () => {
+      if (visibleUrls.length === 0) return;
+      const randomUrl = visibleUrls[Math.floor(Math.random() * visibleUrls.length)];
+      window.open(randomUrl, '_blank', 'noopener,noreferrer');
+    });
+
+    fileInput.addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (event) => {
+        try {
+          const parsed = JSON.parse(event.target.result);
+          if (parsed && Array.isArray(parsed.sur_groupes)) {
+            catalogData = parsed;
+            activeCode = 'ALL';
+            searchQuery = '';
+            searchInput.value = '';
+            activeFileName.textContent = file.name;
+            activeFileName.title = file.name;
+            showStatus('');
+            renderTabs();
+            renderCatalog();
+          } else {
+            alert("Format JSON non reconnu : la clé 'sur_groupes' est manquante.");
+          }
+        } catch (err) {
+          alert("Erreur de lecture JSON : " + err.message);
+        }
+      };
+      reader.readAsText(file, 'UTF-8');
+    });
+
+    loadRemoteDataFromQuery();
+  </script>
+</body>
+</html>
