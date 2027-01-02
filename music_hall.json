@@ -1,0 +1,687 @@
+{
+  "sur_groupes": [
+    {
+      "code": "SGP01",
+      "nom": "L'Âge d'Or d'Hollywood, Claquette & Jazz (Années 1930-1940)",
+      "groupes": [
+        {
+          "code": "SGP01-01",
+          "nom": "Fred Astaire & Ginger Rogers",
+          "sites": [
+            {
+              "titre": "The Gay Divorcee – The Continental (1934)",
+              "note": "Premier Oscar de la meilleure chanson originale de l'histoire du cinéma",
+              "lien": "www.youtube.com/results?search_query=The+Gay+Divorcee+%E2%80%93+The+Continental+%281934%29+movie+scene"
+            },
+            {
+              "titre": "Top Hat – Cheek to Cheek (1935)",
+              "note": "Danse de salon légendaire sur une musique d'Irving Berlin",
+              "lien": "www.youtube.com/results?search_query=Top+Hat+%E2%80%93+Cheek+to+Cheek+%281935%29+movie+scene"
+            },
+            {
+              "titre": "Top Hat – Top Hat, White Tie and Tails (1935)",
+              "note": "Solo de claquettes iconique en frac avec canne",
+              "lien": "www.youtube.com/results?search_query=Top+Hat+%E2%80%93+Top+Hat%2C+White+Tie+and+Tails+%281935%29+movie+scene"
+            },
+            {
+              "titre": "Swing Time – The Way You Look Tonight (1936)",
+              "note": "Oscar de la meilleure chanson originale signée Jerome Kern",
+              "lien": "www.youtube.com/results?search_query=Swing+Time+%E2%80%93+The+Way+You+Look+Tonight+%281936%29+movie+scene"
+            },
+            {
+              "titre": "Shall We Dance – Let's Call the Whole Thing Off (1937)",
+              "note": "Numéro culte en patins à roulettes composé par George et Ira Gershwin",
+              "lien": "www.youtube.com/results?search_query=Shall+We+Dance+%E2%80%93+Let%27s+Call+the+Whole+Thing+Off+%281937%29+movie+scene"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-02",
+          "nom": "Busby Berkeley, Eleanor Powell & Grands Spectacles",
+          "sites": [
+            {
+              "titre": "42nd Street – 42nd Street (1933)",
+              "note": "Chorégraphies géométriques kaléidoscopiques emblématiques des années 30",
+              "lien": "www.youtube.com/results?search_query=42nd+Street+%E2%80%93+42nd+Street+%281933%29+movie+scene"
+            },
+            {
+              "titre": "Gold Diggers of 1933 – We're in the Money (1933)",
+              "note": "Numéro d'ouverture scintillant en pleine Grande Dépression",
+              "lien": "www.youtube.com/results?search_query=Gold+Diggers+of+1933+%E2%80%93+We%27re+in+the+Money+%281933%29+movie+scene"
+            },
+            {
+              "titre": "Footlight Parade – By a Waterfall (1933)",
+              "note": "Ballet aquatique monumental chorégraphié par Busby Berkeley",
+              "lien": "www.youtube.com/results?search_query=Footlight+Parade+%E2%80%93+By+a+Waterfall+%281933%29+movie+scene"
+            },
+            {
+              "titre": "Broadway Melody of 1940 – Begin the Beguine (1940)",
+              "note": "Duel de claquettes virtuose entre Fred Astaire et Eleanor Powell sur du Cole Porter",
+              "lien": "www.youtube.com/results?search_query=Broadway+Melody+of+1940+%E2%80%93+Begin+the+Beguine+%281940%29+movie+scene"
+            },
+            {
+              "titre": "Stormy Weather – Jumpin' Jive (1943)",
+              "note": "Performance acrobatique époustouflante des Nicholas Brothers avec Cab Calloway",
+              "lien": "www.youtube.com/results?search_query=Stormy+Weather+%E2%80%93+Jumpin%27+Jive+%281943%29+movie+scene"
+            },
+            {
+              "titre": "Yankee Doodle Dandy – The Yankee Doodle Boy (1942)",
+              "note": "Performance énergique de James Cagney récompensée par l'Oscar du meilleur acteur",
+              "lien": "www.youtube.com/results?search_query=Yankee+Doodle+Dandy+%E2%80%93+The+Yankee+Doodle+Boy+%281942%29+movie+scene"
+            }
+          ]
+        },
+        {
+          "code": "SGP01-03",
+          "nom": "Judy Garland & La Magie MGM des Années 40",
+          "sites": [
+            {
+              "titre": "The Wizard of Oz – Over the Rainbow (1939)",
+              "note": "Chanson la plus célèbre de l'histoire du cinéma musical",
+              "lien": "www.youtube.com/results?search_query=The+Wizard+of+Oz+%E2%80%93+Over+the+Rainbow+%281939%29+movie+scene"
+            },
+            {
+              "titre": "The Wizard of Oz – We're Off to See the Wizard (1939)",
+              "note": "Marche joyeuse sur la route de briques jaunes",
+              "lien": "www.youtube.com/results?search_query=The+Wizard+of+Oz+%E2%80%93+We%27re+Off+to+See+the+Wizard+%281939%29+movie+scene"
+            },
+            {
+              "titre": "Meet Me in St. Louis – The Trolley Song (1944)",
+              "note": "Numéro entraînant réalisé par Vincente Minnelli",
+              "lien": "www.youtube.com/results?search_query=Meet+Me+in+St.+Louis+%E2%80%93+The+Trolley+Song+%281944%29+movie+scene"
+            },
+            {
+              "titre": "Meet Me in St. Louis – Have Yourself a Merry Little Christmas (1944)",
+              "note": "Ballade intimiste devenue un classique de Noël",
+              "lien": "www.youtube.com/results?search_query=Meet+Me+in+St.+Louis+%E2%80%93+Have+Yourself+a+Merry+Little+Christmas+%281944%29+movie+scene"
+            },
+            {
+              "titre": "Easter Parade – We're a Couple of Swells (1948)",
+              "note": "Duo comique inoubliable entre Judy Garland et Fred Astaire",
+              "lien": "www.youtube.com/results?search_query=Easter+Parade+%E2%80%93+We%27re+a+Couple+of+Swells+%281948%29+movie+scene"
+            },
+            {
+              "titre": "White Christmas – White Christmas (1954)",
+              "note": "Standard d'Irving Berlin interprété par Bing Crosby et Danny Kaye",
+              "lien": "www.youtube.com/results?search_query=White+Christmas+%E2%80%93+White+Christmas+%281954%29+movie+scene"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP02",
+      "nom": "L'Apogée de la MGM & Broadway à l'Écran (Années 1950)",
+      "groupes": [
+        {
+          "code": "SGP02-01",
+          "nom": "Gene Kelly & Stanley Donen",
+          "sites": [
+            {
+              "titre": "On the Town – New York, New York (1949)",
+              "note": "Première comédie musicale tournée en extérieur dans les rues de New York",
+              "lien": "www.youtube.com/results?search_query=On+the+Town+%E2%80%93+New+York%2C+New+York+%281949%29+movie+scene"
+            },
+            {
+              "titre": "An American in Paris – Ballet final (1951)",
+              "note": "Fresque dansée de 17 minutes inspirée des peintres impressionnistes",
+              "lien": "www.youtube.com/results?search_query=An+American+in+Paris+%E2%80%93+Ballet+final+%281951%29+movie+scene"
+            },
+            {
+              "titre": "An American in Paris – I Got Rhythm (1951)",
+              "note": "Numéro de claquettes joyeux avec les enfants parisiens",
+              "lien": "www.youtube.com/results?search_query=An+American+in+Paris+%E2%80%93+I+Got+Rhythm+%281951%29+movie+scene"
+            },
+            {
+              "titre": "Singin' in the Rain – Singin' in the Rain (1952)",
+              "note": "Considérée comme la plus grande comédie musicale de tous les temps",
+              "lien": "www.youtube.com/results?search_query=Singin%27+in+the+Rain+%E2%80%93+Singin%27+in+the+Rain+%281952%29+movie+scene"
+            },
+            {
+              "titre": "Singin' in the Rain – Make 'Em Laugh (1952)",
+              "note": "Prouesse physique et burlesque légendaire de Donald O'Connor",
+              "lien": "www.youtube.com/results?search_query=Singin%27+in+the+Rain+%E2%80%93+Make+%27Em+Laugh+%281952%29+movie+scene"
+            },
+            {
+              "titre": "Singin' in the Rain – Good Morning (1952)",
+              "note": "Trio dansé mémorable avec Gene Kelly, Debbie Reynolds et Donald O'Connor",
+              "lien": "www.youtube.com/results?search_query=Singin%27+in+the+Rain+%E2%80%93+Good+Morning+%281952%29+movie+scene"
+            },
+            {
+              "titre": "It's Always Fair Weather – Trash Can Dance (1955)",
+              "note": "Danse inventive avec des couvercles de poubelles dans les rues de New York",
+              "lien": "www.youtube.com/results?search_query=It%27s+Always+Fair+Weather+%E2%80%93+Trash+Can+Dance+%281955%29+movie+scene"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-02",
+          "nom": "Les Grands Classiques MGM & Fox",
+          "sites": [
+            {
+              "titre": "Show Boat – Ol' Man River (1951)",
+              "note": "Fresque dramatique sur le Mississippi portée par William Warfield",
+              "lien": "www.youtube.com/results?search_query=Show+Boat+%E2%80%93+Ol%27+Man+River+%281951%29+movie+scene"
+            },
+            {
+              "titre": "The Band Wagon – That's Entertainment! (1953)",
+              "note": "Hymne officiel au spectacle hollywoodien réalisé par Vincente Minnelli",
+              "lien": "www.youtube.com/results?search_query=The+Band+Wagon+%E2%80%93+That%27s+Entertainment%21+%281953%29+movie+scene"
+            },
+            {
+              "titre": "Gentlemen Prefer Blondes – Diamonds Are a Girl's Best Friend (1953)",
+              "note": "Numéro glamour iconique de Marilyn Monroe en robe rose",
+              "lien": "www.youtube.com/results?search_query=Gentlemen+Prefer+Blondes+%E2%80%93+Diamonds+Are+a+Girl%27s+Best+Friend+%281953%29+movie+scene"
+            },
+            {
+              "titre": "Calamity Jane – The Deadwood Stage (1953)",
+              "note": "Énergie débordante de Doris Day dans un musical western",
+              "lien": "www.youtube.com/results?search_query=Calamity+Jane+%E2%80%93+The+Deadwood+Stage+%281953%29+movie+scene"
+            },
+            {
+              "titre": "Seven Brides for Seven Brothers – Barn Dance (1954)",
+              "note": "Chorégraphie acrobatique explosive signée Michael Kidd",
+              "lien": "www.youtube.com/results?search_query=Seven+Brides+for+Seven+Brothers+%E2%80%93+Barn+Dance+%281954%29+movie+scene"
+            },
+            {
+              "titre": "A Star Is Born – The Man That Got Away (1954)",
+              "note": "Performance dramatique magistrale de Judy Garland signée George Cukor",
+              "lien": "www.youtube.com/results?search_query=A+Star+Is+Born+%E2%80%93+The+Man+That+Got+Away+%281954%29+movie+scene"
+            },
+            {
+              "titre": "Funny Face – Bonjour, Paris! (1957)",
+              "note": "Comédie musicale élégante réunissant Audrey Hepburn et Fred Astaire",
+              "lien": "www.youtube.com/results?search_query=Funny+Face+%E2%80%93+Bonjour%2C+Paris%21+%281957%29+movie+scene"
+            },
+            {
+              "titre": "Gigi – Thank Heaven for Little Girls (1958)",
+              "note": "Triomphe aux Oscars (9 statuettes) avec Maurice Chevalier et Leslie Caron",
+              "lien": "www.youtube.com/results?search_query=Gigi+%E2%80%93+Thank+Heaven+for+Little+Girls+%281958%29+movie+scene"
+            }
+          ]
+        },
+        {
+          "code": "SGP02-03",
+          "nom": "Rodgers & Hammerstein et les Adaptations de Broadway",
+          "sites": [
+            {
+              "titre": "Carmen Jones – Dat's Love (Habanera) (1954)",
+              "note": "Adaptation moderne de l'opéra de Bizet avec Dorothy Dandridge et Harry Belafonte",
+              "lien": "www.youtube.com/results?search_query=Carmen+Jones+%E2%80%93+Dat%27s+Love+%28Habanera%29+%281954%29+movie+scene"
+            },
+            {
+              "titre": "Guys and Dolls – Luck Be a Lady (1955)",
+              "note": "Numéro culte interprété par Marlon Brando et Frank Sinatra",
+              "lien": "www.youtube.com/results?search_query=Guys+and+Dolls+%E2%80%93+Luck+Be+a+Lady+%281955%29+movie+scene"
+            },
+            {
+              "titre": "Oklahoma! – Oh, What a Beautiful Mornin' (1955)",
+              "note": "Premier grand musical tourné en procédé grand format Todd-AO",
+              "lien": "www.youtube.com/results?search_query=Oklahoma%21+%E2%80%93+Oh%2C+What+a+Beautiful+Mornin%27+%281955%29+movie+scene"
+            },
+            {
+              "titre": "The King and I – Shall We Dance? (1956)",
+              "note": "Polka royale mémorable portée par Yul Brynner et Deborah Kerr",
+              "lien": "www.youtube.com/results?search_query=The+King+and+I+%E2%80%93+Shall+We+Dance%3F+%281956%29+movie+scene"
+            },
+            {
+              "titre": "South Pacific – Some Enchanted Evening (1958)",
+              "note": "Fresque exotique adaptée du chef-d'œuvre de Broadway",
+              "lien": "www.youtube.com/results?search_query=South+Pacific+%E2%80%93+Some+Enchanted+Evening+%281958%29+movie+scene"
+            },
+            {
+              "titre": "Some Like It Hot – I Wanna Be Loved by You (1959)",
+              "note": "Chanson culte de Marilyn Monroe dans le chef-d'œuvre de Billy Wilder",
+              "lien": "www.youtube.com/results?search_query=Some+Like+It+Hot+%E2%80%93+I+Wanna+Be+Loved+by+You+%281959%29+movie+scene"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP03",
+      "nom": "Superproductions & Comédies Musicales Modernes (Années 1960)",
+      "groupes": [
+        {
+          "code": "SGP03-01",
+          "nom": "West Side Story & Le Renouveau Dramatique",
+          "sites": [
+            {
+              "titre": "West Side Story – Prologue (1961)",
+              "note": "Ouverture dansée révolutionnaire filmée dans les rues de Manhattan",
+              "lien": "www.youtube.com/results?search_query=West+Side+Story+%E2%80%93+Prologue+%281961%29+movie+scene"
+            },
+            {
+              "titre": "West Side Story – America (1961)",
+              "note": "Chorégraphie électrique de Jerome Robbins sur la musique de Leonard Bernstein",
+              "lien": "www.youtube.com/results?search_query=West+Side+Story+%E2%80%93+America+%281961%29+movie+scene"
+            },
+            {
+              "titre": "West Side Story – Tonight Quintet (1961)",
+              "note": "Montage dramatique et polyphonie vocale avant l'affrontement des gangs",
+              "lien": "www.youtube.com/results?search_query=West+Side+Story+%E2%80%93+Tonight+Quintet+%281961%29+movie+scene"
+            },
+            {
+              "titre": "My Fair Lady – I Could Have Danced All Night (1964)",
+              "note": "Adaptation somptueuse couronnée de 8 Oscars avec Audrey Hepburn",
+              "lien": "www.youtube.com/results?search_query=My+Fair+Lady+%E2%80%93+I+Could+Have+Danced+All+Night+%281964%29+movie+scene"
+            },
+            {
+              "titre": "My Fair Lady – The Rain in Spain (1964)",
+              "note": "Scène de diction jubilatoire entre Rex Harrison et Audrey Hepburn",
+              "lien": "www.youtube.com/results?search_query=My+Fair+Lady+%E2%80%93+The+Rain+in+Spain+%281964%29+movie+scene"
+            },
+            {
+              "titre": "Sweet Charity – Big Spender (1969)",
+              "note": "Premier long-métrage réalisé par Bob Fosse avec Shirley MacLaine",
+              "lien": "www.youtube.com/results?search_query=Sweet+Charity+%E2%80%93+Big+Spender+%281969%29+movie+scene"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-02",
+          "nom": "Julie Andrews, Barbra Streisand & Les Succès Familiaux",
+          "sites": [
+            {
+              "titre": "Mary Poppins – Supercalifragilisticexpialidocious (1964)",
+              "note": "Mélange révolutionnaire de prises de vues réelles et d'animation Disney",
+              "lien": "www.youtube.com/results?search_query=Mary+Poppins+%E2%80%93+Supercalifragilisticexpialidocious+%281964%29+movie+scene"
+            },
+            {
+              "titre": "Mary Poppins – Chim Chim Cher-ee (1964)",
+              "note": "Danse sur les toits de Londres récompensée par l'Oscar de la meilleure chanson",
+              "lien": "www.youtube.com/results?search_query=Mary+Poppins+%E2%80%93+Chim+Chim+Cher-ee+%281964%29+movie+scene"
+            },
+            {
+              "titre": "The Sound of Music – The Sound of Music (1965)",
+              "note": "Plan d'ouverture aérien iconique de Julie Andrews dans les Alpes autrichiennes",
+              "lien": "www.youtube.com/results?search_query=The+Sound+of+Music+%E2%80%93+The+Sound+of+Music+%281965%29+movie+scene"
+            },
+            {
+              "titre": "The Sound of Music – Do-Re-Mi (1965)",
+              "note": "Leçon de solfège devenue universelle",
+              "lien": "www.youtube.com/results?search_query=The+Sound+of+Music+%E2%80%93+Do-Re-Mi+%281965%29+movie+scene"
+            },
+            {
+              "titre": "The Sound of Music – Edelweiss (1965)",
+              "note": "Ballade émouvante de Christopher Plummer avant la fuite d'Autriche",
+              "lien": "www.youtube.com/results?search_query=The+Sound+of+Music+%E2%80%93+Edelweiss+%281965%29+movie+scene"
+            },
+            {
+              "titre": "Funny Girl – Don't Rain on My Parade (1968)",
+              "note": "Performance vocale monumentale de Barbra Streisand pour son premier film",
+              "lien": "www.youtube.com/results?search_query=Funny+Girl+%E2%80%93+Don%27t+Rain+on+My+Parade+%281968%29+movie+scene"
+            },
+            {
+              "titre": "Oliver! – Consider Yourself (1968)",
+              "note": "Fresque victorienne joyeuse signée Carol Reed (Oscar du meilleur film)",
+              "lien": "www.youtube.com/results?search_query=Oliver%21+%E2%80%93+Consider+Yourself+%281968%29+movie+scene"
+            },
+            {
+              "titre": "Hello, Dolly! – Hello, Dolly! (1969)",
+              "note": "Duo légendaire entre Barbra Streisand et Louis Armstrong",
+              "lien": "www.youtube.com/results?search_query=Hello%2C+Dolly%21+%E2%80%93+Hello%2C+Dolly%21+%281969%29+movie+scene"
+            }
+          ]
+        },
+        {
+          "code": "SGP03-03",
+          "nom": "Jacques Demy & La Comédie Musicale Française",
+          "sites": [
+            {
+              "titre": "Les Parapluies de Cherbourg – Générique et thème (1964)",
+              "note": "Film entièrement chanté sublimé par la partition de Michel Legrand et Palme d'Or",
+              "lien": "www.youtube.com/results?search_query=Les+Parapluies+de+Cherbourg+%E2%80%93+G%C3%A9n%C3%A9rique+et+th%C3%A8me+%281964%29+movie+scene"
+            },
+            {
+              "titre": "Les Demoiselles de Rochefort – Chanson des jumelles (1967)",
+              "note": "Hommage coloré à Hollywood réunissant Catherine Deneuve et Françoise Dorléac",
+              "lien": "www.youtube.com/results?search_query=Les+Demoiselles+de+Rochefort+%E2%80%93+Chanson+des+jumelles+%281967%29+movie+scene"
+            },
+            {
+              "titre": "Les Demoiselles de Rochefort – Chanson de Maxence (1967)",
+              "note": "Numéro poétique porté par Jacques Perrin",
+              "lien": "www.youtube.com/results?search_query=Les+Demoiselles+de+Rochefort+%E2%80%93+Chanson+de+Maxence+%281967%29+movie+scene"
+            },
+            {
+              "titre": "Peau d'Âne – Recette pour un cake d'amour (1970)",
+              "note": "Conte musical féerique avec Catherine Deneuve et musique de Michel Legrand",
+              "lien": "www.youtube.com/results?search_query=Peau+d%27%C3%82ne+%E2%80%93+Recette+pour+un+cake+d%27amour+%281970%29+movie+scene"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP04",
+      "nom": "Contre-Culture, Rock & Années Disco (Années 1970-1980)",
+      "groupes": [
+        {
+          "code": "SGP04-01",
+          "nom": "Bob Fosse & Le Musical Sombre",
+          "sites": [
+            {
+              "titre": "Cabaret – Mein Herr (1972)",
+              "note": "Chorégraphie anguleuse culte de Bob Fosse avec Liza Minnelli dans le Berlin des années 30",
+              "lien": "www.youtube.com/results?search_query=Cabaret+%E2%80%93+Mein+Herr+%281972%29+movie+scene"
+            },
+            {
+              "titre": "Cabaret – Cabaret (1972)",
+              "note": "Final bouleversant couronné par 8 Oscars",
+              "lien": "www.youtube.com/results?search_query=Cabaret+%E2%80%93+Cabaret+%281972%29+movie+scene"
+            },
+            {
+              "titre": "All That Jazz – On Broadway (1979)",
+              "note": "Chef-d'œuvre autobiographique nerveux récompensé par la Palme d'Or",
+              "lien": "www.youtube.com/results?search_query=All+That+Jazz+%E2%80%93+On+Broadway+%281979%29+movie+scene"
+            },
+            {
+              "titre": "All That Jazz – Bye Bye Life (1979)",
+              "note": "Numéro final hallucinatoire et spectaculaire",
+              "lien": "www.youtube.com/results?search_query=All+That+Jazz+%E2%80%93+Bye+Bye+Life+%281979%29+movie+scene"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-02",
+          "nom": "Opéras-Rock & Films Cultes",
+          "sites": [
+            {
+              "titre": "Fiddler on the Roof – If I Were a Rich Man (1971)",
+              "note": "Fresque émouvante de Norman Jewison portée par Topol",
+              "lien": "www.youtube.com/results?search_query=Fiddler+on+the+Roof+%E2%80%93+If+I+Were+a+Rich+Man+%281971%29+movie+scene"
+            },
+            {
+              "titre": "Jesus Christ Superstar – Superstar (1973)",
+              "note": "Opéra-rock d'Andrew Lloyd Webber et Tim Rice porté à l'écran",
+              "lien": "www.youtube.com/results?search_query=Jesus+Christ+Superstar+%E2%80%93+Superstar+%281973%29+movie+scene"
+            },
+            {
+              "titre": "Phantom of the Paradise – Faust (1974)",
+              "note": "Opéra-rock baroque et satirique réalisé par Brian De Palma",
+              "lien": "www.youtube.com/results?search_query=Phantom+of+the+Paradise+%E2%80%93+Faust+%281974%29+movie+scene"
+            },
+            {
+              "titre": "The Rocky Horror Picture Show – Time Warp (1975)",
+              "note": "Film culte absolu du cinéma de minuit mêlant glam rock et parodie d'horreur",
+              "lien": "www.youtube.com/results?search_query=The+Rocky+Horror+Picture+Show+%E2%80%93+Time+Warp+%281975%29+movie+scene"
+            },
+            {
+              "titre": "The Rocky Horror Picture Show – Sweet Transvestite (1975)",
+              "note": "Entrée théâtrale légendaire de Tim Curry",
+              "lien": "www.youtube.com/results?search_query=The+Rocky+Horror+Picture+Show+%E2%80%93+Sweet+Transvestite+%281975%29+movie+scene"
+            },
+            {
+              "titre": "Hair – Aquarius / Let the Sunshine In (1979)",
+              "note": "Fresque hippie pacifiste réalisée par Miloš Forman",
+              "lien": "www.youtube.com/results?search_query=Hair+%E2%80%93+Aquarius+%2F+Let+the+Sunshine+In+%281979%29+movie+scene"
+            },
+            {
+              "titre": "The Blues Brothers – Shake a Tail Feather (1980)",
+              "note": "Hommage explosif à la soul et au R&B avec Ray Charles, Aretha Franklin et James Brown",
+              "lien": "www.youtube.com/results?search_query=The+Blues+Brothers+%E2%80%93+Shake+a+Tail+Feather+%281980%29+movie+scene"
+            },
+            {
+              "titre": "Little Shop of Horrors – Feed Me (Git It) (1986)",
+              "note": "Comédie musicale horrifique d'Alan Menken avec Rick Moranis",
+              "lien": "www.youtube.com/results?search_query=Little+Shop+of+Horrors+%E2%80%93+Feed+Me+%28Git+It%29+%281986%29+movie+scene"
+            }
+          ]
+        },
+        {
+          "code": "SGP04-03",
+          "nom": "Nostalgie Pop & Danse Urbaine",
+          "sites": [
+            {
+              "titre": "Saturday Night Fever – Stayin' Alive (1977)",
+              "note": "Démarche iconique de John Travolta sur le tube disco des Bee Gees",
+              "lien": "www.youtube.com/results?search_query=Saturday+Night+Fever+%E2%80%93+Stayin%27+Alive+%281977%29+movie+scene"
+            },
+            {
+              "titre": "Grease – Summer Nights (1978)",
+              "note": "Hymne adolescent nostalgique des années 50",
+              "lien": "www.youtube.com/results?search_query=Grease+%E2%80%93+Summer+Nights+%281978%29+movie+scene"
+            },
+            {
+              "titre": "Grease – You're the One That I Want (1978)",
+              "note": "Phénomène mondial porté par John Travolta et Olivia Newton-John",
+              "lien": "www.youtube.com/results?search_query=Grease+%E2%80%93+You%27re+the+One+That+I+Want+%281978%29+movie+scene"
+            },
+            {
+              "titre": "Fame – Fame (1980)",
+              "note": "Danse spontanée sur les taxis new-yorkais signée Alan Parker",
+              "lien": "www.youtube.com/results?search_query=Fame+%E2%80%93+Fame+%281980%29+movie+scene"
+            },
+            {
+              "titre": "Flashdance – What a Feeling (1983)",
+              "note": "Audition finale iconique d'Irene Cara et Jennifer Beals",
+              "lien": "www.youtube.com/results?search_query=Flashdance+%E2%80%93+What+a+Feeling+%281983%29+movie+scene"
+            },
+            {
+              "titre": "Footloose – Footloose (1984)",
+              "note": "Danse rebelle de Kevin Bacon sur le tube de Kenny Loggins",
+              "lien": "www.youtube.com/results?search_query=Footloose+%E2%80%93+Footloose+%281984%29+movie+scene"
+            },
+            {
+              "titre": "Dirty Dancing – (I've Had) The Time of My Life (1987)",
+              "note": "Porté final culte entre Patrick Swayze et Jennifer Grey",
+              "lien": "www.youtube.com/results?search_query=Dirty+Dancing+%E2%80%93+%28I%27ve+Had%29+The+Time+of+My+Life+%281987%29+movie+scene"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP05",
+      "nom": "Renaissance Moderne & Spectacles Contemporains (Années 1990 à nos jours)",
+      "groupes": [
+        {
+          "code": "SGP05-01",
+          "nom": "Le Renouveau Post-Moderne & Le Retour aux Oscars",
+          "sites": [
+            {
+              "titre": "Evita – Don't Cry for Me Argentina (1996)",
+              "note": "Fresque d'Andrew Lloyd Webber portée par Madonna et Antonio Banderas",
+              "lien": "www.youtube.com/results?search_query=Evita+%E2%80%93+Don%27t+Cry+for+Me+Argentina+%281996%29+movie+scene"
+            },
+            {
+              "titre": "Dancer in the Dark – I've Seen It All (2000)",
+              "note": "Drame musical avant-gardiste de Lars von Trier avec Björk (Palme d'Or)",
+              "lien": "www.youtube.com/results?search_query=Dancer+in+the+Dark+%E2%80%93+I%27ve+Seen+It+All+%282000%29+movie+scene"
+            },
+            {
+              "titre": "Moulin Rouge! – El Tango de Roxanne (2001)",
+              "note": "Révolution jukebox baroque et frénétique orchestrée par Baz Luhrmann",
+              "lien": "www.youtube.com/results?search_query=Moulin+Rouge%21+%E2%80%93+El+Tango+de+Roxanne+%282001%29+movie+scene"
+            },
+            {
+              "titre": "Moulin Rouge! – Your Song (2001)",
+              "note": "Duo aérien et romantique entre Ewan McGregor et Nicole Kidman",
+              "lien": "www.youtube.com/results?search_query=Moulin+Rouge%21+%E2%80%93+Your+Song+%282001%29+movie+scene"
+            },
+            {
+              "titre": "Chicago – Cell Block Tango (2002)",
+              "note": "Premier film musical à remporter l'Oscar du meilleur film depuis Oliver! en 1969",
+              "lien": "www.youtube.com/results?search_query=Chicago+%E2%80%93+Cell+Block+Tango+%282002%29+movie+scene"
+            },
+            {
+              "titre": "Chicago – All That Jazz (2002)",
+              "note": "Numéro d'ouverture électrisant de Catherine Zeta-Jones",
+              "lien": "www.youtube.com/results?search_query=Chicago+%E2%80%93+All+That+Jazz+%282002%29+movie+scene"
+            },
+            {
+              "titre": "Hairspray – You Can't Stop the Beat (2007)",
+              "note": "Final joyeux et engagé dans le Baltimore des années 60",
+              "lien": "www.youtube.com/results?search_query=Hairspray+%E2%80%93+You+Can%27t+Stop+the+Beat+%282007%29+movie+scene"
+            },
+            {
+              "titre": "Mamma Mia! – Dancing Queen (2008)",
+              "note": "Triomphe solaire fondé sur le répertoire d'ABBA",
+              "lien": "www.youtube.com/results?search_query=Mamma+Mia%21+%E2%80%93+Dancing+Queen+%282008%29+movie+scene"
+            },
+            {
+              "titre": "Les Misérables – One Day More (2012)",
+              "note": "Adaptation épique de Tom Hooper enregistrée en chant direct sur le plateau",
+              "lien": "www.youtube.com/results?search_query=Les+Mis%C3%A9rables+%E2%80%93+One+Day+More+%282012%29+movie+scene"
+            }
+          ]
+        },
+        {
+          "code": "SGP05-02",
+          "nom": "La Nouvelle Vague Contemporaine (2016 à nos jours)",
+          "sites": [
+            {
+              "titre": "La La Land – Another Day of Sun (2016)",
+              "note": "Plan-séquence d'ouverture virtuose sur une autoroute de Los Angeles signé Damien Chazelle",
+              "lien": "www.youtube.com/results?search_query=La+La+Land+%E2%80%93+Another+Day+of+Sun+%282016%29+movie+scene"
+            },
+            {
+              "titre": "La La Land – City of Stars (2016)",
+              "note": "Ballade mélancolique Oscarisée de Ryan Gosling et Emma Stone",
+              "lien": "www.youtube.com/results?search_query=La+La+Land+%E2%80%93+City+of+Stars+%282016%29+movie+scene"
+            },
+            {
+              "titre": "The Greatest Showman – This Is Me (2017)",
+              "note": "Comédie musicale pop contemporaine au succès populaire mondial avec Hugh Jackman",
+              "lien": "www.youtube.com/results?search_query=The+Greatest+Showman+%E2%80%93+This+Is+Me+%282017%29+movie+scene"
+            },
+            {
+              "titre": "Rocketman – Rocket Man (2019)",
+              "note": "Biopic musical fantaisiste sur Elton John porté par Taron Egerton",
+              "lien": "www.youtube.com/results?search_query=Rocketman+%E2%80%93+Rocket+Man+%282019%29+movie+scene"
+            },
+            {
+              "titre": "Tick, Tick... Boom! – 30/90 (2021)",
+              "note": "Hommage vibrant à Jonathan Larson réalisé par Lin-Manuel Miranda avec Andrew Garfield",
+              "lien": "www.youtube.com/results?search_query=Tick%2C+Tick...+Boom%21+%E2%80%93+30%2F90+%282021%29+movie+scene"
+            },
+            {
+              "titre": "West Side Story – America (2021)",
+              "note": "Relecture magistrale de Steven Spielberg portée par Ariana DeBose",
+              "lien": "www.youtube.com/results?search_query=West+Side+Story+%E2%80%93+America+%282021%29+movie+scene"
+            },
+            {
+              "titre": "Wonka – Pure Imagination (2023)",
+              "note": "Préquelle musicale enchantée avec Timothée Chalamet",
+              "lien": "www.youtube.com/results?search_query=Wonka+%E2%80%93+Pure+Imagination+%282023%29+movie+scene"
+            },
+            {
+              "titre": "Wicked – Defying Gravity (2024)",
+              "note": "Adaptation événement de Broadway portée par Cynthia Erivo et Ariana Grande",
+              "lien": "www.youtube.com/results?search_query=Wicked+%E2%80%93+Defying+Gravity+%282024%29+movie+scene"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SGP06",
+      "nom": "Grands Classiques de l'Animation Musicale",
+      "groupes": [
+        {
+          "code": "SGP06-01",
+          "nom": "L'Âge d'Or de l'Animation Disney (1937-1967)",
+          "sites": [
+            {
+              "titre": "Snow White and the Seven Dwarfs – Heigh-Ho (1937)",
+              "note": "Premier long-métrage d'animation sonore et en couleurs de l'histoire du cinéma",
+              "lien": "www.youtube.com/results?search_query=Snow+White+and+the+Seven+Dwarfs+%E2%80%93+Heigh-Ho+%281937%29+movie+scene"
+            },
+            {
+              "titre": "Pinocchio – When You Wish Upon a Star (1940)",
+              "note": "Hymne officiel des studios Disney récompensé par l'Oscar de la meilleure chanson",
+              "lien": "www.youtube.com/results?search_query=Pinocchio+%E2%80%93+When+You+Wish+Upon+a+Star+%281940%29+movie+scene"
+            },
+            {
+              "titre": "Cinderella – Bibbidi-Bobbidi-Boo (1950)",
+              "note": "Transformation féerique orchestrée par la Marraine la Bonne Fée",
+              "lien": "www.youtube.com/results?search_query=Cinderella+%E2%80%93+Bibbidi-Bobbidi-Boo+%281950%29+movie+scene"
+            },
+            {
+              "titre": "The Jungle Book – The Bare Necessities (1967)",
+              "note": "Numéro jazz irrésistible interprété par Baloo sur une musique de Terry Gilkyson",
+              "lien": "www.youtube.com/results?search_query=The+Jungle+Book+%E2%80%93+The+Bare+Necessities+%281967%29+movie+scene"
+            },
+            {
+              "titre": "The Jungle Book – I Wan'na Be Like You (1967)",
+              "note": "Duo swing légendaire entre le Roi Louie et Baloo",
+              "lien": "www.youtube.com/results?search_query=The+Jungle+Book+%E2%80%93+I+Wan%27na+Be+Like+You+%281967%29+movie+scene"
+            }
+          ]
+        },
+        {
+          "code": "SGP06-02",
+          "nom": "La Renaissance Disney & Tim Burton (Années 1990)",
+          "sites": [
+            {
+              "titre": "The Little Mermaid – Under the Sea (1989)",
+              "note": "Triomphe calypso d'Alan Menken et Howard Ashman relançant la comédie musicale animée",
+              "lien": "www.youtube.com/results?search_query=The+Little+Mermaid+%E2%80%93+Under+the+Sea+%281989%29+movie+scene"
+            },
+            {
+              "titre": "Beauty and the Beast – Be Our Guest (1991)",
+              "note": "Numéro cabaret digne de Busby Berkeley dans le premier film d'animation nommé à l'Oscar du meilleur film",
+              "lien": "www.youtube.com/results?search_query=Beauty+and+the+Beast+%E2%80%93+Be+Our+Guest+%281991%29+movie+scene"
+            },
+            {
+              "titre": "Aladdin – Friend Like Me (1992)",
+              "note": "Numéro big band survolté porté par l'improvisation vocale de Robin Williams",
+              "lien": "www.youtube.com/results?search_query=Aladdin+%E2%80%93+Friend+Like+Me+%281992%29+movie+scene"
+            },
+            {
+              "titre": "The Nightmare Before Christmas – This Is Halloween (1993)",
+              "note": "Comédie musicale gothique en stop-motion composée par Danny Elfman",
+              "lien": "www.youtube.com/results?search_query=The+Nightmare+Before+Christmas+%E2%80%93+This+Is+Halloween+%281993%29+movie+scene"
+            },
+            {
+              "titre": "The Lion King – Circle of Life (1994)",
+              "note": "Ouverture symphonique monumentale composée par Elton John, Tim Rice et Hans Zimmer",
+              "lien": "www.youtube.com/results?search_query=The+Lion+King+%E2%80%93+Circle+of+Life+%281994%29+movie+scene"
+            },
+            {
+              "titre": "The Lion King – Hakuna Matata (1994)",
+              "note": "Hymne optimiste culte de Timon, Pumbaa et Simba",
+              "lien": "www.youtube.com/results?search_query=The+Lion+King+%E2%80%93+Hakuna+Matata+%281994%29+movie+scene"
+            },
+            {
+              "titre": "The Prince of Egypt – When You Believe (1998)",
+              "note": "Fresque épique DreamWorks récompensée par l'Oscar de la meilleure chanson",
+              "lien": "www.youtube.com/results?search_query=The+Prince+of+Egypt+%E2%80%93+When+You+Believe+%281998%29+movie+scene"
+            }
+          ]
+        },
+        {
+          "code": "SGP06-03",
+          "nom": "L'Animation Musicale Contemporaine (Années 2010 à nos jours)",
+          "sites": [
+            {
+              "titre": "Tangled – I See the Light (2010)",
+              "note": "Scène des lanternes romantique composée par Alan Menken",
+              "lien": "www.youtube.com/results?search_query=Tangled+%E2%80%93+I+See+the+Light+%282010%29+movie+scene"
+            },
+            {
+              "titre": "Frozen – Let It Go (2013)",
+              "note": "Phénomène planétaire interprété par Idina Menzel sur une musique de Kristen Anderson-Lopez et Robert Lopez",
+              "lien": "www.youtube.com/results?search_query=Frozen+%E2%80%93+Let+It+Go+%282013%29+movie+scene"
+            },
+            {
+              "titre": "Moana – How Far I'll Go (2016)",
+              "note": "Ballade d'aventure écrite par Lin-Manuel Miranda",
+              "lien": "www.youtube.com/results?search_query=Moana+%E2%80%93+How+Far+I%27ll+Go+%282016%29+movie+scene"
+            },
+            {
+              "titre": "Coco – Remember Me (2017)",
+              "note": "Chef-d'œuvre émotionnel des studios Pixar récompensé par deux Oscars",
+              "lien": "www.youtube.com/results?search_query=Coco+%E2%80%93+Remember+Me+%282017%29+movie+scene"
+            },
+            {
+              "titre": "Encanto – We Don't Talk About Bruno (2021)",
+              "note": "Numéro choral polyphonique signé Lin-Manuel Miranda classé numéro 1 aux États-Unis",
+              "lien": "www.youtube.com/results?search_query=Encanto+%E2%80%93+We+Don%27t+Talk+About+Bruno+%282021%29+movie+scene"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
